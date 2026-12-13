@@ -41,7 +41,7 @@ publish:
   service: "uploadpost"       # uploadpost (recommended, posts public right away) | direct
   youtube: true
   tiktok: true
-  instagram: false            # set true to also post Instagram Reels
+  instagram: true             # Instagram Reels (needs a Creator or Business IG account)
   youtube_privacy: "public"   # public | unlisted | private
   tiktok_privacy: "PUBLIC_TO_EVERYONE"
   # AI disclosure: both platforms require labeling realistic AI content.
