@@ -28,7 +28,7 @@ video:
   image_style: >
     vibrant 3D animated film style, cinematic lighting, bold colors,
     vertical 9:16 composition, no text or letters in the image
-  hook_clip: true             # animate scene 1 with Grok Imagine video (about $0.40)
+  hook_clip: false            # true = animate scene 1 with Grok Imagine video (+$0.40/video)
 
 models:
   scout: "grok-4.7"           # Trend Scout: live X + web search
