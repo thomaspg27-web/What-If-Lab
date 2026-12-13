@@ -58,7 +58,9 @@ def ass_time(t):
 
 
 ORANGE = "&H0030A0FF&"   # ASS colours are BGR
+YELLOW = "&H0020D8FF&"
 WHITE = "&H00FFFFFF&"
+FONT_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "fonts")
 
 
 def _clean(t):
@@ -69,9 +71,15 @@ def _norm(t):
     return "".join(c for c in t.lower() if c.isalnum())
 
 
-def write_captions(words, path, w, h, headline="", keywords=(), brand="", per_chunk=3):
-    """Jakarta-style overlay: fixed two-colour headline on top, brand tag, and big captions
-    where key words light up orange. Mark headline highlight words with *stars*."""
+def write_captions(words, path, w, h, headline="", keywords=(), brand="", per_chunk=3,
+                   style="breaking", hook_text="", hook_end=3.0):
+    """Two looks:
+    breaking: big yellow hook text mid-screen for the opening, then bold mixed-case captions with
+              thick black outline and key words in yellow (engineering-reel look).
+    jakarta:  fixed two-colour headline on top, brand tag, upper-case captions with orange key words.
+    Mark headline highlight words with *stars*."""
+    accent = YELLOW if style == "breaking" else ORANGE
+    font = "Poppins ExtraBold" if style == "breaking" else "DejaVu Sans"
     header = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {w}
@@ -80,8 +88,9 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,DejaVu Sans,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,-1,0,0,0,100,100,0,0,1,6,4,5,60,60,0,1
+Style: Cap,{font},{122 if style == "breaking" else 92},&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,{0 if style == "breaking" else -1},0,0,0,100,100,0,0,1,{9 if style == "breaking" else 6},3,5,50,50,0,1
 Style: Head,DejaVu Sans,88,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,-1,0,0,0,100,100,0,0,1,6,5,8,70,70,170,1
+Style: Hook,{font},170,&H0020D8FF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,-2,0,1,12,4,5,30,30,0,1
 Style: Brand,DejaVu Sans,34,&H00A0D8FF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,6,0,1,2,0,8,60,60,110,1
 
 [Events]
@@ -89,32 +98,39 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     total_end = (words[-1][2] + 0.5) if words else 60
     lines = []
-    if brand:
-        lines.append(f"Dialogue: 1,0:00:00.00,{ass_time(total_end)},Brand,,0,0,0,,{_clean(brand.upper())}")
-    if headline:
-        parts = []
-        for i, seg in enumerate(_clean(headline.upper()).split("*")):
-            parts.append(("{\\c" + ORANGE + "}" if i % 2 else "{\\c" + WHITE + "}") + seg)
-        lines.append(f"Dialogue: 1,0:00:00.00,{ass_time(total_end)},Head,,0,0,0,,{{\\fad(200,0)}}" + "".join(parts))
-    keys = {_norm(k) for k in keywords if k}
+    if style == "breaking":
+        hook = _clean((hook_text or headline.replace("*", "")).upper())
+        if hook:
+            lines.append(f"Dialogue: 1,0:00:00.00,{ass_time(hook_end)},Hook,,0,0,0,,"
+                         f"{{\\an5\\pos({w//2},{int(h*0.55)})\\q0\\fscx70\\fscy70\\t(0,120,\\fscx100\\fscy100)}}{hook}")
+    else:
+        if brand:
+            lines.append(f"Dialogue: 1,0:00:00.00,{ass_time(total_end)},Brand,,0,0,0,,{_clean(brand.upper())}")
+        if headline:
+            parts = []
+            for i, seg in enumerate(_clean(headline.upper()).split("*")):
+                parts.append(("{\\c" + accent + "}" if i % 2 else "{\\c" + WHITE + "}") + seg)
+            lines.append(f"Dialogue: 1,0:00:00.00,{ass_time(total_end)},Head,,0,0,0,,{{\\fad(200,0)}}" + "".join(parts))
+    keys = {_norm(x) for k in keywords if k for x in k.split()}
+    ypos = int(h * (0.74 if style == "breaking" else 0.70))
     for i in range(0, len(words), per_chunk):
         chunk = words[i:i + per_chunk]
         start = chunk[0][1]
         end = words[i + per_chunk][1] if i + per_chunk < len(words) else chunk[-1][2] + 0.3
         txt = []
         for word, _, _ in chunk:
-            colour = ORANGE if _norm(word) in keys else WHITE
-            txt.append("{\\c" + colour + "}" + _clean(word.upper()))
-        # quick pop-in for each caption chunk
+            colour = accent if _norm(word) in keys else WHITE
+            shown = _clean(word if style == "breaking" else word.upper())
+            txt.append("{\\c" + colour + "}" + shown)
         lines.append(f"Dialogue: 0,{ass_time(start)},{ass_time(end)},Cap,,0,0,0,,"
-                     f"{{\\an5\\pos({w//2},{int(h*0.70)})\\fscx85\\fscy85\\t(0,90,\\fscx100\\fscy100)}}"
+                     f"{{\\an5\\pos({w//2},{ypos})\\fscx85\\fscy85\\t(0,90,\\fscx100\\fscy100)}}"
                      + " ".join(txt))
     with open(path, "w") as f:
         f.write(header + "\n".join(lines) + "\n")
 
 
 def build(workdir, scenes, visuals, narration, words, out_path, w=1080, h=1920, music_dir="assets/music",
-          headline="", brand=""):
+          headline="", brand="", text_style="breaking", hook_text=""):
     total = probe_duration(narration)
     spans = scene_spans(scenes, words, total)
     parts = []
@@ -133,7 +149,9 @@ def build(workdir, scenes, visuals, narration, words, out_path, w=1080, h=1920, 
 
     subs = os.path.join(workdir, "captions.ass")
     keywords = [k for sc in scenes for k in sc.get("keywords", [])]
-    write_captions(words, subs, w, h, headline, keywords, brand)
+    hook_end = spans[0][1] if spans else 3.0
+    write_captions(words, subs, w, h, headline, keywords, brand, style=text_style,
+                   hook_text=hook_text, hook_end=min(max(hook_end, 2.0), 4.0))
 
     music = sorted(glob.glob(os.path.join(music_dir, "*.mp3")))
     cmd = ["ffmpeg", "-y", "-i", silent, "-i", narration]
@@ -143,7 +161,7 @@ def build(workdir, scenes, visuals, narration, words, out_path, w=1080, h=1920, 
                  "[v][m]amix=inputs=2:duration=first:dropout_transition=0[a]")
     else:
         audio = "[1:a]anull[a]"
-    cmd += ["-filter_complex", f"[0:v]ass={subs}[vid];{audio}",
+    cmd += ["-filter_complex", f"[0:v]ass={subs}:fontsdir={FONT_DIR}[vid];{audio}",
             "-map", "[vid]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
             "-c:a", "aac", "-b:a", "192k", "-t", f"{total:.3f}", "-movflags", "+faststart", out_path]
     try:

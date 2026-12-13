@@ -26,9 +26,13 @@ video:
   voice_id: "rex"             # Grok TTS voice: eve, ara, rex, ... (GET /v1/tts/voices)
   speech_speed: 1.08
   image_style: >
-    vibrant 3D animated film style, cinematic lighting, bold colors,
-    vertical 9:16 composition, no text or letters in the image
-  hook_clip: false            # true = animate scene 1 with Grok Imagine video (+$0.40/video)
+    clean stylized 3D render like a polished Blender animation, soft studio lighting,
+    smooth toy-like materials, crisp detail, cinematic composition, vertical 9:16,
+    no text or letters in the image. When the scene shows how something works inside,
+    use a glowing blue holographic x-ray cutaway on a dark navy background.
+  text_style: "breaking"      # breaking = yellow hook + outlined captions (engineering-reel look) | jakarta
+  animated_scenes: 0          # how many scenes become real moving 3D clips (0-7). Hook first.
+  clip_seconds: 6
 
 mascot:
   enabled: true
@@ -44,7 +48,7 @@ models:
   ideas: "grok-4.3"           # fallback brainstorm if live search fails
   script: "claude-opus-5-5"   # Claude writes and fact-checks the script
   image: "grok-imagine-image"
-  video: "grok-imagine-video"
+  video: "grok-imagine-video-1.5-lite"   # cheapest Grok video model, 720p
 
 publish:
   service: "uploadpost"       # uploadpost (recommended, posts public right away) | direct

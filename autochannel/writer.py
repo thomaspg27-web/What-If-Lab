@@ -10,12 +10,13 @@ from . import grok
 SCRIPT_SCHEMA = {
     "type": "object",
     "additionalProperties": False,
-    "required": ["topic", "title", "description", "hashtags", "headline", "scenes"],
+    "required": ["topic", "title", "description", "hashtags", "headline", "hook_text", "scenes"],
     "properties": {
         "topic": {"type": "string"},
         "title": {"type": "string", "description": "Under 70 chars, curiosity-gap title"},
         "description": {"type": "string"},
         "hashtags": {"type": "array", "items": {"type": "string"}},
+        "hook_text": {"type": "string", "description": "2-4 word yellow on-screen hook for the first seconds, e.g. 'NO MORE MOON?'"},
         "headline": {"type": "string", "description": "On-screen headline, under 40 chars, 1-2 key words wrapped in *stars*"},
         "scenes": {
             "type": "array",
@@ -76,6 +77,7 @@ Rules:
 - hashtags: 5 to 8, without the # sign, include shorts.
 - headline: the on-screen title shown the whole video, under 40 characters, with the 1-2 most
   striking words wrapped in *stars* (e.g. "What if the *Moon* vanished?").
+- hook_text: 2-4 punchy words shown huge in yellow during the first seconds (e.g. "2 CAR ENGINES?").
 - keywords: for each scene, 1-2 exact words from its narration (numbers, big nouns) to flash orange.
 """
     if not os.environ.get("ANTHROPIC_API_KEY"):

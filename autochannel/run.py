@@ -53,6 +53,7 @@ DRY_SCRIPT = {
     "description": "Losing the Moon would change Earth in ways you'd never guess. Visuals and voice are AI-generated.",
     "hashtags": ["shorts", "science", "whatif", "space", "moon"],
     "headline": "What if the *Moon* vanished tonight?",
+    "hook_text": "NO MORE MOON?",
     "scenes": [
         {"narration": "Tonight, the Moon vanishes. And that's the least scary part.", "visual": ""},
         {"narration": "First, the tides shrink to a third of their size. Coastlines go quiet.", "visual": "", "keywords": ["tides", "third"]},
@@ -182,14 +183,18 @@ def main():
             grok.image(cfg["models"]["image"], f"{s['visual']}. {v['image_style']}", p)
             visuals.append(p)
         script["style"] = style
-        if v.get("hook_clip"):
+        n_anim = int(v.get("animated_scenes", 1 if v.get("hook_clip") else 0))
+        n = len(visuals)
+        picks = [0, n // 2, n - 2, 1, n - 1, 2, 3, 4, 5, 6][:max(0, min(n_anim, n))]
+        for i in dict.fromkeys(p for p in picks if 0 <= p < n):
             try:
-                clip = os.path.join(workdir, "hook.mp4")
-                grok.video(cfg["models"]["video"], script["scenes"][0]["visual"] +
-                           ". Dynamic camera move, cinematic motion.", clip, image_path=visuals[0])
-                visuals[0] = clip
-            except Exception as e:  # a still image is a fine fallback
-                print(f"    hook clip skipped: {e}")
+                clip = os.path.join(workdir, f"anim{i:02d}.mp4")
+                grok.video(cfg["models"]["video"], script["scenes"][i]["visual"] +
+                           ". Smooth cinematic camera move, subtle realistic motion, 3D animation.",
+                           clip, image_path=visuals[i], duration=v.get("clip_seconds", 6))
+                visuals[i] = clip
+            except Exception as e:  # a still image with zoom is a fine fallback
+                print(f"    animation for scene {i + 1} skipped: {e}")
 
     print("6/6 Editing video")
     with open(os.path.join(workdir, "script.json"), "w") as f:
@@ -197,7 +202,8 @@ def main():
     final = os.path.join(workdir, "final.mp4")
     headline = script.get("headline") or script["title"]
     assemble.build(workdir, script["scenes"], visuals, narration, words, final, v["width"], v["height"],
-                   headline=headline, brand=cfg["channel"].get("name", ""))
+                   headline=headline, brand=cfg["channel"].get("name", ""),
+                   text_style=v.get("text_style", "breaking"), hook_text=script.get("hook_text", ""))
     print(f"Video ready: {final}")
 
     links = []
