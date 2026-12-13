@@ -24,7 +24,14 @@ def _api(method, **kw):
 
 
 def _chat():
-    return os.environ.get("TELEGRAM_CHAT_ID")
+    """Owner chat: from TELEGRAM_CHAT_ID, else the first person who messaged the bot (saved)."""
+    if os.environ.get("TELEGRAM_CHAT_ID"):
+        return os.environ["TELEGRAM_CHAT_ID"]
+    if os.path.exists(STATE):
+        cid = json.load(open(STATE)).get("owner_chat")
+        if cid:
+            return str(cid)
+    return None
 
 
 def load_state():
@@ -57,6 +64,10 @@ def process_commands(history):
     for upd in (res or {}).get("result", []):
         st["offset"] = upd["update_id"]
         msg = upd.get("message") or {}
+        if not _chat() and not st.get("owner_chat") and msg.get("chat", {}).get("type") == "private":
+            st["owner_chat"] = msg["chat"]["id"]   # first person to message the bot becomes the owner
+            save_state(st)
+            send("Connected! I'll send every video here. Commands: /pause /resume /topic <idea> /status")
         if str(msg.get("chat", {}).get("id")) != str(_chat()):
             continue  # ignore anyone who isn't the owner
         text = (msg.get("text") or "").strip()

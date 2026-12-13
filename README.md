@@ -35,7 +35,7 @@ Each value in `CAPS` goes into GitHub under **Settings > Secrets and variables >
 2. **Claude**: nothing to buy. A daily scheduled task in your Claude project writes the scripts. If the queue ever runs dry, Grok writes a backup script so posting never stops. (Optional: add `ANTHROPIC_API_KEY` to have the Claude API write the backups instead.)
 3. **Social accounts**: create a YouTube channel and a TikTok account (and Instagram if you want it) named "What If Lab" or your own name.
 4. **Upload-Post**: sign up at upload-post.com on the Basic plan. Create a profile and connect YouTube and TikTok to it by signing in to each. -> `UPLOADPOST_API_KEY`, and the profile name -> `UPLOADPOST_USER`
-5. **Telegram**: in Telegram, message @BotFather and send `/newbot` to get the token -> `TELEGRAM_BOT_TOKEN`. Send your new bot any message, then open `https://api.telegram.org/bot<TOKEN>/getUpdates` and copy `chat.id` -> `TELEGRAM_CHAT_ID`
+5. **Telegram**: in Telegram, message @BotFather and send `/newbot` to get the token -> `TELEGRAM_BOT_TOKEN`. Then send your new bot "hi" so it knows who you are (no chat ID needed).
 6. **GitHub**: put this folder in a private repo and add the secrets above.
 7. **First test**: go to Actions > "Make and post a video" > Run workflow. In about 10 minutes the video arrives on Telegram and goes live.
 
