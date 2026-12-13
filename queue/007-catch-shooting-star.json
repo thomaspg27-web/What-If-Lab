@@ -1,0 +1,73 @@
+{
+  "topic": "What if you could catch a shooting star (Geminid meteor shower)",
+  "title": "What If You Tried to Catch a Shooting Star?",
+  "description": "This week's Geminid meteor shower is raining space rock at 35 kilometers per second, so what would happen if you caught one? Voice and video are AI-assisted.",
+  "hashtags": [
+    "shorts",
+    "whatif",
+    "science",
+    "space",
+    "geminids",
+    "meteorshower",
+    "astronomy"
+  ],
+  "headline": "What if you caught a *shooting star*?",
+  "scenes": [
+    {
+      "narration": "You reach up and grab a shooting star.",
+      "visual": "Night sky over a snowy hilltop, a bright meteor streaking overhead toward an outstretched gloved hand, cinematic animated film style, deep blue and orange glow",
+      "stock_query": "night sky stars",
+      "keywords": [
+        "shooting star"
+      ]
+    },
+    {
+      "narration": "Bad news. It's moving about 35 kilometers per second. That's about 40 times faster than a rifle bullet.",
+      "visual": "A glowing pebble screaming through the upper atmosphere with a long fiery trail, motion blur, dramatic animated film lighting",
+      "stock_query": "meteor night sky",
+      "keywords": [
+        "35 kilometers"
+      ]
+    },
+    {
+      "narration": "Good news. It's probably smaller than a grain of sand, and it's around 100 kilometers above your head.",
+      "visual": "Extreme close-up of a tiny speck of dust glowing white-hot high above Earth's curved horizon at night, animated film style",
+      "stock_query": "earth atmosphere night",
+      "keywords": [
+        "grain of sand"
+      ]
+    },
+    {
+      "narration": "That light isn't fire. The speck slams into air so fast it heats the air into a glowing streak, and vaporizes in the blink of an eye.",
+      "visual": "Thin bright streak of glowing air peeling off a vanishing speck, sparkles dissolving into the dark, cinematic animation",
+      "stock_query": "stars time lapse",
+      "keywords": [
+        "vaporizes"
+      ]
+    },
+    {
+      "narration": "This week's Geminids peak with up to 150 an hour under perfect dark skies. Most people will see fewer.",
+      "visual": "Dozens of meteors radiating from one point in a starry winter sky above a small village with warm windows, animated film style",
+      "stock_query": "starry sky winter",
+      "keywords": [
+        "150"
+      ]
+    },
+    {
+      "narration": "And their source is a weirdo. Asteroid 3200 Phaethon sheds rock like a comet when it swings close to the Sun.",
+      "visual": "A cracked rocky asteroid near a blazing Sun, shedding a trail of dusty debris behind it, vivid animated space scene",
+      "stock_query": "asteroid space",
+      "keywords": [
+        "Phaethon"
+      ]
+    },
+    {
+      "narration": "Twist? You already caught some. Scientists estimate over 5,000 tons of space dust land on Earth every year. Some might be on your roof. Follow for more.",
+      "visual": "Sparkling cosmic dust drifting down onto rooftops of a quiet town at dawn, glittering particles in golden light, animated film style",
+      "stock_query": "rooftop sunrise",
+      "keywords": [
+        "5,000 tons"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "topic": "What if you spent one night on the Moon",
+  "title": "What If You Spent One Night on the Moon?",
+  "description": "A single lunar night lasts about two Earth weeks, and NASA is racing to keep future Moon bases alive through it. Voice and video are AI-assisted.",
+  "hashtags": [
+    "shorts",
+    "whatif",
+    "science",
+    "space",
+    "moon",
+    "artemis",
+    "nasa"
+  ],
+  "headline": "What if you slept on the *Moon*?",
+  "scenes": [
+    {
+      "narration": "One night on the Moon lasts two whole weeks.",
+      "visual": "A small lunar lander on gray dust as the Sun dips below a jagged horizon, long black shadows racing across craters, cinematic animated film style",
+      "stock_query": "moon surface",
+      "keywords": [
+        "two whole weeks"
+      ]
+    },
+    {
+      "narration": "As the Sun sets, the ground drops to around minus 170 degrees Celsius. Colder than anywhere ever recorded on Earth.",
+      "visual": "Frost-blue moonscape under a black starry sky, the lander's lights the only warmth, animated film style",
+      "stock_query": "cold night stars",
+      "keywords": [
+        "minus 170"
+      ]
+    },
+    {
+      "narration": "No sunlight means no solar power, for 14 days straight. Batteries alone struggle to last that long.",
+      "visual": "Solar panels on a lunar base going dark one by one as night falls, power indicator lights fading, animated sci-fi style",
+      "stock_query": "solar panels",
+      "keywords": [
+        "14 days"
+      ]
+    },
+    {
+      "narration": "So engineers are working on a wild fix: beaming power across the Moon with lasers, from sunlit peaks into the dark.",
+      "visual": "A bright beam of light arcing from a sunlit lunar peak down to a dark crater outpost, glowing receiver dish, cinematic animation",
+      "stock_query": "laser light beam",
+      "keywords": [
+        "lasers"
+      ]
+    },
+    {
+      "narration": "But near the poles it gets worse. Some craters never see sunlight at all, and hit around minus 240. Some of the coldest spots measured in the solar system.",
+      "visual": "A deep shadowed polar crater with glittering ice at the bottom, faint starlight only, eerie animated film style",
+      "stock_query": "ice cave dark",
+      "keywords": [
+        "minus 240"
+      ]
+    },
+    {
+      "narration": "And remember, there's no air up there to trap heat. Whatever warmth you bring, space keeps pulling out.",
+      "visual": "A heated habitat module glowing orange in the dark, wisps of heat radiating away into black space, animated sci-fi style",
+      "stock_query": "space station",
+      "keywords": [
+        "no air"
+      ]
+    },
+    {
+      "narration": "Twist? Scientists found shady spots inside lunar pits that stay around 17 degrees Celsius, day and night. Sweater weather, on the Moon. Follow for more.",
+      "visual": "Inside a vast lunar lava tube cave, a cozy glow from a small shelter at the entrance, dust motes floating, animated film style",
+      "stock_query": "cave entrance",
+      "keywords": [
+        "17 degrees"
+      ]
+    }
+  ]
+}
