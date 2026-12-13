@@ -13,37 +13,60 @@
     {
       "narration": "A black hole smaller than an atom just hit Earth. And it might go straight through.",
       "visual": "black hole space",
-      "stock_query": "black hole space"
+      "stock_query": "black hole space",
+      "keywords": [
+        "atom"
+      ]
     },
     {
       "narration": "Imagine one with the mass of an asteroid, but squeezed smaller than a single atom.",
       "visual": "galaxy stars",
-      "stock_query": "galaxy stars"
+      "stock_query": "galaxy stars",
+      "keywords": [
+        "asteroid"
+      ]
     },
     {
       "narration": "It would tear through rock like it wasn't there, at hundreds of miles per second.",
       "visual": "meteor shooting star",
-      "stock_query": "meteor shooting star"
+      "stock_query": "meteor shooting star",
+      "keywords": [
+        "rock"
+      ]
     },
     {
       "narration": "Its gravity would shake the ground along its path like a moving earthquake.",
       "visual": "earthquake cracked ground",
-      "stock_query": "earthquake cracked ground"
+      "stock_query": "earthquake cracked ground",
+      "keywords": [
+        "earthquake"
+      ]
     },
     {
       "narration": "Then it exits the other side of the planet about a minute later.",
       "visual": "earth from space",
-      "stock_query": "earth from space"
+      "stock_query": "earth from space",
+      "keywords": [
+        "minute"
+      ]
     },
     {
       "narration": "Some physicists have even suggested looking for these punch-throughs in old seismic records.",
       "visual": "seismograph",
-      "stock_query": "seismograph"
+      "stock_query": "seismograph",
+      "keywords": [
+        "seismic"
+      ]
     },
     {
       "narration": "If they exist, they could be part of the dark matter we've never been able to see. Follow for more.",
       "visual": "nebula space",
-      "stock_query": "nebula space"
+      "stock_query": "nebula space",
+      "keywords": [
+        "dark",
+        "matter"
+      ]
     }
-  ]
+  ],
+  "headline": "What if a tiny *black hole* hit Earth?"
 }

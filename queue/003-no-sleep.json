@@ -13,37 +13,59 @@
     {
       "narration": "You decide to never sleep again. Your brain has other plans.",
       "visual": "person awake night",
-      "stock_query": "person awake night"
+      "stock_query": "person awake night",
+      "keywords": [
+        "never"
+      ]
     },
     {
       "narration": "After one night, your reaction time drops like you've had a couple of drinks.",
       "visual": "blurry city lights",
-      "stock_query": "blurry city lights"
+      "stock_query": "blurry city lights",
+      "keywords": [
+        "drinks"
+      ]
     },
     {
       "narration": "By day two, your brain starts taking micro-sleeps. Seconds-long blackouts you don't even notice.",
       "visual": "person tired eyes",
-      "stock_query": "person tired eyes"
+      "stock_query": "person tired eyes",
+      "keywords": [
+        "micro-sleeps"
+      ]
     },
     {
       "narration": "Around day three, many people start seeing things that aren't there.",
       "visual": "abstract light trails",
-      "stock_query": "abstract light trails"
+      "stock_query": "abstract light trails",
+      "keywords": [
+        "seeing"
+      ]
     },
     {
       "narration": "The record holder, a teenager named Randy Gardner, stayed awake for eleven days in 1964.",
       "visual": "old film vintage",
-      "stock_query": "old film vintage"
+      "stock_query": "old film vintage",
+      "keywords": [
+        "eleven"
+      ]
     },
     {
       "narration": "He was slurring words and losing memory by the end. Then he slept fourteen hours and recovered.",
       "visual": "bed sleeping",
-      "stock_query": "bed sleeping"
+      "stock_query": "bed sleeping",
+      "keywords": [
+        "fourteen"
+      ]
     },
     {
       "narration": "Scientists think sleep is when your brain washes out waste. So tonight, go to bed. Then follow for more.",
       "visual": "brain neurons",
-      "stock_query": "brain neurons"
+      "stock_query": "brain neurons",
+      "keywords": [
+        "waste"
+      ]
     }
-  ]
+  ],
+  "headline": "What if you *never slept*?"
 }

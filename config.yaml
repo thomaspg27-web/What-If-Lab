@@ -30,6 +30,15 @@ video:
     vertical 9:16 composition, no text or letters in the image
   hook_clip: false            # true = animate scene 1 with Grok Imagine video (+$0.40/video)
 
+mascot:
+  enabled: true
+  ab_test: true               # alternate mascot / no-mascot videos to see which gets more views
+  reference: "assets/mascot.png"   # created automatically on the first run, then reused forever
+  description: >
+    Quark, an original cartoon mascot: a small explorer with a round light-blue head,
+    big curious eyes, tiny antenna, orange space hoodie with an atom logo,
+    clean simple 3D animated style, very expressive face
+
 models:
   scout: "grok-4.7"           # Trend Scout: live X + web search
   ideas: "grok-4.3"           # fallback brainstorm if live search fails

@@ -10,19 +10,22 @@ from . import grok
 SCRIPT_SCHEMA = {
     "type": "object",
     "additionalProperties": False,
-    "required": ["topic", "title", "description", "hashtags", "scenes"],
+    "required": ["topic", "title", "description", "hashtags", "headline", "scenes"],
     "properties": {
         "topic": {"type": "string"},
         "title": {"type": "string", "description": "Under 70 chars, curiosity-gap title"},
         "description": {"type": "string"},
         "hashtags": {"type": "array", "items": {"type": "string"}},
+        "headline": {"type": "string", "description": "On-screen headline, under 40 chars, 1-2 key words wrapped in *stars*"},
         "scenes": {
             "type": "array",
             "items": {
                 "type": "object",
                 "additionalProperties": False,
-                "required": ["narration", "visual"],
+                "required": ["narration", "visual", "keywords"],
                 "properties": {
+                    "keywords": {"type": "array", "items": {"type": "string"},
+                                 "description": "1-2 words from the narration to highlight in orange"},
                     "narration": {"type": "string"},
                     "visual": {"type": "string", "description": "Image prompt, no text in image"},
                 },
@@ -71,6 +74,9 @@ Rules:
 - title under 70 characters, curiosity gap, ends with no hashtags.
 - description: 2 sentences plus a note that visuals and voice are AI-generated.
 - hashtags: 5 to 8, without the # sign, include shorts.
+- headline: the on-screen title shown the whole video, under 40 characters, with the 1-2 most
+  striking words wrapped in *stars* (e.g. "What if the *Moon* vanished?").
+- keywords: for each scene, 1-2 exact words from its narration (numbers, big nouns) to flash orange.
 """
     if not os.environ.get("ANTHROPIC_API_KEY"):
         return _grok_json(cfg, prompt)

@@ -114,3 +114,22 @@ def chars_to_words(chars, times):
     if cur:
         words.append((cur, start, end))
     return words
+
+
+def image_edit(model, prompt, ref_path, path):
+    """Generate a new image that keeps the character from ref_path (character consistency)."""
+    b64 = base64.b64encode(open(ref_path, "rb").read()).decode()
+    r = requests.post(
+        f"{API}/images/edits",
+        headers=_headers(),
+        json={"model": model, "prompt": prompt, "response_format": "b64_json",
+              "image": {"url": f"data:image/png;base64,{b64}", "type": "image_url"}},
+        timeout=300,
+    )
+    r.raise_for_status()
+    item = r.json()["data"][0]
+    data = base64.b64decode(item["b64_json"]) if item.get("b64_json") else \
+        requests.get(item["url"], timeout=120).content
+    with open(path, "wb") as f:
+        f.write(data)
+    return path

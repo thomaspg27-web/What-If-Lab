@@ -52,9 +52,10 @@ DRY_SCRIPT = {
     "title": "What If the Moon Vanished Tonight?",
     "description": "Losing the Moon would change Earth in ways you'd never guess. Visuals and voice are AI-generated.",
     "hashtags": ["shorts", "science", "whatif", "space", "moon"],
+    "headline": "What if the *Moon* vanished tonight?",
     "scenes": [
         {"narration": "Tonight, the Moon vanishes. And that's the least scary part.", "visual": ""},
-        {"narration": "First, the tides shrink to a third of their size. Coastlines go quiet.", "visual": ""},
+        {"narration": "First, the tides shrink to a third of their size. Coastlines go quiet.", "visual": "", "keywords": ["tides", "third"]},
         {"narration": "Nights get darker than humans have ever known.", "visual": ""},
         {"narration": "Over thousands of years, Earth's tilt starts to wobble wildly.", "visual": ""},
         {"narration": "Seasons could swing from scorching to frozen.", "visual": ""},
@@ -157,10 +158,30 @@ def main():
 
         print("5/6 Visuals (Grok Imagine)")
         visuals = []
+        m = cfg.get("mascot", {})
+        style = "mascot" if m.get("enabled") else "plain"
+        if m.get("enabled") and m.get("ab_test"):
+            style = "mascot" if len(history) % 2 == 0 else "plain"
+        print(f"    style: {style}")
+        ref = m.get("reference", "assets/mascot.png")
+        if style == "mascot" and not os.path.exists(ref):
+            grok.image(cfg["models"]["image"], f"Character design sheet, single full-body front view of "
+                       f"{m['description']}, plain light background. {v['image_style']}", ref, aspect_ratio="1:1")
         for i, s in enumerate(script["scenes"]):
             p = os.path.join(workdir, f"scene{i:02d}.png")
+            if style == "mascot":
+                try:
+                    grok.image_edit(cfg["models"]["image"],
+                                    f"Keep this exact character (same face, outfit, proportions) and place him in "
+                                    f"this scene, reacting to it: {s['visual']}. Vertical 9:16. {v['image_style']}",
+                                    ref, p)
+                    visuals.append(p)
+                    continue
+                except Exception as e:
+                    print(f"    mascot scene failed, plain image instead: {e}")
             grok.image(cfg["models"]["image"], f"{s['visual']}. {v['image_style']}", p)
             visuals.append(p)
+        script["style"] = style
         if v.get("hook_clip"):
             try:
                 clip = os.path.join(workdir, "hook.mp4")
@@ -174,7 +195,9 @@ def main():
     with open(os.path.join(workdir, "script.json"), "w") as f:
         json.dump(script, f, indent=2)
     final = os.path.join(workdir, "final.mp4")
-    assemble.build(workdir, script["scenes"], visuals, narration, words, final, v["width"], v["height"])
+    headline = script.get("headline") or script["title"]
+    assemble.build(workdir, script["scenes"], visuals, narration, words, final, v["width"], v["height"],
+                   headline=headline, brand=cfg["channel"].get("name", ""))
     print(f"Video ready: {final}")
 
     links = []
@@ -207,7 +230,8 @@ def main():
         os.makedirs("queue/done", exist_ok=True)
         shutil.move(queued, os.path.join("queue/done", os.path.basename(queued)))
     if not args.dry_run:
-        history.append({"date": stamp, "topic": script["topic"], "title": script["title"], "links": links})
+        history.append({"date": stamp, "topic": script["topic"], "title": script["title"],
+                        "style": script.get("style", ""), "links": links})
         json.dump(history, open("history.json", "w"), indent=2)
 
 

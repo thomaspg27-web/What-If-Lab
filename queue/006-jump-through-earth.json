@@ -13,37 +13,59 @@
     {
       "narration": "You jump into a tunnel that goes straight through Earth. Here's where you end up.",
       "visual": "dark tunnel",
-      "stock_query": "dark tunnel"
+      "stock_query": "dark tunnel",
+      "keywords": [
+        "tunnel"
+      ]
     },
     {
       "narration": "You fall faster and faster, reaching nearly 20,000 miles per hour at the center.",
       "visual": "falling skydiving",
-      "stock_query": "falling skydiving"
+      "stock_query": "falling skydiving",
+      "keywords": [
+        "20,000"
+      ]
     },
     {
       "narration": "Then gravity flips. Now it pulls you back, slowing you down.",
       "visual": "earth core lava",
-      "stock_query": "earth core lava"
+      "stock_query": "earth core lava",
+      "keywords": [
+        "flips"
+      ]
     },
     {
       "narration": "About 38 minutes later, you pop out on the other side of the world, and stop right at the surface.",
       "visual": "city aerial night",
-      "stock_query": "city aerial night"
+      "stock_query": "city aerial night",
+      "keywords": [
+        "38"
+      ]
     },
     {
       "narration": "If no one grabs you, you fall back, and repeat the trip forever.",
       "visual": "pendulum swing",
-      "stock_query": "pendulum swing"
+      "stock_query": "pendulum swing",
+      "keywords": [
+        "forever"
+      ]
     },
     {
       "narration": "Here's the wild part. Physicists showed a straight tunnel between any two cities takes the same time, about 42 minutes.",
       "visual": "world map",
-      "stock_query": "world map"
+      "stock_query": "world map",
+      "keywords": [
+        "42"
+      ]
     },
     {
       "narration": "Of course, the core is about as hot as the surface of the Sun. So, maybe skip it. Follow for more.",
       "visual": "fire flames",
-      "stock_query": "fire flames"
+      "stock_query": "fire flames",
+      "keywords": [
+        "Sun"
+      ]
     }
-  ]
+  ],
+  "headline": "What if you jumped *through Earth*?"
 }

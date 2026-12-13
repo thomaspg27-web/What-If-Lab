@@ -14,37 +14,61 @@
     {
       "narration": "Tonight, the Moon vanishes. And darker nights are the least of our problems.",
       "visual": "full moon night sky",
-      "stock_query": "full moon night sky"
+      "stock_query": "full moon night sky",
+      "keywords": [
+        "vanishes"
+      ]
     },
     {
       "narration": "By morning, ocean tides shrink to about a third of their size. Only the Sun's pull is left.",
       "visual": "ocean waves shore",
-      "stock_query": "ocean waves shore"
+      "stock_query": "ocean waves shore",
+      "keywords": [
+        "third",
+        "tides"
+      ]
     },
     {
       "narration": "Nights get darker than any human alive has ever seen. Animals that hunt by moonlight are thrown into chaos.",
       "visual": "dark forest night",
-      "stock_query": "dark forest night"
+      "stock_query": "dark forest night",
+      "keywords": [
+        "darker"
+      ]
     },
     {
       "narration": "But the scary part is slow. The Moon steadies Earth's tilt like a hand on a spinning top.",
       "visual": "spinning top",
-      "stock_query": "spinning top"
+      "stock_query": "spinning top",
+      "keywords": [
+        "tilt"
+      ]
     },
     {
       "narration": "Without it, scientists think our tilt could wobble wildly over millions of years.",
       "visual": "earth from space",
-      "stock_query": "earth from space"
+      "stock_query": "earth from space",
+      "keywords": [
+        "wobble"
+      ]
     },
     {
       "narration": "That could swing climates between scorching and frozen, again and again.",
       "visual": "ice glacier",
-      "stock_query": "ice glacier"
+      "stock_query": "ice glacier",
+      "keywords": [
+        "scorching",
+        "frozen"
+      ]
     },
     {
       "narration": "Weirdest part? Our days have been getting longer for billions of years, because the Moon brakes Earth's spin. Without it, they'd barely change. Follow for more.",
       "visual": "clock time lapse",
-      "stock_query": "clock time lapse"
+      "stock_query": "clock time lapse",
+      "keywords": [
+        "billions"
+      ]
     }
-  ]
+  ],
+  "headline": "What if the *Moon* vanished?"
 }
