@@ -1,0 +1,61 @@
+# What If Lab: a hands-free faceless channel
+
+Three times a day (9 AM, 1 PM and 7 PM Eastern) a team of bots makes a ~50 second animated "What if...?" science video. It posts the video to YouTube Shorts and TikTok, and to Instagram Reels if you turn that on. It also texts you the video on Telegram. You never have to touch it.
+
+| Bot | Runs on | Job |
+|---|---|---|
+| Trend Scout | Grok + live X/web search | Once a day, finds what is blowing up in the niche and ranks 15 ideas |
+| Writer | Claude (daily task on your Claude plan) | Writes that day's 3 scripts into `queue/`, each with a 2-second hook, title and hashtags |
+| Checker | Claude (same daily task) | Fact-checks and policy-checks every script before it is queued |
+| Voice | Grok TTS | Narration with word-level timing |
+| Animator | Grok Imagine | One image per scene, and the opening scene as a moving clip |
+| Editor | ffmpeg | Zoom motion, karaoke captions, music, 1080x1920 |
+| Poster | Upload-Post | Posts publicly to every platform with the AI label on |
+| Manager | Telegram | Sends you each video. Text it `/pause`, `/resume`, `/topic <idea>` or `/status` |
+
+All of it runs on GitHub Actions, so your computer can be off.
+
+## Monthly cost at 3 videos a day (~90 videos)
+
+| Item | Cost |
+|---|---|
+| Grok (scout, voice, images, opening clip) | ~$55 |
+| Claude (scripts) | $0, uses your existing Claude plan |
+| Upload-Post Basic (posts to TikTok, YouTube, Instagram) | $24 |
+| GitHub Actions, Telegram | free |
+| **Total** | **~$79/mo** |
+
+Set `hook_clip: false` in `config.yaml` to save about $38 a month. The opening scene then becomes a moving still instead of a video clip.
+
+## One-time setup (about 30 minutes)
+
+Each value in `CAPS` goes into GitHub under **Settings > Secrets and variables > Actions**. Never paste them anywhere else.
+
+1. **Grok**: console.x.ai > API Keys. Add about $60 of credit and turn on auto top-up. -> `XAI_API_KEY`
+2. **Claude**: nothing to buy. A daily scheduled task in your Claude project writes the scripts. If the queue ever runs dry, Grok writes a backup script so posting never stops. (Optional: add `ANTHROPIC_API_KEY` to have the Claude API write the backups instead.)
+3. **Social accounts**: create a YouTube channel and a TikTok account (and Instagram if you want it) named "What If Lab" or your own name.
+4. **Upload-Post**: sign up at upload-post.com on the Basic plan. Create a profile and connect YouTube and TikTok to it by signing in to each. -> `UPLOADPOST_API_KEY`, and the profile name -> `UPLOADPOST_USER`
+5. **Telegram**: in Telegram, message @BotFather and send `/newbot` to get the token -> `TELEGRAM_BOT_TOKEN`. Send your new bot any message, then open `https://api.telegram.org/bot<TOKEN>/getUpdates` and copy `chat.id` -> `TELEGRAM_CHAT_ID`
+6. **GitHub**: put this folder in a private repo and add the secrets above.
+7. **First test**: go to Actions > "Make and post a video" > Run workflow. In about 10 minutes the video arrives on Telegram and goes live.
+
+## Settings (`config.yaml`)
+
+- `channel.niche`: change the niche and every future video follows it.
+- `video.voice_id`, `image_style`, `target_seconds`: the look and sound.
+- `publish.instagram: true`: also post Reels.
+- Posting times are set in `.github/workflows/post.yml` (cron uses UTC).
+- Drop royalty-free `.mp3` files into `assets/music/` for background music.
+- `mode: free` switches to the $0 version: queued Claude scripts, a free voice and Pexels stock clips.
+
+## Run on your own computer
+
+```bash
+pip install -r requirements.txt     # plus ffmpeg (brew install ffmpeg)
+python -m autochannel.run --dry-run  # offline test, no keys
+python -m autochannel.run --no-post  # real video into out/, not posted
+```
+
+## Staying monetizable
+
+YouTube's July 2026 policy stops paying channels that post "generic, repetitive or template-based" AI content. The Trend Scout and Writer change the topic, visuals and structure every video, the Checker blocks inaccurate claims, and AI disclosure is always on. Glance at your Telegram feed now and then, and reply to some comments. Real engagement helps the channel get approved for monetization.

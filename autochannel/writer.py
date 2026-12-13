@@ -1,0 +1,112 @@
+"""Grok brainstorms topics; Claude picks the best and writes a tight, fact-checked script."""
+import json
+import os
+import re
+
+import anthropic
+
+from . import grok
+
+SCRIPT_SCHEMA = {
+    "type": "object",
+    "additionalProperties": False,
+    "required": ["topic", "title", "description", "hashtags", "scenes"],
+    "properties": {
+        "topic": {"type": "string"},
+        "title": {"type": "string", "description": "Under 70 chars, curiosity-gap title"},
+        "description": {"type": "string"},
+        "hashtags": {"type": "array", "items": {"type": "string"}},
+        "scenes": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "additionalProperties": False,
+                "required": ["narration", "visual"],
+                "properties": {
+                    "narration": {"type": "string"},
+                    "visual": {"type": "string", "description": "Image prompt, no text in image"},
+                },
+            },
+        },
+    },
+}
+
+
+def brainstorm(cfg, history):
+    ch = cfg["channel"]
+    recent = ", ".join(h["topic"] for h in history[-60:]) or "none yet"
+    system = "You are a viral short-form video strategist who knows what is trending right now."
+    user = (
+        f"Niche: {ch['niche']}\nAudience: {ch['audience']}\n"
+        f"Already covered (do not repeat): {recent}\n\n"
+        "Give 12 fresh video ideas. For each: the topic and a scroll-stopping first line "
+        "(under 12 words) that creates an open loop. Favor ideas tied to current news, "
+        "trends or seasons. Plain numbered list."
+    )
+    return grok.chat(cfg["models"]["ideas"], system, user)
+
+
+def write_script(cfg, ideas, history):
+    ch, v = cfg["channel"], cfg["video"]
+    words = int(v["target_seconds"] * 2.6)
+    prompt = f"""You write narration for a faceless animated Shorts/TikTok channel.
+
+Niche: {ch['niche']}
+Audience: {ch['audience']}
+Never include: {ch['avoid']}
+Topics already used: {', '.join(h['topic'] for h in history[-60:]) or 'none'}
+
+Ideas from our trend researcher:
+{ideas}
+
+Pick the single idea most likely to hold viewers to the end, then write the video.
+Rules:
+- Exactly {v['scenes']} scenes, about {words} words of narration in total.
+- Scene 1 narration is the hook: one or two short punchy sentences, no greeting, no "in this video".
+- Each scene raises the stakes or reveals something new. Short sentences, spoken rhythm.
+- Every claim must be scientifically accurate; say "scientists think" where it is uncertain.
+- Last scene lands a twist or mind-blowing final fact, then a 4-6 word follow prompt.
+- visual: a vivid, specific image prompt for that scene in this style: {v['image_style']}.
+  Keep a consistent look across scenes. Never ask for text, logos or real people.
+- title under 70 characters, curiosity gap, ends with no hashtags.
+- description: 2 sentences plus a note that visuals and voice are AI-generated.
+- hashtags: 5 to 8, without the # sign, include shorts.
+"""
+    if not os.environ.get("ANTHROPIC_API_KEY"):
+        return _grok_json(cfg, prompt)
+    client = anthropic.Anthropic()
+    resp = client.beta.messages.create(
+        model=cfg["models"]["script"],
+        max_tokens=16000,
+        betas=["server-side-fallback-2026-07-01"],
+        fallbacks="default",
+        output_config={
+            "effort": "high",
+            "format": {"type": "json_schema", "schema": SCRIPT_SCHEMA},
+        },
+        messages=[{"role": "user", "content": prompt}],
+    )
+    if resp.stop_reason == "refusal":
+        raise RuntimeError("Claude declined this topic; will retry with new ideas next run")
+    text = "".join(b.text for b in resp.content if b.type == "text")
+    script = json.loads(text)
+    if len(script["scenes"]) < 3:
+        raise ValueError("Script came back with too few scenes")
+    return script
+
+
+def _grok_json(cfg, prompt):
+    """Fallback writer when there is no Claude API key: Grok returns the same JSON."""
+    text = grok.chat(cfg["models"].get("scout", "grok-4.7"),
+                     "Return only valid JSON matching this schema, no prose:\n" + json.dumps(SCRIPT_SCHEMA),
+                     prompt, temperature=0.8)
+    m = re.search(r"\{.*\}", text, re.S)
+    return json.loads(m.group(0) if m else text)
+
+
+def _grok_json_verdict(cfg, prompt, schema):
+    text = grok.chat(cfg["models"].get("scout", "grok-4.7"),
+                     "Return only valid JSON matching this schema, no prose:\n" + json.dumps(schema),
+                     prompt, temperature=0.3)
+    m = re.search(r"\{.*\}", text, re.S)
+    return json.loads(m.group(0) if m else text)

@@ -1,0 +1,49 @@
+{
+  "topic": "What if Earth lost oxygen for 5 seconds",
+  "title": "What If Earth Lost Oxygen for 5 Seconds?",
+  "description": "Five seconds without oxygen would do more than make you hold your breath. Voice and video are AI-assisted.",
+  "hashtags": [
+    "shorts",
+    "whatif",
+    "science",
+    "chemistry",
+    "earth"
+  ],
+  "scenes": [
+    {
+      "narration": "For five seconds, every oxygen atom on Earth disappears. Holding your breath won't help.",
+      "visual": "blue sky clouds",
+      "stock_query": "blue sky clouds"
+    },
+    {
+      "narration": "Anyone outside gets an instant sunburn. The ozone layer is made of oxygen, and it's gone.",
+      "visual": "bright sun",
+      "stock_query": "bright sun"
+    },
+    {
+      "narration": "Every concrete building crumbles. Oxygen is part of the chemistry that holds concrete together.",
+      "visual": "concrete building",
+      "stock_query": "concrete building"
+    },
+    {
+      "narration": "The ground beneath you drops. Earth's crust is almost half oxygen by weight.",
+      "visual": "canyon rocks",
+      "stock_query": "canyon rocks"
+    },
+    {
+      "narration": "And the oceans? Water is hydrogen and oxygen. The oceans turn into hydrogen gas and boil off into space.",
+      "visual": "ocean aerial",
+      "stock_query": "ocean aerial"
+    },
+    {
+      "narration": "Then the air pressure collapses and your ears pop painfully.",
+      "visual": "airplane window",
+      "stock_query": "airplane window"
+    },
+    {
+      "narration": "Everything you've ever touched is held together by oxygen. Follow for more.",
+      "visual": "molecules abstract",
+      "stock_query": "molecules abstract"
+    }
+  ]
+}

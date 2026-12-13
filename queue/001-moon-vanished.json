@@ -1,0 +1,50 @@
+{
+  "topic": "What if the Moon disappeared",
+  "title": "What If the Moon Vanished Tonight?",
+  "description": "Losing the Moon would change Earth in ways almost nobody expects. Voice and video are AI-assisted.",
+  "hashtags": [
+    "shorts",
+    "whatif",
+    "science",
+    "space",
+    "moon",
+    "astronomy"
+  ],
+  "scenes": [
+    {
+      "narration": "Tonight, the Moon vanishes. And darker nights are the least of our problems.",
+      "visual": "full moon night sky",
+      "stock_query": "full moon night sky"
+    },
+    {
+      "narration": "By morning, ocean tides shrink to about a third of their size. Only the Sun's pull is left.",
+      "visual": "ocean waves shore",
+      "stock_query": "ocean waves shore"
+    },
+    {
+      "narration": "Nights get darker than any human alive has ever seen. Animals that hunt by moonlight are thrown into chaos.",
+      "visual": "dark forest night",
+      "stock_query": "dark forest night"
+    },
+    {
+      "narration": "But the scary part is slow. The Moon steadies Earth's tilt like a hand on a spinning top.",
+      "visual": "spinning top",
+      "stock_query": "spinning top"
+    },
+    {
+      "narration": "Without it, scientists think our tilt could wobble wildly over millions of years.",
+      "visual": "earth from space",
+      "stock_query": "earth from space"
+    },
+    {
+      "narration": "That could swing climates between scorching and frozen, again and again.",
+      "visual": "ice glacier",
+      "stock_query": "ice glacier"
+    },
+    {
+      "narration": "Weirdest part? Our days have been getting longer for billions of years, because the Moon brakes Earth's spin. Without it, they'd barely change. Follow for more.",
+      "visual": "clock time lapse",
+      "stock_query": "clock time lapse"
+    }
+  ]
+}

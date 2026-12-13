@@ -1,0 +1,215 @@
+"""One full run: ideas -> script -> voice -> visuals -> edit -> post.
+
+  python -m autochannel.run              # make and post one video
+  python -m autochannel.run --no-post    # make a video, don't post (for review)
+  python -m autochannel.run --dry-run    # offline test with placeholder assets, no API keys
+"""
+import argparse
+import datetime as dt
+import glob
+import shutil
+import json
+import os
+import subprocess
+import sys
+
+import yaml
+
+from . import assemble
+
+
+def load(path, default):
+    return json.load(open(path)) if os.path.exists(path) else default
+
+
+def dry_assets(workdir, scenes, v):
+    """Placeholder script assets so the edit step can be tested without keys."""
+    from PIL import Image, ImageDraw
+    colors = [(40, 20, 90), (10, 70, 120), (120, 30, 60), (20, 100, 70), (90, 60, 10), (60, 10, 100), (10, 40, 40)]
+    visuals = []
+    for i, s in enumerate(scenes):
+        img = Image.new("RGB", (v["width"], v["height"]), colors[i % len(colors)])
+        d = ImageDraw.Draw(img)
+        for r in range(0, 900, 60):
+            d.ellipse([540 - r, 900 - r, 540 + r, 900 + r], outline=(255, 255, 255, 40), width=3)
+        p = os.path.join(workdir, f"scene{i:02d}.png")
+        img.save(p)
+        visuals.append(p)
+    words, t = [], 0.3
+    for s in scenes:
+        for w in s["narration"].split():
+            d = 0.12 + 0.045 * len(w)
+            words.append((w, t, t + d))
+            t += d + 0.05
+    narration = os.path.join(workdir, "narration.mp3")
+    subprocess.run(["ffmpeg", "-y", "-f", "lavfi", "-i", f"sine=frequency=220:duration={t + 0.5:.2f}",
+                    "-af", "volume=0.05", narration], check=True, capture_output=True)
+    return visuals, narration, words
+
+
+DRY_SCRIPT = {
+    "topic": "What if the Moon disappeared",
+    "title": "What If the Moon Vanished Tonight?",
+    "description": "Losing the Moon would change Earth in ways you'd never guess. Visuals and voice are AI-generated.",
+    "hashtags": ["shorts", "science", "whatif", "space", "moon"],
+    "scenes": [
+        {"narration": "Tonight, the Moon vanishes. And that's the least scary part.", "visual": ""},
+        {"narration": "First, the tides shrink to a third of their size. Coastlines go quiet.", "visual": ""},
+        {"narration": "Nights get darker than humans have ever known.", "visual": ""},
+        {"narration": "Over thousands of years, Earth's tilt starts to wobble wildly.", "visual": ""},
+        {"narration": "Seasons could swing from scorching to frozen.", "visual": ""},
+        {"narration": "But the strangest part? Our days would stop getting longer.", "visual": ""},
+        {"narration": "The Moon has been slowing us down for billions of years. Follow for more.", "visual": ""},
+    ],
+}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--config", default="config.yaml")
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--no-post", action="store_true")
+    args = ap.parse_args()
+
+    cfg = yaml.safe_load(open(args.config))
+    v, pub = cfg["video"], cfg["publish"]
+    history = load("history.json", [])
+    stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d-%H%M%S")
+    workdir = os.path.join("out", stamp)
+    os.makedirs(workdir, exist_ok=True)
+
+    if not (args.dry_run or args.no_post) and cfg.get("mode", "paid") != "free":
+        missing = [k for k in ("XAI_API_KEY", "UPLOADPOST_API_KEY", "UPLOADPOST_USER") if not os.environ.get(k)]
+        if missing:
+            print("Setup not finished, skipping this run. Missing secrets: " + ", ".join(missing))
+            return
+    queued = None
+    script = None
+    from . import telegram
+    control = telegram.process_commands(history) if not args.dry_run else {}
+    if control.get("paused") and not args.no_post:
+        print("Paused from Telegram; skipping this run.")
+        return
+    if args.dry_run:
+        script = DRY_SCRIPT
+        visuals, narration, words = dry_assets(workdir, script["scenes"], v)
+    elif cfg.get("mode", "paid") == "free":
+        from . import free
+        queue = sorted(glob.glob("queue/*.json"))
+        if not queue:
+            print("Script queue is empty; nothing to post. Add scripts to queue/.")
+            return
+        queued = queue[0]
+        script = json.load(open(queued))
+        print(f"1/3 Script from queue: {script['title']}")
+        print("2/3 Free voice")
+        narration = os.path.join(workdir, "narration.mp3")
+        full = " ".join(s["narration"].strip() for s in script["scenes"])
+        fv = cfg.get("free", {})
+        words = free.tts(full, narration, fv.get("voice", "en-US-AndrewMultilingualNeural"),
+                         fv.get("rate", "+8%"))
+        print("3/3 Stock footage")
+        used, visuals = set(), []
+        for i, s in enumerate(script["scenes"]):
+            p = os.path.join(workdir, f"scene{i:02d}.mp4")
+            visuals.append(free.stock_clip(s.get("stock_query") or s["visual"], p, used))
+    else:
+        from . import checker, grok, scout, writer
+        queue = sorted(glob.glob("queue/*.json"))
+        if queue and not control.get("topics"):
+            # Scripts written and checked by Claude on the owner's plan (daily scheduled task).
+            queued = queue[0]
+            script = json.load(open(queued))
+            print(f"1-3/6 Script from queue (already checked): {script['title']}")
+        else:
+            script = None
+    if not args.dry_run and cfg.get("mode", "paid") != "free" and script is None:
+        print("1/6 Trend Scout (Grok + live X search)")
+        ideas = scout.scout(cfg, history, control.get("topics", []))
+        if control.get("topics"):
+            ideas = ("OWNER REQUEST, use this topic: " + control["topics"][0] + "\n\n" + ideas)
+        print("2/6 Writer (Claude)")
+        script = writer.write_script(cfg, ideas, history)
+        print(f"    -> {script['title']}")
+        if not os.environ.get("ANTHROPIC_API_KEY"):
+            print("    (no Claude API key: Grok wrote and checks this script)")
+        print("3/6 Checker (Claude)")
+        verdict = checker.check(cfg, script)
+        if not verdict["approved"]:
+            print("    rejected, writing a different one:", verdict["issues"])
+            script = writer.write_script(cfg, ideas + "\n\nDo NOT use: " + script["topic"], history)
+            verdict = checker.check(cfg, script)
+            if not verdict["approved"]:
+                telegram.send("Checker blocked today's video: " + "; ".join(verdict["issues"]))
+                raise SystemExit(1)
+        script = verdict["script"]
+        if verdict["issues"]:
+            print("    fixed:", "; ".join(verdict["issues"]))
+        if control.get("topics"):
+            control["topics"].pop(0)
+            telegram.save_state(control)
+
+    if not args.dry_run and cfg.get("mode", "paid") != "free":
+        print("4/6 Voice (Grok)")
+        narration = os.path.join(workdir, "narration.mp3")
+        full = " ".join(s["narration"].strip() for s in script["scenes"])
+        words = grok.tts(full, narration, v["voice_id"], v.get("speech_speed", 1.0))
+
+        print("5/6 Visuals (Grok Imagine)")
+        visuals = []
+        for i, s in enumerate(script["scenes"]):
+            p = os.path.join(workdir, f"scene{i:02d}.png")
+            grok.image(cfg["models"]["image"], f"{s['visual']}. {v['image_style']}", p)
+            visuals.append(p)
+        if v.get("hook_clip"):
+            try:
+                clip = os.path.join(workdir, "hook.mp4")
+                grok.video(cfg["models"]["video"], script["scenes"][0]["visual"] +
+                           ". Dynamic camera move, cinematic motion.", clip, image_path=visuals[0])
+                visuals[0] = clip
+            except Exception as e:  # a still image is a fine fallback
+                print(f"    hook clip skipped: {e}")
+
+    print("6/6 Editing video")
+    with open(os.path.join(workdir, "script.json"), "w") as f:
+        json.dump(script, f, indent=2)
+    final = os.path.join(workdir, "final.mp4")
+    assemble.build(workdir, script["scenes"], visuals, narration, words, final, v["width"], v["height"])
+    print(f"Video ready: {final}")
+
+    links = []
+    if not (args.dry_run or args.no_post):
+        from . import publish
+        platforms = [p for p in ("youtube", "tiktok", "instagram") if pub.get(p)]
+        try:
+            if pub.get("service", "uploadpost") == "uploadpost":
+                res = publish.uploadpost(final, script, platforms, pub.get("ai_disclosure", True),
+                                         pub.get("youtube_privacy", "public"),
+                                         pub.get("tiktok_privacy", "PUBLIC_TO_EVERYONE"))
+                links.append(f"posted to {', '.join(platforms)}: {res.get('request_id') or res.get('post_id') or 'ok'}")
+            else:
+                tags = [t.lstrip("#") for t in script["hashtags"]]
+                if pub.get("youtube"):
+                    links.append(publish.youtube_upload(final, script["title"], script["description"], tags,
+                                 pub.get("youtube_privacy", "public"), pub.get("ai_disclosure", True)))
+                if pub.get("tiktok"):
+                    caption = f"{script['title']} " + " ".join(f"#{t}" for t in tags)
+                    links.append(publish.tiktok_upload(final, caption, pub.get("tiktok_privacy", "PUBLIC_TO_EVERYONE"),
+                                 pub.get("ai_disclosure", True)))
+            telegram.send_video(final, f"Posted: {script['title']}")
+        except Exception as e:
+            print(f"Posting failed: {e}", file=sys.stderr)
+            telegram.send(f"Posting failed for '{script['title']}': {e}")
+            raise
+        print("\n".join(links))
+
+    if queued and not args.no_post:
+        os.makedirs("queue/done", exist_ok=True)
+        shutil.move(queued, os.path.join("queue/done", os.path.basename(queued)))
+    if not args.dry_run:
+        history.append({"date": stamp, "topic": script["topic"], "title": script["title"], "links": links})
+        json.dump(history, open("history.json", "w"), indent=2)
+
+
+if __name__ == "__main__":
+    main()
