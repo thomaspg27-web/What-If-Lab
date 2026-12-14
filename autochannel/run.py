@@ -173,8 +173,8 @@ def main():
             if style == "mascot":
                 try:
                     grok.image_edit(cfg["models"]["image"],
-                                    f"Keep this exact character (same face, outfit, proportions) and place him in "
-                                    f"this scene, reacting to it: {s['visual']}. Vertical 9:16. {v['image_style']}",
+                                    f"Keep this exact character (same body, markings, proportions) as the main character "
+                                    f"of this scene, doing what it describes: {s['visual']}. Vertical 9:16. {v['image_style']}",
                                     ref, p)
                     visuals.append(p)
                     continue

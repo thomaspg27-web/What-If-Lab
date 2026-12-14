@@ -43,6 +43,7 @@ Each value in `CAPS` goes into GitHub under **Settings > Secrets and variables >
 
 - `channel.niche`: change the niche and every future video follows it.
 - `video.voice_id`, `image_style`, `target_seconds`: the look and sound.
+- `channel.format` and `mascot`: the Dummy brand (script shape and the recurring character).
 - `publish.instagram: true`: also post Reels.
 - Posting times are set in `.github/workflows/post.yml` (cron uses UTC).
 - Drop royalty-free `.mp3` files into `assets/music/` for background music.
