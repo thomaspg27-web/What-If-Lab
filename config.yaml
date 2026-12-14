@@ -30,9 +30,10 @@ video:
   width: 1080
   height: 1920
   voice_id: "orion"           # Grok TTS voice (GET /v1/tts/voices). Falls back to rex if unavailable.
-  tts: "grok"                    # grok | elevenlabs (needs ELEVENLABS_API_KEY secret; falls back to Grok)
+  tts: "elevenlabs"              # grok | elevenlabs (needs ELEVENLABS_API_KEY secret; falls back to Grok)
   elevenlabs_voice_id: "MnXpgT0t34GbXS2z7PH2"   # the Voice ID from elevenlabs.io > Voice Library > your voice
   elevenlabs_model: "eleven_multilingual_v2"
+  elevenlabs_speed: 1.0       # 1.0 = the voice exactly as on the ElevenLabs site (speech_speed is for Grok)
   speech_speed: 1.15
   visual_mode: "map"          # map = flying satellite map + country highlights + pop-in cards | images
   card_style: "photo-real, vivid, centered subject, plain background, no text, no letters"
@@ -45,6 +46,12 @@ video:
   animated_scenes: 0          # 0 = maps/diagrams with slow zoom (explainer look). 1-8 = AI video clips.
   clip_seconds: 6             # fallback length; clips are normally sized to their scene
   clip_resolution: "720p"     # 720p ~$0.03/s, 480p ~$0.02/s (Grok Imagine Video 1.5 Lite)
+
+sound:
+  effects: "off"              # builtin = soft whoosh on camera moves | elevenlabs = whoosh/pop/boom kit | off
+  music: false                # true = quiet music bed from assets/music (made once with ElevenLabs)
+  music_tracks: 3             # how many background tracks to keep (one is picked at random per video)
+  music_seconds: 60
 
 mascot:
   enabled: false              # explainer style has no character

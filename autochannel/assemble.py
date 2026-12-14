@@ -130,13 +130,15 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 
 def build(workdir, scenes, visuals, narration, words, out_path, w=1080, h=1920, music_dir="assets/music",
-          headline="", brand="", text_style="breaking", hook_text="", whoosh=True, visual_mode="images"):
+          headline="", brand="", text_style="breaking", hook_text="", whoosh=True, visual_mode="images", sfx_dir="assets/sfx",
+          effects="builtin", use_music=False):
     total = probe_duration(narration)
     spans = scene_spans(scenes, words, total)
     silent = os.path.join(workdir, "silent.mp4")
     if visual_mode == "map":
         from . import mapcam
-        whoosh_at = [max(0.0, t - 0.15) for t in mapcam.render(scenes, spans, silent, visuals, w, h)]
+        whoosh_at = [(max(0.0, t - (0.15 if k == "whoosh" else 0.05)), k)
+                     for t, k in mapcam.render(scenes, spans, silent, visuals, w, h)]
     else:
         parts = []
         for i, ((s, e), vis) in enumerate(zip(spans, visuals)):
@@ -150,7 +152,7 @@ def build(workdir, scenes, visuals, narration, words, out_path, w=1080, h=1920, 
         with open(listfile, "w") as f:
             f.writelines(f"file '{os.path.abspath(p)}'\n" for p in parts)
         run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", listfile, "-c", "copy", silent])
-        whoosh_at = [max(0.0, st - 0.3) for st, _ in spans[1:]]
+        whoosh_at = [(max(0.0, st - 0.3), "whoosh") for st, _ in spans[1:]]
 
     subs = os.path.join(workdir, "captions.ass")
     keywords = [k for sc in scenes for k in sc.get("keywords", [])]
@@ -158,26 +160,44 @@ def build(workdir, scenes, visuals, narration, words, out_path, w=1080, h=1920, 
     write_captions(words, subs, w, h, headline, keywords, brand, style=text_style,
                    hook_text=hook_text, hook_end=min(max(hook_end, 2.0), 4.0))
 
-    music = sorted(glob.glob(os.path.join(music_dir, "*.mp3")))
+    music = sorted(glob.glob(os.path.join(music_dir, "*.mp3"))) if use_music else []
     cmd = ["ffmpeg", "-y", "-i", silent, "-i", narration]
-    mix, n_in = ["[1:a]volume=1.0[v]"], ["[v]"]
+    mix, n_in = ["[1:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=1.0[v]"], ["[v]"]
     if music:
         cmd += ["-stream_loop", "-1", "-i", random.choice(music)]
-        mix.append("[2:a]volume=0.12[m]")
+        mix.append("[2:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=0.10[m]")
         n_in.append("[m]")
-    cuts = whoosh_at
-    if whoosh and cuts:  # a soft whoosh just before every cut, like documentary explainers
-        wfile = os.path.join(workdir, "whoosh.wav")
-        run(["ffmpeg", "-y", "-f", "lavfi", "-i", "anoisesrc=color=pink:d=0.5:a=0.6",
-             "-af", "highpass=f=400,lowpass=f=5000,afade=t=in:d=0.3,afade=t=out:st=0.3:d=0.2",
-             "-ar", "44100", "-ac", "2", wfile])
-        idx = len(n_in) + 1
-        cmd += ["-i", wfile]
-        mix.append(f"[{idx}:a]asplit={len(cuts)}" + "".join(f"[w{j}]" for j in range(len(cuts))))
-        for j, t in enumerate(cuts):
-            ms = max(0, int(t * 1000))
-            mix.append(f"[w{j}]adelay={ms}|{ms},volume=0.35[wd{j}]")
-            n_in.append(f"[wd{j}]")
+    if effects == "elevenlabs":
+        events = list(whoosh_at) + [(0.0, "hit")]
+    else:  # built-in soft whoosh on camera moves only
+        events = [(t, k) for t, k in whoosh_at if k == "whoosh"]
+        sfx_dir = "/nonexistent"
+    if whoosh and effects != "off" and events:  # whoosh on every camera move, pop on every picture, a boom on the hook
+        files = {}
+        for kind in ("whoosh", "pop", "hit"):
+            p = os.path.join(sfx_dir, f"{kind}.mp3")
+            if os.path.exists(p):
+                files[kind] = p
+        if "whoosh" not in files:
+            wfile = os.path.join(workdir, "whoosh.wav")
+            run(["ffmpeg", "-y", "-f", "lavfi", "-i", "anoisesrc=color=pink:d=0.5:a=0.6",
+                 "-af", "highpass=f=400,lowpass=f=5000,afade=t=in:d=0.3,afade=t=out:st=0.3:d=0.2",
+                 "-ar", "44100", "-ac", "2", wfile])
+            files["whoosh"] = wfile
+        files.setdefault("pop", files["whoosh"])
+        vols = {"whoosh": 0.35, "pop": 0.45, "hit": 0.5}
+        for kind, path in files.items():
+            times = [t for t, k in events if k == kind]
+            if not times:
+                continue
+            idx = len([c for c in cmd if c == "-i"])
+            cmd += ["-i", path]
+            mix.append(f"[{idx}:a]aformat=sample_rates=44100:channel_layouts=stereo,asplit={len(times)}"
+                       + "".join(f"[{kind}{j}]" for j in range(len(times))))
+            for j, t in enumerate(times):
+                ms = max(0, int(t * 1000))
+                mix.append(f"[{kind}{j}]adelay={ms}|{ms},volume={vols[kind]}[{kind}d{j}]")
+                n_in.append(f"[{kind}d{j}]")
     if len(n_in) > 1:
         mix.append("".join(n_in) + f"amix=inputs={len(n_in)}:duration=first:dropout_transition=0:normalize=0[a]")
     else:

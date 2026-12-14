@@ -263,9 +263,9 @@ def render(scenes, spans, out_path, card_paths=None, w=1080, h=1920, fps=FPS):
     pops = []
     for i, (st, en) in enumerate(spans):
         if i:
-            pops.append(st)
+            pops.append((st, "whoosh"))
         if cards[i] is not None:
-            pops.append(st + 0.35)
+            pops.append((st + 0.35, "pop"))
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                            "-s", f"{w}x{h}", "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset",
                            "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", out_path],
