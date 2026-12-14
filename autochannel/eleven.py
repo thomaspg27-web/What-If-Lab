@@ -11,13 +11,21 @@ def tts(text, path, voice_id, model="eleven_multilingual_v2", speed=1.0):
     key = os.environ.get("ELEVENLABS_API_KEY")
     if not key:
         raise RuntimeError("ELEVENLABS_API_KEY is not set")
+    hdr = {"xi-api-key": key}
+    settings = {"stability": 0.5, "similarity_boost": 0.75, "style": 0.0, "use_speaker_boost": True}
+    try:  # use the voice's own tuned settings so it sounds like it does on the website
+        info = requests.get(f"https://api.elevenlabs.io/v1/voices/{voice_id}", headers=hdr, timeout=30).json()
+        print(f"    ElevenLabs voice: {info.get('name')} ({voice_id}), model {model}")
+        settings.update({k: val for k, val in (info.get("settings") or {}).items() if val is not None})
+    except Exception as e:
+        print(f"    could not read voice info: {e}")
+    settings["speed"] = max(0.7, min(1.2, speed))
     r = requests.post(
         f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}/with-timestamps",
         headers={"xi-api-key": key, "Content-Type": "application/json"},
         params={"output_format": "mp3_44100_128"},
         json={"text": text, "model_id": model,
-              "voice_settings": {"stability": 0.45, "similarity_boost": 0.8, "style": 0.3,
-                                 "speed": max(0.7, min(1.2, speed))}},
+              "voice_settings": settings},
         timeout=300,
     )
     if not r.ok:
