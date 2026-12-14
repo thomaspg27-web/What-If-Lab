@@ -12,6 +12,10 @@ on:
         description: "Post it? Untick to only make a test video (download it from the run page)"
         type: boolean
         default: true
+      script:
+        description: "Optional: make this exact script file, e.g. queue/countries/07-gabon.json"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -45,7 +49,7 @@ jobs:
           TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
-        run: python -m autochannel.run ${{ github.event.inputs.post == 'false' && '--no-post' || '' }}
+        run: python -m autochannel.run ${{ github.event.inputs.post == 'false' && '--no-post' || '' }} ${{ github.event.inputs.script && format('--script-file {0}', github.event.inputs.script) || '' }}
       - name: Save topic history and team board
         if: always()
         run: |
