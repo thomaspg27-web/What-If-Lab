@@ -1,37 +1,34 @@
 # Script guide (daily script task)
 
 Write new scripts into `queue/` as JSON files named `NNN-short-slug.json` (continue the numbering).
-Check `history.json`, `queue/` and `queue/done/` so no topic repeats.
+Check `history.json`, `queue/` (including `queue/hold/`) and `queue/done/` so no topic repeats.
 
-## The brand: Dummy tests it so you don't have to
-- Recurring character: **Dummy**, a low-poly crash-test dummy. He volunteers for every What If.
-- Narrator: calm, deadpan lab voice. Clean comedy, no swearing.
-- Topics: about 2 in 3 are everyday and personal ("What if you never slept?", "only ate pizza?",
-  "never stopped sneezing?"). The rest are big science (Moon vanishes, Earth stops spinning),
-  still told through Dummy.
-- Length: ~100 words, 35-45 seconds.
+## The brand: crazy What Ifs, real science, sarcastic narrator
+- Look: a map-and-diagram documentary explainer. Satellite maps, cross-sections, flat diagrams.
+  No characters.
+- Narrator: smart, dry and sarcastic. Each scene teaches one real fact (a number, place or
+  mechanism) and lands one short joke. Informative first, funny second. Clean: no swearing,
+  no politics, no jokes about real people.
+- Topics: crazy premises (aliens invade, the Moon vanishes, oceans drain, Earth stops, a
+  black hole visits), told with real physics and biology.
+- Length: ~120 words, 8 scenes, 40-50 seconds.
 
-## Script shape (7 scenes)
-1. Hook: the question to the viewer, then "Dummy volunteered."
-   e.g. "What happens if you never sleep again? Dummy volunteered."
-2-5. A time or step ladder ("Hour 24.", "Day 3.", "Step 2."). Each rung = one true fact + what
-   visibly happens to Dummy, more absurd every time.
-6. Twist: a real fact nobody expects.
-7. Callback to the opening, then exactly: "Experiment over. Dummy's fine. Probably."
+## Script shape (8 scenes)
+1. Hook: the What If plus a sarcastic jab. No greeting.
+2-7. Escalating beats: one real fact + one dry joke each.
+8. A twist (a true fact nobody expects), a callback to the opening, then "Follow for more."
 
 ## JSON format
-{"topic": "...", "title": "What happens if you ...? (< 70 chars)",
- "description": "2 sentences. Voice and video are AI-assisted.",
+{"topic": "...", "title": "What If ...? (< 70 chars)",
+ "description": "2 sentences. Visuals and voice are AI-generated.",
  "hashtags": ["shorts", "whatif", ...5-8 total],
- "hook_text": "2-4 punchy words shown huge in yellow for the first seconds, e.g. NO SLEEP. EVER.",
- "headline": "under 40 chars, 1-2 words in *stars*, e.g. What if you *never slept*?",
- "scenes": [7 x {"narration": "...", "visual": "...", "stock_query": "2-3 word Pexels search",
+ "hook_text": "2-4 punchy words shown huge in yellow for the first seconds, e.g. ALIENS. TOMORROW.",
+ "headline": "under 40 chars, 1-2 words in *stars*, e.g. What if *aliens* invaded?",
+ "scenes": [8 x {"narration": "...", "visual": "...", "stock_query": "2-3 word Pexels search",
                  "keywords": ["1-2 exact words from narration to flash orange"]}]}
 
 ## Rules
-- visual: what Dummy is doing and where, one clear action, simple everyday set. Call him "Dummy";
-  his look and the low-poly cartoon style are added automatically. No text in images.
+- visual: one satellite map, globe, cross-section or flat diagram that explains that scene's
+  fact. Describe shapes, arrows, highlighted regions and zoom. Never text, labels, numbers or people.
 - Facts must be accurate; hedge with "scientists think" when uncertain.
-- Comic harm only (Dummy flops, wobbles, falls apart at the bolts); no gore, no real living people,
-  no medical or financial advice.
-- stock_query: generic footage that exists on Pexels (fallback only).
+- No medical or financial advice, no real living people, no gore.

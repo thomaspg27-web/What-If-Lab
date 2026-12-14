@@ -11,40 +11,38 @@ free:
 channel:
   name: "What If Lab"
   niche: >
-    "What if you...?" science comedy Shorts. Dummy, our low-poly crash-test dummy,
-    volunteers for every What If so the viewer doesn't have to, and a calm, deadpan
-    lab narrator walks through what really happens, step by step, as it escalates.
-    About 2 of every 3 topics are everyday and personal (your body, your home,
-    your day: never sleep, only eat pizza, sneeze forever); the rest are big
-    science (Moon vanishes, Earth stops spinning) still told through Dummy.
+    Crazy "What if...?" science explainers with sarcastic humor: alien invasions,
+    the Moon vanishing, Earth stopping, oceans draining, the human body pushed to extremes.
+    Told like a map-and-diagram geography documentary (satellite maps, cross-sections,
+    clean diagrams) by a narrator who is genuinely informative but dry, sarcastic and funny.
   audience: "curious 13-35 year olds who scroll Shorts and TikTok"
-  avoid: "medical or financial advice, real people, gore, fear-mongering, made-up facts, swearing"
+  avoid: "medical or financial advice, real people, gore, fear-mongering, made-up facts, swearing, politics"
   format: >
-    Line 1: the What If as a question to the viewer, then "Dummy volunteered."
-    Middle: a time or step ladder (Minute 1, Hour 6, Day 3 ... or Step 1, 2, 3),
-    each beat one true fact plus what visibly happens to Dummy, bigger every time.
-    Near the end: a twist, a real fact nobody expects.
-    Last line: a callback to line 1, then the sign-off "Experiment over. Dummy's fine. Probably."
+    Line 1: the crazy What If as a punchy question plus a sarcastic jab (no greeting).
+    Then 6-7 beats, each one real fact with a number, place or mechanism, shown on a map
+    or diagram, followed by a dry one-liner joke. Escalate from first minutes to years.
+    Near the end: a twist, a true fact nobody expects. Last line: a sarcastic closer
+    that calls back to the opening, then "Follow for more."
 
 video:
-  target_seconds: 40          # top competitor Shorts run 35-45 s
-  scenes: 7                   # one image (or clip) per scene
+  target_seconds: 45          # explainer Shorts land 40-50 s
+  scenes: 8                   # one image (or clip) per scene, ~5-6 s each
   width: 1080
   height: 1920
   voice_id: "orion"           # Grok TTS voice (GET /v1/tts/voices). Falls back to rex if unavailable.
   speech_speed: 1.08
   image_style: >
-    low-poly 3D cartoon animation, flat-shaded chunky geometry, simple blocky characters
-    with minimal dot-eye faces, bright saturated colors, simple clean everyday sets,
-    soft daylight, playful indie-game cutscene look, vertical 9:16 composition,
-    no text or letters in the image
+    clean educational documentary infographic, realistic satellite imagery and maps of Earth
+    combined with flat 2D vector diagrams, cross-sections and simple icons, dark navy and teal
+    palette with bright yellow and orange highlight shapes and arrows, crisp, high detail,
+    vertical 9:16 composition, no text, no letters, no numbers, no people
   text_style: "breaking"      # breaking = yellow hook + outlined captions (engineering-reel look) | jakarta
-  animated_scenes: 7          # how many scenes become real moving clips of Dummy (0-7). Hook first.
+  animated_scenes: 0          # 0 = maps/diagrams with slow zoom (explainer look). 1-8 = AI video clips.
   clip_seconds: 6             # fallback length; clips are normally sized to their scene
   clip_resolution: "720p"     # 720p ~$0.03/s, 480p ~$0.02/s (Grok Imagine Video 1.5 Lite)
 
 mascot:
-  enabled: true
+  enabled: false              # explainer style has no character
   ab_test: false              # Dummy is the brand, so he is in every video
   reference: "assets/dummy.png"    # created automatically on the first run, then reused forever
   description: >

@@ -63,24 +63,24 @@ Topics already used: {', '.join(h['topic'] for h in history[-60:]) or 'none'}
 Ideas from our trend researcher:
 {ideas}
 
-Pick the single idea most likely to hold viewers to the end. Prefer an everyday,
-personal "What if you...?" that every viewer has wondered about, then write the video.
+Pick the single craziest idea that can still be explained with real science, then write the video.
 
 Format (every video follows it, it is our brand):
 {ch.get('format', '')}
 
 Rules:
 - Exactly {v['scenes']} scenes, about {words} words of narration in total.
-- Scene 1 narration is the hook: the question to the viewer plus "Dummy volunteered." No greeting.
-- Each scene is one rung of the ladder: a time stamp or step, one true fact, and what visibly
-  happens to Dummy, a bit more absurd each time. Short sentences, deadpan spoken rhythm.
-- Funny but clean: no swearing, no gore; Dummy gets comically wrecked, never hurt in a gross way.
+- Scene 1 narration is the hook: the What If plus a sarcastic jab, under 2 seconds to grasp. No greeting.
+- Voice: a smart, dry, sarcastic documentary narrator. Every scene teaches one real fact
+  (a number, a place, a mechanism) and lands one short joke. Informative first, funny second.
+- Clean humor: no swearing, no gore, no politics, no jokes about real people.
 - Every claim must be scientifically accurate; say "scientists think" where it is uncertain.
-- Last scene: callback to the opening, then exactly "Experiment over. Dummy's fine. Probably."
-- visual: what Dummy is doing in that scene and where, in this style: {v['image_style']}.
-  Call him "Dummy" (his look is added automatically, do not describe it). Simple sets, one clear
-  action per scene. Never ask for text, logos or real people.
-- title under 70 characters: "What happens if you ...?" or "What if you ...?", no hashtags.
+  For fictional premises (aliens), keep the consequences grounded in real physics and biology.
+- Last scene: twist, sarcastic callback to the opening, then "Follow for more."
+- visual: one map, satellite view, cross-section or diagram that explains that scene's fact,
+  in this style: {v['image_style']}. Describe shapes, arrows, highlighted regions and
+  zoom level. Never ask for text, labels, numbers, logos or people.
+- title under 70 characters: "What If ...?", no hashtags.
 - description: 2 sentences plus a note that visuals and voice are AI-generated.
 - hashtags: 5 to 8, without the # sign, include shorts.
 - headline: the on-screen title shown the whole video, under 40 characters, with the 1-2 most

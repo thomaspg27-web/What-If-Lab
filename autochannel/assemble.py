@@ -130,7 +130,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 
 def build(workdir, scenes, visuals, narration, words, out_path, w=1080, h=1920, music_dir="assets/music",
-          headline="", brand="", text_style="breaking", hook_text=""):
+          headline="", brand="", text_style="breaking", hook_text="", whoosh=True):
     total = probe_duration(narration)
     spans = scene_spans(scenes, words, total)
     parts = []
@@ -155,12 +155,29 @@ def build(workdir, scenes, visuals, narration, words, out_path, w=1080, h=1920, 
 
     music = sorted(glob.glob(os.path.join(music_dir, "*.mp3")))
     cmd = ["ffmpeg", "-y", "-i", silent, "-i", narration]
+    mix, n_in = ["[1:a]volume=1.0[v]"], ["[v]"]
     if music:
         cmd += ["-stream_loop", "-1", "-i", random.choice(music)]
-        audio = ("[1:a]volume=1.0[v];[2:a]volume=0.12[m];"
-                 "[v][m]amix=inputs=2:duration=first:dropout_transition=0[a]")
+        mix.append("[2:a]volume=0.12[m]")
+        n_in.append("[m]")
+    cuts = [st for st, _ in spans[1:]]
+    if whoosh and cuts:  # a soft whoosh just before every cut, like documentary explainers
+        wfile = os.path.join(workdir, "whoosh.wav")
+        run(["ffmpeg", "-y", "-f", "lavfi", "-i", "anoisesrc=color=pink:d=0.5:a=0.6",
+             "-af", "highpass=f=400,lowpass=f=5000,afade=t=in:d=0.3,afade=t=out:st=0.3:d=0.2",
+             "-ar", "44100", "-ac", "2", wfile])
+        idx = len(n_in) + 1
+        cmd += ["-i", wfile]
+        mix.append(f"[{idx}:a]asplit={len(cuts)}" + "".join(f"[w{j}]" for j in range(len(cuts))))
+        for j, t in enumerate(cuts):
+            ms = max(0, int((t - 0.3) * 1000))
+            mix.append(f"[w{j}]adelay={ms}|{ms},volume=0.35[wd{j}]")
+            n_in.append(f"[wd{j}]")
+    if len(n_in) > 1:
+        mix.append("".join(n_in) + f"amix=inputs={len(n_in)}:duration=first:dropout_transition=0:normalize=0[a]")
     else:
-        audio = "[1:a]anull[a]"
+        mix.append("[v]anull[a]")
+    audio = ";".join(mix)
     cmd += ["-filter_complex", f"[0:v]ass={subs}:fontsdir={FONT_DIR}[vid];{audio}",
             "-map", "[vid]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
             "-c:a", "aac", "-b:a", "192k", "-t", f"{total:.3f}", "-movflags", "+faststart", out_path]
