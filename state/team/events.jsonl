@@ -12,3 +12,17 @@
 {"t": "2026-12-14T05:28:48Z", "run": "20261214-052335", "from": "ceo", "to": null, "kind": "msg", "text": "Signed off as a test. Nothing posts; the video is saved for review."}
 {"t": "2026-12-14T05:28:48Z", "run": "20261214-052335", "from": "ops", "to": "ceo", "kind": "msg", "text": "Run took 311 s of work. Slowest hand-off: edit (268 s)."}
 {"t": "2026-12-14T05:28:48Z", "run": "20261214-052335", "from": "ceo", "to": null, "kind": "msg", "text": "Good work, team. See you next slot."}
+{"t": "2026-12-14T05:52:05Z", "run": "20261214-055205", "from": "ceo", "to": "ops", "kind": "msg", "text": "Opening run 20261214-055205 (test (no posting)). Operations, is everyone ready?"}
+{"t": "2026-12-14T05:52:05Z", "run": "20261214-055205", "from": "ops", "to": "ceo", "kind": "msg", "text": "All systems green. 1 scripts in the queue."}
+{"t": "2026-12-14T05:52:05Z", "run": "20261214-055205", "from": "mgmt", "to": "video", "kind": "msg", "text": "Using the next checked script from the queue (1 waiting)."}
+{"t": "2026-12-14T05:52:05Z", "run": "20261214-055205", "from": "mgmt", "to": "ceo", "kind": "warn", "text": "Queue is low (1). The daily script task should top it up."}
+{"t": "2026-12-14T05:52:07Z", "run": "20261214-055205", "from": "video", "to": "ceo", "kind": "msg", "text": "Script locked: 'What If Aliens Invaded Earth Tomorrow?' (science, 13 scenes)."}
+{"t": "2026-12-14T05:52:07Z", "run": "20261214-055205", "from": "mgmt", "to": "ceo", "kind": "msg", "text": "Budget OK: about $0.21 for this video."}
+{"t": "2026-12-14T05:52:07Z", "run": "20261214-055205", "from": "ceo", "to": "video", "kind": "msg", "text": "Approved. Video Dev, record and build it."}
+{"t": "2026-12-14T05:52:10Z", "run": "20261214-055205", "from": "video", "to": "ops", "kind": "msg", "text": "Voice done (138 words timed)."}
+{"t": "2026-12-14T05:52:44Z", "run": "20261214-055205", "from": "video", "to": "ops", "kind": "msg", "text": "7 picture cards ready, maps next."}
+{"t": "2026-12-14T05:57:07Z", "run": "20261214-055205", "from": "video", "to": "mkt", "kind": "msg", "text": "Video cut: 48 seconds. Marketing, it's yours."}
+{"t": "2026-12-14T05:57:13Z", "run": "20261214-055205", "from": "mkt", "to": "ceo", "kind": "msg", "text": "Packaged as 'What If Aliens Invaded and Met Our Microbes?' with #shorts #whatif #science #aliens (Grok pitched 3 titles)."}
+{"t": "2026-12-14T05:57:13Z", "run": "20261214-055205", "from": "ceo", "to": null, "kind": "msg", "text": "Signed off as a test. Nothing posts; the video is saved for review."}
+{"t": "2026-12-14T05:57:13Z", "run": "20261214-055205", "from": "ops", "to": "ceo", "kind": "msg", "text": "Run took 307 s of work. Slowest hand-off: edit (262 s)."}
+{"t": "2026-12-14T05:57:13Z", "run": "20261214-055205", "from": "ceo", "to": null, "kind": "msg", "text": "Good work, team. See you next slot."}
