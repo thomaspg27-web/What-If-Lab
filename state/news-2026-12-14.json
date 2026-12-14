@@ -1,0 +1,266 @@
+{
+ "board": [
+  {
+   "title": "M5.1 earthquake, 238 km W of Adak, Alaska",
+   "text": "tsunami alert",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg",
+   "lat": 51.6345,
+   "lon": 179.9356,
+   "when": "2026-12-11T13:20:00.264000+00:00",
+   "boost": 8.399999999999999,
+   "score": 28.4,
+   "avoid": [],
+   "region": "Alaska",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.9 earthquake, western Indian-Antarctic Ridge",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7x",
+   "lat": -48.8764,
+   "lon": 123.7123,
+   "when": "2026-12-09T14:49:05.132000+00:00",
+   "boost": 5.600000000000001,
+   "score": 27.6,
+   "avoid": [],
+   "region": "India",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
+   "text": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are generally considered unfavorable for magma formation.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+   "when": "Wed, 09 Dec 2026 22:10:07 EST",
+   "score": 24,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Earth's core may be leaking a 4.5-billion-year-old secret",
+   "text": "Scientists have discovered an unusual carbon signature in Hawaiian volcanic rocks that suggests some of Earth's carbon originated in ancient meteorites and later escaped from deep within the planet's core. The discovery raises an astonishing possibility: Carbon essential to life may have traveled from space to Earth's depths before emerging through volcanoes billions of years later.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261123005336.htm",
+   "when": "Mon, 23 Nov 2026 00:53:36 EST",
+   "score": 24,
+   "avoid": [],
+   "region": "Hawaii",
+   "lat": 20,
+   "lon": -156,
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "First estimates reveal how much warming could push Antarctica's largest ice shelves past tipping points",
+   "text": "New research reveals how much climate change could trigger dramatic changes beneath Antarctica's two largest ice shelves, highlighting the urgent need to cut carbon emissions to prevent long-term sea level rise. The Ross and Filchner-Ronne ice shelves, the two largest floating ice shelves in Antarctica (roughly the size of Spain and Sweden), could reach critical climate tipping points at around 4\u00b0",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-reveal-antarctica-largest-ice-shelves.html",
+   "when": "Fri, 11 Dec 2026 13:40:01 EST",
+   "score": 24,
+   "avoid": [],
+   "region": "Antarctica",
+   "lat": -80,
+   "lon": 0,
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "Record Heat in California\u2019s Coastal Waters",
+   "text": "El Ni\u00f1o\u2019s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+   "source": "NASA",
+   "kind": "news site",
+   "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+   "when": "Mon, 14 Dec 2026 05:01:00 +0000",
+   "score": 21,
+   "avoid": [],
+   "region": "California",
+   "lat": 37,
+   "lon": -120,
+   "sources": [
+    "NASA"
+   ]
+  },
+  {
+   "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 371 .",
+   "text": "From 11/12/2026 to 13/12/2026, a Hurricane/Typhoon > 74 mph (maximum wind speed of 148 km/h) YANI-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 371 .",
+   "source": "GDACS alerts",
+   "kind": "monitor",
+   "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
+   "when": "Fri, 11 Dec 2026 20:21:00 GMT",
+   "score": 21,
+   "avoid": [],
+   "region": "Pacific",
+   "lat": 0,
+   "lon": -160,
+   "sources": [
+    "GDACS alerts"
+   ]
+  },
+  {
+   "title": "Space weather alert: Geomagnetic K-index of 4",
+   "text": "solar storm geomagnetic",
+   "source": "NOAA SWPC",
+   "kind": "monitor",
+   "link": "https://www.swpc.noaa.gov/",
+   "when": "2026-12-12 05:23:33.830",
+   "boost": 0,
+   "score": 20,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "NOAA SWPC"
+   ]
+  },
+  {
+   "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+   "text": "Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia  Tropical Cyclone Bertrand has emerged as something of a meteorological oddity in the Indian Ocean, becoming the northernmost major tropical cyclone ever recorded in the southern hemisphere. On Monday, it was just over 500km (310 miles) south of the equator. This is unusual as",
+   "source": "Guardian World",
+   "kind": "news site",
+   "link": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+   "when": "Fri, 11 Dec 2026 09:37:53 GMT",
+   "score": 18,
+   "avoid": [],
+   "region": "India",
+   "lat": 21,
+   "lon": 78,
+   "sources": [
+    "Guardian World"
+   ]
+  },
+  {
+   "title": "Marine heat waves that threaten some coral reefs can be forecast years in advance",
+   "text": "A study published in Nature Communications by an international team of scientists from Pusan National University and the IBS Center for Climate Physics (ICCP) in South Korea shows that marine heat waves threatening coral reefs can be predicted months to years in advance.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html",
+   "when": "Sun, 13 Dec 2026 13:40:01 EST",
+   "score": 18,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
+   "text": "The warming effect of El Ni\u00f1o stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.",
+   "source": "BBC Science",
+   "kind": "news site",
+   "link": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
+   "when": "Thu, 10 Dec 2026 00:31:09 GMT",
+   "score": 17,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "BBC Science"
+   ]
+  },
+  {
+   "title": "Earth's next ice age may have already begun. Global warming stopped it",
+   "text": "Scientists have uncovered surprising evidence that Earth\u2019s next ice age may have already begun, only to be stopped by global warming. By studying ancient plants preserved beneath the Barnes Ice Cap in the Canadian Arctic, researchers discovered that the remnants of a massive ice sheet began expanding again about 2,000 years ago, signaling the possible start of a new glacial period. But by the 1960",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261123005350.htm",
+   "when": "Tue, 24 Nov 2026 04:29:15 EST",
+   "score": 17,
+   "avoid": [],
+   "region": "Arctic",
+   "lat": 80,
+   "lon": 0,
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Death tolls rises after earthquake hits northwest China | AJ #shorts",
+   "text": "Death tolls rises after earthquake hits northwest China | AJ #shorts \n    \n    \n    A magnitude 5.8 earthquake struck China's northwestern Gansu province, killing more than 60 people with the death toll expected to rise. Al Jazeera's Katrina Yu reports that more than 900 rescuers have been deployed with teams racing against time to search collapsed buildings.\n\nSubscribe to our channel: http://bit.",
+   "source": "Al Jazeera English",
+   "kind": "news channel",
+   "link": "https://www.youtube.com/shorts/LfFZWdytErE",
+   "when": "2026-12-14T05:17:49+00:00",
+   "score": 16,
+   "avoid": [],
+   "region": "China",
+   "lat": 35,
+   "lon": 104,
+   "sources": [
+    "Al Jazeera",
+    "Al Jazeera English",
+    "DW",
+    "Guardian World"
+   ]
+  },
+  {
+   "title": "Back-to-back Australia-wide heatwaves prompt warnings of \u2018dangerous and life-threatening\u2019 conditions",
+   "text": "Severe heat warnings in place for every mainland state and territory as 2026 predicted to be in the top two hottest years on record for the planet     Get our  breaking news email ,  free app  or  daily news podcast     The second multi-state heatwave just two weeks into summer has continued to build on Sunday, as millions of Australians were warned of severe heat \u2013 and worse to come on Monday for",
+   "source": "Guardian Environment",
+   "kind": "news site",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions",
+   "when": "Sun, 13 Dec 2026 01:13:28 GMT",
+   "score": 15,
+   "avoid": [],
+   "region": "Australia",
+   "lat": -25,
+   "lon": 134,
+   "sources": [
+    "Guardian Environment"
+   ]
+  },
+  {
+   "title": "Antarctica\u2019s ice cliffs are collapsing faster than expected, but there\u2019s a twist",
+   "text": "A surprising new study suggests Antarctica's towering ice cliffs may be less vulnerable to catastrophic collapse than scientists once feared. After tracking more than 15,000 ice cliffs, researchers discovered that even the tallest cliffs, which can collapse at alarming speeds, often stabilize rather than triggering an unstoppable chain reaction. Underwater ridges, surrounding water, and broken ice",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261117033925.htm",
+   "when": "Thu, 19 Nov 2026 04:51:15 EST",
+   "score": 15,
+   "avoid": [],
+   "region": "Antarctica",
+   "lat": -80,
+   "lon": 0,
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  }
+ ],
+ "counts": {
+  "Al Jazeera English": 15,
+  "DW News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+  "France 24 English": 15,
+  "Sky News": 15,
+  "WION": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+  "ABC News Australia": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+  "NBC News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+  "CBS News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+  "BBC World": 25,
+  "BBC Science": 25,
+  "Al Jazeera": 25,
+  "NPR World": 10,
+  "DW": 25,
+  "Guardian World": 25,
+  "Guardian Environment": 25,
+  "NASA": 10,
+  "ScienceDaily Earth": 25,
+  "Phys.org Earth": 25,
+  "GDACS alerts": 25,
+  "USGS": 104,
+  "NASA EONET": 9,
+  "NOAA SWPC": 8
+ }
+}
