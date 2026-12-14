@@ -1,74 +1,73 @@
 {
   "topic": "What if you spent one night on the Moon",
-  "title": "What If You Spent One Night on the Moon?",
-  "description": "A single lunar night lasts about two Earth weeks, and NASA is racing to keep future Moon bases alive through it. Voice and video are AI-assisted.",
+  "title": "What Happens If You Spend a Night on the Moon?",
+  "description": "Dummy camps on the Moon for one very long, very cold night. Voice and video are AI-assisted.",
   "hashtags": [
     "shorts",
     "whatif",
     "science",
-    "space",
     "moon",
-    "artemis",
-    "nasa"
+    "space",
+    "dummy"
   ],
+  "hook_text": "ONE NIGHT. 14 DAYS.",
   "headline": "What if you slept on the *Moon*?",
   "scenes": [
     {
-      "narration": "One night on the Moon lasts two whole weeks.",
-      "visual": "A small lunar lander on gray dust as the Sun dips below a jagged horizon, long black shadows racing across craters, cinematic animated film style",
+      "narration": "What happens if you spend one night on the Moon? Dummy volunteered. He packed a sleeping bag.",
+      "visual": "Dummy on the Moon's surface unrolling a sleeping bag next to a tent",
       "stock_query": "moon surface",
       "keywords": [
-        "two whole weeks"
+        "night"
       ]
     },
     {
-      "narration": "As the Sun sets, the ground drops to around minus 170 degrees Celsius. Colder than anywhere ever recorded on Earth.",
-      "visual": "Frost-blue moonscape under a black starry sky, the lander's lights the only warmth, animated film style",
-      "stock_query": "cold night stars",
+      "narration": "Hour one. A night on the Moon lasts about two weeks. He packed for one.",
+      "visual": "Dummy staring at a tiny overnight bag, Earth in the sky",
+      "stock_query": "moon",
       "keywords": [
-        "minus 170"
+        "two"
       ]
     },
     {
-      "narration": "No sunlight means no solar power, for 14 days straight. Batteries alone struggle to last that long.",
-      "visual": "Solar panels on a lunar base going dark one by one as night falls, power indicator lights fading, animated sci-fi style",
-      "stock_query": "solar panels",
+      "narration": "Hour twelve. The ground drops to around minus 170 degrees Celsius. Colder than anywhere ever recorded on Earth.",
+      "visual": "Dummy frozen stiff in a block of ice in his tent",
+      "stock_query": "ice",
       "keywords": [
-        "14 days"
+        "170"
       ]
     },
     {
-      "narration": "So engineers are working on a wild fix: beaming power across the Moon with lasers, from sunlit peaks into the dark.",
-      "visual": "A bright beam of light arcing from a sunlit lunar peak down to a dark crater outpost, glowing receiver dish, cinematic animation",
-      "stock_query": "laser light beam",
+      "narration": "Day three. No sunlight, no solar power. His heater dies. Batteries alone struggle to last that long.",
+      "visual": "Dummy tapping a dead space heater with a battery icon",
+      "stock_query": "battery",
       "keywords": [
-        "lasers"
+        "solar"
       ]
     },
     {
-      "narration": "But near the poles it gets worse. Some craters never see sunlight at all, and hit around minus 240. Some of the coldest spots measured in the solar system.",
-      "visual": "A deep shadowed polar crater with glittering ice at the bottom, faint starlight only, eerie animated film style",
-      "stock_query": "ice cave dark",
+      "narration": "Near the poles, some craters never see sunlight and hit about minus 240. Dummy took a wrong turn.",
+      "visual": "Dummy lost inside a pitch-black crater with a tiny flashlight",
+      "stock_query": "dark crater",
       "keywords": [
-        "minus 240"
+        "240"
       ]
     },
     {
-      "narration": "And remember, there's no air up there to trap heat. Whatever warmth you bring, space keeps pulling out.",
-      "visual": "A heated habitat module glowing orange in the dark, wisps of heat radiating away into black space, animated sci-fi style",
-      "stock_query": "space station",
+      "narration": "Twist? Scientists found shady spots in lunar pits that stay around 17 degrees Celsius all the time. Sweater weather.",
+      "visual": "Dummy relaxing in a cozy cave on the Moon wearing a sweater",
+      "stock_query": "cave",
       "keywords": [
-        "no air"
+        "17"
       ]
     },
     {
-      "narration": "Twist? Scientists found shady spots inside lunar pits that stay around 17 degrees Celsius, day and night. Sweater weather, on the Moon. Follow for more.",
-      "visual": "Inside a vast lunar lava tube cave, a cozy glow from a small shelter at the entrance, dust motes floating, animated film style",
+      "narration": "Dummy finally moves into the pit. Experiment over. Dummy's fine. Probably.",
+      "visual": "Dummy hanging a welcome mat at the entrance of a Moon cave",
       "stock_query": "cave entrance",
       "keywords": [
-        "17 degrees"
+        "pit"
       ]
     }
-  ],
-  "hook_text": "A NIGHT ON THE MOON?"
+  ]
 }

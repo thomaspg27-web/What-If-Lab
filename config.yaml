@@ -11,37 +11,46 @@ free:
 channel:
   name: "What If Lab"
   niche: >
-    "What if" science scenarios told as short animated stories:
-    space, Earth, the human body, physics and near-future tech.
-    Every video opens on an impossible-sounding question and answers it
-    with real science, escalating minute by minute.
+    "What if you...?" science comedy Shorts. Dummy, our low-poly crash-test dummy,
+    volunteers for every What If so the viewer doesn't have to, and a calm, deadpan
+    lab narrator walks through what really happens, step by step, as it escalates.
+    About 2 of every 3 topics are everyday and personal (your body, your home,
+    your day: never sleep, only eat pizza, sneeze forever); the rest are big
+    science (Moon vanishes, Earth stops spinning) still told through Dummy.
   audience: "curious 13-35 year olds who scroll Shorts and TikTok"
-  avoid: "medical or financial advice, real people, gore, fear-mongering, made-up facts"
+  avoid: "medical or financial advice, real people, gore, fear-mongering, made-up facts, swearing"
+  format: >
+    Line 1: the What If as a question to the viewer, then "Dummy volunteered."
+    Middle: a time or step ladder (Minute 1, Hour 6, Day 3 ... or Step 1, 2, 3),
+    each beat one true fact plus what visibly happens to Dummy, bigger every time.
+    Near the end: a twist, a real fact nobody expects.
+    Last line: a callback to line 1, then the sign-off "Experiment over. Dummy's fine. Probably."
 
 video:
-  target_seconds: 50          # Shorts and TikTok sweet spot
+  target_seconds: 40          # top competitor Shorts run 35-45 s
   scenes: 7                   # one image (or clip) per scene
   width: 1080
   height: 1920
   voice_id: "rex"             # Grok TTS voice: eve, ara, rex, ... (GET /v1/tts/voices)
   speech_speed: 1.08
   image_style: >
-    clean stylized 3D render like a polished Blender animation, soft studio lighting,
-    smooth toy-like materials, crisp detail, cinematic composition, vertical 9:16,
-    no text or letters in the image. When the scene shows how something works inside,
-    use a glowing blue holographic x-ray cutaway on a dark navy background.
+    low-poly 3D cartoon animation, flat-shaded chunky geometry, simple blocky characters
+    with minimal dot-eye faces, bright saturated colors, simple clean everyday sets,
+    soft daylight, playful indie-game cutscene look, vertical 9:16 composition,
+    no text or letters in the image
   text_style: "breaking"      # breaking = yellow hook + outlined captions (engineering-reel look) | jakarta
   animated_scenes: 0          # how many scenes become real moving 3D clips (0-7). Hook first.
   clip_seconds: 6
 
 mascot:
   enabled: true
-  ab_test: true               # alternate mascot / no-mascot videos to see which gets more views
-  reference: "assets/mascot.png"   # created automatically on the first run, then reused forever
+  ab_test: false              # Dummy is the brand, so he is in every video
+  reference: "assets/dummy.png"    # created automatically on the first run, then reused forever
   description: >
-    Quark, an original cartoon mascot: a small explorer with a round light-blue head,
-    big curious eyes, tiny antenna, orange space hoodie with an atom logo,
-    clean simple 3D animated style, very expressive face
+    Dummy, an original low-poly crash-test dummy: mustard-yellow faceted body,
+    black-and-yellow quarter-circle target markers on the side of his head and on his chest,
+    two simple black dot eyes and no mouth, clear safety goggles pushed up on his forehead,
+    visible bolt joints at elbows and knees, slightly clumsy proud pose
 
 models:
   scout: "grok-4.7"           # Trend Scout: live X + web search

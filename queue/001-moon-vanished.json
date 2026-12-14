@@ -1,75 +1,73 @@
 {
   "topic": "What if the Moon disappeared",
-  "title": "What If the Moon Vanished Tonight?",
-  "description": "Losing the Moon would change Earth in ways almost nobody expects. Voice and video are AI-assisted.",
+  "title": "What Happens If the Moon Vanishes Tonight?",
+  "description": "Dummy tests what Earth loses without the Moon, from tides to our tilt. Voice and video are AI-assisted.",
   "hashtags": [
     "shorts",
     "whatif",
     "science",
     "space",
     "moon",
-    "astronomy"
+    "dummy"
   ],
+  "hook_text": "NO MORE MOON?",
+  "headline": "What if the *Moon* vanished?",
   "scenes": [
     {
-      "narration": "Tonight, the Moon vanishes. And darker nights are the least of our problems.",
-      "visual": "full moon night sky",
-      "stock_query": "full moon night sky",
+      "narration": "What happens if the Moon vanishes tonight? Dummy volunteered.",
+      "visual": "Dummy on a rooftop at night, proudly pointing at an empty dark sky where the Moon should be",
+      "stock_query": "night sky city",
       "keywords": [
-        "vanishes"
+        "Moon"
       ]
     },
     {
-      "narration": "By morning, ocean tides shrink to about a third of their size. Only the Sun's pull is left.",
-      "visual": "ocean waves shore",
-      "stock_query": "ocean waves shore",
-      "keywords": [
-        "third",
-        "tides"
-      ]
-    },
-    {
-      "narration": "Nights get darker than any human alive has ever seen. Animals that hunt by moonlight are thrown into chaos.",
-      "visual": "dark forest night",
-      "stock_query": "dark forest night",
+      "narration": "Night one. With no moonlight, nights get far darker. Dummy walks straight into a lamppost.",
+      "visual": "Dummy bonking his head on a lamppost on a pitch-dark street",
+      "stock_query": "dark street night",
       "keywords": [
         "darker"
       ]
     },
     {
-      "narration": "But the scary part is slow. The Moon steadies Earth's tilt like a hand on a spinning top.",
-      "visual": "spinning top",
-      "stock_query": "spinning top",
+      "narration": "Morning. Tides shrink to about a third of their size. Only the Sun's pull is left. Dummy's surf trip is cancelled.",
+      "visual": "Dummy holding a surfboard, staring at a flat, calm ocean",
+      "stock_query": "calm ocean shore",
       "keywords": [
-        "tilt"
+        "third"
       ]
     },
     {
-      "narration": "Without it, scientists think our tilt could wobble wildly over millions of years.",
-      "visual": "earth from space",
+      "narration": "Month one. Corals that time their spawning by the Moon miss the signal. The reef is confused. So is Dummy.",
+      "visual": "Dummy snorkeling over a colorful coral reef, scratching his head",
+      "stock_query": "coral reef",
+      "keywords": [
+        "Corals"
+      ]
+    },
+    {
+      "narration": "Scientists think that without the Moon steadying it, Earth's tilt could wobble wildly over millions of years.",
+      "visual": "Dummy balancing on top of a giant wobbling globe like a spinning top",
       "stock_query": "earth from space",
       "keywords": [
         "wobble"
       ]
     },
     {
-      "narration": "That could swing climates between scorching and frozen, again and again.",
-      "visual": "ice glacier",
-      "stock_query": "ice glacier",
+      "narration": "Twist? The Moon is already leaving us. It drifts about four centimeters farther away every year.",
+      "visual": "Dummy with a tape measure stretched toward a small Moon in space",
+      "stock_query": "moon in space",
       "keywords": [
-        "scorching",
-        "frozen"
+        "four"
       ]
     },
     {
-      "narration": "Weirdest part? Our days have been getting longer for billions of years, because the Moon brakes Earth's spin. Without it, they'd barely change. Follow for more.",
-      "visual": "clock time lapse",
-      "stock_query": "clock time lapse",
+      "narration": "Dummy just sped things up a bit. Experiment over. Dummy's fine. Probably.",
+      "visual": "Dummy waving goodbye to the Moon as it floats away, giving a thumbs up",
+      "stock_query": "moon night sky",
       "keywords": [
-        "billions"
+        "Probably"
       ]
     }
-  ],
-  "headline": "What if the *Moon* vanished?",
-  "hook_text": "NO MORE MOON?"
+  ]
 }

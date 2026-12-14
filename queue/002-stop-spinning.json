@@ -1,72 +1,73 @@
 {
   "topic": "What if Earth stopped spinning",
-  "title": "What If Earth Suddenly Stopped Spinning?",
-  "description": "If Earth's spin stopped in an instant, the atmosphere wouldn't. Voice and video are AI-assisted.",
+  "title": "What Happens If Earth Stops Spinning?",
+  "description": "Dummy rides out the sudden stop of Earth's rotation. Voice and video are AI-assisted.",
   "hashtags": [
     "shorts",
     "whatif",
     "science",
     "earth",
-    "physics"
+    "physics",
+    "dummy"
   ],
+  "hook_text": "EARTH STOPS.",
+  "headline": "What if Earth *stopped spinning*?",
   "scenes": [
     {
-      "narration": "If Earth stopped spinning right now, you would keep going. At up to a thousand miles an hour.",
-      "visual": "earth rotating space",
-      "stock_query": "earth rotating space",
+      "narration": "What happens if Earth suddenly stops spinning? Dummy volunteered.",
+      "visual": "Dummy standing on a hill with a giant red stop button",
+      "stock_query": "earth rotation",
       "keywords": [
-        "thousand"
+        "stops"
       ]
     },
     {
-      "narration": "At the equator, the ground moves about 1,040 miles per hour. You, the air and the oceans are moving with it.",
-      "visual": "city aerial",
-      "stock_query": "city aerial",
+      "narration": "Second one. At the equator, the ground was moving about 1,670 kilometers an hour. Dummy wasn't told to stop.",
+      "visual": "Dummy flying sideways through the air past trees and houses",
+      "stock_query": "wind storm trees",
       "keywords": [
-        "1,040"
+        "1,670"
       ]
     },
     {
-      "narration": "Stop the planet, and everything not bolted to bedrock flies east.",
-      "visual": "tornado storm",
-      "stock_query": "tornado storm",
+      "narration": "Everything not bolted down keeps going. Dummy is bolted. Only at the knees.",
+      "visual": "Dummy's legs still standing on the ground while his upper body flies away",
+      "stock_query": "storm debris",
       "keywords": [
-        "east"
+        "bolted"
       ]
     },
     {
-      "narration": "The atmosphere keeps moving too, creating winds faster than any hurricane ever recorded.",
-      "visual": "hurricane satellite",
-      "stock_query": "hurricane satellite",
-      "keywords": [
-        "winds"
-      ]
-    },
-    {
-      "narration": "Oceans surge toward the poles and pile up, because Earth's bulge at the equator is no longer held by spin.",
-      "visual": "huge ocean wave",
-      "stock_query": "huge ocean wave",
+      "narration": "Over years, the oceans flow toward the poles. The equator becomes one giant belt of dry land.",
+      "visual": "Dummy walking on a huge dry seabed holding an empty fishbowl",
+      "stock_query": "dry desert",
       "keywords": [
         "poles"
       ]
     },
     {
-      "narration": "And a single day would last a whole year. Six months of sunlight, then six months of night.",
-      "visual": "sunset time lapse",
-      "stock_query": "sunset time lapse",
+      "narration": "And one day now lasts a whole year. Six months of daylight. Then six months of night.",
+      "visual": "Dummy in pajamas, wide awake in blazing sunlight, holding a calendar",
+      "stock_query": "sun desert",
       "keywords": [
         "year"
       ]
     },
     {
-      "narration": "Good news: there's no known way this could happen. Follow for more.",
-      "visual": "sunrise earth",
-      "stock_query": "sunrise earth",
+      "narration": "Twist? Scientists think Earth's magnetic field could weaken too, since rotation helps power it.",
+      "visual": "Dummy holding a compass with a spinning, confused needle",
+      "stock_query": "compass",
       "keywords": [
-        "no"
+        "magnetic"
+      ]
+    },
+    {
+      "narration": "Dummy finally lands. Thousands of kilometers from his legs. Experiment over. Dummy's fine. Probably.",
+      "visual": "Dummy's upper body landed in a haystack, waving at his legs far away",
+      "stock_query": "haystack field",
+      "keywords": [
+        "legs"
       ]
     }
-  ],
-  "headline": "What if Earth *stopped spinning*?",
-  "hook_text": "EARTH STOPS?"
+  ]
 }

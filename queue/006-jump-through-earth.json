@@ -1,72 +1,73 @@
 {
-  "topic": "What if you jumped into a tunnel through Earth",
-  "title": "What If You Jumped Into a Hole Through Earth?",
-  "description": "A tunnel through the planet would be the strangest trip ever taken. Voice and video are AI-assisted.",
+  "topic": "What if you jumped into a hole through Earth",
+  "title": "What Happens If You Jump Through the Earth?",
+  "description": "Dummy jumps into a tunnel through the planet to test the physics. Voice and video are AI-assisted.",
   "hashtags": [
     "shorts",
     "whatif",
-    "physics",
     "science",
-    "earth"
+    "physics",
+    "earth",
+    "dummy"
   ],
+  "hook_text": "THROUGH THE EARTH?",
+  "headline": "What if you *jumped through* Earth?",
   "scenes": [
     {
-      "narration": "You jump into a tunnel that goes straight through Earth. Here's where you end up.",
-      "visual": "dark tunnel",
-      "stock_query": "dark tunnel",
+      "narration": "What happens if you jump into a tunnel straight through the Earth? Dummy volunteered.",
+      "visual": "Dummy at the edge of a giant round hole in a field, about to jump",
+      "stock_query": "hole",
       "keywords": [
         "tunnel"
       ]
     },
     {
-      "narration": "You fall faster and faster, reaching nearly 20,000 miles per hour at the center.",
-      "visual": "falling skydiving",
-      "stock_query": "falling skydiving",
+      "narration": "Minute one. He falls faster and faster. No floor in sight.",
+      "visual": "Dummy falling headfirst down a long glowing tunnel",
+      "stock_query": "tunnel",
+      "keywords": [
+        "faster"
+      ]
+    },
+    {
+      "narration": "Minute nineteen. He passes the center at nearly 20,000 miles per hour.",
+      "visual": "Dummy zooming past a glowing core, motion lines everywhere",
+      "stock_query": "speed",
       "keywords": [
         "20,000"
       ]
     },
     {
-      "narration": "Then gravity flips. Now it pulls you back, slowing you down.",
-      "visual": "earth core lava",
-      "stock_query": "earth core lava",
+      "narration": "Then gravity flips. Now it pulls him back, slowing him down.",
+      "visual": "Dummy slowing down, floating upward with arms out",
+      "stock_query": "floating",
       "keywords": [
         "flips"
       ]
     },
     {
-      "narration": "About 38 minutes later, you pop out on the other side of the world, and stop right at the surface.",
-      "visual": "city aerial night",
-      "stock_query": "city aerial night",
+      "narration": "Minute thirty-eight. He pops out on the other side of the world and stops right at the surface.",
+      "visual": "Dummy's head popping out of a hole on a beach on the other side of the world",
+      "stock_query": "beach",
       "keywords": [
-        "38"
+        "thirty-eight"
       ]
     },
     {
-      "narration": "If no one grabs you, you fall back, and repeat the trip forever.",
-      "visual": "pendulum swing",
-      "stock_query": "pendulum swing",
-      "keywords": [
-        "forever"
-      ]
-    },
-    {
-      "narration": "Here's the wild part. Physicists showed a straight tunnel between any two cities takes the same time, about 42 minutes.",
-      "visual": "world map",
-      "stock_query": "world map",
+      "narration": "Twist? Physicists showed a straight tunnel between any two cities takes about the same time. Roughly 42 minutes.",
+      "visual": "Dummy checking a watch next to tunnel signs pointing to different cities",
+      "stock_query": "watch",
       "keywords": [
         "42"
       ]
     },
     {
-      "narration": "Of course, the core is about as hot as the surface of the Sun. So, maybe skip it. Follow for more.",
-      "visual": "fire flames",
-      "stock_query": "fire flames",
+      "narration": "Nobody grabs him. He falls back. And again. Experiment over. Dummy's fine. Probably.",
+      "visual": "Dummy bouncing out of the hole again, waving, mid-air",
+      "stock_query": "bounce",
       "keywords": [
-        "Sun"
+        "again"
       ]
     }
-  ],
-  "headline": "What if you jumped *through Earth*?",
-  "hook_text": "FALL THROUGH EARTH?"
+  ]
 }

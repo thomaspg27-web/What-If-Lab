@@ -16,7 +16,7 @@ SCRIPT_SCHEMA = {
         "title": {"type": "string", "description": "Under 70 chars, curiosity-gap title"},
         "description": {"type": "string"},
         "hashtags": {"type": "array", "items": {"type": "string"}},
-        "hook_text": {"type": "string", "description": "2-4 word yellow on-screen hook for the first seconds, e.g. 'NO MORE MOON?'"},
+        "hook_text": {"type": "string", "description": "2-4 word yellow on-screen hook for the first seconds, e.g. 'NO SLEEP. EVER.'"},
         "headline": {"type": "string", "description": "On-screen headline, under 40 chars, 1-2 key words wrapped in *stars*"},
         "scenes": {
             "type": "array",
@@ -63,16 +63,24 @@ Topics already used: {', '.join(h['topic'] for h in history[-60:]) or 'none'}
 Ideas from our trend researcher:
 {ideas}
 
-Pick the single idea most likely to hold viewers to the end, then write the video.
+Pick the single idea most likely to hold viewers to the end. Prefer an everyday,
+personal "What if you...?" that every viewer has wondered about, then write the video.
+
+Format (every video follows it, it is our brand):
+{ch.get('format', '')}
+
 Rules:
 - Exactly {v['scenes']} scenes, about {words} words of narration in total.
-- Scene 1 narration is the hook: one or two short punchy sentences, no greeting, no "in this video".
-- Each scene raises the stakes or reveals something new. Short sentences, spoken rhythm.
+- Scene 1 narration is the hook: the question to the viewer plus "Dummy volunteered." No greeting.
+- Each scene is one rung of the ladder: a time stamp or step, one true fact, and what visibly
+  happens to Dummy, a bit more absurd each time. Short sentences, deadpan spoken rhythm.
+- Funny but clean: no swearing, no gore; Dummy gets comically wrecked, never hurt in a gross way.
 - Every claim must be scientifically accurate; say "scientists think" where it is uncertain.
-- Last scene lands a twist or mind-blowing final fact, then a 4-6 word follow prompt.
-- visual: a vivid, specific image prompt for that scene in this style: {v['image_style']}.
-  Keep a consistent look across scenes. Never ask for text, logos or real people.
-- title under 70 characters, curiosity gap, ends with no hashtags.
+- Last scene: callback to the opening, then exactly "Experiment over. Dummy's fine. Probably."
+- visual: what Dummy is doing in that scene and where, in this style: {v['image_style']}.
+  Call him "Dummy" (his look is added automatically, do not describe it). Simple sets, one clear
+  action per scene. Never ask for text, logos or real people.
+- title under 70 characters: "What happens if you ...?" or "What if you ...?", no hashtags.
 - description: 2 sentences plus a note that visuals and voice are AI-generated.
 - hashtags: 5 to 8, without the # sign, include shorts.
 - headline: the on-screen title shown the whole video, under 40 characters, with the 1-2 most

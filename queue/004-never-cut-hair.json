@@ -1,0 +1,73 @@
+{
+  "topic": "What if you never cut your hair",
+  "title": "What Happens If You Never Cut Your Hair?",
+  "description": "Dummy stops cutting his hair to find out how long it can really get. Voice and video are AI-assisted.",
+  "hashtags": [
+    "shorts",
+    "whatif",
+    "science",
+    "hair",
+    "body",
+    "dummy"
+  ],
+  "hook_text": "NO HAIRCUTS. EVER.",
+  "headline": "What if you *never cut* your hair?",
+  "scenes": [
+    {
+      "narration": "What happens if you never cut your hair again? Dummy volunteered. He glued on a wig. It counts.",
+      "visual": "Dummy proudly wearing a short brown wig, holding scissors he throws away",
+      "stock_query": "scissors",
+      "keywords": [
+        "never"
+      ]
+    },
+    {
+      "narration": "Month one. Hair grows about one centimeter a month. Nobody notices.",
+      "visual": "Dummy looking in a bathroom mirror, unimpressed",
+      "stock_query": "bathroom mirror",
+      "keywords": [
+        "centimeter"
+      ]
+    },
+    {
+      "narration": "Year one. About fifteen centimeters. Dummy's goggles disappear.",
+      "visual": "Dummy with hair covering his eyes, bumping into a door",
+      "stock_query": "long hair",
+      "keywords": [
+        "fifteen"
+      ]
+    },
+    {
+      "narration": "Year three. It's past his shoulders. He's using it as a scarf in winter.",
+      "visual": "Dummy in snow with long hair wrapped around his neck like a scarf",
+      "stock_query": "snow winter",
+      "keywords": [
+        "scarf"
+      ]
+    },
+    {
+      "narration": "Then it stops. Each hair only grows for a few years, then falls out on its own and starts over.",
+      "visual": "Dummy measuring his hair with a ruler, confused that it stopped",
+      "stock_query": "ruler",
+      "keywords": [
+        "stops"
+      ]
+    },
+    {
+      "narration": "Twist? That's why most people top out around waist length. Record holders just have unusually long growing phases.",
+      "visual": "Dummy with waist-length hair next to a height chart",
+      "stock_query": "long hair woman",
+      "keywords": [
+        "waist"
+      ]
+    },
+    {
+      "narration": "Dummy finally gets a haircut. It grows back. One centimeter a month. Experiment over. Dummy's fine. Probably.",
+      "visual": "Dummy in a barber chair under a mountain of cut hair",
+      "stock_query": "barber shop",
+      "keywords": [
+        "haircut"
+      ]
+    }
+  ]
+}
