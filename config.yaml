@@ -39,8 +39,9 @@ video:
     soft daylight, playful indie-game cutscene look, vertical 9:16 composition,
     no text or letters in the image
   text_style: "breaking"      # breaking = yellow hook + outlined captions (engineering-reel look) | jakarta
-  animated_scenes: 0          # how many scenes become real moving 3D clips (0-7). Hook first.
-  clip_seconds: 6
+  animated_scenes: 7          # how many scenes become real moving clips of Dummy (0-7). Hook first.
+  clip_seconds: 6             # fallback length; clips are normally sized to their scene
+  clip_resolution: "720p"     # 720p ~$0.03/s, 480p ~$0.02/s (Grok Imagine Video 1.5 Lite)
 
 mascot:
   enabled: true

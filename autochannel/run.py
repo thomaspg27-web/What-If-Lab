@@ -186,12 +186,23 @@ def main():
         n_anim = int(v.get("animated_scenes", 1 if v.get("hook_clip") else 0))
         n = len(visuals)
         picks = [0, n // 2, n - 2, 1, n - 1, 2, 3, 4, 5, 6][:max(0, min(n_anim, n))]
+        try:  # make each clip as long as its scene so nothing loops
+            spans = assemble.scene_spans(script["scenes"], words, assemble.probe_duration(narration))
+        except Exception:
+            spans = []
         for i in dict.fromkeys(p for p in picks if 0 <= p < n):
             try:
                 clip = os.path.join(workdir, f"anim{i:02d}.mp4")
-                grok.video(cfg["models"]["video"], script["scenes"][i]["visual"] +
-                           ". Smooth cinematic camera move, subtle realistic motion, 3D animation.",
-                           clip, image_path=visuals[i], duration=v.get("clip_seconds", 6))
+                secs = v.get("clip_seconds", 6)
+                if i < len(spans):
+                    secs = max(3, min(10, int(spans[i][1] - spans[i][0] + 0.99)))
+                grok.video(cfg["models"]["video"],
+                           f"{script['scenes'][i]['visual']}. The main character is Dummy, the low-poly "
+                           "crash-test dummy in the image: he clearly moves and acts this out with lively, "
+                           "exaggerated cartoon character animation and comic timing. Keep his exact look "
+                           "and the flat-shaded low-poly 3D style. Mostly steady camera. No text, no speech.",
+                           clip, image_path=visuals[i], duration=secs,
+                           resolution=v.get("clip_resolution", "720p"))
                 visuals[i] = clip
             except Exception as e:  # a still image with zoom is a fine fallback
                 print(f"    animation for scene {i + 1} skipped: {e}")
