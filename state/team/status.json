@@ -1,55 +1,73 @@
 {
-  "updated": "2026-12-14T06:10:39Z",
+  "updated": "2026-12-14T06:39:38Z",
   "run": {
-    "id": "20261214-060926",
+    "id": "20261214-063338",
     "mode": "test (no posting)",
-    "started": "2026-12-14T06:09:26Z",
-    "state": "running",
-    "topic": "The coelacanth, the fish back from extinction, found in the Comoros",
-    "title": "The Fish That Was Extinct for 66 Million Years",
+    "started": "2026-12-14T06:33:38Z",
+    "state": "done",
+    "topic": "Gabon's rainforest and the natural nuclear reactor at Oklo",
+    "title": "Earth Built a Nuclear Reactor 2 Billion Years Ago",
     "steps": [
       {
         "step": "health",
         "bot": "ops",
         "state": "done",
-        "started": "2026-12-14T06:09:26Z",
-        "seconds": 0.3
+        "started": "2026-12-14T06:33:38Z",
+        "seconds": 0.1
       },
       {
         "step": "plan",
         "bot": "mgmt",
         "state": "done",
-        "started": "2026-12-14T06:09:26Z",
+        "started": "2026-12-14T06:33:39Z",
         "seconds": 0.0
       },
       {
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-14T06:09:26Z",
-        "seconds": 3.8
+        "started": "2026-12-14T06:33:39Z",
+        "seconds": 0.0
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-14T06:09:30Z",
-        "seconds": 62.0
+        "started": "2026-12-14T06:33:39Z",
+        "seconds": 0.0
       },
       {
         "step": "voice",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-14T06:10:33Z",
-        "seconds": 5.7
+        "started": "2026-12-14T06:33:40Z",
+        "seconds": 6.3
       },
       {
         "step": "visuals",
         "bot": "video",
-        "state": "working",
-        "started": "2026-12-14T06:10:39Z"
+        "state": "done",
+        "started": "2026-12-14T06:33:46Z",
+        "seconds": 14.8
+      },
+      {
+        "step": "edit",
+        "bot": "video",
+        "state": "done",
+        "started": "2026-12-14T06:34:01Z",
+        "seconds": 337.3
+      },
+      {
+        "step": "marketing",
+        "bot": "mkt",
+        "state": "done",
+        "started": "2026-12-14T06:39:38Z",
+        "seconds": 0.0
       }
-    ]
+    ],
+    "ended": "2026-12-14T06:39:38Z",
+    "seconds": 360,
+    "summary": "Earth Built a Nuclear Reactor 2 Billion Years Ago"
   },
   "bots": {
     "ceo": {
@@ -57,7 +75,7 @@
       "role": "Runs the company, sets each video's brief, final sign-off",
       "state": "idle",
       "doing": "",
-      "last": "Approved. Video Dev, record and build it.",
+      "last": "Good work, team. See you next slot.",
       "done": 0
     },
     "ops": {
@@ -65,8 +83,8 @@
       "role": "Keeps every bot flowing evenly: health, timing, hand-offs",
       "state": "idle",
       "doing": "",
-      "last": "All systems green. 1 scripts in the queue.",
-      "done": 4
+      "last": "Run took 358 s of work. Slowest hand-off: edit (337 s).",
+      "done": 5
     },
     "mgmt": {
       "name": "Management",
@@ -74,7 +92,7 @@
       "state": "idle",
       "doing": "",
       "last": "Budget OK: about $0.13 for this video.",
-      "done": 4
+      "done": 5
     },
     "trends": {
       "name": "Trends",
@@ -82,23 +100,23 @@
       "state": "idle",
       "doing": "",
       "last": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends",
-      "done": 2
+      "done": 4
     },
     "video": {
       "name": "Video Dev",
       "role": "Script, fact check, voice, maps and edit",
-      "state": "working",
-      "doing": "Drawing maps and picture cards",
-      "last": "Voice done (167 words timed).",
-      "done": 10
+      "state": "idle",
+      "doing": "",
+      "last": "Video cut: 65 seconds. Marketing, it's yours.",
+      "done": 13
     },
     "mkt": {
       "name": "Marketing",
       "role": "Titles, hashtags, captions and posting",
       "state": "idle",
       "doing": "",
-      "last": "",
-      "done": 3
+      "last": "Packaged as 'Earth Built a Nuclear Reactor 2 Billion Years Ago' with #shorts #whatif #science #geography.",
+      "done": 4
     }
   },
   "runs": [
@@ -134,10 +152,21 @@
       "title": "What If Aliens Invaded Earth?",
       "seconds": 376,
       "summary": "What If Aliens Invaded Earth?"
+    },
+    {
+      "id": "20261214-063338",
+      "mode": "test (no posting)",
+      "started": "2026-12-14T06:33:38Z",
+      "ended": "2026-12-14T06:39:38Z",
+      "state": "done",
+      "topic": "Gabon's rainforest and the natural nuclear reactor at Oklo",
+      "title": "Earth Built a Nuclear Reactor 2 Billion Years Ago",
+      "seconds": 360,
+      "summary": "Earth Built a Nuclear Reactor 2 Billion Years Ago"
     }
   ],
   "health": {
-    "checked": "2026-12-14T06:09:26Z",
+    "checked": "2026-12-14T06:33:39Z",
     "ok": [
       "keys",
       "ffmpeg"
