@@ -88,7 +88,7 @@ social:
   refresh_hours_utc: [12, 0]  # TikTok/Instagram Grok search twice a day (~$0.05 each)
 
 marketing:
-  polish: true                # Grok pitches 3 sharper titles (~$0.001/video)
+  polish: false               # true = Grok rewrites the title (off: keep the script's own title)
   max_tags: 8
   cta: "Follow to learn something new about the world every day."
   pinned_comment: "Which country should we explore next? Best answer gets a video."
