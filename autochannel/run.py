@@ -175,7 +175,7 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--script", help="with --dry-run: use this script file instead of the sample")
     ap.add_argument("--no-post", action="store_true")
-    ap.add_argument("--script-file", default="", help="make this exact script (already checked), e.g. one the owner picked")
+    ap.add_argument("--script-file", default=os.environ.get("SCRIPT_FILE", ""), help="make this exact script (already checked), e.g. one the owner picked")
     args = ap.parse_args()
 
     from .team import Team, health_check
