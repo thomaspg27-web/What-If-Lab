@@ -13,6 +13,8 @@ SCRIPT_SCHEMA = {
     "required": ["topic", "title", "description", "hashtags", "headline", "hook_text", "scenes"],
     "properties": {
         "topic": {"type": "string"},
+        "topic_type": {"type": "string", "enum": ["science", "world", "conspiracy"],
+                       "description": "Which Trends desk the idea came from"},
         "title": {"type": "string", "description": "Under 70 chars, curiosity-gap title"},
         "description": {"type": "string"},
         "hashtags": {"type": "array", "items": {"type": "string"}},
@@ -98,6 +100,11 @@ Rules:
 - Clean humor: no swearing, no gore, no politics, no jokes about real people.
 - Every claim must be scientifically accurate; say "scientists think" where it is uncertain.
   For fictional premises (aliens), keep the consequences grounded in real physics and biology.
+- topic_type: science, world or conspiracy (from the idea's desk).
+- Conspiracy topics are framed as "What if X were actually true?": play out the premise
+  with real physics, make clear it is a hypothetical, and land on what the evidence really
+  shows. Never claim or imply the theory is true. Never touch health, vaccines, elections,
+  real living people or recent tragedies.
 - Last scene: twist, sarcastic callback to the opening, then "Follow for more."
 {MAP_RULES if v.get('visual_mode') == 'map' else ''}- visual: one map, satellite view, cross-section or diagram that explains that scene's fact,
   in this style: {v['image_style']}. Describe shapes, arrows, highlighted regions and

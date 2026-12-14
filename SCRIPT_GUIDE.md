@@ -38,3 +38,13 @@ See queue/000-aliens-invade.json for a full example.
 - Move to a new place most scenes so the camera keeps flying. Use real country names.
 - Facts must be accurate; hedge with "scientists think" when uncertain.
 - No medical or financial advice, no real living people, no gore.
+
+## Topic desks (set by the Trends department)
+Mix three kinds of topics and set `"topic_type"` in the JSON to `science`, `world` or `conspiracy`:
+- **science**: crazy premises told with real physics and biology (most videos).
+- **world**: something happening around the world right now turned into a What If
+  (a volcano wakes up, a record heatwave, a new space launch). No elections, wars or recent deaths.
+- **conspiracy** (about 1 in 5): "What if flat Earth / the fake Moon landing / hollow Earth were TRUE?"
+  Play the premise out with real science, say clearly it's a hypothetical, and end on what the
+  evidence actually shows. Never endorse it. Never health, vaccines, elections, real people or
+  recent tragedies: YouTube removes those and can strike the channel.

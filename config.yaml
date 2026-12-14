@@ -63,6 +63,21 @@ models:
   image: "grok-imagine-image"
   video: "grok-imagine-video-1.5-lite"   # cheapest Grok video model, 720p
 
+trends:
+  world_news: true            # Trends desk B: big things happening around the world
+  conspiracies: true          # Trends desk C: "What if <theory> were TRUE?" (always debunked with real science)
+
+marketing:
+  polish: true                # Grok pitches 3 sharper titles (~$0.001/video)
+  max_tags: 8
+  cta: "Follow for a new What If every day."
+  pinned_comment: "What should we break next? Best idea gets a video."
+  conspiracy_note: "This is a hypothetical. The video ends with what the evidence actually shows."
+
+team:
+  budget_per_video: 0.35      # Management warns the CEO if the estimate goes over
+  min_queue: 3                # Management asks Trends for backup ideas when the queue is lower
+
 publish:
   service: "uploadpost"       # uploadpost (recommended, posts public right away) | direct
   youtube: true

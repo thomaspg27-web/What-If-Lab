@@ -69,6 +69,105 @@ DRY_SCRIPT = {
 }
 
 
+def _voice(cfg, script, workdir):
+    v = cfg["video"]
+    from . import grok
+    narration = os.path.join(workdir, "narration.mp3")
+    full = " ".join(s["narration"].strip() for s in script["scenes"])
+    try:
+        if v.get("tts") == "elevenlabs" and os.environ.get("ELEVENLABS_API_KEY"):
+            from . import eleven
+            words = eleven.tts(full, narration, v["elevenlabs_voice_id"],
+                               v.get("elevenlabs_model", "eleven_multilingual_v2"), v.get("speech_speed", 1.0))
+        else:
+            words = grok.tts(full, narration, v["voice_id"], v.get("speech_speed", 1.0))
+    except Exception as e:
+        print(f"    voice failed ({e}), using Grok {v['voice_id']}")
+        try:
+            words = grok.tts(full, narration, v["voice_id"], v.get("speech_speed", 1.0))
+        except Exception as e2:
+            print(f"    Grok {v['voice_id']} failed ({e2}), using rex")
+            words = grok.tts(full, narration, "rex", v.get("speech_speed", 1.0))
+    return narration, words
+
+
+def _visuals(cfg, script, workdir, history, narration, words):
+    v = cfg["video"]
+    from . import grok
+    visuals = []
+    if v.get("visual_mode") == "map":
+        for i, s in enumerate(script["scenes"]):
+            p = None
+            if s.get("card"):
+                p = os.path.join(workdir, f"card{i:02d}.png")
+                try:
+                    grok.image(cfg["models"]["image"], f"{s['card']}. {v.get('card_style', '')}", p,
+                               aspect_ratio="4:3")
+                except Exception as e:  # the map still works without the picture
+                    print(f"    card {i + 1} skipped: {e}")
+                    p = None
+            visuals.append(p)
+        script["style"] = "map"
+        return visuals
+
+    m = cfg.get("mascot", {})
+    style = "mascot" if m.get("enabled") else "plain"
+    if m.get("enabled") and m.get("ab_test"):
+        style = "mascot" if len(history) % 2 == 0 else "plain"
+    ref = m.get("reference", "assets/mascot.png")
+    if style == "mascot" and not os.path.exists(ref):
+        grok.image(cfg["models"]["image"], f"Character design sheet, single full-body front view of "
+                   f"{m['description']}, plain light background. {v['image_style']}", ref, aspect_ratio="1:1")
+    for i, s in enumerate(script["scenes"]):
+        p = os.path.join(workdir, f"scene{i:02d}.png")
+        if style == "mascot":
+            try:
+                grok.image_edit(cfg["models"]["image"],
+                                f"Keep this exact character (same body, markings, proportions) as the main character "
+                                f"of this scene, doing what it describes: {s['visual']}. Vertical 9:16. {v['image_style']}",
+                                ref, p)
+                visuals.append(p)
+                continue
+            except Exception as e:
+                print(f"    mascot scene failed, plain image instead: {e}")
+        grok.image(cfg["models"]["image"], f"{s['visual']}. {v['image_style']}", p)
+        visuals.append(p)
+    script["style"] = style
+    n_anim = int(v.get("animated_scenes", 1 if v.get("hook_clip") else 0))
+    n = len(visuals)
+    picks = [0, n // 2, n - 2, 1, n - 1, 2, 3, 4, 5, 6][:max(0, min(n_anim, n))]
+    try:  # make each clip as long as its scene so nothing loops
+        spans = assemble.scene_spans(script["scenes"], words, assemble.probe_duration(narration))
+    except Exception:
+        spans = []
+    for i in dict.fromkeys(p for p in picks if 0 <= p < n):
+        try:
+            clip = os.path.join(workdir, f"anim{i:02d}.mp4")
+            secs = v.get("clip_seconds", 6)
+            if i < len(spans):
+                secs = max(3, min(10, int(spans[i][1] - spans[i][0] + 0.99)))
+            grok.video(cfg["models"]["video"],
+                       f"{script['scenes'][i]['visual']}. Lively animation, mostly steady camera. No text, no speech.",
+                       clip, image_path=visuals[i], duration=secs, resolution=v.get("clip_resolution", "720p"))
+            visuals[i] = clip
+        except Exception as e:  # a still image with zoom is a fine fallback
+            print(f"    animation for scene {i + 1} skipped: {e}")
+    return visuals
+
+
+def estimate_cost(cfg, script):
+    """Rough dollars per video, so Management can keep the budget honest."""
+    v = cfg["video"]
+    n = len(script.get("scenes", []))
+    cost = 0.02  # trends + checker share
+    cost += 0.05 if v.get("tts") == "elevenlabs" else 0.02
+    if v.get("visual_mode") == "map":
+        cost += 0.02 * sum(1 for s in script.get("scenes", []) if s.get("card"))
+    else:
+        cost += 0.02 * n + 0.03 * 6 * int(v.get("animated_scenes", 0))
+    return round(cost, 2)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default="config.yaml")
@@ -77,207 +176,178 @@ def main():
     ap.add_argument("--no-post", action="store_true")
     args = ap.parse_args()
 
+    from .team import Team, health_check
     cfg = yaml.safe_load(open(args.config))
-    v, pub = cfg["video"], cfg["publish"]
+    v, pub, tm = cfg["video"], cfg["publish"], cfg.get("team", {})
     history = load("history.json", [])
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d-%H%M%S")
     workdir = os.path.join("out", stamp)
     os.makedirs(workdir, exist_ok=True)
+    mode = "dry run" if args.dry_run else ("test (no posting)" if args.no_post else "live")
+    team = Team(stamp, mode)
+    paid = cfg.get("mode", "paid") != "free"
 
-    if not (args.dry_run or args.no_post) and cfg.get("mode", "paid") != "free":
-        missing = [k for k in ("XAI_API_KEY", "UPLOADPOST_API_KEY", "UPLOADPOST_USER") if not os.environ.get(k)]
-        if missing:
-            print("Setup not finished, skipping this run. Missing secrets: " + ", ".join(missing))
+    # ---- CEO opens the run; Operations checks everyone can work ----------
+    team.say("ceo", f"Opening run {stamp} ({mode}). Operations, is everyone ready?", to="ops")
+    with team.work("ops", "health", "Checking keys, tools and recent runs"):
+        issues, qsize = health_check(team, cfg, history, args)
+    if issues:
+        team.say("ops", "Not ready: " + "; ".join(issues), to="ceo", kind="alert")
+        if any(i.startswith("missing secrets") for i in issues) and not (args.dry_run or args.no_post):
+            team.say("ceo", "Setup not finished, so no video this slot. Standing down.")
+            team.finish("skipped", "setup not finished")
             return
+    else:
+        team.say("ops", f"All systems green. {qsize} scripts in the queue.", to="ceo")
+
+    # ---- Management: owner commands, queue, plan ---------------------------
     queued = None
     script = None
     from . import telegram
-    control = telegram.process_commands(history) if not args.dry_run else {}
+    with team.work("mgmt", "plan", "Reading owner commands and the queue"):
+        control = telegram.process_commands(history) if not args.dry_run else {}
+        queue = sorted(glob.glob("queue/*.json"))
     if control.get("paused") and not args.no_post:
-        print("Paused from Telegram; skipping this run.")
+        team.say("mgmt", "Owner paused the channel from Telegram.", to="ceo", kind="alert")
+        team.say("ceo", "Respecting the pause. No video this slot.")
+        team.finish("skipped", "paused by owner")
         return
+    if control.get("topics"):
+        team.say("mgmt", f"Owner asked for: {control['topics'][0]}. Trends, build ideas around it.", to="trends")
+    elif queue and not args.dry_run:
+        team.say("mgmt", f"Using the next checked script from the queue ({len(queue)} waiting).", to="video")
+    elif not args.dry_run and paid:
+        team.say("mgmt", "No checked scripts waiting. Trends, find today's ideas.", to="trends")
+    if not args.dry_run and paid and len(queue) < int(tm.get("min_queue", 3)):
+        team.say("mgmt", f"Queue is low ({len(queue)}). The daily script task should top it up.", to="ceo", kind="warn")
+
+    # ---- Trends + Video Dev: the script -------------------------------------
     if args.dry_run:
         script = json.load(open(args.script)) if args.script else DRY_SCRIPT
-        visuals, narration, words = dry_assets(workdir, script["scenes"], v)
-    elif cfg.get("mode", "paid") == "free":
+        team.say("ceo", f"Dry run brief: '{script['title']}'. Video Dev, make it with placeholders.", to="video")
+        with team.work("video", "edit", "Making placeholder voice and art"):
+            visuals, narration, words = dry_assets(workdir, script["scenes"], v)
+    elif not paid:
         from . import free
-        queue = sorted(glob.glob("queue/*.json"))
         if not queue:
-            print("Script queue is empty; nothing to post. Add scripts to queue/.")
+            team.say("mgmt", "Script queue is empty; nothing to post.", to="ceo", kind="alert")
+            team.finish("skipped", "queue empty")
             return
         queued = queue[0]
         script = json.load(open(queued))
-        print(f"1/3 Script from queue: {script['title']}")
-        print("2/3 Free voice")
-        narration = os.path.join(workdir, "narration.mp3")
-        full = " ".join(s["narration"].strip() for s in script["scenes"])
-        fv = cfg.get("free", {})
-        words = free.tts(full, narration, fv.get("voice", "en-US-AndrewMultilingualNeural"),
-                         fv.get("rate", "+8%"))
-        print("3/3 Stock footage")
-        used, visuals = set(), []
-        for i, s in enumerate(script["scenes"]):
-            p = os.path.join(workdir, f"scene{i:02d}.mp4")
-            visuals.append(free.stock_clip(s.get("stock_query") or s["visual"], p, used))
+        team.say("ceo", f"Brief: '{script['title']}'. Video Dev, go.", to="video")
+        with team.work("video", "voice", "Recording the free voice"):
+            narration = os.path.join(workdir, "narration.mp3")
+            full = " ".join(s["narration"].strip() for s in script["scenes"])
+            fv = cfg.get("free", {})
+            words = free.tts(full, narration, fv.get("voice", "en-US-AndrewMultilingualNeural"), fv.get("rate", "+8%"))
+        with team.work("video", "visuals", "Finding stock footage"):
+            used, visuals = set(), []
+            for i, s in enumerate(script["scenes"]):
+                p = os.path.join(workdir, f"scene{i:02d}.mp4")
+                visuals.append(free.stock_clip(s.get("stock_query") or s["visual"], p, used))
     else:
-        from . import checker, grok, scout, writer
-        queue = sorted(glob.glob("queue/*.json"))
+        from . import checker, scout, writer
         if queue and not control.get("topics"):
-            # Scripts written and checked by Claude on the owner's plan (daily scheduled task).
             queued = queue[0]
             script = json.load(open(queued))
-            print(f"1-3/6 Script from queue (already checked): {script['title']}")
         else:
-            script = None
-    if not args.dry_run and cfg.get("mode", "paid") != "free" and script is None:
-        print("1/6 Trend Scout (Grok + live X search)")
-        ideas = scout.scout(cfg, history, control.get("topics", []))
-        if control.get("topics"):
-            ideas = ("OWNER REQUEST, use this topic: " + control["topics"][0] + "\n\n" + ideas)
-        print("2/6 Writer (Claude)")
-        script = writer.write_script(cfg, ideas, history)
-        print(f"    -> {script['title']}")
-        if not os.environ.get("ANTHROPIC_API_KEY"):
-            print("    (no Claude API key: Grok wrote and checks this script)")
-        print("3/6 Checker (Claude)")
-        verdict = checker.check(cfg, script)
-        if not verdict["approved"]:
-            print("    rejected, writing a different one:", verdict["issues"])
-            script = writer.write_script(cfg, ideas + "\n\nDo NOT use: " + script["topic"], history)
-            verdict = checker.check(cfg, script)
-            if not verdict["approved"]:
-                telegram.send("Checker blocked today's video: " + "; ".join(verdict["issues"]))
-                raise SystemExit(1)
-        script = verdict["script"]
-        if verdict["issues"]:
-            print("    fixed:", "; ".join(verdict["issues"]))
-        if control.get("topics"):
-            control["topics"].pop(0)
-            telegram.save_state(control)
+            with team.work("trends", "trends", "Scanning X, world news and conspiracy chatter"):
+                ideas = scout.scout(cfg, history, control.get("topics", []))
+                if control.get("topics"):
+                    ideas = ("OWNER REQUEST, use this topic: " + control["topics"][0] + "\n\n" + ideas)
+            first = next((l.strip() for l in ideas.splitlines() if l.strip()[:2].rstrip(".").isdigit()), "")
+            team.say("trends", f"Today's board is ready. Top pick: {first[:140]}", to="ceo")
+            team.say("ceo", "Good. Video Dev, pick the craziest one we can back with real science.", to="video")
+            with team.work("video", "script", "Writing and fact-checking the script"):
+                script = writer.write_script(cfg, ideas, history)
+                verdict = checker.check(cfg, script)
+                if not verdict["approved"]:
+                    team.say("video", f"Fact check rejected it: {'; '.join(verdict['issues'])[:200]}. Rewriting.")
+                    script = writer.write_script(cfg, ideas + "\n\nDo NOT use: " + script["topic"], history)
+                    verdict = checker.check(cfg, script)
+                    if not verdict["approved"]:
+                        telegram.send("Checker blocked today's video: " + "; ".join(verdict["issues"]))
+                        raise SystemExit(1)
+                script = verdict["script"]
+            if verdict["issues"]:
+                team.say("video", "Fact check fixed: " + "; ".join(verdict["issues"])[:240])
+            if control.get("topics"):
+                control["topics"].pop(0)
+                telegram.save_state(control)
+        team.set(topic=script.get("topic", ""), title=script["title"])
+        team.say("video", f"Script locked: '{script['title']}' ({script.get('topic_type', 'science')}, "
+                 f"{len(script['scenes'])} scenes).", to="ceo")
+        est = estimate_cost(cfg, script)
+        if est > float(tm.get("budget_per_video", 0.35)):
+            team.say("mgmt", f"Estimated ${est:.2f} for this video, over the ${tm.get('budget_per_video')} budget.",
+                     to="ceo", kind="warn")
+        else:
+            team.say("mgmt", f"Budget OK: about ${est:.2f} for this video.", to="ceo")
+        team.say("ceo", "Approved. Video Dev, record and build it.", to="video")
+        with team.work("video", "voice", "Recording the narrator"):
+            narration, words = _voice(cfg, script, workdir)
+        team.say("video", f"Voice done ({len(words)} words timed).", to="ops")
+        with team.work("video", "visuals", "Drawing maps and picture cards"):
+            visuals = _visuals(cfg, script, workdir, history, narration, words)
+        team.say("video", f"{sum(1 for x in visuals if x)} picture cards ready, maps next.", to="ops")
 
-    if not args.dry_run and cfg.get("mode", "paid") != "free":
-        print("4/6 Voice (Grok)")
-        narration = os.path.join(workdir, "narration.mp3")
-        full = " ".join(s["narration"].strip() for s in script["scenes"])
-        try:
-            if v.get("tts") == "elevenlabs" and os.environ.get("ELEVENLABS_API_KEY"):
-                from . import eleven
-                words = eleven.tts(full, narration, v["elevenlabs_voice_id"],
-                                   v.get("elevenlabs_model", "eleven_multilingual_v2"), v.get("speech_speed", 1.0))
-            else:
-                words = grok.tts(full, narration, v["voice_id"], v.get("speech_speed", 1.0))
-        except Exception as e:
-            print(f"    voice failed ({e}), using Grok {v['voice_id']}")
-            try:
-                words = grok.tts(full, narration, v["voice_id"], v.get("speech_speed", 1.0))
-            except Exception as e2:
-                print(f"    Grok {v['voice_id']} failed ({e2}), using rex")
-                words = grok.tts(full, narration, "rex", v.get("speech_speed", 1.0))
-
-        print("5/6 Visuals (Grok Imagine)")
-        visuals = []
-        if v.get("visual_mode") == "map":
-            for i, s in enumerate(script["scenes"]):
-                p = None
-                if s.get("card"):
-                    p = os.path.join(workdir, f"card{i:02d}.png")
-                    try:
-                        grok.image(cfg["models"]["image"], f"{s['card']}. {v.get('card_style', '')}", p,
-                                   aspect_ratio="4:3")
-                    except Exception as e:  # the map still works without the picture
-                        print(f"    card {i + 1} skipped: {e}")
-                        p = None
-                visuals.append(p)
-            script["style"] = "map"
-
-        m = cfg.get("mascot", {})
-        if v.get("visual_mode") == "map":
-            m = {}
-        style = "mascot" if m.get("enabled") else "plain"
-        if m.get("enabled") and m.get("ab_test"):
-            style = "mascot" if len(history) % 2 == 0 else "plain"
-        print(f"    style: {style}")
-        ref = m.get("reference", "assets/mascot.png")
-        if style == "mascot" and not os.path.exists(ref):
-            grok.image(cfg["models"]["image"], f"Character design sheet, single full-body front view of "
-                       f"{m['description']}, plain light background. {v['image_style']}", ref, aspect_ratio="1:1")
-        for i, s in enumerate(script["scenes"] if v.get("visual_mode") != "map" else []):
-            p = os.path.join(workdir, f"scene{i:02d}.png")
-            if style == "mascot":
-                try:
-                    grok.image_edit(cfg["models"]["image"],
-                                    f"Keep this exact character (same body, markings, proportions) as the main character "
-                                    f"of this scene, doing what it describes: {s['visual']}. Vertical 9:16. {v['image_style']}",
-                                    ref, p)
-                    visuals.append(p)
-                    continue
-                except Exception as e:
-                    print(f"    mascot scene failed, plain image instead: {e}")
-            grok.image(cfg["models"]["image"], f"{s['visual']}. {v['image_style']}", p)
-            visuals.append(p)
-        if v.get("visual_mode") != "map":
-            script["style"] = style
-        n_anim = int(v.get("animated_scenes", 1 if v.get("hook_clip") else 0))
-        if v.get("visual_mode") == "map":
-            n_anim = 0
-        n = len(visuals)
-        picks = [0, n // 2, n - 2, 1, n - 1, 2, 3, 4, 5, 6][:max(0, min(n_anim, n))]
-        try:  # make each clip as long as its scene so nothing loops
-            spans = assemble.scene_spans(script["scenes"], words, assemble.probe_duration(narration))
-        except Exception:
-            spans = []
-        for i in dict.fromkeys(p for p in picks if 0 <= p < n):
-            try:
-                clip = os.path.join(workdir, f"anim{i:02d}.mp4")
-                secs = v.get("clip_seconds", 6)
-                if i < len(spans):
-                    secs = max(3, min(10, int(spans[i][1] - spans[i][0] + 0.99)))
-                grok.video(cfg["models"]["video"],
-                           f"{script['scenes'][i]['visual']}. The main character is Dummy, the low-poly "
-                           "crash-test dummy in the image: he clearly moves and acts this out with lively, "
-                           "exaggerated cartoon character animation and comic timing. Keep his exact look "
-                           "and the flat-shaded low-poly 3D style. Mostly steady camera. No text, no speech.",
-                           clip, image_path=visuals[i], duration=secs,
-                           resolution=v.get("clip_resolution", "720p"))
-                visuals[i] = clip
-            except Exception as e:  # a still image with zoom is a fine fallback
-                print(f"    animation for scene {i + 1} skipped: {e}")
-
-    print("6/6 Editing video")
-    with open(os.path.join(workdir, "script.json"), "w") as f:
-        json.dump(script, f, indent=2)
-    final = os.path.join(workdir, "final.mp4")
-    headline = script.get("headline") or script["title"]
-    assemble.build(workdir, script["scenes"], visuals, narration, words, final, v["width"], v["height"],
-                   headline=headline, brand=cfg["channel"].get("name", ""),
-                   text_style=v.get("text_style", "breaking"), hook_text=script.get("hook_text", ""),
-                   visual_mode=v.get("visual_mode", "images"))
+    team.set(topic=script.get("topic", ""), title=script["title"])
+    with team.work("video", "edit", "Flying the map camera and cutting the video"):
+        with open(os.path.join(workdir, "script.json"), "w") as f:
+            json.dump(script, f, indent=2)
+        final = os.path.join(workdir, "final.mp4")
+        headline = script.get("headline") or script["title"]
+        assemble.build(workdir, script["scenes"], visuals, narration, words, final, v["width"], v["height"],
+                       headline=headline, brand=cfg["channel"].get("name", ""),
+                       text_style=v.get("text_style", "breaking"), hook_text=script.get("hook_text", ""),
+                       visual_mode=v.get("visual_mode", "images"))
+    try:
+        secs = assemble.probe_duration(final)
+        team.say("video", f"Video cut: {secs:.0f} seconds. Marketing, it's yours.", to="mkt")
+    except Exception:
+        team.say("video", "Video cut. Marketing, it's yours.", to="mkt")
     print(f"Video ready: {final}")
 
+    # ---- Marketing packages it; CEO signs off; Marketing posts ---------------
+    from . import marketing
+    with team.work("mkt", "marketing", "Title, hashtags and captions"):
+        script, notes = marketing.package(cfg, script, team if (paid and not args.dry_run) else None)
+        with open(os.path.join(workdir, "script.json"), "w") as f:
+            json.dump(script, f, indent=2)
+    team.set(title=script["title"])
+    team.say("mkt", f"Packaged as '{script['title']}' with #{' #'.join(script['hashtags'][:4])}"
+             + (f" ({'; '.join(notes)})" if notes else "") + ".", to="ceo")
+
     links = []
-    if not (args.dry_run or args.no_post):
+    if args.dry_run or args.no_post:
+        team.say("ceo", "Signed off as a test. Nothing posts; the video is saved for review.")
+    else:
+        team.say("ceo", "Signed off. Marketing, publish it.", to="mkt")
         from . import publish
         platforms = [p for p in ("youtube", "tiktok", "instagram") if pub.get(p)]
-        try:
-            if pub.get("service", "uploadpost") == "uploadpost":
-                res = publish.uploadpost(final, script, platforms, pub.get("ai_disclosure", True),
-                                         pub.get("youtube_privacy", "public"),
-                                         pub.get("tiktok_privacy", "PUBLIC_TO_EVERYONE"))
-                links.append(f"posted to {', '.join(platforms)}: {res.get('request_id') or res.get('post_id') or 'ok'}")
-            else:
-                tags = [t.lstrip("#") for t in script["hashtags"]]
-                if pub.get("youtube"):
-                    links.append(publish.youtube_upload(final, script["title"], script["description"], tags,
-                                 pub.get("youtube_privacy", "public"), pub.get("ai_disclosure", True)))
-                if pub.get("tiktok"):
-                    caption = f"{script['title']} " + " ".join(f"#{t}" for t in tags)
-                    links.append(publish.tiktok_upload(final, caption, pub.get("tiktok_privacy", "PUBLIC_TO_EVERYONE"),
-                                 pub.get("ai_disclosure", True)))
-            telegram.send_video(final, f"Posted: {script['title']}")
-        except Exception as e:
-            print(f"Posting failed: {e}", file=sys.stderr)
-            telegram.send(f"Posting failed for '{script['title']}': {e}")
-            raise
+        with team.work("mkt", "post", "Posting to " + ", ".join(platforms)):
+            try:
+                if pub.get("service", "uploadpost") == "uploadpost":
+                    res = publish.uploadpost(final, script, platforms, pub.get("ai_disclosure", True),
+                                             pub.get("youtube_privacy", "public"),
+                                             pub.get("tiktok_privacy", "PUBLIC_TO_EVERYONE"))
+                    links.append(f"posted to {', '.join(platforms)}: {res.get('request_id') or res.get('post_id') or 'ok'}")
+                else:
+                    tags = [t.lstrip("#") for t in script["hashtags"]]
+                    if pub.get("youtube"):
+                        links.append(publish.youtube_upload(final, script["title"], script["description"], tags,
+                                     pub.get("youtube_privacy", "public"), pub.get("ai_disclosure", True)))
+                    if pub.get("tiktok"):
+                        links.append(publish.tiktok_upload(final, script["captions"]["tiktok"],
+                                     pub.get("tiktok_privacy", "PUBLIC_TO_EVERYONE"), pub.get("ai_disclosure", True)))
+                telegram.send_video(final, f"Posted: {script['title']}")
+            except Exception as e:
+                print(f"Posting failed: {e}", file=sys.stderr)
+                telegram.send(f"Posting failed for '{script['title']}': {e}")
+                team.finish("failed", f"posting failed: {str(e)[:120]}")
+                raise
+        team.say("mkt", "Live on " + ", ".join(platforms) + ".", to="ceo")
         print("\n".join(links))
 
     if queued and not args.no_post:
@@ -285,9 +355,39 @@ def main():
         shutil.move(queued, os.path.join("queue/done", os.path.basename(queued)))
     if not args.dry_run:
         history.append({"date": stamp, "topic": script["topic"], "title": script["title"],
-                        "style": script.get("style", ""), "links": links})
+                        "style": script.get("style", ""), "topic_type": script.get("topic_type", "science"),
+                        "links": links})
         json.dump(history, open("history.json", "w"), indent=2)
+    steps = team.status["run"]["steps"]
+    slow = max(steps, key=lambda s: s.get("seconds", 0)) if steps else None
+    team.say("ops", f"Run took {round(sum(s.get('seconds', 0) for s in steps))} s of work. "
+             + (f"Slowest hand-off: {slow['step']} ({slow.get('seconds', 0):.0f} s)." if slow else ""), to="ceo")
+    team.say("ceo", "Good work, team. See you next slot.")
+    team.finish("posted" if links else "done", script["title"])
+
+
+def _safe_main():
+    try:
+        main()
+    except SystemExit:
+        raise
+    except Exception as e:  # make sure the board shows the failure
+        try:
+            from .team import Team
+            import json as _j
+            st = _j.load(open("state/team/status.json"))
+            if st["run"].get("state") == "running":
+                t = Team.__new__(Team)
+                t.enabled, t.run_id, t.status = True, st["run"]["id"], st
+                t.status_path, t.log_path = "state/team/status.json", "state/team/events.jsonl"
+                import time as _t
+                t._t0 = _t.time()
+                t.say("ceo", f"Run stopped: {str(e)[:160]}", kind="alert")
+                t.finish("failed", str(e)[:120])
+        except Exception:
+            pass
+        raise
 
 
 if __name__ == "__main__":
-    main()
+    _safe_main()

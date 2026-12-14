@@ -22,6 +22,15 @@ def _responses_text(js):
     return "\n".join(out)
 
 
+CONSPIRACY_DESK = (
+    "C) Conspiracy theories people are talking about this week (flat Earth, fake Moon landing, "
+    "hollow Earth, Area 51, the Moon being hollow, simulation theory). Turn each into a "
+    "'What if it were TRUE?' science test: the video plays the premise out with real physics "
+    "and shows why the evidence says otherwise. Skip anything about health, vaccines, "
+    "elections, real living people, or recent tragedies: those are banned on YouTube.\n"
+)
+
+
 def scout(cfg, history, extra_topics=()):
     today = dt.date.today()
     os.makedirs("state", exist_ok=True)
@@ -30,17 +39,23 @@ def scout(cfg, history, extra_topics=()):
         return open(cache).read()
 
     ch = cfg["channel"]
+    t = cfg.get("trends", {})
     recent = ", ".join(h["topic"] for h in history[-90:]) or "none yet"
     asks = ("\nThe owner specifically requested these topics, include them first: "
             + "; ".join(extra_topics)) if extra_topics else ""
     prompt = (
         f"You are the Trend Scout for a faceless Shorts/TikTok/Reels channel.\nNiche: {ch['niche']}\n"
         f"Audience: {ch['audience']}\nAlready covered, do not repeat: {recent}{asks}\n\n"
-        "Search X and the web for the last 7 days. Find science and space news, viral posts, "
-        "questions people keep asking, and short-form videos in this niche getting far more views than usual. "
-        "Then give 15 video ideas ranked by viral potential. For each: the 'What if...' topic, "
-        "a scroll-stopping first line under 12 words, and one sentence on why it should perform now "
-        "(cite the trend). Plain numbered list."
+        "Search X and the web for the last 7 days. Cover three desks:\n"
+        "A) Science and space: news, viral posts, questions people keep asking, and short-form "
+        "videos in this niche getting far more views than usual.\n"
+        "B) World: big events happening around the world (disasters, discoveries, weather, space "
+        "launches, strange news) that make a good 'What if' premise. No elections, wars, or "
+        "tragedies where people died recently.\n"
+        f"{CONSPIRACY_DESK if t.get('conspiracies', True) else ''}"
+        "Then give 15 video ideas ranked by viral potential, mixing the desks. For each: the "
+        "desk letter, the 'What if...' topic, a scroll-stopping first line under 12 words, and one "
+        "sentence on why it should perform now (cite the trend). Plain numbered list."
     )
     body = {
         "model": cfg["models"].get("scout", "grok-4.7"),

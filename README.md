@@ -60,3 +60,19 @@ python -m autochannel.run --no-post  # real video into out/, not posted
 ## Staying monetizable
 
 YouTube's July 2026 policy stops paying channels that post "generic, repetitive or template-based" AI content. The Trend Scout and Writer change the topic, visuals and structure every video, the Checker blocks inaccurate claims, and AI disclosure is always on. Glance at your Telegram feed now and then, and reply to some comments. Real engagement helps the channel get approved for monetization.
+
+## The bot team
+
+Every run is handled by six bots that hand work to each other (`autochannel/team.py`):
+
+| Bot | Job |
+|---|---|
+| CEO | Opens each run, sets the brief, approves the script and signs off before anything posts |
+| Operations | Health check before each run, times every step, flags slow or failing hand-offs |
+| Management | Owner commands from Telegram, the script queue, budget per video |
+| Trends | Scans X and the web: science news, world events, and conspiracy theories (turned into "What if it were TRUE?" videos that end on the real evidence) |
+| Video Dev | Script + fact check, voice, maps, edit |
+| Marketing | Title, hashtags, captions per platform, pinned comment, then posts |
+
+Their messages are saved to `state/team/` after every run, shown as a team report on each
+GitHub Actions run page, available in Telegram with `/team`, and shown on the What If Lab HQ dashboard.
