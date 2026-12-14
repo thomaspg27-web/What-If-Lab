@@ -155,7 +155,11 @@ def main():
         print("4/6 Voice (Grok)")
         narration = os.path.join(workdir, "narration.mp3")
         full = " ".join(s["narration"].strip() for s in script["scenes"])
-        words = grok.tts(full, narration, v["voice_id"], v.get("speech_speed", 1.0))
+        try:
+            words = grok.tts(full, narration, v["voice_id"], v.get("speech_speed", 1.0))
+        except Exception as e:
+            print(f"    voice {v['voice_id']} failed ({e}), using rex")
+            words = grok.tts(full, narration, "rex", v.get("speech_speed", 1.0))
 
         print("5/6 Visuals (Grok Imagine)")
         visuals = []

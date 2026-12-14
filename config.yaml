@@ -31,7 +31,7 @@ video:
   scenes: 7                   # one image (or clip) per scene
   width: 1080
   height: 1920
-  voice_id: "rex"             # Grok TTS voice: eve, ara, rex, ... (GET /v1/tts/voices)
+  voice_id: "orion"           # Grok TTS voice (GET /v1/tts/voices). Falls back to rex if unavailable.
   speech_speed: 1.08
   image_style: >
     low-poly 3D cartoon animation, flat-shaded chunky geometry, simple blocky characters
