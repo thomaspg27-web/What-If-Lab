@@ -1,0 +1,212 @@
+{
+  "topic": "What if you could see the center of the Milky Way",
+  "topic_type": "science",
+  "title": "What If You Could See the Center of Our Galaxy?",
+  "description": "NASA's new Roman Space Telescope just photographed 300 million stars at the heart of the Milky Way. Here's what's hiding there. Visuals and voice are AI-generated.",
+  "hashtags": [
+    "shorts",
+    "whatif",
+    "milkyway",
+    "blackhole",
+    "space",
+    "nasa",
+    "astronomy"
+  ],
+  "hook_text": "GALAXY CORE",
+  "headline": "What if you saw the galaxy's *center*?",
+  "scenes": [
+    {
+      "narration": "What if you could see straight into the center of our galaxy?",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "purple"
+      },
+      "label": "GALAXY CORE",
+      "card": "dense glowing star field at the heart of a spiral galaxy",
+      "keywords": [
+        "center"
+      ]
+    },
+    {
+      "narration": "NASA's new Roman Space Telescope just did: 300 million stars in one mosaic.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "300 MILLION STARS",
+      "card": "",
+      "keywords": [
+        "300 million"
+      ]
+    },
+    {
+      "narration": "It launched from Florida this August.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "United States of America",
+        "highlight": [
+          "United States of America"
+        ],
+        "color": "orange"
+      },
+      "label": "FLORIDA",
+      "card": "heavy rocket launching at dawn with bright exhaust",
+      "keywords": [
+        "Florida"
+      ]
+    },
+    {
+      "narration": "Then it flew 1.5 million kilometers out, away from the Sun.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "teal"
+      },
+      "label": "1.5 MILLION KM",
+      "card": "",
+      "keywords": [
+        "1.5 million"
+      ]
+    },
+    {
+      "narration": "From Earth, the center sits in Sagittarius, best seen from the Southern Hemisphere.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Chile",
+        "highlight": [
+          "Chile",
+          "Australia"
+        ],
+        "color": "green"
+      },
+      "label": "SAGITTARIUS",
+      "card": "Milky Way band rising over a desert observatory at night",
+      "keywords": [
+        "Sagittarius"
+      ]
+    },
+    {
+      "narration": "But your eyes see a dark smudge, because dust clouds block it.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Chile",
+        "highlight": [
+          "Chile"
+        ],
+        "color": "purple"
+      },
+      "label": "DUST WALL",
+      "card": "",
+      "keywords": [
+        "dust"
+      ]
+    },
+    {
+      "narration": "Astronomers estimate only one in a trillion particles of visible light gets through.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "South America",
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "1 IN A TRILLION",
+      "card": "dark interstellar dust clouds blocking a bright starfield",
+      "keywords": [
+        "trillion"
+      ]
+    },
+    {
+      "narration": "Roman sees in infrared, which slips through that dust.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "orange"
+      },
+      "label": "INFRARED",
+      "card": "",
+      "keywords": [
+        "infrared"
+      ]
+    },
+    {
+      "narration": "Its mirror matches Hubble's, but it sees about 100 times more sky at once.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "yellow"
+      },
+      "label": "100X WIDER",
+      "card": "large golden-gray space telescope mirror in a clean room",
+      "keywords": [
+        "100"
+      ]
+    },
+    {
+      "narration": "At the center: Sagittarius A star, a black hole of 4 million Suns.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "purple"
+      },
+      "label": "4 MILLION SUNS",
+      "card": "",
+      "keywords": [
+        "black hole"
+      ]
+    },
+    {
+      "narration": "Its light left 26,000 years ago, when ice sheets covered much of North America.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Canada",
+        "highlight": [
+          "Canada"
+        ],
+        "color": "blue"
+      },
+      "label": "26,000 YEARS",
+      "card": "massive ice sheet stretching across a frozen continent",
+      "keywords": [
+        "26,000"
+      ]
+    },
+    {
+      "narration": "In 2022, telescopes from Hawaii to Spain to the South Pole captured its first image.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Spain",
+        "highlight": [
+          "Spain"
+        ],
+        "color": "orange"
+      },
+      "label": "FIRST IMAGE",
+      "card": "",
+      "keywords": [
+        "2022"
+      ]
+    },
+    {
+      "narration": "Twist: despite that mass, its event horizon would fit inside Mercury's orbit. If you want to learn more about the world, hit the follow button.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "teal"
+      },
+      "label": "FITS INSIDE MERCURY",
+      "card": "glowing orange ring of light around a black hole shadow",
+      "keywords": [
+        "Mercury"
+      ]
+    }
+  ]
+}
