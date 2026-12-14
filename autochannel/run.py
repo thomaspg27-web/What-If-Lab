@@ -167,8 +167,12 @@ def main():
             else:
                 words = grok.tts(full, narration, v["voice_id"], v.get("speech_speed", 1.0))
         except Exception as e:
-            print(f"    voice {v['voice_id']} failed ({e}), using rex")
-            words = grok.tts(full, narration, "rex", v.get("speech_speed", 1.0))
+            print(f"    voice failed ({e}), using Grok {v['voice_id']}")
+            try:
+                words = grok.tts(full, narration, v["voice_id"], v.get("speech_speed", 1.0))
+            except Exception as e2:
+                print(f"    Grok {v['voice_id']} failed ({e2}), using rex")
+                words = grok.tts(full, narration, "rex", v.get("speech_speed", 1.0))
 
         print("5/6 Visuals (Grok Imagine)")
         visuals = []

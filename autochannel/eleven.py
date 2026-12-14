@@ -20,7 +20,8 @@ def tts(text, path, voice_id, model="eleven_multilingual_v2", speed=1.0):
                                  "speed": max(0.7, min(1.2, speed))}},
         timeout=300,
     )
-    r.raise_for_status()
+    if not r.ok:
+        raise RuntimeError(f"ElevenLabs {r.status_code}: {r.text[:300]}")
     js = r.json()
     with open(path, "wb") as f:
         f.write(base64.b64decode(js["audio_base64"]))
