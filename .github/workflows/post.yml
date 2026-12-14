@@ -20,7 +20,7 @@ on:
 permissions:
   contents: write
 
-concurrency: { group: autochannel, cancel-in-progress: false }
+concurrency: { group: "${{ github.event.inputs.post == 'false' && format('test-{0}', github.run_id) || 'autochannel' }}", cancel-in-progress: false }
 
 jobs:
   run:
