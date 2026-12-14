@@ -1,0 +1,132 @@
+{
+  "updated": "2026-12-14T05:28:48Z",
+  "run": {
+    "id": "20261214-052335",
+    "mode": "test (no posting)",
+    "started": "2026-12-14T05:23:35Z",
+    "state": "done",
+    "topic": "What if aliens invaded Earth",
+    "title": "What If Aliens Invaded Earth?",
+    "steps": [
+      {
+        "step": "health",
+        "bot": "ops",
+        "state": "done",
+        "started": "2026-12-14T05:23:35Z",
+        "seconds": 0.3
+      },
+      {
+        "step": "plan",
+        "bot": "mgmt",
+        "state": "done",
+        "started": "2026-12-14T05:23:35Z",
+        "seconds": 0.0
+      },
+      {
+        "step": "voice",
+        "bot": "video",
+        "state": "done",
+        "started": "2026-12-14T05:23:38Z",
+        "seconds": 4.2
+      },
+      {
+        "step": "visuals",
+        "bot": "video",
+        "state": "done",
+        "started": "2026-12-14T05:23:42Z",
+        "seconds": 31.6
+      },
+      {
+        "step": "edit",
+        "bot": "video",
+        "state": "done",
+        "started": "2026-12-14T05:24:13Z",
+        "seconds": 268.5
+      },
+      {
+        "step": "marketing",
+        "bot": "mkt",
+        "state": "done",
+        "started": "2026-12-14T05:28:42Z",
+        "seconds": 6.0
+      }
+    ],
+    "ended": "2026-12-14T05:28:48Z",
+    "seconds": 313,
+    "summary": "What If Aliens Invaded Earth?"
+  },
+  "bots": {
+    "ceo": {
+      "name": "CEO",
+      "role": "Runs the company, sets each video's brief, final sign-off",
+      "state": "idle",
+      "doing": "",
+      "last": "Good work, team. See you next slot.",
+      "done": 0
+    },
+    "ops": {
+      "name": "Operations",
+      "role": "Keeps every bot flowing evenly: health, timing, hand-offs",
+      "state": "idle",
+      "doing": "",
+      "last": "Run took 311 s of work. Slowest hand-off: edit (268 s).",
+      "done": 1
+    },
+    "mgmt": {
+      "name": "Management",
+      "role": "Queue, budget, schedule and owner commands",
+      "state": "idle",
+      "doing": "",
+      "last": "Budget OK: about $0.21 for this video.",
+      "done": 1
+    },
+    "trends": {
+      "name": "Trends",
+      "role": "World news, viral topics and conspiracy theories",
+      "state": "idle",
+      "doing": "",
+      "last": "",
+      "done": 0
+    },
+    "video": {
+      "name": "Video Dev",
+      "role": "Script, fact check, voice, maps and edit",
+      "state": "idle",
+      "doing": "",
+      "last": "Video cut: 50 seconds. Marketing, it's yours.",
+      "done": 3
+    },
+    "mkt": {
+      "name": "Marketing",
+      "role": "Titles, hashtags, captions and posting",
+      "state": "idle",
+      "doing": "",
+      "last": "Packaged as 'What If Aliens Invaded Earth?' with #shorts #whatif #science #aliens (Grok pitched 3 titles).",
+      "done": 1
+    }
+  },
+  "runs": [
+    {
+      "id": "20261214-052335",
+      "mode": "test (no posting)",
+      "started": "2026-12-14T05:23:35Z",
+      "ended": "2026-12-14T05:28:48Z",
+      "state": "done",
+      "topic": "What if aliens invaded Earth",
+      "title": "What If Aliens Invaded Earth?",
+      "seconds": 313,
+      "summary": "What If Aliens Invaded Earth?"
+    }
+  ],
+  "health": {
+    "checked": "2026-12-14T05:23:35Z",
+    "ok": [
+      "keys",
+      "ffmpeg"
+    ],
+    "issues": [],
+    "queue": 1,
+    "recent_failures": 0,
+    "score": 100
+  }
+}
