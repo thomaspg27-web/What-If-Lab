@@ -1,0 +1,17 @@
+{
+ "country": "Brazil",
+ "continent": "South America",
+ "facts": [
+  {
+   "fact": "The Amazon makes about 20% of the river water flowing into the world's oceans.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "What If the Amazon Stopped Flowing?"
+}

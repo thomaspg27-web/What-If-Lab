@@ -1,0 +1,17 @@
+{
+ "country": "Kazakhstan",
+ "continent": "Asia",
+ "facts": [
+  {
+   "fact": "Baikonur here launched the first satellite and the first human into space.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "Where Humans First Left Earth"
+}

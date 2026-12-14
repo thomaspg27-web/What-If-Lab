@@ -1,0 +1,17 @@
+{
+ "country": "India",
+ "continent": "Asia",
+ "facts": [
+  {
+   "fact": "Mawsynram is one of the wettest places on Earth, about 11,000 mm of rain a year.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "What If It Rained 11 Meters a Year?"
+}

@@ -1,0 +1,17 @@
+{
+ "country": "Armenia",
+ "continent": "Asia",
+ "facts": [
+  {
+   "fact": "Has one of the oldest known wineries, about 6,100 years old, found in a cave.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "The 6,000-Year-Old Cave Winery"
+}

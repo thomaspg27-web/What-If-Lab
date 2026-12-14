@@ -22,6 +22,10 @@ def desks_run(team, cfg, force=False):
     top = board[0]["title"] if board else "nothing big today"
     team.say("trends", f"News desk: {ok}/{len(counts)} sources read, {len(board)} stories that could change "
              f"the planet. Biggest: {top[:110]}", to="ceo")
+    from . import countries
+    filed = countries.update_from_news(board)
+    if filed:
+        team.say("trends", f"Filed {filed} news stories into the country fact database.", to="mgmt")
     social_force = force and dt.datetime.now(dt.timezone.utc).hour in cfg.get("social", {}).get("refresh_hours_utc", [12, 0])
     with team.work("trends", "social", "Checking what's trending on YouTube, TikTok and Instagram"):
         soc = social.today(cfg, log=lambda m: None, force=social_force)
@@ -47,6 +51,14 @@ def main():
     team.say("ceo", "Trends, refresh the board between videos.", to="trends")
     try:
         desks_run(team, cfg, force=True)
+        from . import countries
+        n = int(cfg.get("countries", {}).get("research_per_scan", 2))
+        if n:
+            with team.work("trends", "research", f"Researching new facts for {n} countries"):
+                added = countries.research(cfg, n, log=print)
+            st = countries.stats()
+            team.say("trends", f"Added {added} new country facts. Database: {st['countries']} countries, "
+                     f"{st['facts']} facts, {st['news']} news stories.", to="ceo")
     except Exception as e:
         team.finish("failed", f"trends scan failed: {str(e)[:100]}")
         raise

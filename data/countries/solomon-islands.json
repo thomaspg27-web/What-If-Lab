@@ -1,0 +1,17 @@
+{
+ "country": "Solomon Islands",
+ "continent": "Oceania",
+ "facts": [
+  {
+   "fact": "Kavachi is an underwater volcano with sharks living in its crater.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "Sharks Inside a Volcano"
+}

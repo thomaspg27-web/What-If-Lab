@@ -1,0 +1,17 @@
+{
+ "country": "Chile",
+ "continent": "South America",
+ "facts": [
+  {
+   "fact": "Parts of the Atacama Desert have gone years without measurable rain.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "The Driest Place on Earth"
+}

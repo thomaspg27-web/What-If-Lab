@@ -3,23 +3,27 @@
 Write new scripts into `queue/` as JSON files named `NNN-short-slug.json` (continue the numbering).
 Check `history.json`, `queue/` (including `queue/hold/`) and `queue/done/` so no topic repeats.
 
-## The brand: crazy What Ifs, real science, sarcastic narrator
+## The brand: teach people about the world
 - Look: FAST satellite world-map explainer. The camera flies place to place, countries light
   up, a caps label and a picture card pop in. No characters.
-- Narrator: smart, dry and sarcastic. Each scene teaches one real fact (a number, place or
-  mechanism) and lands one short joke. Informative first, funny second. Clean: no swearing,
-  no politics, no jokes about real people.
-- Topics: crazy premises (aliens invade, the Moon vanishes, oceans drain, Earth stops, a
-  black hole visits), told with real physics and biology.
-- Length: ~135 words, 13 scenes of ONE sentence each (~3 s), 45-55 seconds.
+- Voice: ElevenLabs "Alan", voice only (no sound effects, no music).
+- Narrator: clear and curious, not jokey. Every scene teaches one real fact (a number, place or
+  cause) and pulls the viewer to the next one. Make it feel like nobody has heard this before.
+  Clean: no swearing, no politics, no real living people.
+- Topics: (1) a surprising fact about a country (use `data/countries/`), (2) what's happening
+  to the planet right now (use `state/trends-board.md`), (3) big What If science questions.
+- Length: 130-160 words, 13 scenes of ONE sentence each, 45-60 seconds.
 
 ## Script shape (13 scenes)
-1. Hook: the What If plus a sarcastic jab. No greeting.
-2-12. Escalating beats: one real fact + one dry joke, split over short scenes. Visit real places.
-13. A twist (a true fact nobody expects), a callback to the opening, then "Follow for more."
+1. Hook: a mystery or surprising claim. No greeting.
+2-12. Real facts on the map, each one opening the next question. Visit real places.
+13. A twist (a true fact nobody expects), a payoff tied to the hook, then exactly:
+    "If you want to learn more about the world, hit the follow button."
+
+See `queue/countries/` for 10 finished examples.
 
 ## JSON format
-{"topic": "...", "title": "What If ...? (< 70 chars)",
+{"topic": "...", "title": "under 70 chars, curiosity gap",
  "description": "2 sentences. Visuals and voice are AI-generated.",
  "hashtags": ["shorts", "whatif", ...5-8 total],
  "hook_text": "2-4 punchy words shown huge in yellow for the first seconds, e.g. ALIENS. TOMORROW.",
@@ -54,3 +58,9 @@ Before writing, read `state/trends-board.md` (refreshed every 4 hours). It lists
 stories most likely to affect the planet (earthquakes, volcanoes, storms, solar storms, ice,
 oceans) scored by the news desk, and what's trending on YouTube, TikTok and Instagram.
 Base at least one of each day's scripts on it.
+
+## Country fact database
+`data/countries/<country>.json` has every country's facts, the news stories Trends filed under
+it, and the videos made about it. Trends adds sourced facts every 4 hours (`verified: false`
+until a script using them passes the fact check). When you write a country video, add any new
+fact you used and list the script under `videos`.

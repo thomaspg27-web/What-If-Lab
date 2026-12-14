@@ -1,0 +1,17 @@
+{
+ "country": "Ecuador",
+ "continent": "South America",
+ "facts": [
+  {
+   "fact": "Chimborazo's peak is the farthest point from Earth's center.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "The Mountain Taller Than Everest (Sort Of)"
+}

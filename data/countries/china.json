@@ -1,0 +1,17 @@
+{
+ "country": "China",
+ "continent": "Asia",
+ "facts": [
+  {
+   "fact": "Uses one time zone even though it is wide enough for five.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "What If the Whole Country Used One Clock?"
+}

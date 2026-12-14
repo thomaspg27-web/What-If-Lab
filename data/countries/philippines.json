@@ -1,0 +1,17 @@
+{
+ "country": "Philippines",
+ "continent": "Asia",
+ "facts": [
+  {
+   "fact": "Has a lake on an island in a lake on an island in a lake on an island.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "The Island Inside a Lake Inside an Island"
+}

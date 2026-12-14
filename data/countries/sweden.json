@@ -1,0 +1,17 @@
+{
+ "country": "Sweden",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "Has about 267,000 islands, more than any other country.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "The Country With the Most Islands"
+}

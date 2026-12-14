@@ -1,0 +1,17 @@
+{
+ "country": "Poland",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "Wieliczka salt mine has a chapel carved entirely from salt.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "A Church Made of Salt"
+}

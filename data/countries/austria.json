@@ -1,0 +1,17 @@
+{
+ "country": "Austria",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "Its Vienna zoo, opened in 1752, is the oldest operating zoo.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "The World's Oldest Zoo"
+}

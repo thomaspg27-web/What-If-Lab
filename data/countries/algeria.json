@@ -1,0 +1,40 @@
+{
+ "country": "Algeria",
+ "continent": "Africa",
+ "facts": [
+  {
+   "fact": "Africa's biggest country; over 80% of it is Sahara desert.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  },
+  {
+   "fact": "Became Africa's largest country in 2011 when South Sudan split from Sudan.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  },
+  {
+   "fact": "Tassili n'Ajjer holds over 15,000 ancient rock paintings and engravings showing giraffes, hippos and cattle from when the Sahara was green.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [
+  {
+   "title": "Africa's Biggest Country Hides a Lost Green World",
+   "file": "queue/countries/03-algeria.json",
+   "status": "script",
+   "date": "2026-12-14"
+  }
+ ],
+ "idea_title": "What If You Crossed Africa's Biggest Country on Foot?"
+}

@@ -1,0 +1,17 @@
+{
+ "country": "Bolivia",
+ "continent": "South America",
+ "facts": [
+  {
+   "fact": "Salar de Uyuni is the biggest salt flat on Earth and turns into a giant mirror after rain.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "What If the Ground Was a Mirror?"
+}

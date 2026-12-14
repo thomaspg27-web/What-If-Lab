@@ -1,0 +1,32 @@
+{
+ "country": "Gabon",
+ "continent": "Africa",
+ "facts": [
+  {
+   "fact": "About 88% of it is covered by rainforest.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  },
+  {
+   "fact": "Oklo is the only known place where natural nuclear fission reactors ran, about two billion years ago.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [
+  {
+   "title": "Earth Built a Nuclear Reactor 2 Billion Years Ago",
+   "file": "queue/countries/07-gabon.json",
+   "status": "script",
+   "date": "2026-12-14"
+  }
+ ],
+ "idea_title": "What If 88% of Your Country Was Jungle?"
+}

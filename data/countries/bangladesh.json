@@ -1,0 +1,17 @@
+{
+ "country": "Bangladesh",
+ "continent": "Asia",
+ "facts": [
+  {
+   "fact": "The Sundarbans, the world's largest mangrove forest, is home to swimming tigers.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "What If Tigers Could Swim Through a Forest?"
+}

@@ -86,3 +86,8 @@ GitHub Actions run page, available in Telegram with `/team`, and shown on the Wh
   "What if" Shorts (needs a free `YOUTUBE_API_KEY` secret), plus Grok searching what's trending on TikTok
   and Instagram (twice a day, ~$0.10/day).
 - `.github/workflows/trends.yml` refreshes both every 4 hours into `state/trends-board.md`. It never posts.
+
+### Country fact database
+`data/countries/` holds one file per country (197): facts, news stories filed by the news desk,
+and videos made. Every Trends scan files new stories under the countries they mention and
+researches 2 new sourced facts for the countries with the fewest.

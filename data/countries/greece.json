@@ -1,0 +1,17 @@
+{
+ "country": "Greece",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "Has about 6,000 islands, but only around 200 have people.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "6,000 Islands and Most Are Empty"
+}

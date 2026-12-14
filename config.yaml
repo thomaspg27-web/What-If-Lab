@@ -11,18 +11,19 @@ free:
 channel:
   name: "What If Lab"
   niche: >
-    Crazy "What if...?" science explainers with sarcastic humor: alien invasions,
-    the Moon vanishing, Earth stopping, oceans draining, the human body pushed to extremes.
-    Told like a map-and-diagram geography documentary (satellite maps, cross-sections,
-    clean diagrams) by a narrator who is genuinely informative but dry, sarcastic and funny.
+    A channel that teaches people about the world: surprising true facts about every country,
+    what's happening to the planet right now (earthquakes, volcanoes, storms, ice, oceans),
+    and big "What if...?" science questions. Told like a satellite-map geography documentary
+    by a clear, curious narrator who makes each fact feel like something nobody has heard before.
   audience: "curious 13-35 year olds who scroll Shorts and TikTok"
   avoid: "medical or financial advice, real people, gore, fear-mongering, made-up facts, swearing, politics"
   format: >
-    Line 1: the crazy What If as a punchy question plus a sarcastic jab (no greeting).
-    Then 6-7 beats, each one real fact with a number, place or mechanism, shown on a map
-    or diagram, followed by a dry one-liner joke. Escalate from first minutes to years.
-    Near the end: a twist, a true fact nobody expects. Last line: a sarcastic closer
-    that calls back to the opening, then "Follow for more."
+    Line 1: a hook that opens a mystery or a surprising claim (no greeting).
+    Then real facts with numbers, places and causes, shown on the map, each one raising the
+    next question so the viewer keeps watching ("So why...?", "But here's what almost nobody knows").
+    Near the end: a twist, a true fact nobody expects. Last line: a one-sentence payoff that
+    ties back to the hook, then "If you want to learn more about the world, hit the follow button."
+  sign_off: "If you want to learn more about the world, hit the follow button."
 
 video:
   target_seconds: 45          # explainer Shorts land 40-50 s
@@ -76,7 +77,10 @@ trends:
 
 news:
   min_score: 5                # Earth-impact score a story needs to reach the Trends board
-  top: 15
+  top: 25
+
+countries:
+  research_per_scan: 2        # each Trends scan (every 4 h) adds 2 sourced facts to the 2 countries with the fewest (~$0.02)
 
 social:
   regions: ["US", "GB", "CA", "AU", "IN"]          # YouTube trending charts to read
@@ -86,8 +90,8 @@ social:
 marketing:
   polish: true                # Grok pitches 3 sharper titles (~$0.001/video)
   max_tags: 8
-  cta: "Follow for a new What If every day."
-  pinned_comment: "What should we break next? Best idea gets a video."
+  cta: "Follow to learn something new about the world every day."
+  pinned_comment: "Which country should we explore next? Best answer gets a video."
   conspiracy_note: "This is a hypothetical. The video ends with what the evidence actually shows."
 
 team:

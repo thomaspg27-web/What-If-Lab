@@ -28,7 +28,7 @@ BOTS = {
 }
 # Expected seconds per step; Operations flags anything slower than 2x.
 EXPECTED = {"health": 5, "plan": 5, "trends": 120, "script": 120, "voice": 60, "visuals": 240,
-            "edit": 240, "news": 60, "social": 180, "marketing": 30, "post": 90, "signoff": 5}
+            "edit": 240, "news": 60, "social": 180, "research": 240, "marketing": 30, "post": 90, "signoff": 5}
 
 
 def _now():
