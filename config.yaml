@@ -67,6 +67,15 @@ trends:
   world_news: true            # Trends desk B: big things happening around the world
   conspiracies: true          # Trends desk C: "What if <theory> were TRUE?" (always debunked with real science)
 
+news:
+  min_score: 5                # Earth-impact score a story needs to reach the Trends board
+  top: 15
+
+social:
+  regions: ["US", "GB", "CA", "AU", "IN"]          # YouTube trending charts to read
+  youtube_searches: ["what if", "what would happen if", "earth news"]
+  refresh_hours_utc: [12, 0]  # TikTok/Instagram Grok search twice a day (~$0.05 each)
+
 marketing:
   polish: true                # Grok pitches 3 sharper titles (~$0.001/video)
   max_tags: 8

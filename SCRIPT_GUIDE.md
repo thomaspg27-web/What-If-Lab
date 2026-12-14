@@ -48,3 +48,9 @@ Mix three kinds of topics and set `"topic_type"` in the JSON to `science`, `worl
   Play the premise out with real science, say clearly it's a hypothetical, and end on what the
   evidence actually shows. Never endorse it. Never health, vaccines, elections, real people or
   recent tragedies: YouTube removes those and can strike the channel.
+
+## Start from the Trends board
+Before writing, read `state/trends-board.md` (refreshed every 4 hours). It lists the world
+stories most likely to affect the planet (earthquakes, volcanoes, storms, solar storms, ice,
+oceans) scored by the news desk, and what's trending on YouTube, TikTok and Instagram.
+Base at least one of each day's scripts on it.

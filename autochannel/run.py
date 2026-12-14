@@ -221,6 +221,12 @@ def main():
     if not args.dry_run and paid and len(queue) < int(tm.get("min_queue", 3)):
         team.say("mgmt", f"Queue is low ({len(queue)}). The daily script task should top it up.", to="ceo", kind="warn")
 
+    # ---- Trends: news desk + social desk run every slot (cached daily) ------
+    desks = ""
+    if not args.dry_run and paid:
+        from .trends_scan import desks_run
+        desks = desks_run(team, cfg)
+
     # ---- Trends + Video Dev: the script -------------------------------------
     if args.dry_run:
         script = json.load(open(args.script)) if args.script else DRY_SCRIPT
@@ -253,7 +259,7 @@ def main():
             script = json.load(open(queued))
         else:
             with team.work("trends", "trends", "Scanning X, world news and conspiracy chatter"):
-                ideas = scout.scout(cfg, history, control.get("topics", []))
+                ideas = scout.scout(cfg, history, control.get("topics", []), desks)
                 if control.get("topics"):
                     ideas = ("OWNER REQUEST, use this topic: " + control["topics"][0] + "\n\n" + ideas)
             first = next((l.strip() for l in ideas.splitlines() if l.strip()[:2].rstrip(".").isdigit()), "")
