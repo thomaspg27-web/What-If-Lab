@@ -1,4 +1,4 @@
-name: Make and post a video
+name: Make and post a video (bot team)
 
 on:
   schedule:
@@ -45,12 +45,13 @@ jobs:
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
         run: python -m autochannel.run ${{ github.event.inputs.post == 'false' && '--no-post' || '' }}
-      - name: Save topic history
+      - name: Save topic history and team board
+        if: always()
         run: |
           git config user.name "autochannel-bot"
           git config user.email "actions@users.noreply.github.com"
           git add history.json queue state assets
-          git commit -m "Log video and save Dummy reference" || echo "nothing to commit"
+          git commit -m "Log video and team board" || echo "nothing to commit"
           git push
       - uses: actions/upload-artifact@v4
         if: always()

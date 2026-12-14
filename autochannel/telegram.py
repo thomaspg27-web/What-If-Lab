@@ -5,6 +5,7 @@ Commands (send them to your bot):
   /resume           start posting again
   /topic <idea>     make a video about this next
   /status           last posts and queue
+  /team             what each bot on the team is doing
 Commands are read at the start of each scheduled run.
 """
 import json
@@ -67,7 +68,7 @@ def process_commands(history):
         if not _chat() and not st.get("owner_chat") and msg.get("chat", {}).get("type") == "private":
             st["owner_chat"] = msg["chat"]["id"]   # first person to message the bot becomes the owner
             save_state(st)
-            send("Connected! I'll send every video here. Commands: /pause /resume /topic <idea> /status")
+            send("Connected! I'll send every video here. Commands: /pause /resume /topic <idea> /status /team")
         if str(msg.get("chat", {}).get("id")) != str(_chat()):
             continue  # ignore anyone who isn't the owner
         text = (msg.get("text") or "").strip()
@@ -82,6 +83,17 @@ def process_commands(history):
         elif cmd == "/topic" and arg:
             st["topics"].append(arg.strip())
             send(f"Queued topic: {arg.strip()}")
+        elif cmd == "/team":
+            try:
+                tm = json.load(open("state/team/status.json"))
+                lines = [f"{b['name']}: {b['state']}" + (f" ({b['doing']})" if b.get("doing") else "")
+                         + (f"\n   last: {b['last'][:90]}" if b.get("last") else "")
+                         for b in tm["bots"].values()]
+                r = tm["run"]
+                send(f"Team board. Last run: {r.get('title') or r.get('topic') or r['id']} ({r['state']})\n"
+                     f"Health {tm.get('health', {}).get('score', '?')}/100\n\n" + "\n".join(lines))
+            except Exception:
+                send("No team activity yet.")
         elif cmd == "/status":
             last = "\n".join(f"- {h['title']}" for h in history[-5:]) or "none yet"
             send(f"{'PAUSED' if st['paused'] else 'Running'}.\nRequested topics: "

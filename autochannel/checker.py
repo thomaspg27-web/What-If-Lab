@@ -30,6 +30,9 @@ Review this script JSON strictly:
    or hedge them ("scientists think").
 2. Rules: nothing that breaks YouTube, TikTok or Instagram policies, no medical or financial advice,
    no real living people, no gore or fear-mongering, no misleading clickbait the video doesn't pay off.
+   Conspiracy topics (topic_type "conspiracy") must be framed as a hypothetical "What if it
+   were true?", must say what the evidence actually shows, and must never endorse the theory.
+   Reject any conspiracy about health, vaccines, elections, real people or recent tragedies.
 3. Hook: scene 1 must grab attention in under 2 seconds. Tighten it if weak.
 4. Visual prompts must not ask for text, logos, or real people.
 
