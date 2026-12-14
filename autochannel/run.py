@@ -298,13 +298,15 @@ def main():
             json.dump(script, f, indent=2)
         final = os.path.join(workdir, "final.mp4")
         headline = script.get("headline") or script["title"]
-        if not args.dry_run:
+        snd = cfg.get("sound") or {}
+        if not args.dry_run and (snd.get("effects") == "elevenlabs" or snd.get("music")):
             from . import eleven
             eleven.ensure_sound(cfg)
         assemble.build(workdir, script["scenes"], visuals, narration, words, final, v["width"], v["height"],
                        headline=headline, brand=cfg["channel"].get("name", ""),
                        text_style=v.get("text_style", "breaking"), hook_text=script.get("hook_text", ""),
-                       visual_mode=v.get("visual_mode", "images"))
+                       visual_mode=v.get("visual_mode", "images"),
+                       effects=snd.get("effects", "builtin"), use_music=bool(snd.get("music", False)))
     try:
         secs = assemble.probe_duration(final)
         team.say("video", f"Video cut: {secs:.0f} seconds. Marketing, it's yours.", to="mkt")

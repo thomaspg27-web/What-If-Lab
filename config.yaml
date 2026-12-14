@@ -47,7 +47,8 @@ video:
   clip_resolution: "720p"     # 720p ~$0.03/s, 480p ~$0.02/s (Grok Imagine Video 1.5 Lite)
 
 sound:
-  elevenlabs: true            # make whoosh/pop/hit + music once with ElevenLabs, saved in assets/ and reused
+  effects: "builtin"          # builtin = soft whoosh on camera moves | elevenlabs = whoosh/pop/boom kit | off
+  music: false                # true = quiet music bed from assets/music (made once with ElevenLabs)
   music_tracks: 3             # how many background tracks to keep (one is picked at random per video)
   music_seconds: 60
 

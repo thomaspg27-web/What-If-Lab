@@ -130,7 +130,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 
 def build(workdir, scenes, visuals, narration, words, out_path, w=1080, h=1920, music_dir="assets/music",
-          headline="", brand="", text_style="breaking", hook_text="", whoosh=True, visual_mode="images", sfx_dir="assets/sfx"):
+          headline="", brand="", text_style="breaking", hook_text="", whoosh=True, visual_mode="images", sfx_dir="assets/sfx",
+          effects="builtin", use_music=False):
     total = probe_duration(narration)
     spans = scene_spans(scenes, words, total)
     silent = os.path.join(workdir, "silent.mp4")
@@ -159,15 +160,19 @@ def build(workdir, scenes, visuals, narration, words, out_path, w=1080, h=1920, 
     write_captions(words, subs, w, h, headline, keywords, brand, style=text_style,
                    hook_text=hook_text, hook_end=min(max(hook_end, 2.0), 4.0))
 
-    music = sorted(glob.glob(os.path.join(music_dir, "*.mp3")))
+    music = sorted(glob.glob(os.path.join(music_dir, "*.mp3"))) if use_music else []
     cmd = ["ffmpeg", "-y", "-i", silent, "-i", narration]
     mix, n_in = ["[1:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=1.0[v]"], ["[v]"]
     if music:
         cmd += ["-stream_loop", "-1", "-i", random.choice(music)]
         mix.append("[2:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=0.10[m]")
         n_in.append("[m]")
-    events = list(whoosh_at) + [(0.0, "hit")]
-    if whoosh and events:  # whoosh on every camera move, pop on every picture, a boom on the hook
+    if effects == "elevenlabs":
+        events = list(whoosh_at) + [(0.0, "hit")]
+    else:  # built-in soft whoosh on camera moves only
+        events = [(t, k) for t, k in whoosh_at if k == "whoosh"]
+        sfx_dir = "/nonexistent"
+    if whoosh and effects != "off" and events:  # whoosh on every camera move, pop on every picture, a boom on the hook
         files = {}
         for kind in ("whoosh", "pop", "hit"):
             p = os.path.join(sfx_dir, f"{kind}.mp3")
