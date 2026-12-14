@@ -40,3 +40,14 @@
 {"t": "2026-12-14T06:05:05Z", "run": "20261214-055849", "from": "ceo", "to": null, "kind": "msg", "text": "Signed off as a test. Nothing posts; the video is saved for review."}
 {"t": "2026-12-14T06:05:05Z", "run": "20261214-055849", "from": "ops", "to": "ceo", "kind": "msg", "text": "Run took 374 s of work. Slowest hand-off: edit (326 s)."}
 {"t": "2026-12-14T06:05:05Z", "run": "20261214-055849", "from": "ceo", "to": null, "kind": "msg", "text": "Good work, team. See you next slot."}
+{"t": "2026-12-14T06:09:26Z", "run": "20261214-060926", "from": "ceo", "to": "ops", "kind": "msg", "text": "Opening run 20261214-060926 (test (no posting)). Operations, is everyone ready?"}
+{"t": "2026-12-14T06:09:26Z", "run": "20261214-060926", "from": "ops", "to": "ceo", "kind": "msg", "text": "All systems green. 1 scripts in the queue."}
+{"t": "2026-12-14T06:09:26Z", "run": "20261214-060926", "from": "mgmt", "to": "video", "kind": "msg", "text": "Using the next checked script from the queue (1 waiting)."}
+{"t": "2026-12-14T06:09:26Z", "run": "20261214-060926", "from": "mgmt", "to": "ceo", "kind": "warn", "text": "Queue is low (1). The daily script task should top it up."}
+{"t": "2026-12-14T06:09:30Z", "run": "20261214-060926", "from": "trends", "to": "ceo", "kind": "msg", "text": "News desk: 17/22 sources read, 15 stories that could change the planet. Biggest: M5.1 earthquake, 238 km W of Adak, Alaska"}
+{"t": "2026-12-14T06:10:32Z", "run": "20261214-060926", "from": "trends", "to": "ceo", "kind": "msg", "text": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends"}
+{"t": "2026-12-14T06:10:33Z", "run": "20261214-060926", "from": "mgmt", "to": "video", "kind": "msg", "text": "Owner picked this script: 05-comoros.json."}
+{"t": "2026-12-14T06:10:33Z", "run": "20261214-060926", "from": "video", "to": "ceo", "kind": "msg", "text": "Script locked: 'The Fish That Was Extinct for 66 Million Years' (world, 13 scenes)."}
+{"t": "2026-12-14T06:10:33Z", "run": "20261214-060926", "from": "mgmt", "to": "ceo", "kind": "msg", "text": "Budget OK: about $0.13 for this video."}
+{"t": "2026-12-14T06:10:33Z", "run": "20261214-060926", "from": "ceo", "to": "video", "kind": "msg", "text": "Approved. Video Dev, record and build it."}
+{"t": "2026-12-14T06:10:39Z", "run": "20261214-060926", "from": "video", "to": "ops", "kind": "msg", "text": "Voice done (167 words timed)."}

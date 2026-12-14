@@ -1,59 +1,55 @@
 {
-  "updated": "2026-12-14T06:05:05Z",
+  "updated": "2026-12-14T06:10:39Z",
   "run": {
-    "id": "20261214-055849",
+    "id": "20261214-060926",
     "mode": "test (no posting)",
-    "started": "2026-12-14T05:58:49Z",
-    "state": "done",
-    "topic": "What if aliens invaded Earth",
-    "title": "What If Aliens Invaded Earth?",
+    "started": "2026-12-14T06:09:26Z",
+    "state": "running",
+    "topic": "The coelacanth, the fish back from extinction, found in the Comoros",
+    "title": "The Fish That Was Extinct for 66 Million Years",
     "steps": [
       {
         "step": "health",
         "bot": "ops",
         "state": "done",
-        "started": "2026-12-14T05:58:49Z",
+        "started": "2026-12-14T06:09:26Z",
         "seconds": 0.3
       },
       {
         "step": "plan",
         "bot": "mgmt",
         "state": "done",
-        "started": "2026-12-14T05:58:49Z",
+        "started": "2026-12-14T06:09:26Z",
         "seconds": 0.0
+      },
+      {
+        "step": "news",
+        "bot": "trends",
+        "state": "done",
+        "started": "2026-12-14T06:09:26Z",
+        "seconds": 3.8
+      },
+      {
+        "step": "social",
+        "bot": "trends",
+        "state": "done",
+        "started": "2026-12-14T06:09:30Z",
+        "seconds": 62.0
       },
       {
         "step": "voice",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-14T05:58:51Z",
-        "seconds": 4.5
+        "started": "2026-12-14T06:10:33Z",
+        "seconds": 5.7
       },
       {
         "step": "visuals",
         "bot": "video",
-        "state": "done",
-        "started": "2026-12-14T05:58:56Z",
-        "seconds": 33.8
-      },
-      {
-        "step": "edit",
-        "bot": "video",
-        "state": "done",
-        "started": "2026-12-14T05:59:29Z",
-        "seconds": 326.0
-      },
-      {
-        "step": "marketing",
-        "bot": "mkt",
-        "state": "done",
-        "started": "2026-12-14T06:04:55Z",
-        "seconds": 9.4
+        "state": "working",
+        "started": "2026-12-14T06:10:39Z"
       }
-    ],
-    "ended": "2026-12-14T06:05:05Z",
-    "seconds": 376,
-    "summary": "What If Aliens Invaded Earth?"
+    ]
   },
   "bots": {
     "ceo": {
@@ -61,7 +57,7 @@
       "role": "Runs the company, sets each video's brief, final sign-off",
       "state": "idle",
       "doing": "",
-      "last": "Good work, team. See you next slot.",
+      "last": "Approved. Video Dev, record and build it.",
       "done": 0
     },
     "ops": {
@@ -69,39 +65,39 @@
       "role": "Keeps every bot flowing evenly: health, timing, hand-offs",
       "state": "idle",
       "doing": "",
-      "last": "Run took 374 s of work. Slowest hand-off: edit (326 s).",
-      "done": 3
+      "last": "All systems green. 1 scripts in the queue.",
+      "done": 4
     },
     "mgmt": {
       "name": "Management",
       "role": "Queue, budget, schedule and owner commands",
       "state": "idle",
       "doing": "",
-      "last": "Budget OK: about $0.21 for this video.",
-      "done": 3
+      "last": "Budget OK: about $0.13 for this video.",
+      "done": 4
     },
     "trends": {
       "name": "Trends",
-      "role": "World news, viral topics and conspiracy theories",
+      "role": "World news channels, Earth monitors, YouTube/TikTok/Instagram trends, conspiracy theories",
       "state": "idle",
       "doing": "",
-      "last": "",
-      "done": 0
+      "last": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends",
+      "done": 2
     },
     "video": {
       "name": "Video Dev",
       "role": "Script, fact check, voice, maps and edit",
-      "state": "idle",
-      "doing": "",
-      "last": "Video cut: 60 seconds. Marketing, it's yours.",
-      "done": 9
+      "state": "working",
+      "doing": "Drawing maps and picture cards",
+      "last": "Voice done (167 words timed).",
+      "done": 10
     },
     "mkt": {
       "name": "Marketing",
       "role": "Titles, hashtags, captions and posting",
       "state": "idle",
       "doing": "",
-      "last": "Packaged as 'What If Aliens Invaded Earth?' with #shorts #whatif #science #aliens (Grok pitched 3 titles).",
+      "last": "",
       "done": 3
     }
   },
@@ -141,7 +137,7 @@
     }
   ],
   "health": {
-    "checked": "2026-12-14T05:58:49Z",
+    "checked": "2026-12-14T06:09:26Z",
     "ok": [
       "keys",
       "ffmpeg"
@@ -150,5 +146,268 @@
     "queue": 1,
     "recent_failures": 0,
     "score": 100
+  },
+  "news": [
+    {
+      "title": "M5.1 earthquake, 238 km W of Adak, Alaska",
+      "score": 28.4,
+      "region": "Alaska",
+      "sources": [
+        "USGS"
+      ],
+      "lat": 51.6345,
+      "lon": 179.9356,
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg",
+      "kind": "monitor"
+    },
+    {
+      "title": "M5.9 earthquake, western Indian-Antarctic Ridge",
+      "score": 27.6,
+      "region": "India",
+      "sources": [
+        "USGS"
+      ],
+      "lat": -48.8764,
+      "lon": 123.7123,
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7x",
+      "kind": "monitor"
+    },
+    {
+      "title": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
+      "score": 24,
+      "region": "",
+      "sources": [
+        "ScienceDaily Earth"
+      ],
+      "lat": null,
+      "lon": null,
+      "link": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+      "kind": "news site"
+    },
+    {
+      "title": "Earth's core may be leaking a 4.5-billion-year-old secret",
+      "score": 24,
+      "region": "Hawaii",
+      "sources": [
+        "ScienceDaily Earth"
+      ],
+      "lat": 20,
+      "lon": -156,
+      "link": "https://www.sciencedaily.com/releases/2026/11/261123005336.htm",
+      "kind": "news site"
+    },
+    {
+      "title": "First estimates reveal how much warming could push Antarctica's largest ice shelves past tipping points",
+      "score": 24,
+      "region": "Antarctica",
+      "sources": [
+        "Phys.org Earth"
+      ],
+      "lat": -80,
+      "lon": 0,
+      "link": "https://phys.org/news/2026-12-reveal-antarctica-largest-ice-shelves.html",
+      "kind": "news site"
+    },
+    {
+      "title": "Record Heat in California\u2019s Coastal Waters",
+      "score": 21,
+      "region": "California",
+      "sources": [
+        "NASA"
+      ],
+      "lat": 37,
+      "lon": -120,
+      "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+      "kind": "news site"
+    },
+    {
+      "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 371 .",
+      "score": 21,
+      "region": "Pacific",
+      "sources": [
+        "GDACS alerts"
+      ],
+      "lat": 0,
+      "lon": -160,
+      "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
+      "kind": "monitor"
+    },
+    {
+      "title": "Space weather alert: Geomagnetic K-index of 4",
+      "score": 20,
+      "region": "",
+      "sources": [
+        "NOAA SWPC"
+      ],
+      "lat": null,
+      "lon": null,
+      "link": "https://www.swpc.noaa.gov/",
+      "kind": "monitor"
+    },
+    {
+      "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+      "score": 18,
+      "region": "India",
+      "sources": [
+        "Guardian World"
+      ],
+      "lat": 21,
+      "lon": 78,
+      "link": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+      "kind": "news site"
+    },
+    {
+      "title": "Marine heat waves that threaten some coral reefs can be forecast years in advance",
+      "score": 18,
+      "region": "",
+      "sources": [
+        "Phys.org Earth"
+      ],
+      "lat": null,
+      "lon": null,
+      "link": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html",
+      "kind": "news site"
+    },
+    {
+      "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
+      "score": 17,
+      "region": "",
+      "sources": [
+        "BBC Science"
+      ],
+      "lat": null,
+      "lon": null,
+      "link": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
+      "kind": "news site"
+    },
+    {
+      "title": "Earth's next ice age may have already begun. Global warming stopped it",
+      "score": 17,
+      "region": "Arctic",
+      "sources": [
+        "ScienceDaily Earth"
+      ],
+      "lat": 80,
+      "lon": 0,
+      "link": "https://www.sciencedaily.com/releases/2026/11/261123005350.htm",
+      "kind": "news site"
+    }
+  ],
+  "news_sources": {
+    "Al Jazeera English": 15,
+    "DW News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+    "France 24 English": 15,
+    "Sky News": 15,
+    "WION": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+    "ABC News Australia": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+    "NBC News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+    "CBS News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+    "BBC World": 25,
+    "BBC Science": 25,
+    "Al Jazeera": 25,
+    "NPR World": 10,
+    "DW": 25,
+    "Guardian World": 25,
+    "Guardian Environment": 25,
+    "NASA": 10,
+    "ScienceDaily Earth": 25,
+    "Phys.org Earth": 25,
+    "GDACS alerts": 25,
+    "USGS": 104,
+    "NASA EONET": 9,
+    "NOAA SWPC": 8
+  },
+  "social": {
+    "youtube": [],
+    "tiktok_instagram": [
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "Geminid meteor shower peak",
+        "why": "On 13\u201314 Dec 2026 the shower peaked under a thin moon, with NASA citing about 50 meteors an hour from dark sites and parent body asteroid 3200 Phaethon; sky clips were circulating as viral videos by 14 Dec.",
+        "whatif": "What if every Geminid grain were the size of a house instead of a pebble\u2014satellite-map the burn altitude, the ground footprint, and why an asteroid, not a comet, is dumping rock on us."
+      },
+      {
+        "platform": "TikTok",
+        "type": "format",
+        "name": "Earth zoom-out",
+        "why": "TikTok\u2019s Earth zoom-out discover page, updated 7 Dec 2026, still features clips at 19.4M and 6.3M views that pull from the planet out to the edge of the observable universe.",
+        "whatif": "What if the zoom stopped at each real boundary\u2014atmosphere, magnetosphere, heliopause\u2014with a dry cross-section labeling what would kill you if you were standing there."
+      },
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "Roman Space Telescope first images",
+        "why": "NASA released Roman\u2019s first-light views on 7 Dec 2026, including a billion-pixel Carina mosaic and a 300-million-star Milky Way core; a 13 Dec roundup said the pictures had racked up nearly 9M views.",
+        "whatif": "What if Roman\u2019s wide field had been pointed at Earth instead\u2014one frame covering a continent, and a sarcastic tour of what a space telescope would notice we keep pretending isn\u2019t there."
+      },
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "Creature on the Moon clips",
+        "why": "Discover pages refreshed 7 Dec 2026 are full of AI \u2018creature crawling the Moon\u2019 videos, including posts around 777K, 3.4M and 301K views; a 4 Dec fact-check noted the narrator admits the monster is generated.",
+        "whatif": "What if something city-sized really did start eating a crater\u2014map the ejecta, the tides, and how fast a real impact, not a tentacle, would rearrange the near side."
+      },
+      {
+        "platform": "TikTok",
+        "type": "sound",
+        "name": "My Moon My Man (FINNEAS cover)",
+        "why": "As of 14 Dec 2026 the couples montage was fading but still had 70 creators in the prior 7 days, 3,886 videos overall and a top clip at 23.4M views, all riding the stretched lyric \u2018my moon, my man.\u2019",
+        "whatif": "What if the Moon actually were \u2018your man\u2019 and left orbit tonight\u2014diagram the first tide that doesn\u2019t come back, then the slow wobble of Earth\u2019s tilt, deadpan over that audio."
+      },
+      {
+        "platform": "TikTok",
+        "type": "hashtag",
+        "name": "#whatif #spacetok #sciencetok",
+        "why": "In the last few days creators such as Science After Dark, Curious Minds and MindWarp posted fresh #whatif pieces on Earth rings, a vanished Moon and a stopped core, explicitly tagged #spacetok and #sciencetok.",
+        "whatif": "What if Earth grew Saturn\u2019s rings by morning\u2014a clean orbital diagram of shadow bands, satellite kills and the one latitude where the sky looks normal."
+      },
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "Melting glaciers and waking volcanoes",
+        "why": "About a week before 14 Dec, PBS and Reuters TikToks on Iceland\u2019s Askja and a Kamchatka eruption after an 8.8 quake were pulling large audiences, including a clip listed around 9.8M views.",
+        "whatif": "What if the ice cap on every glaciated volcano vanished this decade\u2014cross-section the pressure drop, then map which cities sit downhill of the ones most likely to notice."
+      },
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "Live volcano pulses: Semeru and K\u012blauea",
+        "why": "On 13 Dec 2026 Mount Semeru sent a pyroclastic flow about 2 km down its flank, while K\u012blauea\u2019s episode 58 window opened as summit inflation and lava overflows continued.",
+        "whatif": "What if both vents ran at full rate for a year\u2014satellite comparison of ash routes, ocean entry and the very different ways a stratovolcano and a shield volcano ruin a coastline."
+      },
+      {
+        "platform": "Instagram",
+        "type": "topic",
+        "name": "Geminids lighting up phone cameras",
+        "why": "Star Walk posted a Geminid geometry Reel about three days before the 13\u201314 Dec peak, and by 14 Dec outlets were packaging \u2018viral video\u2019 sky clips from places including Mumbai as the shower peaked.",
+        "whatif": "What if you could see every Geminid from orbit\u2014one satellite map of the debris stream, with a sarcastic note on why your city only got three streaks."
+      },
+      {
+        "platform": "Instagram",
+        "type": "format",
+        "name": "A/B swipe science diagram",
+        "why": "Star Walk\u2019s early-December Reel makes viewers pick which of two cameras was closer to the same Geminid, then swipe for the measured answer using a 95 km baseline from a 2012 Czech pair of photos.",
+        "whatif": "What if the oceans drained to the continental shelf\u2014swipe A is the coastline you know, swipe B is the new one, with a cross-section of who just lost a port."
+      },
+      {
+        "platform": "Instagram",
+        "type": "topic",
+        "name": "Roman telescope pictures breaking feeds",
+        "why": "A 13 Dec science roundup said Roman\u2019s first images of the Milky Way core, stellar nurseries and distant galaxies had broken the internet at nearly 9M views and about 100K likes, including a mention from Elon Musk.",
+        "whatif": "What if that same wide-field camera caught an alien megastructure\u2014show the real Roman frame, then a labeled diagram of how a Dyson swarm would fail every test those pixels just passed."
+      },
+      {
+        "platform": "Instagram",
+        "type": "topic",
+        "name": "First filmed feeding of a black sea devil",
+        "why": "Coverage dated 13 Dec 2026 highlighted a world-first clip of a deep-sea anglerfish feeding after a lanternfish triggered the reflex aboard a research vessel.",
+        "whatif": "What if the entire ocean were as dark and hungry as that frame\u2014map the vertical zones and the one depth where a human body becomes the bait."
+      }
+    ],
+    "notes": {
+      "YouTube": "no YOUTUBE_API_KEY (free from Google Cloud), skipped",
+      "TikTok + Instagram": "16 trends"
+    }
   }
 }
