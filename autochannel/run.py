@@ -156,7 +156,12 @@ def main():
         narration = os.path.join(workdir, "narration.mp3")
         full = " ".join(s["narration"].strip() for s in script["scenes"])
         try:
-            words = grok.tts(full, narration, v["voice_id"], v.get("speech_speed", 1.0))
+            if v.get("tts") == "elevenlabs" and os.environ.get("ELEVENLABS_API_KEY"):
+                from . import eleven
+                words = eleven.tts(full, narration, v["elevenlabs_voice_id"],
+                                   v.get("elevenlabs_model", "eleven_multilingual_v2"), v.get("speech_speed", 1.0))
+            else:
+                words = grok.tts(full, narration, v["voice_id"], v.get("speech_speed", 1.0))
         except Exception as e:
             print(f"    voice {v['voice_id']} failed ({e}), using rex")
             words = grok.tts(full, narration, "rex", v.get("speech_speed", 1.0))

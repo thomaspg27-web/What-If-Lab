@@ -30,6 +30,9 @@ video:
   width: 1080
   height: 1920
   voice_id: "orion"           # Grok TTS voice (GET /v1/tts/voices). Falls back to rex if unavailable.
+  tts: "grok"                # grok | elevenlabs (needs ELEVENLABS_API_KEY secret; falls back to Grok)
+  elevenlabs_voice_id: ""     # the Voice ID from elevenlabs.io > Voice Library > your voice
+  elevenlabs_model: "eleven_multilingual_v2"
   speech_speed: 1.08
   image_style: >
     clean educational documentary infographic, realistic satellite imagery and maps of Earth
