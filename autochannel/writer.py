@@ -29,11 +29,33 @@ SCRIPT_SCHEMA = {
                                  "description": "1-2 words from the narration to highlight in orange"},
                     "narration": {"type": "string"},
                     "visual": {"type": "string", "description": "Image prompt, no text in image"},
+                    "map": {
+                        "type": "object",
+                        "additionalProperties": False,
+                        "required": ["focus", "highlight", "color"],
+                        "properties": {
+                            "focus": {"type": "string", "description": "Real country, continent, ocean, or 'World'"},
+                            "highlight": {"type": "array", "items": {"type": "string"},
+                                          "description": "0-4 real country names to light up"},
+                            "color": {"type": "string", "enum": ["purple", "red", "orange", "green", "blue", "yellow"]},
+                        },
+                    },
+                    "label": {"type": "string", "description": "1-3 word caps label that pops in at the top"},
+                    "card": {"type": "string", "description": "Optional picture prompt that pops in over the map; empty for none"},
                 },
             },
         },
     },
 }
+
+
+MAP_RULES = """- FAST map style: every scene is ONE sentence (about 3 seconds). Jump place to place.
+- map: focus = a real country, continent or ocean (or "World"); highlight = 0-4 real
+  countries that light up; color = the fill colour. Move to a new place most scenes.
+- label: 1-3 words in caps that pop in at the top (a place, a number, a punchline).
+- card: in about every other scene, a short prompt for a picture that pops in over the map
+  (a photo-real object, animal or event, no text, no real people). Empty string otherwise.
+"""
 
 
 def brainstorm(cfg, history):
@@ -77,7 +99,7 @@ Rules:
 - Every claim must be scientifically accurate; say "scientists think" where it is uncertain.
   For fictional premises (aliens), keep the consequences grounded in real physics and biology.
 - Last scene: twist, sarcastic callback to the opening, then "Follow for more."
-- visual: one map, satellite view, cross-section or diagram that explains that scene's fact,
+{MAP_RULES if v.get('visual_mode') == 'map' else ''}- visual: one map, satellite view, cross-section or diagram that explains that scene's fact,
   in this style: {v['image_style']}. Describe shapes, arrows, highlighted regions and
   zoom level. Never ask for text, labels, numbers, logos or people.
 - title under 70 characters: "What If ...?", no hashtags.

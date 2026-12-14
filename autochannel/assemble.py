@@ -130,22 +130,27 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 
 def build(workdir, scenes, visuals, narration, words, out_path, w=1080, h=1920, music_dir="assets/music",
-          headline="", brand="", text_style="breaking", hook_text="", whoosh=True):
+          headline="", brand="", text_style="breaking", hook_text="", whoosh=True, visual_mode="images"):
     total = probe_duration(narration)
     spans = scene_spans(scenes, words, total)
-    parts = []
-    for i, ((s, e), vis) in enumerate(zip(spans, visuals)):
-        part = os.path.join(workdir, f"part{i:02d}.mp4")
-        if vis.endswith(".mp4"):
-            fit_clip(vis, part, e - s, w, h)
-        else:
-            kenburns(vis, part, e - s, w, h)
-        parts.append(part)
-    listfile = os.path.join(workdir, "parts.txt")
-    with open(listfile, "w") as f:
-        f.writelines(f"file '{os.path.abspath(p)}'\n" for p in parts)
     silent = os.path.join(workdir, "silent.mp4")
-    run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", listfile, "-c", "copy", silent])
+    if visual_mode == "map":
+        from . import mapcam
+        whoosh_at = [max(0.0, t - 0.15) for t in mapcam.render(scenes, spans, silent, visuals, w, h)]
+    else:
+        parts = []
+        for i, ((s, e), vis) in enumerate(zip(spans, visuals)):
+            part = os.path.join(workdir, f"part{i:02d}.mp4")
+            if vis.endswith(".mp4"):
+                fit_clip(vis, part, e - s, w, h)
+            else:
+                kenburns(vis, part, e - s, w, h)
+            parts.append(part)
+        listfile = os.path.join(workdir, "parts.txt")
+        with open(listfile, "w") as f:
+            f.writelines(f"file '{os.path.abspath(p)}'\n" for p in parts)
+        run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", listfile, "-c", "copy", silent])
+        whoosh_at = [max(0.0, st - 0.3) for st, _ in spans[1:]]
 
     subs = os.path.join(workdir, "captions.ass")
     keywords = [k for sc in scenes for k in sc.get("keywords", [])]
@@ -160,7 +165,7 @@ def build(workdir, scenes, visuals, narration, words, out_path, w=1080, h=1920, 
         cmd += ["-stream_loop", "-1", "-i", random.choice(music)]
         mix.append("[2:a]volume=0.12[m]")
         n_in.append("[m]")
-    cuts = [st for st, _ in spans[1:]]
+    cuts = whoosh_at
     if whoosh and cuts:  # a soft whoosh just before every cut, like documentary explainers
         wfile = os.path.join(workdir, "whoosh.wav")
         run(["ffmpeg", "-y", "-f", "lavfi", "-i", "anoisesrc=color=pink:d=0.5:a=0.6",
@@ -170,7 +175,7 @@ def build(workdir, scenes, visuals, narration, words, out_path, w=1080, h=1920, 
         cmd += ["-i", wfile]
         mix.append(f"[{idx}:a]asplit={len(cuts)}" + "".join(f"[w{j}]" for j in range(len(cuts))))
         for j, t in enumerate(cuts):
-            ms = max(0, int((t - 0.3) * 1000))
+            ms = max(0, int(t * 1000))
             mix.append(f"[w{j}]adelay={ms}|{ms},volume=0.35[wd{j}]")
             n_in.append(f"[wd{j}]")
     if len(n_in) > 1:

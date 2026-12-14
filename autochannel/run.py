@@ -28,6 +28,9 @@ def dry_assets(workdir, scenes, v):
     colors = [(40, 20, 90), (10, 70, 120), (120, 30, 60), (20, 100, 70), (90, 60, 10), (60, 10, 100), (10, 40, 40)]
     visuals = []
     for i, s in enumerate(scenes):
+        if v.get("visual_mode") == "map" and not s.get("card"):
+            visuals.append(None)
+            continue
         img = Image.new("RGB", (v["width"], v["height"]), colors[i % len(colors)])
         d = ImageDraw.Draw(img)
         for r in range(0, 900, 60):
@@ -70,6 +73,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default="config.yaml")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--script", help="with --dry-run: use this script file instead of the sample")
     ap.add_argument("--no-post", action="store_true")
     args = ap.parse_args()
 
@@ -93,7 +97,7 @@ def main():
         print("Paused from Telegram; skipping this run.")
         return
     if args.dry_run:
-        script = DRY_SCRIPT
+        script = json.load(open(args.script)) if args.script else DRY_SCRIPT
         visuals, narration, words = dry_assets(workdir, script["scenes"], v)
     elif cfg.get("mode", "paid") == "free":
         from . import free
@@ -168,7 +172,23 @@ def main():
 
         print("5/6 Visuals (Grok Imagine)")
         visuals = []
+        if v.get("visual_mode") == "map":
+            for i, s in enumerate(script["scenes"]):
+                p = None
+                if s.get("card"):
+                    p = os.path.join(workdir, f"card{i:02d}.png")
+                    try:
+                        grok.image(cfg["models"]["image"], f"{s['card']}. {v.get('card_style', '')}", p,
+                                   aspect_ratio="4:3")
+                    except Exception as e:  # the map still works without the picture
+                        print(f"    card {i + 1} skipped: {e}")
+                        p = None
+                visuals.append(p)
+            script["style"] = "map"
+
         m = cfg.get("mascot", {})
+        if v.get("visual_mode") == "map":
+            m = {}
         style = "mascot" if m.get("enabled") else "plain"
         if m.get("enabled") and m.get("ab_test"):
             style = "mascot" if len(history) % 2 == 0 else "plain"
@@ -177,7 +197,7 @@ def main():
         if style == "mascot" and not os.path.exists(ref):
             grok.image(cfg["models"]["image"], f"Character design sheet, single full-body front view of "
                        f"{m['description']}, plain light background. {v['image_style']}", ref, aspect_ratio="1:1")
-        for i, s in enumerate(script["scenes"]):
+        for i, s in enumerate(script["scenes"] if v.get("visual_mode") != "map" else []):
             p = os.path.join(workdir, f"scene{i:02d}.png")
             if style == "mascot":
                 try:
@@ -191,8 +211,11 @@ def main():
                     print(f"    mascot scene failed, plain image instead: {e}")
             grok.image(cfg["models"]["image"], f"{s['visual']}. {v['image_style']}", p)
             visuals.append(p)
-        script["style"] = style
+        if v.get("visual_mode") != "map":
+            script["style"] = style
         n_anim = int(v.get("animated_scenes", 1 if v.get("hook_clip") else 0))
+        if v.get("visual_mode") == "map":
+            n_anim = 0
         n = len(visuals)
         picks = [0, n // 2, n - 2, 1, n - 1, 2, 3, 4, 5, 6][:max(0, min(n_anim, n))]
         try:  # make each clip as long as its scene so nothing loops
@@ -223,7 +246,8 @@ def main():
     headline = script.get("headline") or script["title"]
     assemble.build(workdir, script["scenes"], visuals, narration, words, final, v["width"], v["height"],
                    headline=headline, brand=cfg["channel"].get("name", ""),
-                   text_style=v.get("text_style", "breaking"), hook_text=script.get("hook_text", ""))
+                   text_style=v.get("text_style", "breaking"), hook_text=script.get("hook_text", ""),
+                   visual_mode=v.get("visual_mode", "images"))
     print(f"Video ready: {final}")
 
     links = []
