@@ -28,6 +28,9 @@ def dry_assets(workdir, scenes, v):
     colors = [(40, 20, 90), (10, 70, 120), (120, 30, 60), (20, 100, 70), (90, 60, 10), (60, 10, 100), (10, 40, 40)]
     visuals = []
     for i, s in enumerate(scenes):
+        if v.get("visual_mode") == "map" and not s.get("card"):
+            visuals.append(None)
+            continue
         img = Image.new("RGB", (v["width"], v["height"]), colors[i % len(colors)])
         d = ImageDraw.Draw(img)
         for r in range(0, 900, 60):
@@ -70,6 +73,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default="config.yaml")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--script", help="with --dry-run: use this script file instead of the sample")
     ap.add_argument("--no-post", action="store_true")
     args = ap.parse_args()
 
@@ -93,7 +97,7 @@ def main():
         print("Paused from Telegram; skipping this run.")
         return
     if args.dry_run:
-        script = DRY_SCRIPT
+        script = json.load(open(args.script)) if args.script else DRY_SCRIPT
         visuals, narration, words = dry_assets(workdir, script["scenes"], v)
     elif cfg.get("mode", "paid") == "free":
         from . import free
@@ -155,11 +159,40 @@ def main():
         print("4/6 Voice (Grok)")
         narration = os.path.join(workdir, "narration.mp3")
         full = " ".join(s["narration"].strip() for s in script["scenes"])
-        words = grok.tts(full, narration, v["voice_id"], v.get("speech_speed", 1.0))
+        try:
+            if v.get("tts") == "elevenlabs" and os.environ.get("ELEVENLABS_API_KEY"):
+                from . import eleven
+                words = eleven.tts(full, narration, v["elevenlabs_voice_id"],
+                                   v.get("elevenlabs_model", "eleven_multilingual_v2"), v.get("speech_speed", 1.0))
+            else:
+                words = grok.tts(full, narration, v["voice_id"], v.get("speech_speed", 1.0))
+        except Exception as e:
+            print(f"    voice failed ({e}), using Grok {v['voice_id']}")
+            try:
+                words = grok.tts(full, narration, v["voice_id"], v.get("speech_speed", 1.0))
+            except Exception as e2:
+                print(f"    Grok {v['voice_id']} failed ({e2}), using rex")
+                words = grok.tts(full, narration, "rex", v.get("speech_speed", 1.0))
 
         print("5/6 Visuals (Grok Imagine)")
         visuals = []
+        if v.get("visual_mode") == "map":
+            for i, s in enumerate(script["scenes"]):
+                p = None
+                if s.get("card"):
+                    p = os.path.join(workdir, f"card{i:02d}.png")
+                    try:
+                        grok.image(cfg["models"]["image"], f"{s['card']}. {v.get('card_style', '')}", p,
+                                   aspect_ratio="4:3")
+                    except Exception as e:  # the map still works without the picture
+                        print(f"    card {i + 1} skipped: {e}")
+                        p = None
+                visuals.append(p)
+            script["style"] = "map"
+
         m = cfg.get("mascot", {})
+        if v.get("visual_mode") == "map":
+            m = {}
         style = "mascot" if m.get("enabled") else "plain"
         if m.get("enabled") and m.get("ab_test"):
             style = "mascot" if len(history) % 2 == 0 else "plain"
@@ -168,7 +201,7 @@ def main():
         if style == "mascot" and not os.path.exists(ref):
             grok.image(cfg["models"]["image"], f"Character design sheet, single full-body front view of "
                        f"{m['description']}, plain light background. {v['image_style']}", ref, aspect_ratio="1:1")
-        for i, s in enumerate(script["scenes"]):
+        for i, s in enumerate(script["scenes"] if v.get("visual_mode") != "map" else []):
             p = os.path.join(workdir, f"scene{i:02d}.png")
             if style == "mascot":
                 try:
@@ -182,16 +215,30 @@ def main():
                     print(f"    mascot scene failed, plain image instead: {e}")
             grok.image(cfg["models"]["image"], f"{s['visual']}. {v['image_style']}", p)
             visuals.append(p)
-        script["style"] = style
+        if v.get("visual_mode") != "map":
+            script["style"] = style
         n_anim = int(v.get("animated_scenes", 1 if v.get("hook_clip") else 0))
+        if v.get("visual_mode") == "map":
+            n_anim = 0
         n = len(visuals)
         picks = [0, n // 2, n - 2, 1, n - 1, 2, 3, 4, 5, 6][:max(0, min(n_anim, n))]
+        try:  # make each clip as long as its scene so nothing loops
+            spans = assemble.scene_spans(script["scenes"], words, assemble.probe_duration(narration))
+        except Exception:
+            spans = []
         for i in dict.fromkeys(p for p in picks if 0 <= p < n):
             try:
                 clip = os.path.join(workdir, f"anim{i:02d}.mp4")
-                grok.video(cfg["models"]["video"], script["scenes"][i]["visual"] +
-                           ". Smooth cinematic camera move, subtle realistic motion, 3D animation.",
-                           clip, image_path=visuals[i], duration=v.get("clip_seconds", 6))
+                secs = v.get("clip_seconds", 6)
+                if i < len(spans):
+                    secs = max(3, min(10, int(spans[i][1] - spans[i][0] + 0.99)))
+                grok.video(cfg["models"]["video"],
+                           f"{script['scenes'][i]['visual']}. The main character is Dummy, the low-poly "
+                           "crash-test dummy in the image: he clearly moves and acts this out with lively, "
+                           "exaggerated cartoon character animation and comic timing. Keep his exact look "
+                           "and the flat-shaded low-poly 3D style. Mostly steady camera. No text, no speech.",
+                           clip, image_path=visuals[i], duration=secs,
+                           resolution=v.get("clip_resolution", "720p"))
                 visuals[i] = clip
             except Exception as e:  # a still image with zoom is a fine fallback
                 print(f"    animation for scene {i + 1} skipped: {e}")
@@ -203,7 +250,8 @@ def main():
     headline = script.get("headline") or script["title"]
     assemble.build(workdir, script["scenes"], visuals, narration, words, final, v["width"], v["height"],
                    headline=headline, brand=cfg["channel"].get("name", ""),
-                   text_style=v.get("text_style", "breaking"), hook_text=script.get("hook_text", ""))
+                   text_style=v.get("text_style", "breaking"), hook_text=script.get("hook_text", ""),
+                   visual_mode=v.get("visual_mode", "images"))
     print(f"Video ready: {final}")
 
     links = []
