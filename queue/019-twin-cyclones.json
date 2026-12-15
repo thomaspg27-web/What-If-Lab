@@ -1,0 +1,219 @@
+{
+  "topic": "Twin cyclones Kaani and Bertrand spun in opposite directions across the equator",
+  "topic_type": "world",
+  "title": "Two Cyclones Spun in Opposite Directions",
+  "description": "In December 2026, Cyclone Kaani north of the equator and Cyclone Bertrand south of it spun in opposite directions, only about 1,200 km apart. Here's why.",
+  "hashtags": [
+    "shorts",
+    "cyclone",
+    "equator",
+    "indianocean",
+    "maldives",
+    "geography"
+  ],
+  "hook_text": "OPPOSITE SPIN",
+  "headline": "Twin *cyclones*",
+  "scenes": [
+    {
+      "narration": "Two cyclones just spun in opposite directions, right next to each other.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Indian Ocean",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "OPPOSITE SPIN",
+      "photo": "tropical cyclone from space",
+      "card": "tropical cyclone from space",
+      "keywords": [
+        "opposite"
+      ]
+    },
+    {
+      "narration": "This happened in the Indian Ocean in December 2026.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Indian Ocean",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "DECEMBER 2026",
+      "photo": "Indian Ocean",
+      "card": "Indian Ocean",
+      "keywords": [
+        "Indian Ocean"
+      ]
+    },
+    {
+      "narration": "Cyclone Kaani formed just north of the equator.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Equator",
+        "highlight": [],
+        "color": "orange"
+      },
+      "label": "KAANI",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "north"
+      ]
+    },
+    {
+      "narration": "Cyclone Bertrand formed just south of it.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Equator",
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "BERTRAND",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "south"
+      ]
+    },
+    {
+      "narration": "At one point, their centres were only about 1,200 kilometres apart.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Indian Ocean",
+        "highlight": [],
+        "color": "yellow"
+      },
+      "label": "1,200 KM APART",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "1,200"
+      ]
+    },
+    {
+      "narration": "Kaani spun counterclockwise, like every northern storm.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Equator",
+        "highlight": [],
+        "color": "orange"
+      },
+      "label": "COUNTERCLOCKWISE",
+      "photo": "hurricane satellite image",
+      "card": "hurricane satellite image",
+      "keywords": [
+        "counterclockwise"
+      ]
+    },
+    {
+      "narration": "Bertrand spun clockwise, like every southern storm.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Equator",
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "CLOCKWISE",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "clockwise"
+      ]
+    },
+    {
+      "narration": "Why? Earth's spin twists moving air in opposite ways on each side of the equator.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "EARTH'S SPIN",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "spin"
+      ]
+    },
+    {
+      "narration": "Right at the equator, that twist drops to zero, so cyclones almost never form there.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Equator",
+        "highlight": [],
+        "color": "yellow"
+      },
+      "label": "ZERO TWIST",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "zero"
+      ]
+    },
+    {
+      "narration": "But Kaani formed just 1.4 degrees north, tying the record for closest to the equator.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Equator",
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "RECORD: 1.4°",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "1.4"
+      ]
+    },
+    {
+      "narration": "Then it crossed the Maldives, a country that almost never sees cyclones.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          73.3,
+          2.5,
+          9
+        ],
+        "highlight": [
+          "Maldives"
+        ],
+        "color": "orange"
+      },
+      "label": "MALDIVES",
+      "photo": "Maldives",
+      "card": "Maldives",
+      "keywords": [
+        "Maldives"
+      ]
+    },
+    {
+      "narration": "And they can never merge, because a cyclone can't cross the equator.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Equator",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "CAN'T CROSS",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "can't"
+      ]
+    },
+    {
+      "narration": "Twist: the equator is an invisible wall that even hurricanes can't break. If you want to learn more about the world, hit the follow button.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Equator",
+        "highlight": [],
+        "color": "yellow"
+      },
+      "label": "INVISIBLE WALL",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "invisible wall"
+      ]
+    }
+  ]
+}

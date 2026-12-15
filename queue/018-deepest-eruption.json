@@ -1,0 +1,257 @@
+{
+  "topic": "Explosive volcanic eruption found near Challenger Deep, the deepest ever",
+  "topic_type": "world",
+  "title": "A Volcano Exploded at the Bottom of the Ocean",
+  "description": "Scientists found proof of an explosive eruption about 6,000 metres down, on the walls of the Mariana Trench near Challenger Deep. At that pressure, it shouldn't be possible.",
+  "hashtags": [
+    "shorts",
+    "marianatrench",
+    "volcano",
+    "ocean",
+    "deepsea",
+    "geography"
+  ],
+  "hook_text": "IMPOSSIBLE ERUPTION",
+  "headline": "The *deepest* eruption",
+  "scenes": [
+    {
+      "narration": "Scientists just found a volcano that exploded 6,000 metres under the ocean.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          142.2,
+          11.35,
+          14
+        ],
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "6,000 M DOWN",
+      "photo": "Mariana Trench",
+      "card": "Mariana Trench",
+      "keywords": [
+        "6,000"
+      ]
+    },
+    {
+      "narration": "It's in the Mariana Trench, the deepest scar on the planet.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Pacific Ocean",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "MARIANA TRENCH",
+      "photo": "Guam",
+      "card": "Guam",
+      "keywords": [
+        "deepest"
+      ]
+    },
+    {
+      "narration": "Its bottom, Challenger Deep, sits almost 11 kilometres down.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          142.2,
+          11.35,
+          14
+        ],
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "11 KM DEEP",
+      "photo": "deep sea submersible",
+      "card": "deep sea submersible",
+      "keywords": [
+        "11"
+      ]
+    },
+    {
+      "narration": "A robot sub collected rocks from the trench walls.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          142.2,
+          11.35,
+          14
+        ],
+        "highlight": [],
+        "color": "yellow"
+      },
+      "label": "ROBOT SUB",
+      "photo": "remotely operated underwater vehicle",
+      "card": "remotely operated underwater vehicle",
+      "keywords": [
+        "robot"
+      ]
+    },
+    {
+      "narration": "Inside, they found volcanic glass and shattered ash layers.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          142.2,
+          11.35,
+          14
+        ],
+        "highlight": [],
+        "color": "orange"
+      },
+      "label": "VOLCANIC GLASS",
+      "photo": "obsidian volcanic glass",
+      "card": "obsidian volcanic glass",
+      "keywords": [
+        "glass"
+      ]
+    },
+    {
+      "narration": "That texture only forms in an explosive eruption.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          142.2,
+          11.35,
+          14
+        ],
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "EXPLOSIVE",
+      "photo": "pyroclastic flow",
+      "card": "pyroclastic flow",
+      "keywords": [
+        "explosive"
+      ]
+    },
+    {
+      "narration": "Here's the problem: down there, the water pressure is about 600 times stronger than at the surface.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          142.2,
+          11.35,
+          14
+        ],
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "600X PRESSURE",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "600"
+      ]
+    },
+    {
+      "narration": "Pressure like that should crush gas bubbles before anything can explode.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          142.2,
+          11.35,
+          14
+        ],
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "SHOULD BE IMPOSSIBLE",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "crush"
+      ]
+    },
+    {
+      "narration": "And there's no chain of volcanoes there to feed it.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          142.2,
+          11.35,
+          14
+        ],
+        "highlight": [],
+        "color": "orange"
+      },
+      "label": "NO VOLCANOES",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "no chain"
+      ]
+    },
+    {
+      "narration": "The blast marks stretch about 100 kilometres along the trench.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          142.2,
+          11.35,
+          14
+        ],
+        "highlight": [],
+        "color": "yellow"
+      },
+      "label": "100 KM",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "100"
+      ]
+    },
+    {
+      "narration": "That makes it the deepest explosive eruption ever found.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "RECORD",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "deepest"
+      ]
+    },
+    {
+      "narration": "And the glass looks young, so it may not be finished.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          142.2,
+          11.35,
+          14
+        ],
+        "highlight": [],
+        "color": "orange"
+      },
+      "label": "STILL ACTIVE?",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "young"
+      ]
+    },
+    {
+      "narration": "Twist: the deepest place on Earth may also be hiding a live volcano. If you want to learn more about the world, hit the follow button.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          142.2,
+          11.35,
+          14
+        ],
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "HIDDEN VOLCANO",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "live volcano"
+      ]
+    }
+  ]
+}
