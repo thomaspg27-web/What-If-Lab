@@ -238,7 +238,8 @@ BREAKDOWN_FIELDS = """{
  "structure": ["beat 1", "beat 2", "..."],
  "ending": "how it ends: twist, loop back to the start, CTA, cliffhanger",
  "cta": "any call to action, in the video or caption",
- "caption_style": "length, first line, emojis, question to the audience, hashtags",
+ "caption_style": "length, emojis, question to the audience, number of hashtags",
+ "caption_first_125": "what the first 125 characters (shown before '... more') do: hook, keyword, CTA?",
  "why_it_works": "2 sentences, concrete",
  "steal_for_what_if_lab": "one move we could use in a map/world-facts Short with a narrator, without copying the content"
 }"""
@@ -288,7 +289,8 @@ def breakdown(cfg, row, log=print):
 
 def _brief(b):
     keys = ("hook_spoken", "hook_on_screen", "hook_visual", "hook_type", "format", "voice", "on_screen_text",
-            "pacing", "structure", "ending", "cta", "caption_style", "why_it_works", "steal_for_what_if_lab")
+            "pacing", "structure", "ending", "cta", "caption_style", "caption_first_125", "why_it_works",
+            "steal_for_what_if_lab")
     head = f"[{b.get('label')}] @{b.get('account') or 'owner'} {b.get('views') or 0:,} views " \
            f"({b.get('ratio', '?')}x median), {b.get('seconds')}s, {b.get('cuts_per_sec')} cuts/s"
     return head + "\n" + "\n".join(f"  {k}: {b.get(k)}" for k in keys if b.get(k))
@@ -308,7 +310,7 @@ def write_playbook(cfg, train):
         "## Captions and CTA  ## Don't (what the flops do)  ## Hooks that worked (5 real examples, verbatim, with views)\n"
         "Each rule: one line, concrete (numbers: seconds, words, cuts per second), and says WHAT outliers do that "
         "flops don't. Translate every rule to our format (narrated map/world-facts Shorts, no real people, no "
-        "trending audio): it must be usable by a script writer and a video editor. Owner picks count as strong "
+        "trending audio): it must be usable by a script writer and a video editor. Caption rules must respect Instagram's limits: at most 5 hashtags, the hook and one search keyword in the first 125 characters, one call to action. Owner picks count as strong "
         "taste signals. Don't copy anyone's content or jokes. No intro, no closing text.")
     return grok.chat(cfg["models"].get("scout", "grok-4.7"), "You are a precise short-form video analyst.", user,
                      temperature=0.3).strip()

@@ -61,7 +61,7 @@ def package(cfg, script, team=None):
     script["captions"] = {
         "youtube": title,
         "tiktok": f"{title} " + " ".join("#" + t for t in tags[:5]),
-        "instagram": f"{title}\n\n{desc.splitlines()[0]}\n\n" + " ".join("#" + t for t in tags),
+        "instagram": f"{title}\n\n{desc.splitlines()[0]}\n\n" + " ".join("#" + t for t in [t for t in tags if t != "shorts"][:5]),  # Instagram caps posts at 5 hashtags (Dec 2025)
     }
     script["pinned_comment"] = m.get("pinned_comment", "What should we break next? Best idea gets a video.")
     return script, notes

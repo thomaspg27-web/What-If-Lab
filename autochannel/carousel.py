@@ -185,7 +185,7 @@ def photo(cfg, prompt, path, dry, w, h, k, query=None, subject=None, used=None, 
 def post(files, caption, tags, idem, first_comment=""):
     import requests
     data = [("user", os.environ["UPLOADPOST_USER"]), ("platform[]", "instagram"),
-            ("instagram_description", (caption + "\n\n" + " ".join("#" + t for t in tags))[:2200]),
+            ("instagram_description", (caption + "\n\n" + " ".join("#" + t for t in tags[:5]))[:2200]),  # IG max 5 hashtags
             ("title", caption[:200]), ("is_ai_generated", "true"), ("async_upload", "true")]
     if first_comment:
         data.append(("instagram_first_comment", first_comment[:2200]))
