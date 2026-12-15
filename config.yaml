@@ -33,7 +33,7 @@ video:
   voice_id: "orion"           # Grok TTS voice (GET /v1/tts/voices). Falls back to rex if unavailable.
   tts: "elevenlabs"              # grok | elevenlabs (needs ELEVENLABS_API_KEY secret; falls back to Grok)
   elevenlabs_voice_id: "MnXpgT0t34GbXS2z7PH2"   # the Voice ID from elevenlabs.io > Voice Library > your voice
-  elevenlabs_model: "eleven_multilingual_v2"
+  elevenlabs_model: "eleven_v4"     # the model Alan's ElevenLabs preview uses (multilingual_v2 sounded robotic)
   elevenlabs_speed: 1.0       # 1.0 = the voice exactly as on the ElevenLabs site (speech_speed is for Grok)
   speech_speed: 1.15
   visual_mode: "map"          # map = flying satellite map + country highlights + pop-in cards | images
