@@ -2,6 +2,8 @@ name: Voice test (no video, no posting)
 
 on:
   workflow_dispatch:
+  push:
+    paths: ["tools/voice_test.py"]
 
 jobs:
   voices:

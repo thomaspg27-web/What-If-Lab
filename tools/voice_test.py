@@ -52,3 +52,4 @@ for name, (model, vs) in tests.items():
     t = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{vid}/with-timestamps", headers=H,
                       json={"text": "Testing timings.", "model_id": model}, timeout=120)
     print("   timestamps:", "yes" if t.ok and (t.json().get("alignment") or {}).get("characters") else f"no ({t.status_code})")
+# run 2026-12-15T02:42:51
