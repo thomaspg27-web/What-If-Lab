@@ -1,4 +1,4 @@
-# Trends board 2026-12-15 06:15 UTC
+# Trends board 2026-12-15 10:21 UTC
 
 Read by the daily script task and the Trend Scout. Higher score = bigger effect on the planet.
 
@@ -16,7 +16,7 @@ NEWS DESK (scored for Earth impact):
 11. (18) Marine heat waves that threaten some coral reefs can be forecast years in advance - Phys.org Earth
 12. (17) 2027 'virtually certain' to be world's hottest on record, says Met Office - BBC Science
 13. (17) Earth's next ice age may have already begun. Global warming stopped it [Arctic] - ScienceDaily Earth
-14. (16) Deadly earthquake strikes northwest China, leaving widespread destruction | DW News [China] - DW, DW News, Guardian World, NPR World
+14. (16) Deadly earthquake strikes northwest China, leaving widespread destruction | DW News [China] - Al Jazeera, DW News, Guardian World, NPR World
 15. (15) Antarctica’s ice cliffs are collapsing faster than expected, but there’s a twist [Antarctica] - ScienceDaily Earth
 16. (15) NASA warns this year's Monster El Niño could be even bigger than legendary 1997 event - ScienceDaily Earth
 17. (14) Cyclones Spinning in Opposite Directions [India] - NASA

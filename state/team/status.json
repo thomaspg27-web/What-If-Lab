@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-15T06:17:59Z",
+  "updated": "2026-12-15T10:23:40Z",
   "run": {
-    "id": "20261215-061540",
+    "id": "20261215-102110",
     "mode": "trends scan (no video)",
-    "started": "2026-12-15T06:15:40Z",
+    "started": "2026-12-15T10:21:10Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T06:15:40Z",
-        "seconds": 2.8
+        "started": "2026-12-15T10:21:10Z",
+        "seconds": 2.9
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T06:15:43Z",
+        "started": "2026-12-15T10:21:13Z",
         "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T06:15:43Z",
-        "seconds": 135.9
+        "started": "2026-12-15T10:21:13Z",
+        "seconds": 147.3
       }
     ],
-    "ended": "2026-12-15T06:17:59Z",
-    "seconds": 139,
+    "ended": "2026-12-15T10:23:40Z",
+    "seconds": 150,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 11
+      "done": 14
     },
     "video": {
       "name": "Video Dev",
@@ -160,6 +160,17 @@
       "topic": "",
       "title": "",
       "seconds": 139,
+      "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261215-102110",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-15T10:21:10Z",
+      "ended": "2026-12-15T10:23:40Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 150,
       "summary": "Trends board refreshed"
     }
   ],
@@ -321,15 +332,15 @@
     }
   ],
   "news_sources": {
-    "Al Jazeera English": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+    "Al Jazeera English": 15,
     "DW News": 15,
-    "France 24 English": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-    "Sky News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-    "WION": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-    "ABC News Australia": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-    "NBC News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-    "CBS News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-    "BBC World": 25,
+    "France 24 English": 15,
+    "Sky News": 15,
+    "WION": 15,
+    "ABC News Australia": 15,
+    "NBC News": 15,
+    "CBS News": 15,
+    "BBC World": 24,
     "BBC Science": 25,
     "Al Jazeera": 25,
     "NPR World": 10,
@@ -340,7 +351,7 @@
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
-    "USGS": 106,
+    "USGS": 109,
     "NASA EONET": 13,
     "NOAA SWPC": 8
   },

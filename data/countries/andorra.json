@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Andorra la Vella sits at 1,023 meters and is the highest capital city in Europe.",
+   "source": "https://en.wikipedia.org/wiki/Andorra_la_Vella",
+   "added": "2026-12-15",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "The Madriu-Perafita-Claror Valley, a UNESCO World Heritage cultural landscape, covers a little more than 9 percent of Andorra’s entire territory.",
+   "source": "https://whc.unesco.org/en/list/1160/",
+   "added": "2026-12-15",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

@@ -97,7 +97,7 @@
   },
   {
    "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 609 .",
-   "text": "From 11/12/2026 to 14/12/2026, a Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h) YANI-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 609 .",
+   "text": "From 11/12/2026 to 15/12/2026, a Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h) YANI-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 609 .",
    "source": "GDACS alerts",
    "kind": "monitor",
    "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
@@ -117,7 +117,7 @@
    "source": "NOAA SWPC",
    "kind": "monitor",
    "link": "https://www.swpc.noaa.gov/",
-   "when": "2026-12-15 05:16:59.363",
+   "when": "2026-12-15 10:06:26.887",
    "boost": 0,
    "score": 20,
    "avoid": [],
@@ -215,7 +215,7 @@
    "lat": 35,
    "lon": 104,
    "sources": [
-    "DW",
+    "Al Jazeera",
     "DW News",
     "Guardian World",
     "NPR World"
@@ -392,15 +392,15 @@
   }
  ],
  "counts": {
-  "Al Jazeera English": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+  "Al Jazeera English": 15,
   "DW News": 15,
-  "France 24 English": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-  "Sky News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-  "WION": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-  "ABC News Australia": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-  "NBC News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-  "CBS News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-  "BBC World": 25,
+  "France 24 English": 15,
+  "Sky News": 15,
+  "WION": 15,
+  "ABC News Australia": 15,
+  "NBC News": 15,
+  "CBS News": 15,
+  "BBC World": 24,
   "BBC Science": 25,
   "Al Jazeera": 25,
   "NPR World": 10,
@@ -411,7 +411,7 @@
   "ScienceDaily Earth": 25,
   "Phys.org Earth": 25,
   "GDACS alerts": 25,
-  "USGS": 106,
+  "USGS": 109,
   "NASA EONET": 13,
   "NOAA SWPC": 8
  }
