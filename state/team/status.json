@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-15T18:00:04Z",
+  "updated": "2026-12-15T21:45:55Z",
   "run": {
-    "id": "20261215-175707",
+    "id": "20261215-214407",
     "mode": "trends scan (no video)",
-    "started": "2026-12-15T17:57:07Z",
+    "started": "2026-12-15T21:44:07Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T17:57:07Z",
-        "seconds": 20.3
+        "started": "2026-12-15T21:44:07Z",
+        "seconds": 5.4
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T17:57:27Z",
+        "started": "2026-12-15T21:44:12Z",
         "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T17:57:27Z",
-        "seconds": 156.4
+        "started": "2026-12-15T21:44:12Z",
+        "seconds": 102.9
       }
     ],
-    "ended": "2026-12-15T18:00:04Z",
-    "seconds": 177,
+    "ended": "2026-12-15T21:45:55Z",
+    "seconds": 109,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 20
+      "done": 23
     },
     "video": {
       "name": "Video Dev",
@@ -194,6 +194,17 @@
       "title": "",
       "seconds": 177,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261215-214407",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-15T21:44:07Z",
+      "ended": "2026-12-15T21:45:55Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 109,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -269,28 +280,16 @@
       "kind": "news site"
     },
     {
-      "title": "Super El Ni\u00f1o may double the chance of La Ni\u00f1a the following year, raising US Atlantic hurricane risk",
-      "score": 24,
-      "region": "Indonesia",
-      "sources": [
-        "Phys.org Earth"
-      ],
-      "lat": -2,
-      "lon": 118,
-      "link": "https://phys.org/news/2026-12-super-el-nio-chance-la.html",
-      "kind": "news site"
-    },
-    {
-      "title": "Record Heat in California\u2019s Coastal Waters",
+      "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 609 .",
       "score": 21,
-      "region": "California",
+      "region": "Pacific",
       "sources": [
-        "NASA"
+        "GDACS alerts"
       ],
-      "lat": 37,
-      "lon": -120,
-      "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-      "kind": "news site"
+      "lat": 0,
+      "lon": -160,
+      "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
+      "kind": "monitor"
     },
     {
       "title": "Space weather alert: Geomagnetic K-index of 4",
@@ -303,18 +302,6 @@
       "lon": null,
       "link": "https://www.swpc.noaa.gov/",
       "kind": "monitor"
-    },
-    {
-      "title": "Why the icebergs holding back Greenland's glaciers can suddenly break apart",
-      "score": 19,
-      "region": "Greenland",
-      "sources": [
-        "Phys.org Earth"
-      ],
-      "lat": 72,
-      "lon": -40,
-      "link": "https://phys.org/news/2026-12-icebergs-greenland-glaciers-suddenly.html",
-      "kind": "news site"
     },
     {
       "title": "Tropical cyclone in Indian Ocean makes meteorological history",
@@ -351,6 +338,30 @@
       "lon": 0,
       "link": "https://www.sciencedaily.com/releases/2026/11/261117033925.htm",
       "kind": "news site"
+    },
+    {
+      "title": "NASA warns this year's Monster El Ni\u00f1o could be even bigger than legendary 1997 event",
+      "score": 15,
+      "region": "",
+      "sources": [
+        "ScienceDaily Earth"
+      ],
+      "lat": null,
+      "lon": null,
+      "link": "https://www.sciencedaily.com/releases/2026/11/261114202227.htm",
+      "kind": "news site"
+    },
+    {
+      "title": "Cyclones Spinning in Opposite Directions",
+      "score": 14,
+      "region": "India",
+      "sources": [
+        "NASA"
+      ],
+      "lat": 21,
+      "lon": 78,
+      "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+      "kind": "news site"
     }
   ],
   "news_sources": {
@@ -372,9 +383,9 @@
     "NASA": 10,
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
-    "GDACS alerts": "failed: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max ret",
-    "USGS": 111,
-    "NASA EONET": "failed: HTTPSConnectionPool(host='eonet.gsfc.nasa.gov', port=443): M",
+    "GDACS alerts": 25,
+    "USGS": 116,
+    "NASA EONET": 13,
     "NOAA SWPC": 8
   },
   "social": {

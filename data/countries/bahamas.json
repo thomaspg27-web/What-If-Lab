@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "On January 19, 1977, wet snow flurries fell on Freeport, Grand Bahama, marking the only known snowfall in the history of the Bahamas.",
+   "source": "https://en.wikipedia.org/wiki/Cold_wave_of_January_1977",
+   "added": "2026-12-15",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "The limestone beneath the Great Bahama Bank is more than 4.5 kilometers thick, and during past ice ages these vast banks were dry land, so today's islands represent only a small fraction of their former extent.",
+   "source": "https://en.wikipedia.org/wiki/Bahama_Banks",
+   "added": "2026-12-15",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

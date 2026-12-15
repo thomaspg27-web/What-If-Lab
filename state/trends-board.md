@@ -1,4 +1,4 @@
-# Trends board 2026-12-15 17:57 UTC
+# Trends board 2026-12-15 21:44 UTC
 
 Read by the daily script task and the Trend Scout. Higher score = bigger effect on the planet.
 
@@ -8,26 +8,26 @@ NEWS DESK (scored for Earth impact):
 3. (24) Earth's core may be leaking a 4.5-billion-year-old secret [Hawaii] - ScienceDaily Earth
 4. (24) Hotter Australia faces fire, floods and drought [Australia] - Phys.org Earth
 5. (24) Researchers find evidence of explosive volcanic eruptions deep in the Pacific [Pacific] - Phys.org Earth
-6. (24) Super El Niño may double the chance of La Niña the following year, raising US Atlantic hurricane risk [Indonesia] - Phys.org Earth
-7. (21) Record Heat in California’s Coastal Waters [California] - NASA
-8. (20) Space weather alert: Geomagnetic K-index of 4 - NOAA SWPC
-9. (19) Why the icebergs holding back Greenland's glaciers can suddenly break apart [Greenland] - Phys.org Earth
-10. (18) Tropical cyclone in Indian Ocean makes meteorological history [India] - Guardian World
-11. (17) Earth's next ice age may have already begun. Global warming stopped it [Arctic] - ScienceDaily Earth
-12. (15) Antarctica’s ice cliffs are collapsing faster than expected, but there’s a twist [Antarctica] - ScienceDaily Earth
-13. (15) NASA warns this year's Monster El Niño could be even bigger than legendary 1997 event - ScienceDaily Earth
-14. (14) Cyclones Spinning in Opposite Directions [India] - NASA
-15. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
-16. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
-17. (13.6) M5.4 earthquake, 73 km ENE of Dingxi, China [China] - USGS
-18. (13.6) M5.4 earthquake, 199 km NW of Tobelo, Indonesia [Indonesia] - USGS
-19. (13.2) M5.3 earthquake, 268 km SSE of Tabiauan, Philippines [Philippines] - USGS
-20. (13) Raoni: Tireless defender of the Amazon dies aged 94 • FRANCE 24 English [Amazon] - France 24 English
-21. (13) Fiji town records no November rain for first time in 100 years - Phys.org Earth
-22. (12.8) M5.2 earthquake, South Sandwich Islands region - USGS
-23. (12.8) M5.2 earthquake, 77 km ENE of Hihifo, Tonga [Tonga] - USGS
-24. (12.8) M5.2 earthquake, 129 km ENE of Mocímboa, Mozambique - USGS
-25. (12.8) M5.2 earthquake, 8 km NNW of Minto, Alaska [Alaska] - USGS
+6. (21) Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 609 . [Pacific] - GDACS alerts
+7. (20) Space weather alert: Geomagnetic K-index of 4 - NOAA SWPC
+8. (18) Tropical cyclone in Indian Ocean makes meteorological history [India] - Guardian World
+9. (17) Earth's next ice age may have already begun. Global warming stopped it [Arctic] - ScienceDaily Earth
+10. (15) Antarctica’s ice cliffs are collapsing faster than expected, but there’s a twist [Antarctica] - ScienceDaily Earth
+11. (15) NASA warns this year's Monster El Niño could be even bigger than legendary 1997 event - ScienceDaily Earth
+12. (14) Cyclones Spinning in Opposite Directions [India] - NASA
+13. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
+14. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
+15. (13.6) M5.4 earthquake, 73 km ENE of Dingxi, China [China] - USGS
+16. (13.2) M5.3 earthquake, 24 km NW of Norsup, Vanuatu - USGS
+17. (13.2) M5.3 earthquake, 268 km SSE of Tabiauan, Philippines [Philippines] - USGS
+18. (13) Raoni: Tireless defender of the Amazon dies aged 94 • FRANCE 24 English [Amazon] - France 24 English
+19. (13) Fiji town records no November rain for first time in 100 years - Phys.org Earth
+20. (13) Tropical Cyclone Yani (Severe Storms) - NASA EONET
+21. (12.8) M5.2 earthquake, 77 km ENE of Hihifo, Tonga [Tonga] - USGS
+22. (12.8) M5.2 earthquake, 129 km ENE of Mocímboa, Mozambique - USGS
+23. (12.8) M5.2 earthquake, 8 km NNW of Minto, Alaska [Alaska] - USGS
+24. (12.4) M5.1 earthquake, 108 km WNW of Gizo, Solomon Islands - USGS
+25. (12.4) M5.1 earthquake, 5 km NE of San Andrés Paxtlán, Mexico [Mexico] - USGS
 
 SOCIAL DESK (trending on YouTube, TikTok, Instagram):
 - [TikTok, topic] Kilauea Episode 58 lava fountains: USGS said on Dec 14, 2026 that Episode 58 fountained about 500 feet for nearly six hours overnight Dec 13–14, and Euronews and the New York Post ran the footage the same day. Idea: What if Kilauea’s fountains never paused and rebuilt the Hawaiian chain in fast-forward—which island appears next?

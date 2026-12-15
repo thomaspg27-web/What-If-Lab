@@ -11,7 +11,17 @@
    "used_in": []
   }
  ],
- "news": [],
+ "news": [
+  {
+   "title": "M5.3 earthquake, 24 km NW of Norsup, Vanuatu",
+   "date": "2026-12-15",
+   "score": 13.2,
+   "sources": [
+    "USGS"
+   ],
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1"
+  }
+ ],
  "videos": [],
  "idea_title": "Mail a Letter Underwater"
 }

@@ -80,35 +80,19 @@
    ]
   },
   {
-   "title": "Super El Ni\u00f1o may double the chance of La Ni\u00f1a the following year, raising US Atlantic hurricane risk",
-   "text": "So far, this year's El Ni\u00f1o has been called one of the strongest on record, with flooding in California and Peru, extreme temperatures in the Pacific, and worsened drought and fires in places like the Amazon and Indonesia. While this El Ni\u00f1o is predicted to end in early 2027, a new weather concern may be on the horizon later next year. According to a new study published in the Proceedings of the N",
-   "source": "Phys.org Earth",
-   "kind": "news site",
-   "link": "https://phys.org/news/2026-12-super-el-nio-chance-la.html",
-   "when": "Mon, 14 Dec 2026 13:10:01 EST",
-   "score": 24,
-   "avoid": [],
-   "region": "Indonesia",
-   "lat": -2,
-   "lon": 118,
-   "sources": [
-    "Phys.org Earth"
-   ]
-  },
-  {
-   "title": "Record Heat in California\u2019s Coastal Waters",
-   "text": "El Ni\u00f1o\u2019s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
-   "source": "NASA",
-   "kind": "news site",
-   "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-   "when": "Mon, 14 Dec 2026 05:01:00 +0000",
+   "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 609 .",
+   "text": "From 11/12/2026 to 15/12/2026, a Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h) YANI-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 609 .",
+   "source": "GDACS alerts",
+   "kind": "monitor",
+   "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
+   "when": "Fri, 11 Dec 2026 20:21:00 GMT",
    "score": 21,
    "avoid": [],
-   "region": "California",
-   "lat": 37,
-   "lon": -120,
+   "region": "Pacific",
+   "lat": 0,
+   "lon": -160,
    "sources": [
-    "NASA"
+    "GDACS alerts"
    ]
   },
   {
@@ -124,22 +108,6 @@
    "region": "",
    "sources": [
     "NOAA SWPC"
-   ]
-  },
-  {
-   "title": "Why the icebergs holding back Greenland's glaciers can suddenly break apart",
-   "text": "Along the coast of Greenland, enormous glaciers flow slowly toward the sea, where towering walls of ice break off into fjords crowded with icebergs. These floating masses of ice may seem like they have one final act\u2014to drift away and melt\u2014but they serve a surprisingly important purpose: helping to slow further disintegration of the glaciers and loss of the Greenland ice sheet.",
-   "source": "Phys.org Earth",
-   "kind": "news site",
-   "link": "https://phys.org/news/2026-12-icebergs-greenland-glaciers-suddenly.html",
-   "when": "Mon, 14 Dec 2026 10:00:08 EST",
-   "score": 19,
-   "avoid": [],
-   "region": "Greenland",
-   "lat": 72,
-   "lon": -40,
-   "sources": [
-    "Phys.org Earth"
    ]
   },
   {
@@ -266,18 +234,18 @@
    ]
   },
   {
-   "title": "M5.4 earthquake, 199 km NW of Tobelo, Indonesia",
+   "title": "M5.3 earthquake, 24 km NW of Norsup, Vanuatu",
    "text": "",
    "source": "USGS",
    "kind": "monitor",
-   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ua",
-   "lat": 2.803,
-   "lon": 126.5693,
-   "when": "2026-12-12T11:20:40.920000+00:00",
-   "boost": 3.6000000000000014,
-   "score": 13.6,
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1",
+   "lat": -15.9244,
+   "lon": 167.218,
+   "when": "2026-12-15T19:12:27.705000+00:00",
+   "boost": 3.1999999999999993,
+   "score": 13.2,
    "avoid": [],
-   "region": "Indonesia",
+   "region": "",
    "sources": [
     "USGS"
    ]
@@ -330,20 +298,20 @@
    ]
   },
   {
-   "title": "M5.2 earthquake, South Sandwich Islands region",
-   "text": "",
-   "source": "USGS",
+   "title": "Tropical Cyclone Yani (Severe Storms)",
+   "text": "Severe Storms",
+   "source": "NASA EONET",
    "kind": "monitor",
-   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw",
-   "lat": -60.2123,
-   "lon": -27.3185,
-   "when": "2026-12-15T14:11:57.501000+00:00",
-   "boost": 2.8000000000000007,
-   "score": 12.8,
+   "link": "https://www.metoc.navy.mil/jtwc/products/sh0727.tcw",
+   "lon": -165.8,
+   "lat": -11.3,
+   "when": "2026-12-15T06:00:00Z",
+   "boost": 3,
+   "score": 13,
    "avoid": [],
    "region": "",
    "sources": [
-    "USGS"
+    "NASA EONET"
    ]
   },
   {
@@ -396,6 +364,40 @@
    "sources": [
     "USGS"
    ]
+  },
+  {
+   "title": "M5.1 earthquake, 108 km WNW of Gizo, Solomon Islands",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u639",
+   "lat": -7.5759,
+   "lon": 156.0153,
+   "when": "2026-12-14T04:55:58.474000+00:00",
+   "boost": 2.3999999999999986,
+   "score": 12.4,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.1 earthquake, 5 km NE of San Andr\u00e9s Paxtl\u00e1n, Mexico",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z",
+   "lat": 16.248,
+   "lon": -96.469,
+   "when": "2026-12-13T22:09:50.130000+00:00",
+   "boost": 2.3999999999999986,
+   "score": 12.4,
+   "avoid": [],
+   "region": "Mexico",
+   "sources": [
+    "USGS"
+   ]
   }
  ],
  "counts": {
@@ -417,9 +419,9 @@
   "NASA": 10,
   "ScienceDaily Earth": 25,
   "Phys.org Earth": 25,
-  "GDACS alerts": "failed: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max ret",
-  "USGS": 111,
-  "NASA EONET": "failed: HTTPSConnectionPool(host='eonet.gsfc.nasa.gov', port=443): M",
+  "GDACS alerts": 25,
+  "USGS": 116,
+  "NASA EONET": 13,
   "NOAA SWPC": 8
  }
 }
