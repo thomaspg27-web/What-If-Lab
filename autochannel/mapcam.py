@@ -46,24 +46,29 @@ CREDIT = ""        # filled once satellite imagery is used, for the description
 ZMAX = 600.0       # deepest zoom (360/zoom degrees across the frame); ~0.6 km across at 600
 
 
+_DEAD = set()  # sources that failed once this run: don't wait on them again
+
+
 def _wms(bbox, pw, ph):
     """Fetch a satellite picture of bbox (lon0, lat0, lon1, lat1) at pw x ph. Returns (PIL image, credit)."""
     import requests
     for credit, url, extra in SAT_SOURCES:
+        if url in _DEAD:
+            continue
         params = {"service": "WMS", "request": "GetMap", "version": "1.1.1", "styles": "", "srs": "EPSG:4326",
                   "format": "image/jpeg", "bbox": ",".join(f"{x:.5f}" for x in bbox),
                   "width": int(pw), "height": int(ph), **extra}
-        for attempt in range(3):
-            try:
-                r = requests.get(url, params=params, timeout=90,
-                                 headers={"User-Agent": "WhatIfLab-map/1.0 (educational videos)"})
-                if r.ok and r.headers.get("content-type", "").startswith("image"):
-                    return Image.open(io.BytesIO(r.content)).convert("RGB"), credit
-                print(f"    satellite: {url.split('/')[2]} said {r.status_code}")
-                break
-            except Exception as e:
-                print(f"    satellite: {url.split('/')[2]} failed ({e})")
-                time.sleep(2 * (attempt + 1))
+        t0 = time.time()
+        try:
+            r = requests.get(url, params=params, timeout=(10, 40),
+                             headers={"User-Agent": "WhatIfLab-map/1.0 (educational videos)"})
+            if r.ok and r.headers.get("content-type", "").startswith("image"):
+                print(f"    satellite: {url.split('/')[2]} {int(pw)}x{int(ph)} in {time.time() - t0:.0f} s")
+                return Image.open(io.BytesIO(r.content)).convert("RGB"), credit
+            print(f"    satellite: {url.split('/')[2]} said {r.status_code} {r.text[:120]!r}")
+        except Exception as e:
+            print(f"    satellite: {url.split('/')[2]} failed ({str(e)[:120]})")
+        _DEAD.add(url)
     return None, ""
 
 
@@ -101,7 +106,7 @@ class World:
         tex = Image.open(os.path.join(MAP_DIR, "earth.jpg")).convert("RGB")
         self.details = []
         if SATELLITE:
-            sat, credit = _wms((-180, -90, 180, 90), 8192, 4096)
+            sat, credit = _wms((-180, -90, 180, 90), 4096, 2048)
             if sat is not None:
                 tex = sat
                 self._credit(credit)
@@ -137,13 +142,13 @@ class World:
         pad = 1.9
         lon0, lon1 = lon - vw * pad / 2, lon + vw * pad / 2
         lat0, lat1 = max(-90.0, lat - vh * pad / 2 - 0.12 * vh), min(90.0, lat + vh * pad / 2)
-        for d in self.details:  # an earlier patch already covers this view sharply enough
-            b = d["bbox"]
-            if b[0] <= lon0 and b[2] >= lon1 and b[1] <= lat0 and b[3] >= lat1 and d["ppd"] >= 1.1 * self.w / vw:
-                return
         ppd = 1.25 * self.w / vw  # patch pixels per degree, a bit sharper than the screen
         pw, ph = (lon1 - lon0) * ppd, (lat1 - lat0) * ppd
         k = min(1.0, 4096 / max(pw, ph))
+        for d in self.details:  # an earlier patch already covers this view as sharply
+            b = d["bbox"]
+            if b[0] <= lon0 and b[2] >= lon1 and b[1] <= lat0 and b[3] >= lat1 and d["ppd"] >= 0.95 * ppd * k:
+                return
         pw, ph = max(64, pw * k), max(64, ph * k)
         img, credit = _wms((lon0, lat0, lon1, lat1), pw, ph)
         if img is None:
@@ -204,17 +209,25 @@ class World:
         cx = (lon + 180) * px + self.tw
         cy = (90 - lat) * px
         box = (cx - vw * px / 2, cy - vh * px / 2, cx + vw * px / 2, cy + vh * px / 2)
-        img = self.tex.transform((self.w, self.h), Image.EXTENT, box, Image.BILINEAR)
-        for d in sorted(self.details, key=lambda d: d["ppd"]):  # coarse first, sharpest on top
-            b = d["bbox"]
-            mid = (b[0] + b[2]) / 2
+        best, inside = None, False
+        for d in sorted(self.details, key=lambda d: -d["ppd"]):  # sharpest first
+            bb = d["bbox"]
+            mid = (bb[0] + bb[2]) / 2
             l = lon + min((-360, 0, 360), key=lambda k: abs(lon + k - mid))
             x0, x1, y0, y1 = l - vw / 2, l + vw / 2, lat - vh / 2, lat + vh / 2
-            if x1 < b[0] or x0 > b[2] or y1 < b[1] or y0 > b[3]:
+            if x1 < bb[0] or x0 > bb[2] or y1 < bb[1] or y0 > bb[3]:
                 continue
-            sx = d["img"].size[0] / (b[2] - b[0])
-            sy = d["img"].size[1] / (b[3] - b[1])
-            pbox = ((x0 - b[0]) * sx, (b[3] - y1) * sy, (x1 - b[0]) * sx, (b[3] - y0) * sy)
+            sx = d["img"].size[0] / (bb[2] - bb[0])
+            sy = d["img"].size[1] / (bb[3] - bb[1])
+            pbox = ((x0 - bb[0]) * sx, (bb[3] - y1) * sy, (x1 - bb[0]) * sx, (bb[3] - y0) * sy)
+            fx, fy = 0.07 * (bb[2] - bb[0]), 0.07 * (bb[3] - bb[1])  # feathered edge of the patch
+            if x0 >= bb[0] + fx and x1 <= bb[2] - fx and y0 >= bb[1] + fy and y1 <= bb[3] - fy:
+                return d["img"].transform((self.w, self.h), Image.EXTENT, pbox, Image.BILINEAR)
+            if best is None:
+                best = (d, pbox)
+        img = self.tex.transform((self.w, self.h), Image.EXTENT, box, Image.BILINEAR)
+        if best is not None:  # camera on its way in or out: blend the patch over the world map
+            d, pbox = best
             pi = d["img"].transform((self.w, self.h), Image.EXTENT, pbox, Image.BILINEAR)
             pm = d["mask"].transform((self.w, self.h), Image.EXTENT, pbox, Image.BILINEAR)
             img = Image.composite(pi, img, pm)
