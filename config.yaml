@@ -13,7 +13,8 @@ channel:
   niche: >
     A channel that teaches people about the world: surprising true facts about every country,
     what's happening to the planet right now (earthquakes, volcanoes, storms, ice, oceans),
-    and big "What if...?" science questions. Told like a satellite-map geography documentary
+    the world's most luxurious and craziest places and things (record hotels, gold vaults,
+    palaces, mega-projects) explained with real numbers, and big "What if...?" science questions. Told like a satellite-map geography documentary
     by a clear, curious narrator who makes each fact feel like something nobody has heard before.
   audience: "curious 13-35 year olds who scroll Shorts and TikTok"
   avoid: "medical or financial advice, real people, gore, fear-mongering, made-up facts, swearing, politics"
@@ -34,9 +35,11 @@ video:
   tts: "elevenlabs"              # grok | elevenlabs (needs ELEVENLABS_API_KEY secret; falls back to Grok)
   elevenlabs_voice_id: "MnXpgT0t34GbXS2z7PH2"   # the Voice ID from elevenlabs.io > Voice Library > your voice
   elevenlabs_model: "eleven_v4"     # the model Alan's ElevenLabs preview uses (multilingual_v2 sounded robotic)
-  elevenlabs_speed: 1.0       # 1.0 = the voice exactly as on the ElevenLabs site (speech_speed is for Grok)
+  elevenlabs_speed: 1.15      # faster than the site preview (1.0); ElevenLabs allows 0.7-1.2
+  voice_tempo: 1.22           # then sped up without changing pitch (eleven_v4 barely follows speed); aim 40-50 s
   speech_speed: 1.15
   visual_mode: "map"          # map = flying satellite map + country highlights + pop-in cards | images
+  photos: "real"              # real = real photos (Wikimedia Commons, Pexels) checked by Grok vision | ai = Grok pictures
   card_style: "photo-real, vivid, centered subject, plain background, no text, no letters"
   image_style: >
     clean educational documentary infographic, realistic satellite imagery and maps of Earth
@@ -69,6 +72,7 @@ models:
   ideas: "grok-4.3"           # fallback brainstorm if live search fails
   script: "claude-opus-5-5"   # Claude writes and fact-checks the script
   image: "grok-imagine-image"
+  vision: "grok-4.3"          # checks every real photo really shows the thing the scene talks about
   video: "grok-imagine-video-1.5-lite"   # cheapest Grok video model, 720p
 
 trends:
@@ -98,11 +102,42 @@ team:
   budget_per_video: 0.35      # Management warns the CEO if the estimate goes over
   min_queue: 3                # Management asks Trends for backup ideas when the queue is lower
 
+# Where each kind of post goes (owner's split, 2026-12-15).
+#   main:      3 videos a day -> YouTube Shorts + TikTok (not Instagram)
+#   instagram: 2 videos a day -> Instagram Reels only (their own videos)
+#   carousel:  1 photo post a day -> Instagram ("Places you have to visit in the world" + 5 places)
+#   spotlight: 1 photo post a day -> Instagram (one place: satellite cover + 19 real photos)
+lanes:
+  main:
+    queue: "queue"
+    platforms: ["youtube", "tiktok"]
+  instagram:
+    queue: "queue/instagram"
+    platforms: ["instagram"]
+    topic_hint: >
+      Luxury and crazy-but-true things around the world: record-breaking hotels, palaces,
+      private islands, gold vaults, supercars, mega-yachts, billion-dollar buildings, and the
+      stories behind them. Informative first: real numbers, where it is,
+      how it works, why it costs that much. No real living people, no brand logos, no money advice.
+
+carousel:
+  queue: "queue/carousels"
+  platforms: ["instagram"]
+  cover_text: "PLACES YOU HAVE TO VISIT IN THE WORLD"
+  places: 5
+  width: 1080
+  height: 1350              # Instagram portrait 4:5
+  photo_style: "breathtaking travel photograph, golden hour, ultra detailed, realistic, no text, no people in focus"   # only for the AI fallback
+
+spotlight:                  # "This might be the most beautiful part of our planet" + 19 photos of one place
+  queue: "queue/spotlights"
+  photos: 19                # Instagram allows 20 slides: 1 satellite cover + 19 photos
+
 publish:
   service: "uploadpost"       # uploadpost (recommended, posts public right away) | direct
   youtube: true
   tiktok: true
-  instagram: true             # Instagram Reels (needs a Creator or Business IG account)
+  instagram: true             # Instagram on/off switch; which posts go where is set in lanes: above
   youtube_privacy: "public"   # public | unlisted | private
   tiktok_privacy: "PUBLIC_TO_EVERYONE"
   # AI disclosure: both platforms require labeling realistic AI content.

@@ -28,7 +28,7 @@ def dry_assets(workdir, scenes, v):
     colors = [(40, 20, 90), (10, 70, 120), (120, 30, 60), (20, 100, 70), (90, 60, 10), (60, 10, 100), (10, 40, 40)]
     visuals = []
     for i, s in enumerate(scenes):
-        if v.get("visual_mode") == "map" and not s.get("card"):
+        if v.get("visual_mode") == "map" and not (s.get("card") or s.get("photo")):
             visuals.append(None)
             continue
         img = Image.new("RGB", (v["width"], v["height"]), colors[i % len(colors)])
@@ -89,7 +89,32 @@ def _voice(cfg, script, workdir):
         except Exception as e2:
             print(f"    Grok {v['voice_id']} failed ({e2}), using rex")
             words = grok.tts(full, narration, "rex", v.get("speech_speed", 1.0))
-    return narration, words
+    narration, words = _trim_lead(narration, words)
+    return _tempo(narration, words, float(v.get("voice_tempo", 1.0)))
+
+
+def _tempo(narration, words, tempo):
+    """Speed the finished voice up without changing its pitch (ffmpeg atempo)."""
+    if abs(tempo - 1.0) < 0.01:
+        return narration, words
+    tmp = narration + ".tempo.mp3"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", narration, "-filter:a", f"atempo={tempo:.3f}",
+                    "-c:a", "libmp3lame", "-q:a", "2", tmp], check=True)
+    os.replace(tmp, narration)
+    return narration, [(w, a / tempo, b / tempo) for w, a, b in words]
+
+
+def _trim_lead(narration, words, keep=0.05):
+    """Voice starts on the very first frame: cut any silence before the first word."""
+    if not words or words[0][1] <= keep + 0.05:
+        return narration, words
+    cut = words[0][1] - keep
+    tmp = narration + ".trim.mp3"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{cut:.3f}", "-i", narration,
+                    "-c:a", "libmp3lame", "-q:a", "2", tmp], check=True)
+    os.replace(tmp, narration)
+    print(f"    trimmed {cut:.2f} s of silence before the first word")
+    return narration, [(w, max(0.0, a - cut), max(0.0, b - cut)) for w, a, b in words]
 
 
 def _visuals(cfg, script, workdir, history, narration, words):
@@ -97,17 +122,29 @@ def _visuals(cfg, script, workdir, history, narration, words):
     from . import grok
     visuals = []
     if v.get("visual_mode") == "map":
+        real = v.get("photos", "real") == "real"
+        used, found = set(), []
         for i, s in enumerate(script["scenes"]):
             p = None
-            if s.get("card"):
-                p = os.path.join(workdir, f"card{i:02d}.png")
+            query = s.get("photo") or ""
+            if query or s.get("card"):
+                p = os.path.join(workdir, f"card{i:02d}.jpg")
                 try:
-                    grok.image(cfg["models"]["image"], f"{s['card']}. {v.get('card_style', '')}", p,
-                               aspect_ratio="4:3")
+                    if real:
+                        from . import photos
+                        hit = photos.find(cfg, query or s["card"], p, subject=query or s["card"],
+                                          ai_prompt=s.get("card") or query, aspect="4:3", used=used)
+                        found.append(hit)
+                    else:
+                        grok.image(cfg["models"]["image"], f"{s.get('card') or query}. {v.get('card_style', '')}", p,
+                                   aspect_ratio="4:3")
                 except Exception as e:  # the map still works without the picture
                     print(f"    card {i + 1} skipped: {e}")
                     p = None
             visuals.append(p)
+        credit = photos.credits_line(found) if real else ""
+        if credit:
+            script["photo_credits"] = credit
         script["style"] = "map"
         return visuals
 
@@ -156,6 +193,35 @@ def _visuals(cfg, script, workdir, history, narration, words):
     return visuals
 
 
+SURPRISE_LINE = "Wait till the end for the big surprise."
+WORLD_LINE = "Did you know this about our world?"
+
+
+def apply_variant(cfg, script, variant):
+    """A/B test (owner, 2026-12-15): one video a day promises a big surprise up front and asks
+    "Did you know this about our world?" at the end. The surprise is the script's closing twist,
+    a real fact about the topic, so the promise is always paid off."""
+    script = json.loads(json.dumps(script))
+    if variant != "surprise" or len(script.get("scenes", [])) < 4:
+        script["hook_variant"] = "standard"
+        return script
+    sc = script["scenes"]
+    first = sc[0]
+    sc.insert(1, {"narration": SURPRISE_LINE, "visual": first.get("visual", ""),
+                  "map": first.get("map"), "label": "BIG SURPRISE AT THE END",
+                  "card": "", "photo": "", "keywords": ["big surprise"]})
+    last = sc[-1]
+    sign = cfg["channel"].get("sign_off", "")
+    text = last["narration"].strip()
+    if sign and text.endswith(sign):
+        text = text[: -len(sign)].rstrip()
+    i = len(sc) - 1  # the surprise reveal is the last scene's twist; label it
+    last["narration"] = f"{text} {WORLD_LINE}" + (f" {sign}" if sign else "")
+    last["label"] = "THE SURPRISE"
+    script["hook_variant"] = "surprise"
+    return script
+
+
 def estimate_cost(cfg, script):
     """Rough dollars per video, so Management can keep the budget honest."""
     v = cfg["video"]
@@ -163,7 +229,7 @@ def estimate_cost(cfg, script):
     cost = 0.02  # trends + checker share
     cost += 0.05 if v.get("tts") == "elevenlabs" else 0.02
     if v.get("visual_mode") == "map":
-        cost += 0.02 * sum(1 for s in script.get("scenes", []) if s.get("card"))
+        cost += 0.02 * sum(1 for s in script.get("scenes", []) if s.get("card") or s.get("photo"))
     else:
         cost += 0.02 * n + 0.03 * 6 * int(v.get("animated_scenes", 0))
     return round(cost, 2)
@@ -176,21 +242,31 @@ def main():
     ap.add_argument("--script", help="with --dry-run: use this script file instead of the sample")
     ap.add_argument("--no-post", action="store_true")
     ap.add_argument("--script-file", default=os.environ.get("SCRIPT_FILE", ""), help="make this exact script (already checked), e.g. one the owner picked")
+    ap.add_argument("--variant", default=os.environ.get("VARIANT") or "standard", choices=["standard", "surprise"],
+                    help="A/B test: surprise = 'wait till the end for the big surprise' version")
+    ap.add_argument("--lane", default=os.environ.get("LANE") or "main",
+                    help="which lane in config.yaml (main = YouTube+TikTok, instagram = Instagram-only videos)")
     args = ap.parse_args()
 
     from .team import Team, health_check
     cfg = yaml.safe_load(open(args.config))
     v, pub, tm = cfg["video"], cfg["publish"], cfg.get("team", {})
+    lane = (cfg.get("lanes") or {}).get(args.lane) or {}
+    if args.lane != "main" and not lane:
+        raise SystemExit(f"Unknown lane '{args.lane}' (add it under lanes: in config.yaml)")
+    qdir = lane.get("queue", "queue")
+    if lane.get("topic_hint"):  # fresh scripts for this lane lean on its topics
+        cfg["channel"] = dict(cfg["channel"], niche=lane["topic_hint"].strip() + " " + cfg["channel"]["niche"])
     history = load("history.json", [])
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d-%H%M%S")
-    workdir = os.path.join("out", stamp)
+    workdir = os.path.join("out", stamp + ("" if args.lane == "main" else f"-{args.lane}"))
     os.makedirs(workdir, exist_ok=True)
     mode = "dry run" if args.dry_run else ("test (no posting)" if args.no_post else "live")
     team = Team(stamp, mode)
     paid = cfg.get("mode", "paid") != "free"
 
     # ---- CEO opens the run; Operations checks everyone can work ----------
-    team.say("ceo", f"Opening run {stamp} ({mode}). Operations, is everyone ready?", to="ops")
+    team.say("ceo", f"Opening run {stamp} ({mode}, {args.lane} lane). Operations, is everyone ready?", to="ops")
     with team.work("ops", "health", "Checking keys, tools and recent runs"):
         issues, qsize = health_check(team, cfg, history, args)
     if issues:
@@ -208,7 +284,7 @@ def main():
     from . import telegram
     with team.work("mgmt", "plan", "Reading owner commands and the queue"):
         control = telegram.process_commands(history) if not args.dry_run else {}
-        queue = sorted(glob.glob("queue/*.json"))
+        queue = sorted(glob.glob(os.path.join(qdir, "*.json")))
     if control.get("paused") and not args.no_post:
         team.say("mgmt", "Owner paused the channel from Telegram.", to="ceo", kind="alert")
         team.say("ceo", "Respecting the pause. No video this slot.")
@@ -286,6 +362,9 @@ def main():
             if control.get("topics"):
                 control["topics"].pop(0)
                 telegram.save_state(control)
+        script = apply_variant(cfg, script, args.variant)
+        if script.get("hook_variant") == "surprise":
+            team.say("mgmt", "A/B test: this one is the 'wait till the end for the big surprise' version.", to="video")
         team.set(topic=script.get("topic", ""), title=script["title"])
         team.say("video", f"Script locked: '{script['title']}' ({script.get('topic_type', 'science')}, "
                  f"{len(script['scenes'])} scenes).", to="ceo")
@@ -341,7 +420,12 @@ def main():
     else:
         team.say("ceo", "Signed off. Marketing, publish it.", to="mkt")
         from . import publish
-        platforms = [p for p in ("youtube", "tiktok", "instagram") if pub.get(p)]
+        wanted = lane.get("platforms") or ["youtube", "tiktok", "instagram"]
+        platforms = [p for p in ("youtube", "tiktok", "instagram") if pub.get(p) and p in wanted]
+        if not platforms:
+            team.say("mgmt", f"No platform is switched on for the {args.lane} lane. Nothing to post.", to="ceo", kind="alert")
+            team.finish("skipped", "no platforms for lane")
+            return
         with team.work("mkt", "post", "Posting to " + ", ".join(platforms)):
             try:
                 if pub.get("service", "uploadpost") == "uploadpost":
@@ -372,6 +456,7 @@ def main():
     if not args.dry_run:
         history.append({"date": stamp, "topic": script["topic"], "title": script["title"],
                         "style": script.get("style", ""), "topic_type": script.get("topic_type", "science"),
+                        "lane": args.lane, "hook_variant": script.get("hook_variant", "standard"),
                         "links": links})
         json.dump(history, open("history.json", "w"), indent=2)
     steps = team.status["run"]["steps"]

@@ -1,0 +1,247 @@
+{
+  "topic": "The New York Fed gold vault under Manhattan",
+  "topic_type": "luxury",
+  "title": "The Gold Under New York Isn't America's",
+  "description": "Around 6,300 tonnes of gold sit 80 feet under Manhattan, and almost none of it belongs to the US. Visuals and voice are AI-generated.",
+  "hashtags": [
+    "shorts",
+    "gold",
+    "newyork",
+    "luxury",
+    "geography",
+    "facts"
+  ],
+  "hook_text": "NOT AMERICA'S GOLD",
+  "headline": "The *gold* under New York",
+  "scenes": [
+    {
+      "narration": "Over 6,000 tonnes of gold sit under New York, and almost none of it is America's.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "United States of America",
+        "highlight": [
+          "United States of America"
+        ],
+        "color": "yellow"
+      },
+      "label": "UNDER NEW YORK",
+      "card": "stacked gold bars glowing in a dark vault",
+      "keywords": [
+        "6,000 tonnes"
+      ],
+      "photo": "gold bars stacked"
+    },
+    {
+      "narration": "It sits about 80 feet under the streets of Manhattan.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -74.01,
+          40.71,
+          40
+        ],
+        "highlight": [],
+        "color": "yellow"
+      },
+      "label": "80 FT DOWN",
+      "card": "Federal Reserve Bank of New York",
+      "keywords": [
+        "80 feet"
+      ],
+      "photo": "Federal Reserve Bank of New York"
+    },
+    {
+      "narration": "That's 50 feet below sea level, resting right on the island's bedrock.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -74.01,
+          40.71,
+          40
+        ],
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "BELOW SEA LEVEL",
+      "card": "cross-section of a city street above a deep vault carved into bedrock",
+      "keywords": [
+        "bedrock"
+      ],
+      "photo": "Lower Manhattan aerial"
+    },
+    {
+      "narration": "Inside are about 507,000 gold bars.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -74.01,
+          40.71,
+          40
+        ],
+        "highlight": [],
+        "color": "yellow"
+      },
+      "label": "507,000 BARS",
+      "card": "gold bars stacked",
+      "keywords": [
+        "507,000"
+      ],
+      "photo": "gold bullion bars"
+    },
+    {
+      "narration": "Together they weigh around 6,300 tonnes.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "United States of America",
+        "highlight": [
+          "United States of America"
+        ],
+        "color": "yellow"
+      },
+      "label": "6,300 TONNES",
+      "card": "tall stacks of gold bars inside steel mesh cages",
+      "keywords": [
+        "6,300"
+      ],
+      "photo": "gold bullion"
+    },
+    {
+      "narration": "But almost none of it belongs to America.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "orange"
+      },
+      "label": "NOT AMERICA'S",
+      "card": "Statue of Liberty",
+      "keywords": [
+        "none"
+      ],
+      "photo": "Statue of Liberty"
+    },
+    {
+      "narration": "Most of it is owned by foreign governments, central banks and international groups.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Atlantic Ocean",
+        "highlight": [],
+        "color": "orange"
+      },
+      "label": "FOREIGN GOLD",
+      "card": "",
+      "keywords": [
+        "foreign"
+      ],
+      "photo": ""
+    },
+    {
+      "narration": "They keep it here for free, and only pay a fee when bars are moved.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -74.01,
+          40.71,
+          40
+        ],
+        "highlight": [],
+        "color": "green"
+      },
+      "label": "FREE STORAGE",
+      "card": "gold bar",
+      "keywords": [
+        "free"
+      ],
+      "photo": "gold bar"
+    },
+    {
+      "narration": "Each bar weighs about 27 pounds, so the workers who move them wear metal shoe covers.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "United States of America",
+        "highlight": [
+          "United States of America"
+        ],
+        "color": "yellow"
+      },
+      "label": "27 LB EACH",
+      "card": "a single gold bar on a steel cart in a vault",
+      "keywords": [
+        "27 pounds"
+      ],
+      "photo": "gold bar"
+    },
+    {
+      "narration": "And the vault has no ordinary door.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -74.01,
+          40.71,
+          40
+        ],
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "NO DOOR",
+      "card": "",
+      "keywords": [
+        "door"
+      ],
+      "photo": ""
+    },
+    {
+      "narration": "The only entrance is guarded by a 90-ton steel cylinder that turns to seal it.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -74.01,
+          40.71,
+          40
+        ],
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "90 TONS",
+      "card": "massive round steel cylinder sealing a concrete vault entrance",
+      "keywords": [
+        "90-ton"
+      ],
+      "photo": "bank vault cylinder door"
+    },
+    {
+      "narration": "That cylinder sits inside a 140-ton frame of steel and concrete.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -74.01,
+          40.71,
+          40
+        ],
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "140-TON FRAME",
+      "card": "bank vault",
+      "keywords": [
+        "140-ton"
+      ],
+      "photo": "bank vault"
+    },
+    {
+      "narration": "The twist: no private person can store gold there, no matter how rich they are. If you want to learn more about the world, hit the follow button.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "yellow"
+      },
+      "label": "NOT FOR SALE",
+      "card": "gold bars",
+      "keywords": [
+        "rich"
+      ],
+      "photo": "gold bars"
+    }
+  ]
+}

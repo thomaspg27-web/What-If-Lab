@@ -13,7 +13,7 @@ SCRIPT_SCHEMA = {
     "required": ["topic", "title", "description", "hashtags", "headline", "hook_text", "scenes"],
     "properties": {
         "topic": {"type": "string"},
-        "topic_type": {"type": "string", "enum": ["science", "world", "conspiracy"],
+        "topic_type": {"type": "string", "enum": ["science", "world", "conspiracy", "luxury"],
                        "description": "Which Trends desk the idea came from"},
         "title": {"type": "string", "description": "Under 70 chars, curiosity-gap title"},
         "description": {"type": "string"},
@@ -43,7 +43,8 @@ SCRIPT_SCHEMA = {
                         },
                     },
                     "label": {"type": "string", "description": "1-3 word caps label that pops in at the top"},
-                    "card": {"type": "string", "description": "Optional picture prompt that pops in over the map; empty for none"},
+                    "photo": {"type": "string", "description": "Search words for a REAL photo of exactly what this scene names (e.g. 'Burj Al Arab', 'Palm Jumeirah aerial', 'gold bars vault'); empty for none"},
+                    "card": {"type": "string", "description": "Fallback picture prompt if no real photo fits; empty for none"},
                 },
             },
         },
@@ -55,8 +56,11 @@ MAP_RULES = """- FAST map style: every scene is ONE sentence (about 3 seconds). 
 - map: focus = a real country, continent or ocean (or "World"); highlight = 0-4 real
   countries that light up; color = the fill colour. Move to a new place most scenes.
 - label: 1-3 words in caps that pop in at the top (a place, a number, a punchline).
-- card: in about every other scene, a short prompt for a picture that pops in over the map
-  (a photo-real object, animal or event, no text, no real people). Empty string otherwise.
+- photo: in at least 10 of the scenes, 1-4 search words for a REAL photo of exactly the place
+  or thing that sentence names (a landmark, a building, an object, an animal), e.g.
+  "Burj Al Arab", "Palm Jumeirah aerial", "gold bars vault". It must fit the sentence: no
+  random or silly pictures, no people's faces, no logos. Empty string when nothing fits.
+- card: the same thing as a short picture description, used only if no real photo is found.
 """
 
 
@@ -94,14 +98,16 @@ Format (every video follows it, it is our brand):
 
 Rules:
 - Exactly {v['scenes']} scenes, about {words} words of narration in total.
-- Scene 1 narration is the hook: a mystery or surprising claim, under 2 seconds to grasp. No greeting.
+- Scene 1 narration is the hook: the single most shocking fact or question of the whole video,
+  at most 12 words, no slow setup, no greeting (viewers decide in 3 seconds). Scene 1 MUST have
+  a photo of the most striking thing in the video: it fills the screen from the first frame.
 - Voice: a clear, curious documentary narrator. Not jokey. Every scene teaches one real fact
   (a number, a place, a cause) and makes the viewer want the next one: open questions,
   "but here's what almost nobody knows", reveals. Make it feel like information nobody has heard.
 - Clean: no swearing, no gore, no politics, no real living people.
 - Every claim must be scientifically accurate; say "scientists think" where it is uncertain.
   For fictional premises (aliens), keep the consequences grounded in real physics and biology.
-- topic_type: science, world or conspiracy (from the idea's desk).
+- topic_type: science, world, conspiracy or luxury (from the idea's desk).
 - Conspiracy topics are framed as "What if X were actually true?": play out the premise
   with real physics, make clear it is a hypothetical, and land on what the evidence really
   shows. Never claim or imply the theory is true. Never touch health, vaccines, elections,

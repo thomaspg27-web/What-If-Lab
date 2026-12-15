@@ -45,7 +45,7 @@ def package(cfg, script, team=None):
 
     desc = script.get("description", "").strip()
     if "AI-generated" not in desc and "AI generated" not in desc:
-        desc += " Visuals and voice are AI-generated."
+        desc += " Voice and maps are AI-generated."
     cta = m.get("cta", "")
     if cta and cta not in desc:
         desc += "\n\n" + cta
@@ -55,6 +55,8 @@ def package(cfg, script, team=None):
             desc += "\n\n" + note
             notes.append("added the 'hypothetical' note for a conspiracy topic")
 
+    if script.get("photo_credits") and script["photo_credits"] not in desc:
+        desc += "\n\n" + script["photo_credits"]
     script.update(title=title, hashtags=tags, description=desc)
     script["captions"] = {
         "youtube": title,

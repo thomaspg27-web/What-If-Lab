@@ -1,7 +1,15 @@
 # Script guide (daily script task)
 
-Write new scripts into `queue/` as JSON files named `NNN-short-slug.json` (continue the numbering).
-Check `history.json`, `queue/` (including `queue/hold/`) and `queue/done/` so no topic repeats.
+Every day write:
+- **3 videos for YouTube + TikTok** into `queue/` (`NNN-short-slug.json`, continue the numbering).
+- **2 videos for Instagram** into `queue/instagram/` (same JSON and style, their own topics,
+  leaning on luxury and crazy-but-true things, see "Luxury desk" below). Never reuse a topic
+  that went to YouTube, and the other way round.
+- **1 carousel for Instagram** into `queue/carousels/` ("Places you have to visit in the world",
+  see "Carousel" at the end).
+- **1 spotlight carousel for Instagram** into `queue/spotlights/` (see "Spotlight" at the end).
+Keep each queue at 9 or fewer. Check `history.json`, `state/carousels.json`, every queue folder
+(including `queue/hold/`) and `queue/done/` so no topic or place repeats.
 
 ## The brand: teach people about the world
 - Look: FAST satellite world-map explainer. The camera flies place to place, countries light
@@ -12,12 +20,18 @@ Check `history.json`, `queue/` (including `queue/hold/`) and `queue/done/` so no
   Clean: no swearing, no politics, no real living people.
 - Topics: (1) a surprising fact about a country (use `data/countries/`), (2) what's happening
   to the planet right now (use `state/trends-board.md`), (3) big What If science questions.
-- Length: 130-160 words, 13 scenes of ONE sentence each, 45-60 seconds.
+- Length: 130-160 words, 13 scenes of ONE short sentence each, about 40-50 seconds (voice runs at 1.1x).
 
 ## Script shape (13 scenes)
-1. Hook: a mystery or surprising claim. No greeting.
+1. Hook (owner, 2026-12-15: half the viewers left after 4 s on the first reel): the single most
+   shocking fact or question of the whole video, in at most 12 words, said in the first 3 seconds.
+   Never a slow setup ("Almost nine tenths of..."), never a greeting. Scene 1 MUST have a `photo`
+   of the most striking thing in the video: it fills the whole screen from the first frame.
+   `hook_text` (2-4 words) is on screen from frame 1.
 2-12. Real facts on the map, each one opening the next question. Visit real places.
-13. A twist (a true fact nobody expects), a payoff tied to the hook, then exactly:
+13. A twist (a true fact nobody expects, strong enough to be "the big surprise": one video a
+    day is an A/B test that promises a big surprise at the start, and this twist pays it off),
+    a payoff tied to the hook, then exactly:
     "If you want to learn more about the world, hit the follow button."
 
 See `queue/countries/` for 10 finished examples.
@@ -33,18 +47,28 @@ See `queue/countries/` for 10 finished examples.
                           "highlight": ["0-4 real country names, e.g. United States of America"],
                           "color": "purple|red|orange|green|blue|yellow"},
                   "label": "1-3 CAPS words, e.g. 71% WATER",
-                  "card": "picture prompt for about every other scene (photo-real, no text, no real people), else empty",
+                  "photo": "search words for a REAL photo of exactly what the sentence names, in 10+ of 13 scenes, e.g. Burj Al Arab",
+                  "card": "the same as a short picture description (fallback if no real photo is found), else empty",
                   "keywords": ["1-2 exact words from narration to flash yellow"]}]}
 
 See queue/000-aliens-invade.json for a full example.
 
 ## Rules
 - Move to a new place most scenes so the camera keeps flying. Use real country names.
+- Photos (owner, 2026-12-15): lots of REAL photos of the exact place or thing being talked
+  about, in at least 10 of 13 scenes. The pipeline finds them on Wikimedia Commons and Pexels
+  and checks each one with Grok vision. Name concrete things ("Burj Al Arab", "Lake Como
+  villas"), never vague ideas ("wealth", "success"). No random or silly pictures.
 - Facts must be accurate; hedge with "scientists think" when uncertain.
 - No medical or financial advice, no real living people, no gore.
 
 ## Topic desks (set by the Trends department)
-Mix three kinds of topics and set `"topic_type"` in the JSON to `science`, `world` or `conspiracy`:
+Mix four kinds of topics and set `"topic_type"` in the JSON to `science`, `world`, `conspiracy` or `luxury`:
+- **luxury**: the world's most luxurious and craziest real places and things, told as a lesson
+  with real numbers: record hotels, gold vaults, palaces, man-made islands, mega-yachts, the
+  most expensive buildings. Where it is on the map, how it works, why it costs that much, and
+  a twist. Informative, not bragging. No real living people, no brand logos or ads, no money
+  advice. About 1 in 3 YouTube videos and most Instagram videos.
 - **science**: crazy premises told with real physics and biology (most videos).
 - **world**: something happening around the world right now turned into a What If
   (a volcano wakes up, a record heatwave, a new space launch). No elections, wars or recent deaths.
@@ -64,3 +88,23 @@ Base at least one of each day's scripts on it.
 it, and the videos made about it. Trends adds sourced facts every 4 hours (`verified: false`
 until a script using them passes the fact check). When you write a country video, add any new
 fact you used and list the script under `videos`.
+
+## Carousel (Instagram photo post, 1 a day)
+Slide 1 says "PLACES YOU HAVE TO VISIT IN THE WORLD". Slides 2-6 are one place each, with a
+photo-real picture, the name, the country and one true sentence. Mix stunning nature, luxury
+and crazy places, all in different countries. JSON in `queue/carousels/NNN-slug.json`:
+{"topic": "short theme", "caption": "2 short lines ending with a question", "hashtags": [6-10, no #],
+ "cover_photo": "picture prompt for the cover",
+ "places": [5 x {"name": "Hallstatt", "country": "Austria",
+                 "line": "one true, specific sentence under 16 words",
+                 "photo": "picture prompt: the place, view, time of day, no people, no text"}]}
+
+## Spotlight (Instagram photo post, 1 a day)
+Cover: satellite globe + a photo + "THIS MIGHT BE THE MOST BEAUTIFUL PART OF OUR PLANET", then 19
+real photos of ONE breathtaking place, taken from its Wikimedia Commons category and checked by
+Grok vision. Pick places with hundreds of photos on Commons (national parks, islands, lakes,
+mountain ranges, famous natural sites). JSON in `queue/spotlights/NNN-slug.json`:
+{"type": "spotlight", "place": "Lofoten", "country": "Norway", "lat": 68.2, "lon": 14.0,
+ "category": "exact Wikimedia Commons category, e.g. Lofoten",
+ "caption": "3-5 short sentences: what and where it is, how it formed or its story, one surprising true fact, ending exactly: Have you visited here?",
+ "hashtags": [8-12, no #]}
