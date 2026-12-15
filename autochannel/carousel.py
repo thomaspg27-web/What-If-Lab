@@ -384,7 +384,7 @@ def make_spotlight(cfg, plan, workdir, dry=False, n_photos=19, w=1080, h=1350, b
             print(f"    pexels failed: {e}")
     # Rate up to ~3x as many photos as needed, keep the best (score >= 7), best first.
     rated, misses, switched, k = [], 0, False, 0
-    budget = n_photos * 3 + 6
+    budget = n_photos * 4 + 6
     while k < len(cands) and budget > 0 and sum(1 for r in rated if r["score"] >= 8) < n_photos:
         c = cands[k]
         k += 1
