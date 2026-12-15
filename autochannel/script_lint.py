@@ -3,7 +3,7 @@
     python -m autochannel.script_lint queue/016-something.json [more.json ...]
 
 Exits 1 if a script has a hard problem (FAIL). WARN lines are worth fixing but don't block.
-Rules adapted from fahniazz/claude-shorts-skills (MIT): no filler, hook first, twist at the end,
+Rules adapted from fahniazz/claude-shorts-skills (MIT): no filler, hook first, a natural ending,
 and never reuse the hook or closing frame of the last 3 videos.
 """
 import glob
@@ -36,7 +36,7 @@ def _frame(text, n=4):
     return " ".join(ws[:n])
 
 
-def _twist(script):
+def _ending(script):
     last = script["scenes"][-1]["narration"].replace(SIGN_OFF, "").strip()
     return last
 
@@ -80,11 +80,13 @@ def lint(script, recent=()):
     last = scenes[-1].get("narration", "")
     if SIGN_OFF not in last:
         fails.append("last scene does not end with the follow line")
-    twist = _twist(script)
-    if not twist:
-        fails.append("last scene has no twist before the follow line")
-    elif len(words(twist)) > 22:
-        warns.append(f"twist + payoff is {len(words(twist))} words; keep the surprise short and near the end")
+    ending = _ending(script)
+    if not ending:
+        fails.append("last scene has no closing line before the follow line")
+    # Owner, 2026-12-15: an announced "Twist:" sounds artificial. End naturally.
+    for i, s in enumerate(scenes, 1):
+        if re.search(r"(?i)\btwist\b|\bbut wait\b", s.get("narration", "")):
+            fails.append(f"scene {i} announces a twist; say the fact plainly: \"{s.get('narration', '')}\"")
 
     # No filler: every scene should carry a number, a place or a named thing.
     for i, s in enumerate(scenes, 1):
@@ -112,8 +114,8 @@ def lint(script, recent=()):
             continue
         if _frame(rs[0].get("narration", "")) == _frame(hook):
             fails.append(f"hook opens like a recent video ('{_frame(hook)}...', see \"{r.get('title', '')}\")")
-        if twist and _frame(_twist(r)) == _frame(twist):
-            fails.append(f"twist opens like a recent video ('{_frame(twist)}...', see \"{r.get('title', '')}\")")
+        if ending and _frame(_ending(r)) == _frame(ending):
+            fails.append(f"ending opens like a recent video ('{_frame(ending)}...', see \"{r.get('title', '')}\")")
         if r.get("hook_text", "").strip().upper() == script.get("hook_text", "").strip().upper():
             fails.append(f"hook_text is the same as \"{r.get('title', '')}\"")
     return fails, warns

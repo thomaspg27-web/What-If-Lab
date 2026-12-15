@@ -29,9 +29,11 @@ Keep each queue at 9 or fewer. Check `history.json`, `state/carousels.json`, eve
    of the most striking thing in the video: it fills the whole screen from the first frame.
    `hook_text` (2-4 words) is on screen from frame 1.
 2-12. Real facts on the map, each one opening the next question. Visit real places.
-13. A twist (a true fact nobody expects, strong enough to be "the big surprise": one video a
-    day is an A/B test that promises a big surprise at the start, and this twist pays it off),
-    a payoff tied to the hook, then exactly:
+13. A natural ending (owner, 2026-12-15: a forced "Twist:" sounds artificial and out of place).
+    Close on the most interesting fact the story has been building to, said plainly like the
+    rest of the narration, never announced ("Twist:", "here's the twist", "but wait"). It should
+    feel like the story's last step, not a bolted-on surprise (one video a day is an A/B test that
+    promises a big surprise at the start; this fact pays it off). Then a payoff tied to the hook, then exactly:
     "If you want to learn more about the world, hit the follow button."
 
 See `queue/countries/` for 10 finished examples.
@@ -46,15 +48,15 @@ Adapted from the claude-shorts-skills writing rules (MIT).
    rules that fit our format; never copy anyone's content.
 2. **Idea filter.** Drop an idea unless: the viewer already knows the place or thing; the video
    removes or reveals ONE hidden condition behind it; two questions fall out of it that the viewer
-   will guess at; and at least one answer is a true twist most people would guess wrong.
+   will guess at; and at least one answer surprises most people (said plainly, never labelled a twist).
 3. **No filler.** Every scene gives something new: a number, a place, a cause or a result. Cut lines
    everybody knows, repeats, size words without the number ("huge", "tons of"), hype without a fact,
    and AI tells ("delve", "game-changer", "buckle up", lists of three).
-4. **No repeats.** The hook, the twist and `hook_text` must not open the same way as the last 3
+4. **No repeats.** The hook, the ending and `hook_text` must not open the same way as the last 3
    scripts (queue + done). "What if" alone doesn't count; "What if you..." three times in a row does.
 5. **Lint it:** `python -m autochannel.script_lint queue/NNN-slug.json`. Fix every FAIL; fix WARNs
    unless there is a good reason.
-6. **Score it** 0-10 on: hook (x2), substance (x2), curiosity chain (x1.5), ending/twist (x1.5),
+6. **Score it** 0-10 on: hook (x2), substance (x2), curiosity chain (x1.5), natural ending (x1.5),
    picturable (x1), voice (x1), originality (x1). Queue it only at a weighted 8.0+, substance 8+
    and nothing under 6; otherwise apply the 3 best fixes and score again. (The pipeline's checker
    uses the same rubric, see `autochannel/checker.py`.)
@@ -90,7 +92,7 @@ Mix four kinds of topics and set `"topic_type"` in the JSON to `science`, `world
 - **luxury**: the world's most luxurious and craziest real places and things, told as a lesson
   with real numbers: record hotels, gold vaults, palaces, man-made islands, mega-yachts, the
   most expensive buildings. Where it is on the map, how it works, why it costs that much, and
-  a twist. Informative, not bragging. No real living people, no brand logos or ads, no money
+  a surprising last fact. Informative, not bragging. No real living people, no brand logos or ads, no money
   advice. About 1 in 3 YouTube videos and most Instagram videos.
 - **science**: crazy premises told with real physics and biology (most videos).
 - **world**: something happening around the world right now turned into a What If

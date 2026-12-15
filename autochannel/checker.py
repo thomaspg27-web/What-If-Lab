@@ -21,8 +21,8 @@ RUBRIC = {
                        "nothing everybody already knows"),
     "curiosity": (1.5, "each answer opens the next question ('so why...?', 'but...'); a number is explained a "
                        "line later; the viewer always has a reason to stay for the next scene"),
-    "ending": (1.5, "the twist is a true fact nobody expects, set up earlier, said in the last scene in few "
-                    "words, and the payoff ties back to the hook so the video loops"),
+    "ending": (1.5, "ends naturally on the most interesting fact the story was building to, said plainly "
+                    "(never announced as a 'twist' or bolted on), and the payoff ties back to the hook"),
     "picturable": (1.0, "every scene has one clear map move or real photo of exactly what it names"),
     "voice": (1.0, "sounds spoken: short words, clear and curious, no AI tells ('delve', 'game-changer', "
                    "lists of three, 'buckle up')"),
@@ -56,7 +56,7 @@ def passes(scores):
 
 def _prompt(cfg, script, lint_notes, recent):
     rubric = "\n".join(f"- {k} (x{w}): 10 = {desc}" for k, (w, desc) in RUBRIC.items())
-    recent_lines = "\n".join(f"- hook: \"{r['scenes'][0]['narration']}\" | ending: \"{script_lint._twist(r)}\""
+    recent_lines = "\n".join(f"- hook: \"{r['scenes'][0]['narration']}\" | ending: \"{script_lint._ending(r)}\""
                              for r in recent if r.get("scenes")) or "- none"
     lessons = ""
     if os.path.exists("state/lessons.md"):
@@ -74,8 +74,8 @@ Review this script JSON strictly.
 4. Score the ORIGINAL script 0-10 on each line of this rubric:
 {rubric}
    Pass = weighted total >= {GATE_TOTAL}, substance >= {GATE_SUBSTANCE}, nothing below {GATE_FLOOR}.
-5. Then improve it: apply the 3 most valuable fixes (rewrite lines, cut filler, sharpen the hook and
-   twist). Keep the same topic, scene count and JSON structure, and keep the last line
+5. Then improve it: apply the 3 most valuable fixes (rewrite lines, cut filler, sharpen the hook,
+   make the ending flow from the story; remove any "Twist:" label). Keep the same topic, scene count and JSON structure, and keep the last line
    "{cfg['channel'].get('sign_off', '')}" exactly.
 
 The automatic linter found: {json.dumps(lint_notes) if lint_notes else "nothing"}

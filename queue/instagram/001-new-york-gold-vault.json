@@ -229,7 +229,7 @@
       "photo": "bank vault"
     },
     {
-      "narration": "The twist: no private person can store gold there, no matter how rich they are. If you want to learn more about the world, hit the follow button.",
+      "narration": "No private person can store gold there, no matter how rich they are. If you want to learn more about the world, hit the follow button.",
       "visual": "satellite map",
       "map": {
         "focus": "World",
