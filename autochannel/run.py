@@ -421,6 +421,8 @@ def main():
         team.say("ceo", "Signed off. Marketing, publish it.", to="mkt")
         from . import publish
         wanted = lane.get("platforms") or ["youtube", "tiktok", "instagram"]
+        if os.environ.get("PLATFORMS"):  # one-off override from the Run workflow form
+            wanted = [p.strip().lower() for p in os.environ["PLATFORMS"].split(",") if p.strip()]
         platforms = [p for p in ("youtube", "tiktok", "instagram") if pub.get(p) and p in wanted]
         if not platforms:
             team.say("mgmt", f"No platform is switched on for the {args.lane} lane. Nothing to post.", to="ceo", kind="alert")

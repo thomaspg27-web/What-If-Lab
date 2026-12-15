@@ -24,6 +24,10 @@ on:
         description: "Optional: make this exact script file, e.g. queue/countries/07-gabon.json"
         type: string
         default: ""
+      platforms:
+        description: "Optional one-off override, e.g. youtube,instagram (default: the lane's platforms)"
+        type: string
+        default: ""
       variant:
         description: "A/B test version of the video"
         type: choice
@@ -77,6 +81,7 @@ jobs:
           LANE: ${{ steps.lane.outputs.lane }}
           PYTHONUNBUFFERED: "1"
           VARIANT: ${{ steps.lane.outputs.variant }}
+          PLATFORMS: ${{ github.event.inputs.platforms }}
           WIKIMEDIA_CONTACT: ${{ secrets.WIKIMEDIA_CONTACT }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
