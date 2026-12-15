@@ -24,6 +24,13 @@ jobs:
           XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: python -m autochannel.trends_scan
+      - name: Learn from our videos' 7-day stats
+        if: always()
+        env:
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          YOUTUBE_CHANNEL_ID: ${{ vars.YOUTUBE_CHANNEL_ID }}
+        run: python -m autochannel.lessons
       - name: Save the board
         if: always()
         run: |

@@ -64,6 +64,21 @@ MAP_RULES = """- FAST map style: every scene is ONE sentence (about 3 seconds). 
 """
 
 
+def _recent_frames(n=3):
+    """The hooks and endings of the last few scripts, so a new one doesn't reuse the same frame."""
+    from . import script_lint
+    rows = [f'- hook: "{r["scenes"][0]["narration"]}" | ending: "{script_lint._twist(r)}"'
+            for r in script_lint.recent_scripts(n=n) if r.get("scenes")]
+    return ("Recent videos (do not open the hook or the ending the same way):\n" + "\n".join(rows) + "\n") if rows else ""
+
+
+def _lessons():
+    """Lessons from our own videos' 7-day stats (written by autochannel.lessons)."""
+    if not os.path.exists("state/lessons.md"):
+        return ""
+    return "What our own published videos taught us (follow it):\n" + open("state/lessons.md").read()[:3000] + "\n"
+
+
 def brainstorm(cfg, history):
     ch = cfg["channel"]
     recent = ", ".join(h["topic"] for h in history[-60:]) or "none yet"
@@ -92,6 +107,11 @@ Ideas from our trend researcher:
 {ideas}
 
 Pick the idea that teaches the most surprising true thing about the world, then write the video.
+Idea filter (drop an idea that fails any): (1) the viewer already knows the place or thing,
+(2) the video removes or reveals ONE hidden condition behind it ("what if the Moon's pull
+stopped", "why this town has no roads"), (3) two questions fall out of it that the viewer will
+guess at, (4) at least one answer is a true twist most people would guess wrong.
+{_recent_frames()}{_lessons()}
 
 Format (every video follows it, it is our brand):
 {ch.get('format', '')}
@@ -104,6 +124,12 @@ Rules:
 - Voice: a clear, curious documentary narrator. Not jokey. Every scene teaches one real fact
   (a number, a place, a cause) and makes the viewer want the next one: open questions,
   "but here's what almost nobody knows", reveals. Make it feel like information nobody has heard.
+- No filler: every scene gives something new (a number, a place, a cause or a result). Cut lines
+  everybody already knows, lines that repeat an earlier one, size words without the number
+  ("huge", "tons of", "super strong"), hype with no fact behind it, and AI tells ("delve",
+  "game-changer", "buckle up", lists of three).
+- The twist is the surprise, set up earlier and said in few words in the last scene, and the
+  payoff loops back to the hook. Hook and ending must NOT open the same way as the recent videos above.
 - Clean: no swearing, no gore, no politics, no real living people.
 - Every claim must be scientifically accurate; say "scientists think" where it is uncertain.
   For fictional premises (aliens), keep the consequences grounded in real physics and biology.

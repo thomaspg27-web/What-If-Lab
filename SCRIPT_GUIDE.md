@@ -36,6 +36,26 @@ Keep each queue at 9 or fewer. Check `history.json`, `state/carousels.json`, eve
 
 See `queue/countries/` for 10 finished examples.
 
+## Quality gate (every script, before it goes in a queue)
+Adapted from the claude-shorts-skills writing rules (MIT).
+1. **Read `state/lessons.md` first** (if it exists). It is rebuilt from our own videos' 7-day
+   YouTube stats: which desks, hooks and A/B variants actually got views. Follow its GOLD lines,
+   avoid its ANTI line.
+2. **Idea filter.** Drop an idea unless: the viewer already knows the place or thing; the video
+   removes or reveals ONE hidden condition behind it; two questions fall out of it that the viewer
+   will guess at; and at least one answer is a true twist most people would guess wrong.
+3. **No filler.** Every scene gives something new: a number, a place, a cause or a result. Cut lines
+   everybody knows, repeats, size words without the number ("huge", "tons of"), hype without a fact,
+   and AI tells ("delve", "game-changer", "buckle up", lists of three).
+4. **No repeats.** The hook, the twist and `hook_text` must not open the same way as the last 3
+   scripts (queue + done). "What if" alone doesn't count; "What if you..." three times in a row does.
+5. **Lint it:** `python -m autochannel.script_lint queue/NNN-slug.json`. Fix every FAIL; fix WARNs
+   unless there is a good reason.
+6. **Score it** 0-10 on: hook (x2), substance (x2), curiosity chain (x1.5), ending/twist (x1.5),
+   picturable (x1), voice (x1), originality (x1). Queue it only at a weighted 8.0+, substance 8+
+   and nothing under 6; otherwise apply the 3 best fixes and score again. (The pipeline's checker
+   uses the same rubric, see `autochannel/checker.py`.)
+
 ## JSON format
 {"topic": "...", "title": "under 70 chars, curiosity gap",
  "description": "2 sentences. Visuals and voice are AI-generated.",
