@@ -1,0 +1,56 @@
+{
+  "topic": "Luxury escapes",
+  "caption": "The places luxury travelers keep going back to.\nWhich one would you pick?",
+  "hashtags": [
+    "luxurytravel",
+    "travel",
+    "bucketlist",
+    "luxury",
+    "travelgram",
+    "placestovisit",
+    "wanderlust"
+  ],
+  "cover_photo": "overwater villas on a calm turquoise lagoon at sunset",
+  "places": [
+    {
+      "name": "Maldives",
+      "country": "Maldives",
+      "line": "Average ground level is about 1.5 metres, the lowest country on Earth.",
+      "photo": "overwater villas over a turquoise lagoon from above",
+      "lat": 3.2,
+      "lon": 73.22
+    },
+    {
+      "name": "Bora Bora",
+      "country": "French Polynesia",
+      "line": "A coral reef rings the lagoon around an old volcano.",
+      "photo": "green volcanic peak rising over a turquoise lagoon",
+      "lat": -16.5,
+      "lon": -151.74
+    },
+    {
+      "name": "Santorini",
+      "country": "Greece",
+      "line": "Its cliffs are the rim of a volcano that erupted about 3,600 years ago.",
+      "photo": "white cliffside village with blue domes above the sea at sunset",
+      "lat": 36.393,
+      "lon": 25.461
+    },
+    {
+      "name": "Petra",
+      "country": "Jordan",
+      "line": "The Treasury was carved straight into the cliff about 2,000 years ago.",
+      "photo": "rose-red temple facade carved into a sandstone cliff",
+      "lat": 30.329,
+      "lon": 35.444
+    },
+    {
+      "name": "Lake Como",
+      "country": "Italy",
+      "line": "It's over 400 metres deep, one of the deepest lakes in Europe.",
+      "photo": "elegant lakeside villas and gardens on a deep blue alpine lake",
+      "lat": 46.016,
+      "lon": 9.257
+    }
+  ]
+}

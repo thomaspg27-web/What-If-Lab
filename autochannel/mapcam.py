@@ -195,7 +195,7 @@ class World:
             return img
         c = card.resize((cw, ch), Image.BILINEAR)
         x = self.w // 2 - cw // 2
-        y = int(self.h * 0.30) - ch // 2
+        y = int(self.h * 0.335) - ch // 2
         img.alpha_composite(c, (x, y))
         return img
 
@@ -215,7 +215,7 @@ class World:
         return img
 
 
-def make_card(path, w=600):
+def make_card(path, w=700):
     """Picture -> rounded card with white border and shadow (RGBA)."""
     im = Image.open(path).convert("RGB")
     side = min(im.size)

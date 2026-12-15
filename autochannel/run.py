@@ -28,7 +28,7 @@ def dry_assets(workdir, scenes, v):
     colors = [(40, 20, 90), (10, 70, 120), (120, 30, 60), (20, 100, 70), (90, 60, 10), (60, 10, 100), (10, 40, 40)]
     visuals = []
     for i, s in enumerate(scenes):
-        if v.get("visual_mode") == "map" and not s.get("card"):
+        if v.get("visual_mode") == "map" and not (s.get("card") or s.get("photo")):
             visuals.append(None)
             continue
         img = Image.new("RGB", (v["width"], v["height"]), colors[i % len(colors)])
@@ -97,17 +97,29 @@ def _visuals(cfg, script, workdir, history, narration, words):
     from . import grok
     visuals = []
     if v.get("visual_mode") == "map":
+        real = v.get("photos", "real") == "real"
+        used, found = set(), []
         for i, s in enumerate(script["scenes"]):
             p = None
-            if s.get("card"):
-                p = os.path.join(workdir, f"card{i:02d}.png")
+            query = s.get("photo") or ""
+            if query or s.get("card"):
+                p = os.path.join(workdir, f"card{i:02d}.jpg")
                 try:
-                    grok.image(cfg["models"]["image"], f"{s['card']}. {v.get('card_style', '')}", p,
-                               aspect_ratio="4:3")
+                    if real:
+                        from . import photos
+                        hit = photos.find(cfg, query or s["card"], p, subject=query or s["card"],
+                                          ai_prompt=s.get("card") or query, aspect="4:3", used=used)
+                        found.append(hit)
+                    else:
+                        grok.image(cfg["models"]["image"], f"{s.get('card') or query}. {v.get('card_style', '')}", p,
+                                   aspect_ratio="4:3")
                 except Exception as e:  # the map still works without the picture
                     print(f"    card {i + 1} skipped: {e}")
                     p = None
             visuals.append(p)
+        credit = photos.credits_line(found) if real else ""
+        if credit:
+            script["photo_credits"] = credit
         script["style"] = "map"
         return visuals
 
@@ -163,7 +175,7 @@ def estimate_cost(cfg, script):
     cost = 0.02  # trends + checker share
     cost += 0.05 if v.get("tts") == "elevenlabs" else 0.02
     if v.get("visual_mode") == "map":
-        cost += 0.02 * sum(1 for s in script.get("scenes", []) if s.get("card"))
+        cost += 0.02 * sum(1 for s in script.get("scenes", []) if s.get("card") or s.get("photo"))
     else:
         cost += 0.02 * n + 0.03 * 6 * int(v.get("animated_scenes", 0))
     return round(cost, 2)
@@ -176,21 +188,29 @@ def main():
     ap.add_argument("--script", help="with --dry-run: use this script file instead of the sample")
     ap.add_argument("--no-post", action="store_true")
     ap.add_argument("--script-file", default=os.environ.get("SCRIPT_FILE", ""), help="make this exact script (already checked), e.g. one the owner picked")
+    ap.add_argument("--lane", default=os.environ.get("LANE") or "main",
+                    help="which lane in config.yaml (main = YouTube+TikTok, instagram = Instagram-only videos)")
     args = ap.parse_args()
 
     from .team import Team, health_check
     cfg = yaml.safe_load(open(args.config))
     v, pub, tm = cfg["video"], cfg["publish"], cfg.get("team", {})
+    lane = (cfg.get("lanes") or {}).get(args.lane) or {}
+    if args.lane != "main" and not lane:
+        raise SystemExit(f"Unknown lane '{args.lane}' (add it under lanes: in config.yaml)")
+    qdir = lane.get("queue", "queue")
+    if lane.get("topic_hint"):  # fresh scripts for this lane lean on its topics
+        cfg["channel"] = dict(cfg["channel"], niche=lane["topic_hint"].strip() + " " + cfg["channel"]["niche"])
     history = load("history.json", [])
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d-%H%M%S")
-    workdir = os.path.join("out", stamp)
+    workdir = os.path.join("out", stamp + ("" if args.lane == "main" else f"-{args.lane}"))
     os.makedirs(workdir, exist_ok=True)
     mode = "dry run" if args.dry_run else ("test (no posting)" if args.no_post else "live")
     team = Team(stamp, mode)
     paid = cfg.get("mode", "paid") != "free"
 
     # ---- CEO opens the run; Operations checks everyone can work ----------
-    team.say("ceo", f"Opening run {stamp} ({mode}). Operations, is everyone ready?", to="ops")
+    team.say("ceo", f"Opening run {stamp} ({mode}, {args.lane} lane). Operations, is everyone ready?", to="ops")
     with team.work("ops", "health", "Checking keys, tools and recent runs"):
         issues, qsize = health_check(team, cfg, history, args)
     if issues:
@@ -208,7 +228,7 @@ def main():
     from . import telegram
     with team.work("mgmt", "plan", "Reading owner commands and the queue"):
         control = telegram.process_commands(history) if not args.dry_run else {}
-        queue = sorted(glob.glob("queue/*.json"))
+        queue = sorted(glob.glob(os.path.join(qdir, "*.json")))
     if control.get("paused") and not args.no_post:
         team.say("mgmt", "Owner paused the channel from Telegram.", to="ceo", kind="alert")
         team.say("ceo", "Respecting the pause. No video this slot.")
@@ -341,7 +361,12 @@ def main():
     else:
         team.say("ceo", "Signed off. Marketing, publish it.", to="mkt")
         from . import publish
-        platforms = [p for p in ("youtube", "tiktok", "instagram") if pub.get(p)]
+        wanted = lane.get("platforms") or ["youtube", "tiktok", "instagram"]
+        platforms = [p for p in ("youtube", "tiktok", "instagram") if pub.get(p) and p in wanted]
+        if not platforms:
+            team.say("mgmt", f"No platform is switched on for the {args.lane} lane. Nothing to post.", to="ceo", kind="alert")
+            team.finish("skipped", "no platforms for lane")
+            return
         with team.work("mkt", "post", "Posting to " + ", ".join(platforms)):
             try:
                 if pub.get("service", "uploadpost") == "uploadpost":
@@ -372,6 +397,7 @@ def main():
     if not args.dry_run:
         history.append({"date": stamp, "topic": script["topic"], "title": script["title"],
                         "style": script.get("style", ""), "topic_type": script.get("topic_type", "science"),
+                        "lane": args.lane,
                         "links": links})
         json.dump(history, open("history.json", "w"), indent=2)
     steps = team.status["run"]["steps"]

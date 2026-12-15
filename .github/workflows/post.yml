@@ -2,10 +2,16 @@ name: Make and post a video (bot team)
 
 on:
   schedule:
-    # 3 posts a day: 9 AM, 1 PM, 7 PM US Eastern (cron is UTC). Edit to change times.
+    # Times are UTC (US Eastern = UTC-5). The lane for each time is picked in the "Pick lane" step.
+    # YouTube + TikTok videos: 9 AM, 1 PM, 7 PM ET
     - cron: "0 14 * * *"
     - cron: "0 18 * * *"
     - cron: "0 0 * * *"
+    # Instagram-only videos: 11 AM, 6 PM ET
+    - cron: "0 16 * * *"
+    - cron: "0 23 * * *"
+    # Instagram carousel ("Places you have to visit in the world"): 3 PM ET
+    - cron: "0 20 * * *"
   workflow_dispatch:      # "Run workflow" button for a manual post
     inputs:
       post:
@@ -16,6 +22,11 @@ on:
         description: "Optional: make this exact script file, e.g. queue/countries/07-gabon.json"
         type: string
         default: ""
+      lane:
+        description: "main = YouTube+TikTok video, instagram = Instagram-only video, carousel = Instagram photo carousel"
+        type: choice
+        options: [main, instagram, carousel]
+        default: main
 
 permissions:
   contents: write
@@ -32,6 +43,15 @@ jobs:
         with: { python-version: "3.12" }
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
       - run: pip install -r requirements.txt
+      - name: Pick lane
+        id: lane
+        run: |
+          case "${{ github.event.schedule }}" in
+            "0 16 * * *"|"0 23 * * *") echo "lane=instagram" >> "$GITHUB_OUTPUT" ;;
+            "0 20 * * *") echo "lane=carousel" >> "$GITHUB_OUTPUT" ;;
+            "") echo "lane=${{ github.event.inputs.lane || 'main' }}" >> "$GITHUB_OUTPUT" ;;
+            *) echo "lane=main" >> "$GITHUB_OUTPUT" ;;
+          esac
       - name: Make and post
         env:
           UPLOADPOST_API_KEY: ${{ secrets.UPLOADPOST_API_KEY }}
@@ -43,6 +63,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           SCRIPT_FILE: ${{ github.event.inputs.script }}
+          LANE: ${{ steps.lane.outputs.lane }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -50,7 +71,12 @@ jobs:
           TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
-        run: python -m autochannel.run ${{ github.event.inputs.post == 'false' && '--no-post' || '' }}
+        run: |
+          if [ "$LANE" = "carousel" ]; then
+            python -m autochannel.carousel ${{ github.event.inputs.post == 'false' && '--no-post' || '' }}
+          else
+            python -m autochannel.run ${{ github.event.inputs.post == 'false' && '--no-post' || '' }}
+          fi
       - name: Save topic history and team board
         if: always() && github.event.inputs.post != 'false'   # test renders don't change the repo
         run: |
