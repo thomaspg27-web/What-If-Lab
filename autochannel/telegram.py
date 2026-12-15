@@ -6,6 +6,7 @@ Commands (send them to your bot):
   /topic <idea>     make a video about this next
   /status           last posts and queue
   /team             what each bot on the team is doing
+  /reel <link>      Reel Scout watches this reel (or just paste/share a reel link)
 Commands are read at the start of each scheduled run.
 """
 import json
@@ -58,6 +59,11 @@ def send_video(path, caption):
             _api("sendVideo", data={"chat_id": _chat(), "caption": caption[:1000]}, files={"video": f})
 
 
+def _reel_links(text):
+    from . import reels
+    return reels.find_links(text)
+
+
 def process_commands(history):
     """Read new messages from the owner and update control state."""
     st = load_state()
@@ -94,6 +100,12 @@ def process_commands(history):
                      f"Health {tm.get('health', {}).get('score', '?')}/100\n\n" + "\n".join(lines))
             except Exception:
                 send("No team activity yet.")
+        elif cmd == "/reel" or (not cmd.startswith("/") and _reel_links(text)):
+            links = _reel_links(arg if cmd == "/reel" else text)
+            from . import reels
+            added = [l for l in links if reels.add_to_inbox(l, source="telegram", note=text[:300])]
+            send(f"Got it. Reel Scout will watch {len(added)} reel(s) on its next run." if added
+                 else "Already have that one, or no reel link found.")
         elif cmd == "/status":
             last = "\n".join(f"- {h['title']}" for h in history[-5:]) or "none yet"
             send(f"{'PAUSED' if st['paused'] else 'Running'}.\nRequested topics: "
