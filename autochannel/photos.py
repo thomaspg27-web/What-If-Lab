@@ -28,13 +28,21 @@ CAMERA = ("professional photograph shot on a Canon EOS R5 with an 85mm f/1.4 len
           "true-to-life colours, sharp focus, high-end editorial look, realistic, no text, no watermark")
 
 
+_pace = [1.0]  # seconds between requests; grows when Wikimedia says 429, shrinks again after successes
+
+
 def _download(url, path, waits=(0, 4, 10)):
     for wait in waits:
-        time.sleep(max(wait, 1.0 - (time.time() - _last[0])))  # at most ~1 request a second
+        time.sleep(max(wait, _pace[0] - (time.time() - _last[0])))
         _last[0] = time.time()
         r = requests.get(url, headers=UA, timeout=120)
         if r.status_code != 429:
+            _pace[0] = max(1.0, _pace[0] * 0.9)
             break
+        _pace[0] = min(12.0, _pace[0] * 2)  # throttled: slow right down
+        ra = r.headers.get("Retry-After", "")
+        if ra.isdigit():
+            time.sleep(min(60, int(ra)))
     r.raise_for_status()
     with open(path, "wb") as f:
         f.write(r.content)
