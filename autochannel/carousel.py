@@ -379,10 +379,11 @@ def make_spotlight(cfg, plan, workdir, dry=False, n_photos=19, w=1080, h=1350, b
     cands = [c for c in cands if not re.search(SPOT_BAD, c["title"], re.I)]
     if not dry and len(cands) < n_photos:
         cands += photos.pexels(f"{plan['place']} {plan['country']}", limit=40)
-    chosen = []
+    chosen, tried = [], 0
     for c in cands:
-        if len(chosen) >= n_photos:
+        if len(chosen) >= n_photos or tried >= n_photos * 3:
             break
+        tried += 1
         p = os.path.join(workdir, f"raw{len(chosen) + 1:02d}.jpg")
         if photos.fetch(cfg, c, p, f"a beautiful photo of {subject}, the landscape or place itself"):
             chosen.append({**c, "path": p})

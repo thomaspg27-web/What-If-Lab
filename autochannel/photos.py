@@ -145,7 +145,7 @@ def _thumbs(ii):
     return f"{base}/1920px-{name}", [f"{base}/1280px-{name}"]
 
 
-def category_files(category, depth=1, min_side=1600, max_cats=25):
+def category_files(category, depth=1, min_side=1600, max_cats=8, enough=80):
     """Free-licence photos filed under a Commons category (and its sub-categories).
     Category membership is curated by people, so every file really is of that place."""
     cats, seen_cats, out, seen = [category], set(), [], set()
@@ -153,7 +153,7 @@ def category_files(category, depth=1, min_side=1600, max_cats=25):
     while cats and level <= depth:
         nxt = []
         for cat in cats[:max_cats]:
-            if cat in seen_cats:
+            if cat in seen_cats or len(out) >= enough:
                 continue
             seen_cats.add(cat)
             try:
@@ -167,7 +167,10 @@ def category_files(category, depth=1, min_side=1600, max_cats=25):
             for p in (js.get("query") or {}).get("pages", {}).values():
                 title = p.get("title", "")
                 if title.startswith("Category:"):
-                    nxt.append(title[len("Category:"):])
+                    sub = title[len("Category:"):]
+                    if not BAD_TITLE.search(sub) and not re.search(r"(museum|people|maps|history|transport|"
+                                                                     r"buildings|churches|ships|uploaded|interior)", sub, re.I):
+                        nxt.append(sub)
                     continue
                 ii = (p.get("imageinfo") or [{}])[0]
                 meta = ii.get("extmetadata") or {}
