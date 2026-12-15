@@ -18,20 +18,6 @@
    ]
   },
   {
-   "title": "Strongest El Nino on record threatens extreme weather into 2027",
-   "text": "Strongest El Nino on record threatens extreme weather into 2027 \n    \n    \n    The UN weather agency warns that the strongest El Nino on record is expected to affect global weather patterns into March 2027. The phenomenon is raising temperatures and increasing the risk of droughts, floods, heatwaves and wildfires in different parts of the world. Its effects could also worsen food insecurity, with ",
-   "source": "Al Jazeera English",
-   "kind": "news channel",
-   "link": "https://www.youtube.com/watch?v=S0w0AV_OCIc",
-   "when": "2026-12-15T12:33:06+00:00",
-   "score": 24,
-   "avoid": [],
-   "region": "",
-   "sources": [
-    "Al Jazeera English"
-   ]
-  },
-  {
    "title": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
    "text": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are generally considered unfavorable for magma formation.",
    "source": "ScienceDaily Earth",
@@ -126,22 +112,6 @@
    ]
   },
   {
-   "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 609 .",
-   "text": "From 11/12/2026 to 15/12/2026, a Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h) YANI-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 609 .",
-   "source": "GDACS alerts",
-   "kind": "monitor",
-   "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
-   "when": "Fri, 11 Dec 2026 20:21:00 GMT",
-   "score": 21,
-   "avoid": [],
-   "region": "Pacific",
-   "lat": 0,
-   "lon": -160,
-   "sources": [
-    "GDACS alerts"
-   ]
-  },
-  {
    "title": "Space weather alert: Geomagnetic K-index of 4",
    "text": "solar storm geomagnetic",
    "source": "NOAA SWPC",
@@ -186,20 +156,6 @@
    "lon": 78,
    "sources": [
     "Guardian World"
-   ]
-  },
-  {
-   "title": "Marine heat waves that threaten some coral reefs can be forecast years in advance",
-   "text": "A study published in Nature Communications by an international team of scientists from Pusan National University and the IBS Center for Climate Physics (ICCP) in South Korea shows that marine heat waves threatening coral reefs can be predicted months to years in advance.",
-   "source": "Phys.org Earth",
-   "kind": "news site",
-   "link": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html",
-   "when": "Sun, 13 Dec 2026 13:40:01 EST",
-   "score": 18,
-   "avoid": [],
-   "region": "",
-   "sources": [
-    "Phys.org Earth"
    ]
   },
   {
@@ -293,22 +249,6 @@
    ]
   },
   {
-   "title": "Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin",
-   "text": "The pace of Earth's warming has increased in recent years, and there's no mystery about the cause. People burning vast amounts of fossil fuels have increased the amount of heat-trapping greenhouse gas pollution in the atmosphere to levels not seen in more than a million years.",
-   "source": "Phys.org Earth",
-   "kind": "news site",
-   "link": "https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html",
-   "when": "Sun, 13 Dec 2026 18:30:01 EST",
-   "score": 14,
-   "avoid": [],
-   "region": "Arctic",
-   "lat": 80,
-   "lon": 0,
-   "sources": [
-    "Phys.org Earth"
-   ]
-  },
-  {
    "title": "M5.4 earthquake, 73 km ENE of Dingxi, China",
    "text": "",
    "source": "USGS",
@@ -360,6 +300,22 @@
    ]
   },
   {
+   "title": "Raoni: Tireless defender of the Amazon dies aged 94 \u2022 FRANCE 24 English",
+   "text": "Raoni: Tireless defender of the Amazon dies aged 94 \u2022 FRANCE 24 English \n    \n    \n    \ud83c\udf33 Raoni Metuktire, the legendary Indigenous leader and tireless defender of the Amazon rainforest, has died aged 94.\n\nFor decades, he fought to protect Indigenous lands and traditions, bringing the fight against deforestation to the world stage.\n\nHis legacy lives on in the fight to preserve the Amazon. \ud83c\udf0e\n\n#Raoni",
+   "source": "France 24 English",
+   "kind": "news channel",
+   "link": "https://www.youtube.com/shorts/nbMLQI30bqo",
+   "when": "2026-12-15T16:31:10+00:00",
+   "score": 13,
+   "avoid": [],
+   "region": "Amazon",
+   "lat": -4,
+   "lon": -62,
+   "sources": [
+    "France 24 English"
+   ]
+  },
+  {
    "title": "Fiji town records no November rain for first time in 100 years",
    "text": "Parched pockets of Fiji have recorded their lowest November rainfall totals in 100 years, as El Ni\u00f1o fuels a severe drought baking much of the island nation.",
    "source": "Phys.org Earth",
@@ -374,17 +330,71 @@
    ]
   },
   {
-   "title": "Why climate impact research systematically underestimates the role of chance",
-   "text": "How reliably can future floods, droughts and other climate impacts be assessed? Researchers at Hamburg University of Technology (TU Hamburg) show that a major source of uncertainty has so far received too little attention in climate impact research: natural fluctuations within the climate system.",
-   "source": "Phys.org Earth",
-   "kind": "news site",
-   "link": "https://phys.org/news/2026-12-climate-impact-systematically-underestimates-role.html",
-   "when": "Sun, 13 Dec 2026 12:00:01 EST",
-   "score": 13,
+   "title": "M5.2 earthquake, South Sandwich Islands region",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw",
+   "lat": -60.2123,
+   "lon": -27.3185,
+   "when": "2026-12-15T14:11:57.501000+00:00",
+   "boost": 2.8000000000000007,
+   "score": 12.8,
    "avoid": [],
    "region": "",
    "sources": [
-    "Phys.org Earth"
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.2 earthquake, 77 km ENE of Hihifo, Tonga",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m",
+   "lat": -15.6923,
+   "lon": -173.1255,
+   "when": "2026-12-14T02:09:23.581000+00:00",
+   "boost": 2.8000000000000007,
+   "score": 12.8,
+   "avoid": [],
+   "region": "Tonga",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.2 earthquake, 129 km ENE of Moc\u00edmboa, Mozambique",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u9",
+   "lat": -10.8544,
+   "lon": 41.4425,
+   "when": "2026-12-12T11:17:20.823000+00:00",
+   "boost": 2.8000000000000007,
+   "score": 12.8,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.2 earthquake, 8 km NNW of Minto, Alaska",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
+   "lat": 65.228,
+   "lon": -149.4,
+   "when": "2026-12-11T05:00:44.616000+00:00",
+   "boost": 2.8000000000000007,
+   "score": 12.8,
+   "avoid": [],
+   "region": "Alaska",
+   "sources": [
+    "USGS"
    ]
   }
  ],
@@ -397,7 +407,7 @@
   "ABC News Australia": 15,
   "NBC News": 15,
   "CBS News": 15,
-  "BBC World": 24,
+  "BBC World": 25,
   "BBC Science": 25,
   "Al Jazeera": 25,
   "NPR World": 10,
@@ -407,9 +417,9 @@
   "NASA": 10,
   "ScienceDaily Earth": 25,
   "Phys.org Earth": 25,
-  "GDACS alerts": 25,
-  "USGS": 108,
-  "NASA EONET": 13,
+  "GDACS alerts": "failed: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max ret",
+  "USGS": 111,
+  "NASA EONET": "failed: HTTPSConnectionPool(host='eonet.gsfc.nasa.gov', port=443): M",
   "NOAA SWPC": 8
  }
 }

@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-15T14:26:16Z",
+  "updated": "2026-12-15T18:00:04Z",
   "run": {
-    "id": "20261215-142315",
+    "id": "20261215-175707",
     "mode": "trends scan (no video)",
-    "started": "2026-12-15T14:23:15Z",
+    "started": "2026-12-15T17:57:07Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T14:23:15Z",
-        "seconds": 3.3
+        "started": "2026-12-15T17:57:07Z",
+        "seconds": 20.3
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T14:23:18Z",
+        "started": "2026-12-15T17:57:27Z",
         "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T14:23:18Z",
-        "seconds": 177.3
+        "started": "2026-12-15T17:57:27Z",
+        "seconds": 156.4
       }
     ],
-    "ended": "2026-12-15T14:26:16Z",
-    "seconds": 181,
+    "ended": "2026-12-15T18:00:04Z",
+    "seconds": 177,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 17
+      "done": 20
     },
     "video": {
       "name": "Video Dev",
@@ -183,6 +183,17 @@
       "title": "",
       "seconds": 181,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261215-175707",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-15T17:57:07Z",
+      "ended": "2026-12-15T18:00:04Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 177,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -208,18 +219,6 @@
       "lon": 179.9356,
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg",
       "kind": "monitor"
-    },
-    {
-      "title": "Strongest El Nino on record threatens extreme weather into 2027",
-      "score": 24,
-      "region": "",
-      "sources": [
-        "Al Jazeera English"
-      ],
-      "lat": null,
-      "lon": null,
-      "link": "https://www.youtube.com/watch?v=S0w0AV_OCIc",
-      "kind": "news channel"
     },
     {
       "title": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
@@ -294,18 +293,6 @@
       "kind": "news site"
     },
     {
-      "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 609 .",
-      "score": 21,
-      "region": "Pacific",
-      "sources": [
-        "GDACS alerts"
-      ],
-      "lat": 0,
-      "lon": -160,
-      "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
-      "kind": "monitor"
-    },
-    {
       "title": "Space weather alert: Geomagnetic K-index of 4",
       "score": 20,
       "region": "",
@@ -340,6 +327,30 @@
       "lon": 78,
       "link": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
       "kind": "news site"
+    },
+    {
+      "title": "Earth's next ice age may have already begun. Global warming stopped it",
+      "score": 17,
+      "region": "Arctic",
+      "sources": [
+        "ScienceDaily Earth"
+      ],
+      "lat": 80,
+      "lon": 0,
+      "link": "https://www.sciencedaily.com/releases/2026/11/261123005350.htm",
+      "kind": "news site"
+    },
+    {
+      "title": "Antarctica\u2019s ice cliffs are collapsing faster than expected, but there\u2019s a twist",
+      "score": 15,
+      "region": "Antarctica",
+      "sources": [
+        "ScienceDaily Earth"
+      ],
+      "lat": -80,
+      "lon": 0,
+      "link": "https://www.sciencedaily.com/releases/2026/11/261117033925.htm",
+      "kind": "news site"
     }
   ],
   "news_sources": {
@@ -351,7 +362,7 @@
     "ABC News Australia": 15,
     "NBC News": 15,
     "CBS News": 15,
-    "BBC World": 24,
+    "BBC World": 25,
     "BBC Science": 25,
     "Al Jazeera": 25,
     "NPR World": 10,
@@ -361,9 +372,9 @@
     "NASA": 10,
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
-    "GDACS alerts": 25,
-    "USGS": 108,
-    "NASA EONET": 13,
+    "GDACS alerts": "failed: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max ret",
+    "USGS": 111,
+    "NASA EONET": "failed: HTTPSConnectionPool(host='eonet.gsfc.nasa.gov', port=443): M",
     "NOAA SWPC": 8
   },
   "social": {
