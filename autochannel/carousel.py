@@ -400,7 +400,11 @@ def make_spotlight(cfg, plan, workdir, dry=False, n_photos=19, w=1080, h=1350, b
             print(f"    rejected: {c['title'][:80]}")
         if misses >= 6 and not switched and not dry:  # Commons throttling or poor picks: try Pexels too
             switched = True
-            extra = photos.pexels(f"{plan['place']} {plan['country']}", limit=40)
+            try:
+                extra = photos.pexels(f"{plan['place']} {plan['country']}", limit=40)
+            except Exception as e:
+                extra = []
+                print(f"    pexels failed: {e}")
             print(f"    switching to Pexels ({len(extra)} photos)")
             cands = cands[:k] + extra + cands[k:]
             tried = min(tried, n_photos)
