@@ -398,7 +398,8 @@ def main():
                        headline=headline, brand=cfg["channel"].get("name", ""),
                        text_style=v.get("text_style", "breaking"), hook_text=script.get("hook_text", ""),
                        visual_mode=v.get("visual_mode", "images"),
-                       effects=snd.get("effects", "builtin"), use_music=bool(snd.get("music", False)))
+                       effects=snd.get("effects", "builtin"), use_music=bool(snd.get("music", False)),
+                       music_dir=snd.get("music_dir", "assets/music"), music_volume=float(snd.get("music_volume", 0.10)))
     from . import mapcam as _mc
     if _mc.CREDIT and _mc.CREDIT not in script.get("photo_credits", ""):
         script["photo_credits"] = (script.get("photo_credits", "") + "\n" + _mc.CREDIT).strip()

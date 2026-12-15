@@ -54,9 +54,15 @@ video:
 
 sound:
   effects: "off"              # builtin = soft whoosh on camera moves | elevenlabs = whoosh/pop/boom kit | off
-  music: false                # true = quiet music bed from assets/music (made once with ElevenLabs)
+  music: true                 # quiet background music under Alan (owner 2026-12-15), ducks while he talks
+  music_dir: "assets/music/quiet"   # made once with ElevenLabs Music (Creator plan: commercial use OK, no credit needed)
+  music_volume: 0.14          # before ducking; under the voice it sits around -25 dB
   music_tracks: 3             # how many background tracks to keep (one is picked at random per video)
   music_seconds: 60
+  music_prompts:
+    - "soft trending lo-fi hip hop instrumental, warm keys, mellow drums, calm and curious, no vocals, loopable"
+    - "dreamy ambient cinematic documentary bed, soft piano and airy pads, gentle pulse, sense of wonder, no vocals"
+    - "chill viral-style melodic beat, soft plucks, light snaps, relaxed and modern, no vocals, loopable"
 
 mascot:
   enabled: false              # explainer style has no character

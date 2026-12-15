@@ -131,7 +131,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 def build(workdir, scenes, visuals, narration, words, out_path, w=1080, h=1920, music_dir="assets/music",
           headline="", brand="", text_style="breaking", hook_text="", whoosh=True, visual_mode="images", sfx_dir="assets/sfx",
-          effects="builtin", use_music=False):
+          effects="builtin", use_music=False, music_volume=0.10):
     total = probe_duration(narration)
     spans = scene_spans(scenes, words, total)
     silent = os.path.join(workdir, "silent.mp4")
@@ -164,8 +164,15 @@ def build(workdir, scenes, visuals, narration, words, out_path, w=1080, h=1920, 
     cmd = ["ffmpeg", "-y", "-i", silent, "-i", narration]
     mix, n_in = ["[1:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=1.0[v]"], ["[v]"]
     if music:
-        cmd += ["-stream_loop", "-1", "-i", random.choice(music)]
-        mix.append("[2:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=0.10[m]")
+        track = random.choice(music)
+        print(f"    music: {os.path.basename(track)}")
+        cmd += ["-stream_loop", "-1", "-i", track]
+        fade = max(0.0, total - 1.5)
+        mix[0] = "[1:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=1.0,asplit=2[v][vkey]"
+        mix.append(f"[2:a]aformat=sample_rates=44100:channel_layouts=stereo,volume={music_volume},"
+                   f"afade=t=in:d=0.4,afade=t=out:st={fade:.2f}:d=1.5[mraw]")
+        # duck the music while Alan talks, let it breathe in the gaps
+        mix.append("[mraw][vkey]sidechaincompress=threshold=0.02:ratio=8:attack=15:release=350[m]")
         n_in.append("[m]")
     if effects == "elevenlabs":
         events = list(whoosh_at) + [(0.0, "hit")]
