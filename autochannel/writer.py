@@ -56,6 +56,7 @@ MAP_RULES = """- FAST map style: every scene is ONE sentence (about 3 seconds). 
 - map: focus = a real country, continent or ocean (or "World"); highlight = 0-4 real
   countries that light up; color = the fill colour. Move to a new place most scenes.
 - label: 1-3 words in caps that pop in at the top (a place, a number, a punchline).
+- never write "Twist:" or a forced twist; end on the most surprising real fact, said plainly.
 - photo: in at least 10 of the scenes, 1-4 search words for a REAL photo of exactly the place
   or thing that sentence names (a landmark, a building, an object, an animal), e.g.
   "Burj Al Arab", "Palm Jumeirah aerial", "gold bars vault". It must fit the sentence: no
