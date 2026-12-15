@@ -1,80 +1,38 @@
 {
-  "updated": "2026-12-15T03:05:57Z",
+  "updated": "2026-12-15T06:17:59Z",
   "run": {
-    "id": "20261215-025949",
-    "mode": "live",
-    "started": "2026-12-15T02:59:49Z",
-    "state": "posted",
-    "topic": "Gabon's rainforest and the natural nuclear reactor at Oklo",
-    "title": "Earth Built a Nuclear Reactor 2 Billion Years Ago",
+    "id": "20261215-061540",
+    "mode": "trends scan (no video)",
+    "started": "2026-12-15T06:15:40Z",
+    "state": "done",
+    "topic": "",
+    "title": "",
     "steps": [
-      {
-        "step": "health",
-        "bot": "ops",
-        "state": "done",
-        "started": "2026-12-15T02:59:49Z",
-        "seconds": 0.1
-      },
-      {
-        "step": "plan",
-        "bot": "mgmt",
-        "state": "done",
-        "started": "2026-12-15T02:59:49Z",
-        "seconds": 0.0
-      },
       {
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T02:59:49Z",
-        "seconds": 0.0
+        "started": "2026-12-15T06:15:40Z",
+        "seconds": 2.8
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T02:59:49Z",
+        "started": "2026-12-15T06:15:43Z",
         "seconds": 0.0
       },
       {
-        "step": "voice",
-        "bot": "video",
+        "step": "research",
+        "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T02:59:51Z",
-        "seconds": 16.6
-      },
-      {
-        "step": "visuals",
-        "bot": "video",
-        "state": "done",
-        "started": "2026-12-15T03:00:07Z",
-        "seconds": 14.7
-      },
-      {
-        "step": "edit",
-        "bot": "video",
-        "state": "done",
-        "started": "2026-12-15T03:00:22Z",
-        "seconds": 327.4
-      },
-      {
-        "step": "marketing",
-        "bot": "mkt",
-        "state": "done",
-        "started": "2026-12-15T03:05:49Z",
-        "seconds": 0.0
-      },
-      {
-        "step": "post",
-        "bot": "mkt",
-        "state": "done",
-        "started": "2026-12-15T03:05:50Z",
-        "seconds": 7.7
+        "started": "2026-12-15T06:15:43Z",
+        "seconds": 135.9
       }
     ],
-    "ended": "2026-12-15T03:05:57Z",
-    "seconds": 368,
-    "summary": "Earth Built a Nuclear Reactor 2 Billion Years Ago"
+    "ended": "2026-12-15T06:17:59Z",
+    "seconds": 139,
+    "summary": "Trends board refreshed"
   },
   "bots": {
     "ceo": {
@@ -82,7 +40,7 @@
       "role": "Runs the company, sets each video's brief, final sign-off",
       "state": "idle",
       "doing": "",
-      "last": "Good work, team. See you next slot.",
+      "last": "Trends, refresh the board between videos.",
       "done": 0
     },
     "ops": {
@@ -90,7 +48,7 @@
       "role": "Keeps every bot flowing evenly: health, timing, hand-offs",
       "state": "idle",
       "doing": "",
-      "last": "Run took 366 s of work. Slowest hand-off: edit (327 s).",
+      "last": "",
       "done": 7
     },
     "mgmt": {
@@ -98,7 +56,7 @@
       "role": "Queue, budget, schedule and owner commands",
       "state": "idle",
       "doing": "",
-      "last": "Budget OK: about $0.13 for this video.",
+      "last": "",
       "done": 7
     },
     "trends": {
@@ -106,15 +64,15 @@
       "role": "World news channels, Earth monitors, YouTube/TikTok/Instagram trends, conspiracy theories",
       "state": "idle",
       "doing": "",
-      "last": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends",
-      "done": 8
+      "last": "Board refreshed. Video Dev and the script writer will use it next.",
+      "done": 11
     },
     "video": {
       "name": "Video Dev",
       "role": "Script, fact check, voice, maps and edit",
       "state": "idle",
       "doing": "",
-      "last": "Video cut: 62 seconds. Marketing, it's yours.",
+      "last": "",
       "done": 19
     },
     "mkt": {
@@ -122,7 +80,7 @@
       "role": "Titles, hashtags, captions and posting",
       "state": "idle",
       "doing": "",
-      "last": "Live on youtube, tiktok, instagram.",
+      "last": "",
       "done": 7
     }
   },
@@ -192,6 +150,17 @@
       "title": "Earth Built a Nuclear Reactor 2 Billion Years Ago",
       "seconds": 368,
       "summary": "Earth Built a Nuclear Reactor 2 Billion Years Ago"
+    },
+    {
+      "id": "20261215-061540",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-15T06:15:40Z",
+      "ended": "2026-12-15T06:17:59Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 139,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -267,18 +236,6 @@
       "kind": "news site"
     },
     {
-      "title": "Hawaii\u2019s Kilauea volcano erupts",
-      "score": 22,
-      "region": "Hawaii",
-      "sources": [
-        "Sky News"
-      ],
-      "lat": 20,
-      "lon": -156,
-      "link": "https://www.youtube.com/watch?v=adTGOxrpwGM",
-      "kind": "news channel"
-    },
-    {
       "title": "Record Heat in California\u2019s Coastal Waters",
       "score": 21,
       "region": "California",
@@ -303,19 +260,7 @@
       "kind": "monitor"
     },
     {
-      "title": "Coastal NSW braces for more powerful thunderstorms after heatwave | ABC NEWS",
-      "score": 20,
-      "region": "Australia",
-      "sources": [
-        "ABC News Australia"
-      ],
-      "lat": -25,
-      "lon": 134,
-      "link": "https://www.youtube.com/watch?v=rpbXegF9BHI",
-      "kind": "news channel"
-    },
-    {
-      "title": "Space weather alert: Geomagnetic K-index of 4",
+      "title": "Space weather warning: Geomagnetic K-index of 4 expected",
       "score": 20,
       "region": "",
       "sources": [
@@ -349,17 +294,41 @@
       "lon": 78,
       "link": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
       "kind": "news site"
+    },
+    {
+      "title": "Marine heat waves that threaten some coral reefs can be forecast years in advance",
+      "score": 18,
+      "region": "",
+      "sources": [
+        "Phys.org Earth"
+      ],
+      "lat": null,
+      "lon": null,
+      "link": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html",
+      "kind": "news site"
+    },
+    {
+      "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
+      "score": 17,
+      "region": "",
+      "sources": [
+        "BBC Science"
+      ],
+      "lat": null,
+      "lon": null,
+      "link": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
+      "kind": "news site"
     }
   ],
   "news_sources": {
-    "Al Jazeera English": 15,
+    "Al Jazeera English": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
     "DW News": 15,
-    "France 24 English": 15,
-    "Sky News": 15,
-    "WION": 15,
-    "ABC News Australia": 15,
-    "NBC News": 15,
-    "CBS News": 15,
+    "France 24 English": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+    "Sky News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+    "WION": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+    "ABC News Australia": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+    "NBC News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+    "CBS News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
     "BBC World": 25,
     "BBC Science": 25,
     "Al Jazeera": 25,

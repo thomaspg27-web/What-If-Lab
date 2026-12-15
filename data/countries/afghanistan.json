@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Cave murals in Afghanistan’s Bamiyan Valley, painted in the mid-seventh century with walnut or poppy-seed oil, are the oldest known oil paintings in the world, centuries before the technique became established in Europe.",
+   "source": "https://www.eurekalert.org/news-releases/529529",
+   "added": "2026-12-15",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "Afghanistan’s Hazarchishma Natural Bridge, a limestone arch in the Hindu Kush, spans about 211 feet and stands roughly 10,000 feet above sea level, making it one of the highest large natural arches on Earth.",
+   "source": "https://www.naturalarches.org/big_arches/big-Hazarchishma.htm",
+   "added": "2026-12-15",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

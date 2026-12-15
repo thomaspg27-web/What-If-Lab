@@ -80,22 +80,6 @@
    ]
   },
   {
-   "title": "Hawaii\u2019s Kilauea volcano erupts",
-   "text": "Hawaii\u2019s Kilauea volcano erupts \n    \n    \n    Watch footage as the Kilauea volcano erupts in Hawaii, sending lava and volcanic activity into the air.\n\nNote: This live feed has no audio (mute).\n\nCredit: US. Geological Survey (USGS)\n\nTo enquire about licensing Sky News content, you can find more information here: https://news.sky.com/info/library-sales",
-   "source": "Sky News",
-   "kind": "news channel",
-   "link": "https://www.youtube.com/watch?v=adTGOxrpwGM",
-   "when": "2026-12-14T17:42:37+00:00",
-   "score": 22,
-   "avoid": [],
-   "region": "Hawaii",
-   "lat": 20,
-   "lon": -156,
-   "sources": [
-    "Sky News"
-   ]
-  },
-  {
    "title": "Record Heat in California\u2019s Coastal Waters",
    "text": "El Ni\u00f1o\u2019s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
    "source": "NASA",
@@ -128,28 +112,12 @@
    ]
   },
   {
-   "title": "Coastal NSW braces for more powerful thunderstorms after heatwave | ABC NEWS",
-   "text": "Coastal NSW braces for more powerful thunderstorms after heatwave | ABC NEWS \n    \n    \n    The east coast of Australia is bracing for thunderstorms after a long spell of elevated heat. \nHeavy rainfall, damaging winds, flash floods and hail could hit areas from the Mid-North Coast all the way down to Sydney and Wollongong.\nTemperatures are forecast to cool down in Victoria, while the heatwave will",
-   "source": "ABC News Australia",
-   "kind": "news channel",
-   "link": "https://www.youtube.com/watch?v=rpbXegF9BHI",
-   "when": "2026-12-14T21:06:32+00:00",
-   "score": 20,
-   "avoid": [],
-   "region": "Australia",
-   "lat": -25,
-   "lon": 134,
-   "sources": [
-    "ABC News Australia"
-   ]
-  },
-  {
-   "title": "Space weather alert: Geomagnetic K-index of 4",
+   "title": "Space weather warning: Geomagnetic K-index of 4 expected",
    "text": "solar storm geomagnetic",
    "source": "NOAA SWPC",
    "kind": "monitor",
    "link": "https://www.swpc.noaa.gov/",
-   "when": "2026-12-12 05:23:33.830",
+   "when": "2026-12-15 05:16:59.363",
    "boost": 0,
    "score": 20,
    "avoid": [],
@@ -393,17 +361,45 @@
    "sources": [
     "USGS"
    ]
+  },
+  {
+   "title": "Why climate impact research systematically underestimates the role of chance",
+   "text": "How reliably can future floods, droughts and other climate impacts be assessed? Researchers at Hamburg University of Technology (TU Hamburg) show that a major source of uncertainty has so far received too little attention in climate impact research: natural fluctuations within the climate system.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-climate-impact-systematically-underestimates-role.html",
+   "when": "Sun, 13 Dec 2026 12:00:01 EST",
+   "score": 13,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "El Ni\u00f1o's heavy, wet snow can trigger dangerous avalanches\u2014a snow scientist explains why, with safety tips for skiers",
+   "text": "This snow season, El Ni\u00f1o's warmer weather and powerful storms are bringing lots of fresh snow for skiers, snowmobilers and snowboarders across the western U.S., but they're also amplifying the risk of avalanches.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-el-nio-heavy-trigger-dangerous.html",
+   "when": "Sun, 13 Dec 2026 09:00:01 EST",
+   "score": 13,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "Phys.org Earth"
+   ]
   }
  ],
  "counts": {
-  "Al Jazeera English": 15,
+  "Al Jazeera English": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
   "DW News": 15,
-  "France 24 English": 15,
-  "Sky News": 15,
-  "WION": 15,
-  "ABC News Australia": 15,
-  "NBC News": 15,
-  "CBS News": 15,
+  "France 24 English": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+  "Sky News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+  "WION": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+  "ABC News Australia": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+  "NBC News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+  "CBS News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
   "BBC World": 25,
   "BBC Science": 25,
   "Al Jazeera": 25,
