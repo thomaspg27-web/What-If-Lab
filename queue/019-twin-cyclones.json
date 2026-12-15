@@ -201,7 +201,7 @@
       ]
     },
     {
-      "narration": "Twist: the equator is an invisible wall that even hurricanes can't break. If you want to learn more about the world, hit the follow button.",
+      "narration": "The equator is an invisible wall that even hurricanes can't break. If you want to learn more about the world, hit the follow button.",
       "visual": "satellite map",
       "map": {
         "focus": "Equator",
