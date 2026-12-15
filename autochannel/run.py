@@ -396,7 +396,8 @@ def main():
                        headline=headline, brand=cfg["channel"].get("name", ""),
                        text_style=v.get("text_style", "breaking"), hook_text=script.get("hook_text", ""),
                        visual_mode=v.get("visual_mode", "images"),
-                       effects=snd.get("effects", "builtin"), use_music=bool(snd.get("music", False)))
+                       effects=snd.get("effects", "builtin"), use_music=bool(snd.get("music", False)),
+                       music_dir=snd.get("music_dir", "assets/music"), music_volume=float(snd.get("music_volume", 0.10)))
     try:
         secs = assemble.probe_duration(final)
         team.say("video", f"Video cut: {secs:.0f} seconds. Marketing, it's yours.", to="mkt")

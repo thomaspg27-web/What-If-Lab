@@ -65,13 +65,15 @@ def music(prompt, path, seconds=60):
                         "force_instrumental": True}, path)
 
 
-def ensure_sound(cfg, sfx_dir="assets/sfx", music_dir="assets/music"):
+def ensure_sound(cfg, sfx_dir="assets/sfx", music_dir=None):
     """Make the sound kit once and keep it in the repo, so later videos cost nothing extra.
 
     Never raises: without sounds the video still uses the built-in whoosh and no music."""
     s = cfg.get("sound") or {}
     if not s.get("elevenlabs", True) or not os.environ.get("ELEVENLABS_API_KEY"):
         return
+    music_dir = music_dir or s.get("music_dir", "assets/music")
+    os.makedirs(music_dir, exist_ok=True)
     for name, (prompt, secs) in {
         "whoosh": (s.get("whoosh", "fast cinematic camera whoosh swipe transition, clean, no music"), 0.8),
         "pop": (s.get("pop", "bright UI pop with a soft click, picture appearing on screen, short"), 0.5),
