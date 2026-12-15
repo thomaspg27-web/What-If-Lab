@@ -79,6 +79,12 @@ def _lessons():
     return "What our own published videos taught us (follow it):\n" + open("state/lessons.md").read()[:3000] + "\n"
 
 
+def _playbook():
+    """Rules from reels that beat their account's median (written by autochannel.reels)."""
+    from . import reels
+    return reels.playbook_prompt()
+
+
 def brainstorm(cfg, history):
     ch = cfg["channel"]
     recent = ", ".join(h["topic"] for h in history[-60:]) or "none yet"
@@ -111,7 +117,7 @@ Idea filter (drop an idea that fails any): (1) the viewer already knows the plac
 (2) the video removes or reveals ONE hidden condition behind it ("what if the Moon's pull
 stopped", "why this town has no roads"), (3) two questions fall out of it that the viewer will
 guess at, (4) at least one answer is a true twist most people would guess wrong.
-{_recent_frames()}{_lessons()}
+{_recent_frames()}{_lessons()}{_playbook()}
 
 Format (every video follows it, it is our brand):
 {ch.get('format', '')}

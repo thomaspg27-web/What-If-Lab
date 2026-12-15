@@ -5,6 +5,7 @@ Three times a day (9 AM, 1 PM and 7 PM Eastern) a team of bots makes a ~50 secon
 | Bot | Runs on | Job |
 |---|---|---|
 | Trend Scout | Grok + live X/web search | Once a day, finds what is blowing up in the niche and ranks 15 ideas |
+| Reel Scout | Apify + ElevenLabs Scribe + Grok vision | Once a day, watches reels you send (Telegram) and @pubity/@luxury outliers, writes state/reel-playbook.md (eval-checked) for the Writer and Checker |
 | Writer | Claude (daily task on your Claude plan) | Writes that day's 3 scripts into `queue/`, each with a 2-second hook, title and hashtags |
 | Checker | Claude (same daily task) | Fact-checks and policy-checks every script before it is queued |
 | Voice | Grok TTS | Narration with word-level timing |

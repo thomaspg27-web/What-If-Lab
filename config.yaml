@@ -156,3 +156,21 @@ publish:
 # are found by their exact title, and the channel id is remembered in state/video-stats.json.
 stats:
   youtube_channel_id: ""
+
+# Reel Scout (autochannel/reels.py, workflow reels.yml): watches reels the owner sends (Telegram link or
+# /reel <link>) and the accounts below, then writes state/reel-playbook.md for the Writer and Checker.
+# Needs APIFY_TOKEN for Instagram accounts (owner TikTok/YouTube links work without it), XAI_API_KEY,
+# and ELEVENLABS_API_KEY for transcripts. About $3-6 a month at these settings.
+reel_scout:
+  enabled: true
+  accounts: ["pubity", "luxury"]
+  window_days: 30             # only learn from the last 30 days
+  reels_per_account: 24       # reels listed per account per run (Apify charges per reel listed)
+  outlier_ratio: 1.5          # outlier = at least 1.5x that account's median views
+  outliers_per_account: 4
+  flops_per_account: 2        # the weakest reels, so the playbook learns what NOT to do
+  max_new_per_run: 12         # reels watched per run; each is watched only once, ever
+  min_reels: 6                # reels needed before the first playbook
+  min_eval_pairs: 3           # below this, a new playbook is kept without the eval vote
+  apify_actor: "apify~instagram-reel-scraper"
+  apify_post_actor: "apify~instagram-scraper"

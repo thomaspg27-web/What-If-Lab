@@ -61,6 +61,9 @@ def _prompt(cfg, script, lint_notes, recent):
     lessons = ""
     if os.path.exists("state/lessons.md"):
         lessons = "\nWhat our own published videos taught us (follow it):\n" + open("state/lessons.md").read()[:3000]
+    from . import reels
+    if reels.playbook_prompt():
+        lessons += "\n" + reels.playbook_prompt()
     return f"""You are the quality and safety checker for a faceless "teach people about the world" Shorts channel.
 Review this script JSON strictly.
 
