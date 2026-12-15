@@ -394,6 +394,7 @@ def main():
             eleven.ensure_sound(cfg)
         from . import mapcam
         mapcam.SATELLITE = bool(v.get("satellite", True))
+        mapcam.CLOUDS = bool(v.get("satellite_clouds", True))
         assemble.build(workdir, script["scenes"], visuals, narration, words, final, v["width"], v["height"],
                        headline=headline, brand=cfg["channel"].get("name", ""),
                        text_style=v.get("text_style", "breaking"), hook_text=script.get("hook_text", ""),
