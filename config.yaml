@@ -142,3 +142,8 @@ publish:
   tiktok_privacy: "PUBLIC_TO_EVERYONE"
   # AI disclosure: both platforms require labeling realistic AI content.
   ai_disclosure: true
+
+# 7-day lessons (autochannel/lessons.py): our YouTube channel id (UC...). Optional: when empty, videos
+# are found by their exact title, and the channel id is remembered in state/video-stats.json.
+stats:
+  youtube_channel_id: ""

@@ -71,6 +71,60 @@ def _norm(t):
     return "".join(c for c in t.lower() if c.isalnum())
 
 
+# Caption rules (adapted from fahniazz/claude-shorts-skills, MIT): 2-3 words, never across a
+# sentence, comma or pause, never ending on a glue word, always inside the Shorts safe zone.
+SAFE_Y = 0.66        # caption centre, as a share of the height (bottom 25 % is covered by the app)
+MAX_WIDTH = 0.68     # widest caption, centred, so it stays clear of the right-hand buttons
+PAUSE = 0.30         # a gap in the voice longer than this starts a new caption
+HOLD = 0.25          # after a pause, the caption leaves this long after its last word
+GLUE = {"a", "an", "the", "of", "to", "in", "on", "at", "for", "with", "and", "or", "but", "from", "by",
+        "is", "are", "was", "its", "their", "your", "his", "her", "our", "my", "than", "that", "as", "into"}
+
+
+def caption_chunks(words, per_chunk=3):
+    chunks, cur = [], []
+    for i, wd in enumerate(words):
+        if cur:
+            prev = cur[-1]
+            if (len(cur) >= per_chunk or prev[0].rstrip()[-1:] in ".?!,;:"
+                    or wd[1] - prev[2] > PAUSE):
+                chunks.append(cur)
+                cur = []
+        cur.append(wd)
+    if cur:
+        chunks.append(cur)
+    # never end on a glue word ("the", "of"...): push it to the start of the next caption
+    for i in range(len(chunks) - 1):
+        c = chunks[i]
+        if len(c) > 1 and _norm(c[-1][0]) in GLUE and not c[-1][0].rstrip()[-1:] in ".?!,;:":
+            chunks[i + 1].insert(0, c.pop())
+    return chunks
+
+
+_FONT_CACHE = {}
+
+
+def fit_size(text, size, max_px, style="breaking"):
+    """Shrink the font until the caption is no wider than max_px (measured with the real font)."""
+    try:
+        from PIL import ImageFont
+    except ImportError:
+        return size
+    path = os.path.join("assets", "fonts", "Poppins-ExtraBold.ttf") if style == "breaking" \
+        else "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+    if not os.path.exists(path):
+        return size
+    # libass draws a font at about 0.57 of the PIL size with the same number (measured on a real
+    # ffmpeg render of Poppins ExtraBold), plus the outline on both sides.
+    while size > 48:
+        px = max(8, round(size * 0.57))
+        f = _FONT_CACHE.setdefault((path, px), ImageFont.truetype(path, px))
+        if f.getlength(text) + 20 <= max_px:
+            break
+        size -= 4
+    return size
+
+
 def write_captions(words, path, w, h, headline="", keywords=(), brand="", per_chunk=3,
                    style="breaking", hook_text="", hook_end=3.0):
     """Two looks:
@@ -112,18 +166,24 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                 parts.append(("{\\c" + accent + "}" if i % 2 else "{\\c" + WHITE + "}") + seg)
             lines.append(f"Dialogue: 1,0:00:00.00,{ass_time(total_end)},Head,,0,0,0,,{{\\fad(200,0)}}" + "".join(parts))
     keys = {_norm(x) for k in keywords if k for x in k.split()}
-    ypos = int(h * (0.74 if style == "breaking" else 0.70))
-    for i in range(0, len(words), per_chunk):
-        chunk = words[i:i + per_chunk]
+    # Shorts safe zone: the app covers the top 8 %, the right 16 % and the bottom 25 % of the frame.
+    # Captions sit centred at 66 % height and are never wider than 68 % of the frame.
+    ypos = int(h * SAFE_Y)
+    base = 122 if style == "breaking" else 92
+    chunks = caption_chunks(words, per_chunk)
+    for n, chunk in enumerate(chunks):
         start = chunk[0][1]
-        end = words[i + per_chunk][1] if i + per_chunk < len(words) else chunk[-1][2] + 0.3
+        nxt = chunks[n + 1][0][1] if n + 1 < len(chunks) else chunk[-1][2] + 0.3
+        end = nxt if nxt - chunk[-1][2] <= PAUSE else chunk[-1][2] + HOLD
+        shown_words = [_clean(word if style == "breaking" else word.upper()) for word, _, _ in chunk]
+        size = fit_size(" ".join(shown_words), base, w * MAX_WIDTH, style)
         txt = []
-        for word, _, _ in chunk:
+        for (word, _, _), shown in zip(chunk, shown_words):
             colour = accent if _norm(word) in keys else WHITE
-            shown = _clean(word if style == "breaking" else word.upper())
             txt.append("{\\c" + colour + "}" + shown)
+        fs = f"\\fs{size}" if size != base else ""
         lines.append(f"Dialogue: 0,{ass_time(start)},{ass_time(end)},Cap,,0,0,0,,"
-                     f"{{\\an5\\pos({w//2},{ypos})\\fscx85\\fscy85\\t(0,90,\\fscx100\\fscy100)}}"
+                     f"{{\\an5\\pos({w//2},{ypos}){fs}\\fscx85\\fscy85\\t(0,90,\\fscx100\\fscy100)}}"
                      + " ".join(txt))
     with open(path, "w") as f:
         f.write(header + "\n".join(lines) + "\n")
