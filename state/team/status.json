@@ -1,73 +1,73 @@
 {
-  "updated": "2026-12-14T06:39:38Z",
+  "updated": "2026-12-15T02:52:13Z",
   "run": {
-    "id": "20261214-063338",
+    "id": "20261215-024456",
     "mode": "test (no posting)",
-    "started": "2026-12-14T06:33:38Z",
+    "started": "2026-12-15T02:44:56Z",
     "state": "done",
-    "topic": "Gabon's rainforest and the natural nuclear reactor at Oklo",
-    "title": "Earth Built a Nuclear Reactor 2 Billion Years Ago",
+    "topic": "The coelacanth, the fish back from extinction, found in the Comoros",
+    "title": "The Fish That Was Extinct for 66 Million Years",
     "steps": [
       {
         "step": "health",
         "bot": "ops",
         "state": "done",
-        "started": "2026-12-14T06:33:38Z",
-        "seconds": 0.1
+        "started": "2026-12-15T02:44:56Z",
+        "seconds": 0.4
       },
       {
         "step": "plan",
         "bot": "mgmt",
         "state": "done",
-        "started": "2026-12-14T06:33:39Z",
+        "started": "2026-12-15T02:44:56Z",
         "seconds": 0.0
       },
       {
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-14T06:33:39Z",
-        "seconds": 0.0
+        "started": "2026-12-15T02:44:56Z",
+        "seconds": 2.0
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-14T06:33:39Z",
-        "seconds": 0.0
+        "started": "2026-12-15T02:44:58Z",
+        "seconds": 90.7
       },
       {
         "step": "voice",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-14T06:33:40Z",
-        "seconds": 6.3
+        "started": "2026-12-15T02:46:31Z",
+        "seconds": 14.2
       },
       {
         "step": "visuals",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-14T06:33:46Z",
-        "seconds": 14.8
+        "started": "2026-12-15T02:46:45Z",
+        "seconds": 13.9
       },
       {
         "step": "edit",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-14T06:34:01Z",
-        "seconds": 337.3
+        "started": "2026-12-15T02:46:59Z",
+        "seconds": 313.7
       },
       {
         "step": "marketing",
         "bot": "mkt",
         "state": "done",
-        "started": "2026-12-14T06:39:38Z",
+        "started": "2026-12-15T02:52:13Z",
         "seconds": 0.0
       }
     ],
-    "ended": "2026-12-14T06:39:38Z",
-    "seconds": 360,
-    "summary": "Earth Built a Nuclear Reactor 2 Billion Years Ago"
+    "ended": "2026-12-15T02:52:13Z",
+    "seconds": 437,
+    "summary": "The Fish That Was Extinct for 66 Million Years"
   },
   "bots": {
     "ceo": {
@@ -83,8 +83,8 @@
       "role": "Keeps every bot flowing evenly: health, timing, hand-offs",
       "state": "idle",
       "doing": "",
-      "last": "Run took 358 s of work. Slowest hand-off: edit (337 s).",
-      "done": 5
+      "last": "Run took 435 s of work. Slowest hand-off: edit (314 s).",
+      "done": 6
     },
     "mgmt": {
       "name": "Management",
@@ -92,7 +92,7 @@
       "state": "idle",
       "doing": "",
       "last": "Budget OK: about $0.13 for this video.",
-      "done": 5
+      "done": 6
     },
     "trends": {
       "name": "Trends",
@@ -100,7 +100,7 @@
       "state": "idle",
       "doing": "",
       "last": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends",
-      "done": 4
+      "done": 6
     },
     "video": {
       "name": "Video Dev",
@@ -108,15 +108,15 @@
       "state": "idle",
       "doing": "",
       "last": "Video cut: 65 seconds. Marketing, it's yours.",
-      "done": 13
+      "done": 16
     },
     "mkt": {
       "name": "Marketing",
       "role": "Titles, hashtags, captions and posting",
       "state": "idle",
       "doing": "",
-      "last": "Packaged as 'Earth Built a Nuclear Reactor 2 Billion Years Ago' with #shorts #whatif #science #geography.",
-      "done": 4
+      "last": "Packaged as 'The Fish That Was Extinct for 66 Million Years' with #shorts #whatif #science #geography.",
+      "done": 5
     }
   },
   "runs": [
@@ -163,10 +163,21 @@
       "title": "Earth Built a Nuclear Reactor 2 Billion Years Ago",
       "seconds": 360,
       "summary": "Earth Built a Nuclear Reactor 2 Billion Years Ago"
+    },
+    {
+      "id": "20261215-024456",
+      "mode": "test (no posting)",
+      "started": "2026-12-15T02:44:56Z",
+      "ended": "2026-12-15T02:52:13Z",
+      "state": "done",
+      "topic": "The coelacanth, the fish back from extinction, found in the Comoros",
+      "title": "The Fish That Was Extinct for 66 Million Years",
+      "seconds": 437,
+      "summary": "The Fish That Was Extinct for 66 Million Years"
     }
   ],
   "health": {
-    "checked": "2026-12-14T06:33:39Z",
+    "checked": "2026-12-15T02:44:56Z",
     "ok": [
       "keys",
       "ffmpeg"
@@ -187,18 +198,6 @@
       "lat": 51.6345,
       "lon": 179.9356,
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg",
-      "kind": "monitor"
-    },
-    {
-      "title": "M5.9 earthquake, western Indian-Antarctic Ridge",
-      "score": 27.6,
-      "region": "India",
-      "sources": [
-        "USGS"
-      ],
-      "lat": -48.8764,
-      "lon": 123.7123,
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7x",
       "kind": "monitor"
     },
     {
@@ -226,16 +225,40 @@
       "kind": "news site"
     },
     {
-      "title": "First estimates reveal how much warming could push Antarctica's largest ice shelves past tipping points",
+      "title": "Researchers find evidence of explosive volcanic eruptions deep in the Pacific",
       "score": 24,
-      "region": "Antarctica",
+      "region": "Pacific",
       "sources": [
         "Phys.org Earth"
       ],
-      "lat": -80,
-      "lon": 0,
-      "link": "https://phys.org/news/2026-12-reveal-antarctica-largest-ice-shelves.html",
+      "lat": 0,
+      "lon": -160,
+      "link": "https://phys.org/news/2026-12-evidence-explosive-volcanic-eruptions-deep.html",
       "kind": "news site"
+    },
+    {
+      "title": "Super El Ni\u00f1o may double the chance of La Ni\u00f1a the following year, raising US Atlantic hurricane risk",
+      "score": 24,
+      "region": "Indonesia",
+      "sources": [
+        "Phys.org Earth"
+      ],
+      "lat": -2,
+      "lon": 118,
+      "link": "https://phys.org/news/2026-12-super-el-nio-chance-la.html",
+      "kind": "news site"
+    },
+    {
+      "title": "Hawaii\u2019s Kilauea volcano erupts",
+      "score": 22,
+      "region": "Hawaii",
+      "sources": [
+        "Sky News"
+      ],
+      "lat": 20,
+      "lon": -156,
+      "link": "https://www.youtube.com/watch?v=adTGOxrpwGM",
+      "kind": "news channel"
     },
     {
       "title": "Record Heat in California\u2019s Coastal Waters",
@@ -250,7 +273,7 @@
       "kind": "news site"
     },
     {
-      "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 371 .",
+      "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 609 .",
       "score": 21,
       "region": "Pacific",
       "sources": [
@@ -260,6 +283,18 @@
       "lon": -160,
       "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
       "kind": "monitor"
+    },
+    {
+      "title": "Coastal NSW braces for more powerful thunderstorms after heatwave | ABC NEWS",
+      "score": 20,
+      "region": "Australia",
+      "sources": [
+        "ABC News Australia"
+      ],
+      "lat": -25,
+      "lon": 134,
+      "link": "https://www.youtube.com/watch?v=rpbXegF9BHI",
+      "kind": "news channel"
     },
     {
       "title": "Space weather alert: Geomagnetic K-index of 4",
@@ -274,6 +309,18 @@
       "kind": "monitor"
     },
     {
+      "title": "Why the icebergs holding back Greenland's glaciers can suddenly break apart",
+      "score": 19,
+      "region": "Greenland",
+      "sources": [
+        "Phys.org Earth"
+      ],
+      "lat": 72,
+      "lon": -40,
+      "link": "https://phys.org/news/2026-12-icebergs-greenland-glaciers-suddenly.html",
+      "kind": "news site"
+    },
+    {
       "title": "Tropical cyclone in Indian Ocean makes meteorological history",
       "score": 18,
       "region": "India",
@@ -284,53 +331,17 @@
       "lon": 78,
       "link": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
       "kind": "news site"
-    },
-    {
-      "title": "Marine heat waves that threaten some coral reefs can be forecast years in advance",
-      "score": 18,
-      "region": "",
-      "sources": [
-        "Phys.org Earth"
-      ],
-      "lat": null,
-      "lon": null,
-      "link": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html",
-      "kind": "news site"
-    },
-    {
-      "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
-      "score": 17,
-      "region": "",
-      "sources": [
-        "BBC Science"
-      ],
-      "lat": null,
-      "lon": null,
-      "link": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
-      "kind": "news site"
-    },
-    {
-      "title": "Earth's next ice age may have already begun. Global warming stopped it",
-      "score": 17,
-      "region": "Arctic",
-      "sources": [
-        "ScienceDaily Earth"
-      ],
-      "lat": 80,
-      "lon": 0,
-      "link": "https://www.sciencedaily.com/releases/2026/11/261123005350.htm",
-      "kind": "news site"
     }
   ],
   "news_sources": {
     "Al Jazeera English": 15,
-    "DW News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+    "DW News": 15,
     "France 24 English": 15,
     "Sky News": 15,
-    "WION": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-    "ABC News Australia": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-    "NBC News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-    "CBS News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+    "WION": 15,
+    "ABC News Australia": 15,
+    "NBC News": 15,
+    "CBS News": 15,
     "BBC World": 25,
     "BBC Science": 25,
     "Al Jazeera": 25,
@@ -342,8 +353,8 @@
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
-    "USGS": 104,
-    "NASA EONET": 9,
+    "USGS": 106,
+    "NASA EONET": 13,
     "NOAA SWPC": 8
   },
   "social": {
@@ -352,86 +363,86 @@
       {
         "platform": "TikTok",
         "type": "topic",
+        "name": "Kilauea Episode 58 lava fountains",
+        "why": "USGS said on Dec 14, 2026 that Episode 58 fountained about 500 feet for nearly six hours overnight Dec 13\u201314, and Euronews and the New York Post ran the footage the same day.",
+        "whatif": "What if Kilauea\u2019s fountains never paused and rebuilt the Hawaiian chain in fast-forward\u2014which island appears next?"
+      },
+      {
+        "platform": "TikTok",
+        "type": "topic",
         "name": "Geminid meteor shower peak",
-        "why": "On 13\u201314 Dec 2026 the shower peaked under a thin moon, with NASA citing about 50 meteors an hour from dark sites and parent body asteroid 3200 Phaethon; sky clips were circulating as viral videos by 14 Dec.",
-        "whatif": "What if every Geminid grain were the size of a house instead of a pebble\u2014satellite-map the burn altitude, the ground footprint, and why an asteroid, not a comet, is dumping rock on us."
+        "why": "TikTok\u2019s Meteor Dec 2026 page, updated Dec 14, 2026, ranked peak-night clips including Dirty TV at 163.4K views and another at 127.2K.",
+        "whatif": "What if every Geminid was a piece of asteroid 3200 Phaethon big enough to hit the ground\u2014which countries are in the firing line?"
+      },
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "spaceflight disaster aftermath searches",
+        "why": "TokConnect\u2019s Dec 9, 2026 TikTok search pull listed \u201cspaceflight disaster aftermath and archival photographs\u201d at 4.3 million searches in seven days, up 109%.",
+        "whatif": "What if the next crewed Moon flight failed the way those archival photos imply\u2014which Earth landing sites could still save the crew?"
+      },
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "the creature on the moon",
+        "why": "The same Dec 9 TokConnect table logged \u201cthe creature on the moon\u201d at 6.3 million searches, up more than 1,000%, while a related ZEENCHU TikTok on the discover page sat at 3.4 million views.",
+        "whatif": "What if something city-sized really crawled across the Moon\u2014what real lunar physics would expose the clip in one night?"
+      },
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "apocalypse and world-ending fiction",
+        "why": "TokConnect\u2019s Dec 9 science search chart put \u201capocalypse and world ending fiction\u201d at 4.0 million searches, up more than 1,000% versus the prior six-day average.",
+        "whatif": "What if the world ended the way those videos imagine\u2014by ice, fire, or ocean\u2014and which country would still be on the map?"
+      },
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "Ring of Fire earthquake cluster",
+        "why": "FOX Weather reported around Dec 13, 2026 that nearly 100 quakes of magnitude 4.5 or greater struck in seven days, clustered along the Pacific Ring of Fire.",
+        "whatif": "What if those Ring of Fire quakes were one connected rupture\u2014which coastlines does the tsunami reach first?"
       },
       {
         "platform": "TikTok",
         "type": "format",
-        "name": "Earth zoom-out",
-        "why": "TikTok\u2019s Earth zoom-out discover page, updated 7 Dec 2026, still features clips at 19.4M and 6.3M views that pull from the planet out to the edge of the observable universe.",
-        "whatif": "What if the zoom stopped at each real boundary\u2014atmosphere, magnetosphere, heliopause\u2014with a dry cross-section labeling what would kill you if you were standing there."
-      },
-      {
-        "platform": "TikTok",
-        "type": "topic",
-        "name": "Roman Space Telescope first images",
-        "why": "NASA released Roman\u2019s first-light views on 7 Dec 2026, including a billion-pixel Carina mosaic and a 300-million-star Milky Way core; a 13 Dec roundup said the pictures had racked up nearly 9M views.",
-        "whatif": "What if Roman\u2019s wide field had been pointed at Earth instead\u2014one frame covering a continent, and a sarcastic tour of what a space telescope would notice we keep pretending isn\u2019t there."
-      },
-      {
-        "platform": "TikTok",
-        "type": "topic",
-        "name": "Creature on the Moon clips",
-        "why": "Discover pages refreshed 7 Dec 2026 are full of AI \u2018creature crawling the Moon\u2019 videos, including posts around 777K, 3.4M and 301K views; a 4 Dec fact-check noted the narrator admits the monster is generated.",
-        "whatif": "What if something city-sized really did start eating a crater\u2014map the ejecta, the tides, and how fast a real impact, not a tentacle, would rearrange the near side."
-      },
-      {
-        "platform": "TikTok",
-        "type": "sound",
-        "name": "My Moon My Man (FINNEAS cover)",
-        "why": "As of 14 Dec 2026 the couples montage was fading but still had 70 creators in the prior 7 days, 3,886 videos overall and a top clip at 23.4M views, all riding the stretched lyric \u2018my moon, my man.\u2019",
-        "whatif": "What if the Moon actually were \u2018your man\u2019 and left orbit tonight\u2014diagram the first tide that doesn\u2019t come back, then the slow wobble of Earth\u2019s tilt, deadpan over that audio."
+        "name": "2011 Jupiter Incident analog horror",
+        "why": "TikTok\u2019s Space Horror Meme page, updated Dec 14, 2026, still ranked the fictional 2011 Jupiter Incident, including a TheFartSquirrel archive clip at 154K views.",
+        "whatif": "What if a crewed Jupiter flyby really lost contact\u2014what would the black-box audio actually sound like inside Europa\u2019s radiation belts?"
       },
       {
         "platform": "TikTok",
         "type": "hashtag",
-        "name": "#whatif #spacetok #sciencetok",
-        "why": "In the last few days creators such as Science After Dark, Curious Minds and MindWarp posted fresh #whatif pieces on Earth rings, a vanished Moon and a stopped core, explicitly tagged #spacetok and #sciencetok.",
-        "whatif": "What if Earth grew Saturn\u2019s rings by morning\u2014a clean orbital diagram of shadow bands, satellite kills and the one latitude where the sky looks normal."
-      },
-      {
-        "platform": "TikTok",
-        "type": "topic",
-        "name": "Melting glaciers and waking volcanoes",
-        "why": "About a week before 14 Dec, PBS and Reuters TikToks on Iceland\u2019s Askja and a Kamchatka eruption after an 8.8 quake were pulling large audiences, including a clip listed around 9.8M views.",
-        "whatif": "What if the ice cap on every glaciated volcano vanished this decade\u2014cross-section the pressure drop, then map which cities sit downhill of the ones most likely to notice."
-      },
-      {
-        "platform": "TikTok",
-        "type": "topic",
-        "name": "Live volcano pulses: Semeru and K\u012blauea",
-        "why": "On 13 Dec 2026 Mount Semeru sent a pyroclastic flow about 2 km down its flank, while K\u012blauea\u2019s episode 58 window opened as summit inflation and lava overflows continued.",
-        "whatif": "What if both vents ran at full rate for a year\u2014satellite comparison of ash routes, ocean entry and the very different ways a stratovolcano and a shield volcano ruin a coastline."
+        "name": "#avengersdoomsday",
+        "why": "Virlo\u2019s week to Dec 13, 2026 counted #avengersdoomsday on 1,486 TikToks with 456.8 million views, up 41% from the week before.",
+        "whatif": "What if a Doomsday-scale object was on a real collision course\u2014how many hours would each continent actually have?"
       },
       {
         "platform": "Instagram",
         "type": "topic",
-        "name": "Geminids lighting up phone cameras",
-        "why": "Star Walk posted a Geminid geometry Reel about three days before the 13\u201314 Dec peak, and by 14 Dec outlets were packaging \u2018viral video\u2019 sky clips from places including Mumbai as the shower peaked.",
-        "whatif": "What if you could see every Geminid from orbit\u2014one satellite map of the debris stream, with a sarcastic note on why your city only got three streaks."
+        "name": "Kilauea Episode 58",
+        "why": "Euronews published eruption video on Dec 14, 2026, and USGS posted Episode 58 stills the same day of 500-foot fountains inside Halema\u02bbuma\u02bbu.",
+        "whatif": "What if Episode 58 never stopped and lava built a new Hawaiian island before next Christmas?"
       },
       {
         "platform": "Instagram",
-        "type": "format",
-        "name": "A/B swipe science diagram",
-        "why": "Star Walk\u2019s early-December Reel makes viewers pick which of two cameras was closer to the same Geminid, then swipe for the measured answer using a 95 km baseline from a 2012 Czech pair of photos.",
-        "whatif": "What if the oceans drained to the continental shelf\u2014swipe A is the coastline you know, swipe B is the new one, with a cross-section of who just lost a port."
+        "type": "hashtag",
+        "name": "#Geminids2026",
+        "why": "On Dec 14, 2026, Zee 24 Taas posted phone-camera tips for Instagram photos and videos of the Geminid peak under #Geminids2026 and #meteorshower.",
+        "whatif": "What if you could see the Geminids\u2019 parent asteroid from your city\u2014which sky puts Phaethon closest?"
       },
       {
         "platform": "Instagram",
-        "type": "topic",
-        "name": "Roman telescope pictures breaking feeds",
-        "why": "A 13 Dec science roundup said Roman\u2019s first images of the Milky Way core, stellar nurseries and distant galaxies had broken the internet at nearly 9M views and about 100K likes, including a mention from Elon Musk.",
-        "whatif": "What if that same wide-field camera caught an alien megastructure\u2014show the real Roman frame, then a labeled diagram of how a Dyson swarm would fail every test those pixels just passed."
+        "type": "sound",
+        "name": "The End Of The World (From Avengers: Doomsday) \u2014 SIENNA SPIRO",
+        "why": "Virlo\u2019s Instagram audio chart for the seven days to Dec 15, 2026 listed that track on 31 new Reels.",
+        "whatif": "What if that doomsday cue scored a real extinction impact\u2014where on the satellite map do you stand?"
       },
       {
         "platform": "Instagram",
-        "type": "topic",
-        "name": "First filmed feeding of a black sea devil",
-        "why": "Coverage dated 13 Dec 2026 highlighted a world-first clip of a deep-sea anglerfish feeding after a lanternfish triggered the reflex aboard a research vessel.",
-        "whatif": "What if the entire ocean were as dark and hungry as that frame\u2014map the vertical zones and the one depth where a human body becomes the bait."
+        "type": "sound",
+        "name": "Meet you at the Graveyard \u2014 Cleffy",
+        "why": "Ignix\u2019s Dec 15, 2026 weekly Instagram chart placed \u201cMeet you at the Graveyard\u201d at 94K Reels and still marked it fresh.",
+        "whatif": "What if every graveyard on Earth was a real mass-extinction rock layer\u2014which country\u2019s cliffs hold the worst one?"
       }
     ],
     "notes": {

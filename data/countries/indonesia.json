@@ -11,7 +11,26 @@
    "used_in": []
   }
  ],
- "news": [],
+ "news": [
+  {
+   "title": "Super El Niño may double the chance of La Niña the following year, raising US Atlantic hurricane risk",
+   "date": "2026-12-15",
+   "score": 24,
+   "sources": [
+    "Phys.org Earth"
+   ],
+   "link": "https://phys.org/news/2026-12-super-el-nio-chance-la.html"
+  },
+  {
+   "title": "M5.4 earthquake, 199 km NW of Tobelo, Indonesia",
+   "date": "2026-12-15",
+   "score": 13.6,
+   "sources": [
+    "USGS"
+   ],
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ua"
+  }
+ ],
  "videos": [],
  "idea_title": "What If You Visited One Island a Day for 46 Years?"
 }

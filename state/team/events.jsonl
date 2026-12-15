@@ -69,3 +69,21 @@
 {"t": "2026-12-14T06:39:38Z", "run": "20261214-063338", "from": "ceo", "to": null, "kind": "msg", "text": "Signed off as a test. Nothing posts; the video is saved for review."}
 {"t": "2026-12-14T06:39:38Z", "run": "20261214-063338", "from": "ops", "to": "ceo", "kind": "msg", "text": "Run took 358 s of work. Slowest hand-off: edit (337 s)."}
 {"t": "2026-12-14T06:39:38Z", "run": "20261214-063338", "from": "ceo", "to": null, "kind": "msg", "text": "Good work, team. See you next slot."}
+{"t": "2026-12-15T02:44:56Z", "run": "20261215-024456", "from": "ceo", "to": "ops", "kind": "msg", "text": "Opening run 20261215-024456 (test (no posting)). Operations, is everyone ready?"}
+{"t": "2026-12-15T02:44:56Z", "run": "20261215-024456", "from": "ops", "to": "ceo", "kind": "msg", "text": "All systems green. 1 scripts in the queue."}
+{"t": "2026-12-15T02:44:56Z", "run": "20261215-024456", "from": "mgmt", "to": "video", "kind": "msg", "text": "Using the next checked script from the queue (1 waiting)."}
+{"t": "2026-12-15T02:44:56Z", "run": "20261215-024456", "from": "mgmt", "to": "ceo", "kind": "warn", "text": "Queue is low (1). The daily script task should top it up."}
+{"t": "2026-12-15T02:44:58Z", "run": "20261215-024456", "from": "trends", "to": "ceo", "kind": "msg", "text": "News desk: 22/22 sources read, 25 stories that could change the planet. Biggest: M5.1 earthquake, 238 km W of Adak, Alaska"}
+{"t": "2026-12-15T02:44:58Z", "run": "20261215-024456", "from": "trends", "to": "mgmt", "kind": "msg", "text": "Filed 11 news stories into the country fact database."}
+{"t": "2026-12-15T02:46:29Z", "run": "20261215-024456", "from": "trends", "to": "ceo", "kind": "msg", "text": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends"}
+{"t": "2026-12-15T02:46:31Z", "run": "20261215-024456", "from": "mgmt", "to": "video", "kind": "msg", "text": "Owner picked this script: 05-comoros.json."}
+{"t": "2026-12-15T02:46:31Z", "run": "20261215-024456", "from": "video", "to": "ceo", "kind": "msg", "text": "Script locked: 'The Fish That Was Extinct for 66 Million Years' (world, 13 scenes)."}
+{"t": "2026-12-15T02:46:31Z", "run": "20261215-024456", "from": "mgmt", "to": "ceo", "kind": "msg", "text": "Budget OK: about $0.13 for this video."}
+{"t": "2026-12-15T02:46:31Z", "run": "20261215-024456", "from": "ceo", "to": "video", "kind": "msg", "text": "Approved. Video Dev, record and build it."}
+{"t": "2026-12-15T02:46:45Z", "run": "20261215-024456", "from": "video", "to": "ops", "kind": "msg", "text": "Voice done (177 words timed)."}
+{"t": "2026-12-15T02:46:59Z", "run": "20261215-024456", "from": "video", "to": "ops", "kind": "msg", "text": "3 picture cards ready, maps next."}
+{"t": "2026-12-15T02:52:13Z", "run": "20261215-024456", "from": "video", "to": "mkt", "kind": "msg", "text": "Video cut: 65 seconds. Marketing, it's yours."}
+{"t": "2026-12-15T02:52:13Z", "run": "20261215-024456", "from": "mkt", "to": "ceo", "kind": "msg", "text": "Packaged as 'The Fish That Was Extinct for 66 Million Years' with #shorts #whatif #science #geography."}
+{"t": "2026-12-15T02:52:13Z", "run": "20261215-024456", "from": "ceo", "to": null, "kind": "msg", "text": "Signed off as a test. Nothing posts; the video is saved for review."}
+{"t": "2026-12-15T02:52:13Z", "run": "20261215-024456", "from": "ops", "to": "ceo", "kind": "msg", "text": "Run took 435 s of work. Slowest hand-off: edit (314 s)."}
+{"t": "2026-12-15T02:52:13Z", "run": "20261215-024456", "from": "ceo", "to": null, "kind": "msg", "text": "Good work, team. See you next slot."}

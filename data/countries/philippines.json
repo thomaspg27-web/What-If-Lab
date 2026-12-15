@@ -11,7 +11,17 @@
    "used_in": []
   }
  ],
- "news": [],
+ "news": [
+  {
+   "title": "M5.3 earthquake, 268 km SSE of Tabiauan, Philippines",
+   "date": "2026-12-15",
+   "score": 13.2,
+   "sources": [
+    "USGS"
+   ],
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh77"
+  }
+ ],
  "videos": [],
  "idea_title": "The Island Inside a Lake Inside an Island"
 }
