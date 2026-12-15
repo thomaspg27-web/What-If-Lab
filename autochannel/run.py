@@ -199,7 +199,7 @@ WORLD_LINE = "Did you know this about our world?"
 
 def apply_variant(cfg, script, variant):
     """A/B test (owner, 2026-12-15): one video a day promises a big surprise up front and asks
-    "Did you know this about our world?" at the end. The surprise is the script's closing twist,
+    "Did you know this about our world?" at the end. The surprise is the script's closing fact,
     a real fact about the topic, so the promise is always paid off."""
     script = json.loads(json.dumps(script))
     if variant != "surprise" or len(script.get("scenes", [])) < 4:
@@ -215,7 +215,7 @@ def apply_variant(cfg, script, variant):
     text = last["narration"].strip()
     if sign and text.endswith(sign):
         text = text[: -len(sign)].rstrip()
-    i = len(sc) - 1  # the surprise reveal is the last scene's twist; label it
+    i = len(sc) - 1  # the surprise reveal is the last scene's closing fact; label it
     last["narration"] = f"{text} {WORLD_LINE}" + (f" {sign}" if sign else "")
     last["label"] = "THE SURPRISE"
     script["hook_variant"] = "surprise"
