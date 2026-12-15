@@ -1,80 +1,38 @@
 {
-  "updated": "2026-12-15T16:44:55Z",
+  "updated": "2026-12-15T18:00:04Z",
   "run": {
-    "id": "20261215-163734",
-    "mode": "live",
-    "started": "2026-12-15T16:37:34Z",
-    "state": "posted",
-    "topic": "What if Kilauea's lava fountains never stopped (Episode 58, Hawaii hotspot)",
-    "title": "What If Hawaii's Volcano Never Stopped Erupting?",
+    "id": "20261215-175707",
+    "mode": "trends scan (no video)",
+    "started": "2026-12-15T17:57:07Z",
+    "state": "done",
+    "topic": "",
+    "title": "",
     "steps": [
-      {
-        "step": "health",
-        "bot": "ops",
-        "state": "done",
-        "started": "2026-12-15T16:37:34Z",
-        "seconds": 0.2
-      },
-      {
-        "step": "plan",
-        "bot": "mgmt",
-        "state": "done",
-        "started": "2026-12-15T16:37:34Z",
-        "seconds": 0.0
-      },
       {
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T16:37:34Z",
-        "seconds": 0.0
+        "started": "2026-12-15T17:57:07Z",
+        "seconds": 20.3
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T16:37:34Z",
+        "started": "2026-12-15T17:57:27Z",
         "seconds": 0.0
       },
       {
-        "step": "voice",
-        "bot": "video",
+        "step": "research",
+        "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T16:37:35Z",
-        "seconds": 21.3
-      },
-      {
-        "step": "visuals",
-        "bot": "video",
-        "state": "done",
-        "started": "2026-12-15T16:37:57Z",
-        "seconds": 204.4
-      },
-      {
-        "step": "edit",
-        "bot": "video",
-        "state": "done",
-        "started": "2026-12-15T16:41:21Z",
-        "seconds": 186.0
-      },
-      {
-        "step": "marketing",
-        "bot": "mkt",
-        "state": "done",
-        "started": "2026-12-15T16:44:27Z",
-        "seconds": 0.0
-      },
-      {
-        "step": "post",
-        "bot": "mkt",
-        "state": "done",
-        "started": "2026-12-15T16:44:27Z",
-        "seconds": 27.8
+        "started": "2026-12-15T17:57:27Z",
+        "seconds": 156.4
       }
     ],
-    "ended": "2026-12-15T16:44:55Z",
-    "seconds": 441,
-    "summary": "What If Hawaii's Volcano Never Stopped Erupting?"
+    "ended": "2026-12-15T18:00:04Z",
+    "seconds": 177,
+    "summary": "Trends board refreshed"
   },
   "bots": {
     "ceo": {
@@ -82,7 +40,7 @@
       "role": "Runs the company, sets each video's brief, final sign-off",
       "state": "idle",
       "doing": "",
-      "last": "Good work, team. See you next slot.",
+      "last": "Trends, refresh the board between videos.",
       "done": 0
     },
     "ops": {
@@ -90,40 +48,40 @@
       "role": "Keeps every bot flowing evenly: health, timing, hand-offs",
       "state": "idle",
       "doing": "",
-      "last": "Run took 440 s of work. Slowest hand-off: visuals (204 s).",
-      "done": 8
+      "last": "",
+      "done": 7
     },
     "mgmt": {
       "name": "Management",
       "role": "Queue, budget, schedule and owner commands",
       "state": "idle",
       "doing": "",
-      "last": "Budget OK: about $0.27 for this video.",
-      "done": 8
+      "last": "",
+      "done": 7
     },
     "trends": {
       "name": "Trends",
       "role": "World news channels, Earth monitors, YouTube/TikTok/Instagram trends, conspiracy theories",
       "state": "idle",
       "doing": "",
-      "last": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends",
-      "done": 19
+      "last": "Board refreshed. Video Dev and the script writer will use it next.",
+      "done": 20
     },
     "video": {
       "name": "Video Dev",
       "role": "Script, fact check, voice, maps and edit",
       "state": "idle",
       "doing": "",
-      "last": "Video cut: 59 seconds. Marketing, it's yours.",
-      "done": 22
+      "last": "",
+      "done": 19
     },
     "mkt": {
       "name": "Marketing",
       "role": "Titles, hashtags, captions and posting",
       "state": "idle",
       "doing": "",
-      "last": "Live on youtube, instagram.",
-      "done": 9
+      "last": "",
+      "done": 7
     }
   },
   "runs": [
@@ -227,25 +185,25 @@
       "summary": "Trends board refreshed"
     },
     {
-      "id": "20261215-163734",
-      "mode": "live",
-      "started": "2026-12-15T16:37:34Z",
-      "ended": "2026-12-15T16:44:55Z",
-      "state": "posted",
-      "topic": "What if Kilauea's lava fountains never stopped (Episode 58, Hawaii hotspot)",
-      "title": "What If Hawaii's Volcano Never Stopped Erupting?",
-      "seconds": 441,
-      "summary": "What If Hawaii's Volcano Never Stopped Erupting?"
+      "id": "20261215-175707",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-15T17:57:07Z",
+      "ended": "2026-12-15T18:00:04Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 177,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
-    "checked": "2026-12-15T16:37:34Z",
+    "checked": "2026-12-15T02:59:49Z",
     "ok": [
       "keys",
       "ffmpeg"
     ],
     "issues": [],
-    "queue": 13,
+    "queue": 1,
     "recent_failures": 0,
     "score": 100
   },
@@ -261,18 +219,6 @@
       "lon": 179.9356,
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg",
       "kind": "monitor"
-    },
-    {
-      "title": "Strongest El Nino on record threatens extreme weather into 2027",
-      "score": 24,
-      "region": "",
-      "sources": [
-        "Al Jazeera English"
-      ],
-      "lat": null,
-      "lon": null,
-      "link": "https://www.youtube.com/watch?v=S0w0AV_OCIc",
-      "kind": "news channel"
     },
     {
       "title": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
@@ -347,18 +293,6 @@
       "kind": "news site"
     },
     {
-      "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 609 .",
-      "score": 21,
-      "region": "Pacific",
-      "sources": [
-        "GDACS alerts"
-      ],
-      "lat": 0,
-      "lon": -160,
-      "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
-      "kind": "monitor"
-    },
-    {
       "title": "Space weather alert: Geomagnetic K-index of 4",
       "score": 20,
       "region": "",
@@ -393,6 +327,30 @@
       "lon": 78,
       "link": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
       "kind": "news site"
+    },
+    {
+      "title": "Earth's next ice age may have already begun. Global warming stopped it",
+      "score": 17,
+      "region": "Arctic",
+      "sources": [
+        "ScienceDaily Earth"
+      ],
+      "lat": 80,
+      "lon": 0,
+      "link": "https://www.sciencedaily.com/releases/2026/11/261123005350.htm",
+      "kind": "news site"
+    },
+    {
+      "title": "Antarctica\u2019s ice cliffs are collapsing faster than expected, but there\u2019s a twist",
+      "score": 15,
+      "region": "Antarctica",
+      "sources": [
+        "ScienceDaily Earth"
+      ],
+      "lat": -80,
+      "lon": 0,
+      "link": "https://www.sciencedaily.com/releases/2026/11/261117033925.htm",
+      "kind": "news site"
     }
   ],
   "news_sources": {
@@ -404,7 +362,7 @@
     "ABC News Australia": 15,
     "NBC News": 15,
     "CBS News": 15,
-    "BBC World": 24,
+    "BBC World": 25,
     "BBC Science": 25,
     "Al Jazeera": 25,
     "NPR World": 10,
@@ -414,9 +372,9 @@
     "NASA": 10,
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
-    "GDACS alerts": 25,
-    "USGS": 108,
-    "NASA EONET": 13,
+    "GDACS alerts": "failed: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max ret",
+    "USGS": 111,
+    "NASA EONET": "failed: HTTPSConnectionPool(host='eonet.gsfc.nasa.gov', port=443): M",
     "NOAA SWPC": 8
   },
   "social": {

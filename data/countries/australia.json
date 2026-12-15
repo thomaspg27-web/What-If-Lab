@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Australia is the fastest-moving continent on Earth, drifting northeast at about seven centimetres every year.",
+   "source": "https://www.ga.gov.au/education/natural-hazards/earthquake",
+   "added": "2026-12-15",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "The Trans-Australian Railway includes the world’s longest stretch of perfectly straight track, running dead straight for 478 kilometres across the Nullarbor Plain.",
+   "source": "https://www.guinnessworldrecords.com/world-records/62987-longest-railroad-straight",
+   "added": "2026-12-15",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [

@@ -1,0 +1,135 @@
+"""Quick checks on a script JSON before it goes in the queue (no API calls, free).
+
+    python -m autochannel.script_lint queue/016-something.json [more.json ...]
+
+Exits 1 if a script has a hard problem (FAIL). WARN lines are worth fixing but don't block.
+Rules adapted from fahniazz/claude-shorts-skills (MIT): no filler, hook first, twist at the end,
+and never reuse the hook or closing frame of the last 3 videos.
+"""
+import glob
+import json
+import os
+import re
+import sys
+
+SIGN_OFF = "If you want to learn more about the world, hit the follow button."
+
+# Size or hype words with no number behind them, and common AI tells.
+FILLER = [
+    "tons of", "super ", "incredibly", "insanely", "mind-blowing", "mind blowing", "you won't believe",
+    "unbelievable", "game-changer", "game changer", "delve", "literally", "absolutely", "truly",
+    "fascinating", "amazing", "stunning", "massive amounts", "huge amounts", "a lot of", "so many",
+    "in this video", "let's dive", "buckle up", "stay tuned", "like and subscribe",
+]
+
+
+def words(text):
+    return re.findall(r"[A-Za-z0-9][A-Za-z0-9'’,.%-]*", text or "")
+
+
+def _frame(text, n=4):
+    """The opening frame of a line: its first n words after "What if", lower case, no punctuation.
+    ("What if" is the brand, so it doesn't count as a repeat on its own.)"""
+    ws = [w.lower().strip(".,!?'’") for w in words(text)]
+    if ws[:2] == ["what", "if"]:
+        ws = ws[2:]
+    return " ".join(ws[:n])
+
+
+def _twist(script):
+    last = script["scenes"][-1]["narration"].replace(SIGN_OFF, "").strip()
+    return last
+
+
+def recent_scripts(skip_path="", n=3):
+    """The last n scripts written before this one (queue + done), newest first."""
+    paths = sorted(glob.glob("queue/*.json") + glob.glob("queue/done/*.json"),
+                   key=lambda p: os.path.basename(p))
+    me = os.path.basename(skip_path or "")
+    paths = [p for p in paths if os.path.abspath(p) != os.path.abspath(skip_path or "")
+             and (not me or os.path.basename(p) < me)]
+    out = []
+    for p in reversed(paths):
+        try:
+            out.append(json.load(open(p)))
+        except Exception:
+            continue
+        if len(out) >= n:
+            break
+    return out
+
+
+def lint(script, recent=()):
+    """Return (fails, warns): lists of plain-English problems."""
+    fails, warns = [], []
+    scenes = script.get("scenes") or []
+    if len(scenes) < 3:
+        return ["fewer than 3 scenes"], []
+    total = sum(len(words(s.get("narration", ""))) for s in scenes)
+    if not 120 <= total <= 170:
+        warns.append(f"narration is {total} words (aim 130-160)")
+
+    hook = scenes[0].get("narration", "")
+    if len(words(hook)) > 12:
+        fails.append(f"hook is {len(words(hook))} words, max 12: \"{hook}\"")
+    if re.match(r"(?i)\s*(hey|hi|welcome|today|in this video|have you ever)", hook):
+        fails.append("hook starts with a greeting or slow setup")
+    if not scenes[0].get("photo"):
+        warns.append("scene 1 has no photo (the hook should open on the most striking picture)")
+
+    last = scenes[-1].get("narration", "")
+    if SIGN_OFF not in last:
+        fails.append("last scene does not end with the follow line")
+    twist = _twist(script)
+    if not twist:
+        fails.append("last scene has no twist before the follow line")
+    elif len(words(twist)) > 22:
+        warns.append(f"twist + payoff is {len(words(twist))} words; keep the surprise short and near the end")
+
+    # No filler: every scene should carry a number, a place or a named thing.
+    for i, s in enumerate(scenes, 1):
+        n = s.get("narration", "")
+        low = n.lower()
+        hits = [f for f in FILLER if f in low]
+        if hits:
+            warns.append(f"scene {i} filler/hype words {hits}: \"{n}\"")
+        if i not in (1, len(scenes)) and not n.strip().endswith("?"):
+            has_number = bool(re.search(r"\d|\b(one|two|three|four|five|six|seven|eight|nine|ten|hundred|thousand|million|billion|trillion|half|twice|double|triple)\b", low))
+            has_name = bool(re.search(r"(?<!^)(?<![.!?] )\b[A-Z][a-z]+", n.strip()))
+            if not has_number and not has_name:
+                warns.append(f"scene {i} has no number or named place/thing (filler?): \"{n}\"")
+        if n.count(".") + n.count("?") + n.count("!") > 2 and i != len(scenes):
+            warns.append(f"scene {i} is more than one sentence")
+
+    photos = sum(1 for s in scenes if s.get("photo"))
+    if photos < 10 and len(scenes) >= 13:
+        warns.append(f"only {photos} scenes have a real photo (aim 10+)")
+
+    # Anti-repeat: hook and closing frames must differ from the last 3 videos.
+    for r in recent:
+        rs = r.get("scenes") or []
+        if not rs or r.get("title") == script.get("title"):
+            continue
+        if _frame(rs[0].get("narration", "")) == _frame(hook):
+            fails.append(f"hook opens like a recent video ('{_frame(hook)}...', see \"{r.get('title', '')}\")")
+        if twist and _frame(_twist(r)) == _frame(twist):
+            fails.append(f"twist opens like a recent video ('{_frame(twist)}...', see \"{r.get('title', '')}\")")
+        if r.get("hook_text", "").strip().upper() == script.get("hook_text", "").strip().upper():
+            fails.append(f"hook_text is the same as \"{r.get('title', '')}\"")
+    return fails, warns
+
+
+def report(path):
+    script = json.load(open(path))
+    fails, warns = lint(script, recent_scripts(path))
+    print(f"{path}: {'FAIL' if fails else 'OK'}")
+    for f in fails:
+        print("  FAIL", f)
+    for w in warns:
+        print("  WARN", w)
+    return not fails
+
+
+if __name__ == "__main__":
+    ok = all([report(p) for p in sys.argv[1:]])
+    sys.exit(0 if ok else 1)
