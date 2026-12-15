@@ -378,18 +378,32 @@ def make_spotlight(cfg, plan, workdir, dry=False, n_photos=19, w=1080, h=1350, b
     cands = [] if dry else photos.category_files(plan.get("category") or plan["place"])
     cands = [c for c in cands if not re.search(SPOT_BAD, c["title"], re.I)]
     if not dry and len(cands) < n_photos:
-        cands += photos.pexels(f"{plan['place']} {plan['country']}", limit=40)
-    chosen, tried = [], 0
-    for c in cands:
+        try:
+            cands += photos.pexels(f"{plan['place']} {plan['country']}", limit=40)
+        except Exception as e:
+            print(f"    pexels failed: {e}")
+    chosen, tried, misses, switched = [], 0, 0, False
+    k = 0
+    while k < len(cands):
+        c = cands[k]
+        k += 1
         if len(chosen) >= n_photos or tried >= n_photos * 3:
             break
         tried += 1
         p = os.path.join(workdir, f"raw{len(chosen) + 1:02d}.jpg")
         if photos.fetch(cfg, c, p, f"a beautiful photo of {subject}, the landscape or place itself"):
             chosen.append({**c, "path": p})
-            print(f"    spotlight photo {len(chosen)}: {c['title'][:80]}")
+            misses = 0
+            print(f"    spotlight photo {len(chosen)}: {c['source']} {c['title'][:80]}")
         else:
+            misses += 1
             print(f"    rejected: {c['title'][:80]}")
+        if misses >= 6 and not switched and not dry:  # Commons throttling or poor picks: try Pexels too
+            switched = True
+            extra = photos.pexels(f"{plan['place']} {plan['country']}", limit=40)
+            print(f"    switching to Pexels ({len(extra)} photos)")
+            cands = cands[:k] + extra + cands[k:]
+            tried = min(tried, n_photos)
     if dry:
         for k in range(n_photos):
             p = os.path.join(workdir, f"raw{k + 1:02d}.jpg")

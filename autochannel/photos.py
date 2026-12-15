@@ -15,7 +15,11 @@ import time
 
 import requests
 
-UA = {"User-Agent": "WhatIfLabBot/1.0 (automated educational video pipeline)"}
+# Wikimedia throttles bots hard unless the User-Agent has contact info. Set the WIKIMEDIA_CONTACT
+# secret (an email or URL) to be treated as a well-behaved bot.
+UA = {"User-Agent": "WhatIfLabBot/1.0 (automated educational video pipeline"
+      + (f"; {os.environ['WIKIMEDIA_CONTACT']}" if os.environ.get("WIKIMEDIA_CONTACT") else "") + ")"}
+_last = [0.0]
 COMMONS = "https://commons.wikimedia.org/w/api.php"
 OK_LICENSES = re.compile(r"^(cc0|public domain|pd|cc by(-sa)? ?[1-4]\.0|cc by(-sa)?$|cc-by(-sa)?-[1-4]\.0)", re.I)
 BAD_TITLE = re.compile(r"\b(map|logo|flag|coat of arms|diagram|chart|plan|svg|drawing|sketch|stamp|coin|"
@@ -24,9 +28,10 @@ CAMERA = ("professional photograph shot on a Canon EOS R5 with an 85mm f/1.4 len
           "true-to-life colours, sharp focus, high-end editorial look, realistic, no text, no watermark")
 
 
-def _download(url, path):
-    for wait in (0, 4, 10):
-        time.sleep(wait)
+def _download(url, path, waits=(0, 4, 10)):
+    for wait in waits:
+        time.sleep(max(wait, 1.0 - (time.time() - _last[0])))  # at most ~1 request a second
+        _last[0] = time.time()
         r = requests.get(url, headers=UA, timeout=120)
         if r.status_code != 429:
             break
@@ -196,9 +201,10 @@ def category_files(category, depth=1, min_side=1600, max_cats=8, enough=80):
 
 def fetch(cfg, cand, path, subject):
     """Download one candidate and run the vision check. True/None = usable, False = rejected."""
-    for k, u in enumerate([cand["url"]] + cand.get("alts", [])):
+    urls = [cand["url"]] + cand.get("alts", [])
+    for k, u in enumerate(urls):
         try:
-            _shrink(_download(u, path), 2000)
+            _shrink(_download(u, path, (0,) if k < len(urls) - 1 else (0, 4, 10)), 2000)
             break
         except Exception:
             if k == len(cand.get("alts", [])):
@@ -276,9 +282,10 @@ def find(cfg, query, path, subject=None, ai_prompt=None, aspect="3:4", used=None
                 break
             seen.add(c["url"])
             try:
-                for k, u in enumerate([c["url"]] + c.get("alts", [])):
+                urls = [c["url"]] + c.get("alts", [])
+                for k, u in enumerate(urls):
                     try:
-                        _shrink(_download(u, path))
+                        _shrink(_download(u, path, (0,) if k < len(urls) - 1 else (0, 4, 10)))
                         break
                     except Exception:
                         if k == len(c.get("alts", [])):
