@@ -103,6 +103,13 @@ def lint(script, recent=()):
         if n.count(".") + n.count("?") + n.count("!") > 2 and i != len(scenes):
             warns.append(f"scene {i} is more than one sentence")
 
+    # Bait hooks (owner, 2026-12-15): a re-hook in the middle, where people swipe.
+    REHOOK = r"\?\s*$|^(but|so why|so what|yet|still,)\b|not even|strangest|real reason|gets (worse|stranger|bigger)|that's not all"
+    if len(scenes) >= 9 and not any(re.search(REHOOK, s.get("narration", "").strip(), re.I) for s in scenes[4:9]):
+        warns.append("no re-hook in scenes 5-9 (a new question or a stakes-raising 'but' keeps people from swiping)")
+    if len(scenes) >= 4 and not any(re.search(REHOOK, s.get("narration", "").strip(), re.I) for s in scenes[1:3]):
+        warns.append("nothing in scenes 2-3 tells the viewer something better is coming")
+
     photos = sum(1 for s in scenes if s.get("photo"))
     if photos < 10 and len(scenes) >= 13:
         warns.append(f"only {photos} scenes have a real photo (aim 10+)")

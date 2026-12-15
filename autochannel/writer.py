@@ -128,6 +128,12 @@ Rules:
 - Scene 1 narration is the hook: the single most shocking fact or question of the whole video,
   at most 12 words, no slow setup, no greeting (viewers decide in 3 seconds). Scene 1 MUST have
   a photo of the most striking thing in the video: it fills the screen from the first frame.
+- Bait hooks for retention (owner rule), honest and in the narrator's normal voice:
+  open a loop in the hook that only the last scene closes; by scene 3 say plainly that something
+  better is coming ("And that's not even the strangest part."); one re-hook line in scenes 5-9
+  (a new question or a "but" that raises the stakes); facts get more surprising toward the end;
+  never ask and answer in the same line; never promise what the video doesn't deliver; no hype
+  ("you won't believe") and no announced "twist". Vary the wording.
 - Voice: a clear, curious documentary narrator. Not jokey. Every scene teaches one real fact
   (a number, a place, a cause) and makes the viewer want the next one: open questions,
   "but here's what almost nobody knows", reveals. Make it feel like information nobody has heard.

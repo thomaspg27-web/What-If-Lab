@@ -38,6 +38,22 @@ Keep each queue at 9 or fewer. Check `history.json`, `state/carousels.json`, eve
 
 See `queue/countries/` for 10 finished examples.
 
+## Bait hooks (owner, 2026-12-15: keep retention high)
+Give the viewer a reason to stay at every point, but only with promises the video really keeps,
+and in the narrator's normal voice (no hype, no "you won't believe", no announced "twist").
+- **Open a loop in the hook** that only the ending closes: a question, a number with no reason
+  yet, or a claim that sounds impossible ("This town has 20,000 people and no roads.").
+- **Plant the payoff early:** by scene 3, tell the viewer something better is coming, in a
+  plain sentence tied to the topic ("And that's not even the strangest part of this lake.",
+  "The real reason is hiding 4 km down."). Never promise what the video doesn't deliver.
+- **Re-hook in the middle** (one line in scenes 5-9), right where people swipe: a new question
+  or a "but" that raises the stakes ("So why hasn't it happened yet?", "But the numbers get worse
+  further north.").
+- **Hold the best fact for last:** order the facts so they get more surprising, and close the
+  hook's loop in scene 13 (said plainly, see above).
+- **Never answer a question in the same line that asks it.** Ask, then answer one scene later.
+- Max one loop opener every 3 scenes, each worded differently, so it doesn't sound like a formula.
+
 ## Quality gate (every script, before it goes in a queue)
 Adapted from the claude-shorts-skills writing rules (MIT).
 1. **Read `state/lessons.md` first** (if it exists). It is rebuilt from our own videos' 7-day
