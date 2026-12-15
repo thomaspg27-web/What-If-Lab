@@ -22,6 +22,7 @@ import datetime as dt
 import glob
 import json
 import os
+import time
 import re
 import shutil
 import sys
@@ -393,7 +394,14 @@ def make_spotlight(cfg, plan, workdir, dry=False, n_photos=19, w=1080, h=1350, b
         sc = photos.fetch(cfg, c, p, subject, score=True)
         if sc == -1:
             misses += 1
+            budget += 1  # a throttled download doesn't use up the rating budget
             print(f"    download failed: {c['title'][:80]}")
+            if misses >= 25:
+                print("    too many failed downloads, stopping")
+                break
+            if misses % 5 == 0:  # Wikimedia is throttling us: wait it out, then carry on
+                print("    Wikimedia is busy, pausing 60 s")
+                time.sleep(60)
         else:
             sc = 7 if sc is None else sc  # no key (local preview): keep it
             rated.append({**c, "path": p, "score": sc})
@@ -485,10 +493,12 @@ def spotlight_main(cfg, args):
     tags = [re.sub(r"[^a-z0-9]", "", t.lower()) for t in plan.get("hashtags", [])][:12]
     from .photos import credits_line
     credit = credits_line(chosen)
+    if credit:  # owner: no sources in the comments; licence credit goes at the end of the caption
+        caption += "\n\n" + credit
     if args.dry_run or args.no_post:
         return
     from . import telegram
-    res = post(files, caption, tags, os.path.basename(workdir), first_comment=credit)
+    res = post(files, caption, tags, os.path.basename(workdir))
     telegram.send(f"Posted spotlight carousel: {plan['place']} ({len(files)} slides)")
     if queued:
         os.makedirs("queue/done", exist_ok=True)

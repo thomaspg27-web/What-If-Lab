@@ -2,7 +2,7 @@
   "topic": "What if Kilauea's lava fountains never stopped (Episode 58, Hawaii hotspot)",
   "topic_type": "world",
   "title": "What If Hawaii's Volcano Never Stopped Erupting?",
-  "description": "Kilauea has fired lava fountains nearly 60 times since December 2024, so what if it never stopped? Visuals and voice are AI-generated.",
+  "description": "Somewhere on Hawaii's Big Island, a crater called Halemaʻumaʻu has been throwing a party since December 2024, and it keeps sending out invitations in lava. Kilauea just fired fountains 500 feet into the air for the 58th time, taller than most skyscrapers in Honolulu. Hawaiian tradition calls this crater the home of Pele, goddess of fire, and honestly she is not taking a day off. The wild part: the whole island chain was built exactly like this, one eruption at a time.",
   "hashtags": [
     "shorts",
     "whatif",
@@ -16,7 +16,7 @@
   "headline": "What if *Kilauea* never stopped?",
   "scenes": [
     {
-      "narration": "A Hawaiian volcano has blasted lava skyward nearly sixty times in two years.",
+      "narration": "Hawaii's Kilauea just fired lava 500 feet high, for the 58th time in two years.",
       "visual": "satellite map",
       "map": {
         "focus": [
@@ -27,11 +27,12 @@
         "highlight": [],
         "color": "red"
       },
-      "label": "NEARLY 60 TIMES",
+      "label": "EPISODE 58",
       "card": "towering orange lava fountain erupting from a volcanic crater at night, photo-real",
       "keywords": [
-        "sixty"
-      ]
+        "500 feet"
+      ],
+      "photo": "Kilauea lava fountain"
     },
     {
       "narration": "Since December 2024, Kilauea has erupted in bursts from its summit.",
@@ -46,10 +47,11 @@
         "color": "orange"
       },
       "label": "KILAUEA",
-      "card": "",
+      "card": "Halemaumau crater",
       "keywords": [
         "Kilauea"
-      ]
+      ],
+      "photo": "Halemaumau crater"
     },
     {
       "narration": "Some fountains reached 460 meters, taller than the Empire State Building.",
@@ -65,7 +67,8 @@
       "card": "lava fountain beside a tall skyscraper silhouette for scale, dramatic dusk",
       "keywords": [
         "460"
-      ]
+      ],
+      "photo": "Kilauea eruption lava fountain night"
     },
     {
       "narration": "So what if it never stopped?",
@@ -83,7 +86,8 @@
       "card": "",
       "keywords": [
         "never"
-      ]
+      ],
+      "photo": ""
     },
     {
       "narration": "Hawaii would keep growing: in 2018, lava added about 875 acres of land.",
@@ -101,7 +105,8 @@
       "card": "black lava flow entering the ocean with white steam clouds, aerial photo",
       "keywords": [
         "875"
-      ]
+      ],
+      "photo": "2018 lower Puna eruption lava ocean entry"
     },
     {
       "narration": "But the islands can't stay over the fire forever.",
@@ -115,7 +120,8 @@
       "card": "",
       "keywords": [
         "forever"
-      ]
+      ],
+      "photo": ""
     },
     {
       "narration": "The magma rises from a hotspot as the Pacific Plate drifts northwest about seven centimeters a year.",
@@ -129,7 +135,8 @@
       "card": "cutaway of glowing magma plume rising beneath an ocean plate, scientific illustration",
       "keywords": [
         "hotspot"
-      ]
+      ],
+      "photo": "Hawaii volcanoes"
     },
     {
       "narration": "That conveyor belt built a chain of volcanoes over 6,000 kilometers long.",
@@ -144,10 +151,11 @@
         "color": "purple"
       },
       "label": "6,000+ KM",
-      "card": "",
+      "card": "Hawaiian islands aerial",
       "keywords": [
         "6,000"
-      ]
+      ],
+      "photo": "Hawaiian islands aerial"
     },
     {
       "narration": "The oldest, near Russia, are about 80 million years old and deep underwater.",
@@ -163,7 +171,8 @@
       "card": "dark underwater seamount on the deep ocean floor, eerie blue light",
       "keywords": [
         "Russia"
-      ]
+      ],
+      "photo": ""
     },
     {
       "narration": "Measured from the seafloor, Hawaii's Mauna Kea is over 10,000 meters tall, higher than Everest.",
@@ -176,10 +185,11 @@
         "color": "yellow"
       },
       "label": "10,000 M",
-      "card": "",
+      "card": "Mauna Kea",
       "keywords": [
         "Everest"
-      ]
+      ],
+      "photo": "Mauna Kea"
     },
     {
       "narration": "And the next island is already rising, 30 kilometers south of the Big Island.",
@@ -197,7 +207,8 @@
       "card": "underwater volcano venting bubbles and glowing rock on the seafloor",
       "keywords": [
         "next"
-      ]
+      ],
+      "photo": ""
     },
     {
       "narration": "Its summit, Kamaehuakanaloa, is still about 975 meters underwater.",
@@ -215,10 +226,11 @@
       "card": "",
       "keywords": [
         "975"
-      ]
+      ],
+      "photo": ""
     },
     {
-      "narration": "Twist: even if Kilauea never stopped, that island could take up to 200,000 years to surface. If you want to learn more about the world, hit the follow button.",
+      "narration": "Even if Kilauea never stopped, that island could take up to 200,000 years to surface. If you want to learn more about the world, hit the follow button.",
       "visual": "satellite map",
       "map": {
         "focus": "World",
@@ -229,7 +241,8 @@
       "card": "new volcanic island emerging from the ocean with steam, aerial photo",
       "keywords": [
         "200,000"
-      ]
+      ],
+      "photo": "new volcanic island steam"
     }
   ]
 }

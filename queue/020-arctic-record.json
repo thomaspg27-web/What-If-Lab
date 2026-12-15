@@ -1,0 +1,235 @@
+{
+  "topic": "2026 Arctic Report Card: record greening and the first extensively corrosive ocean basin",
+  "topic_type": "world",
+  "title": "The Arctic Just Turned Green",
+  "description": "The top of the world is getting a makeover. Across Alaska, Canada, Greenland and Siberia, the frozen tundra was greener this year than ever recorded, as shrubs creep north into land that used to be ice and moss. Under the waves north of Alaska, the Pacific Arctic just became the first ocean basin with widely corrosive water. Up there, the land is going green while the sea is going sour.",
+  "hashtags": [
+    "shorts",
+    "arctic",
+    "climate",
+    "ocean",
+    "geography",
+    "planet"
+  ],
+  "hook_text": "GREEN ARCTIC",
+  "headline": "The Arctic is *changing*",
+  "scenes": [
+    {
+      "narration": "The Arctic was greener in 2026 than ever recorded.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Arctic",
+        "highlight": [],
+        "color": "green"
+      },
+      "label": "RECORD GREEN",
+      "photo": "Arctic tundra",
+      "card": "Arctic tundra",
+      "keywords": [
+        "greener"
+      ]
+    },
+    {
+      "narration": "That's the yearly Arctic Report Card, released in December.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Arctic",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "REPORT CARD",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "report"
+      ]
+    },
+    {
+      "narration": "The Arctic is warming up to four times faster than the rest of the planet.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Arctic",
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "4X FASTER",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "four times"
+      ]
+    },
+    {
+      "narration": "Warmer summers let shrubs creep north across the tundra.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Arctic",
+        "highlight": [],
+        "color": "green"
+      },
+      "label": "SHRUBS MOVE NORTH",
+      "photo": "tundra shrubs autumn",
+      "card": "tundra shrubs autumn",
+      "keywords": [
+        "shrubs"
+      ]
+    },
+    {
+      "narration": "In March, sea ice hit its lowest winter peak in 48 years of satellites.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Arctic",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "LOWEST IN 48 YEARS",
+      "photo": "Arctic sea ice",
+      "card": "Arctic sea ice",
+      "keywords": [
+        "lowest"
+      ]
+    },
+    {
+      "narration": "The Arctic has lost about 97 percent of its oldest, thickest ice.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Arctic",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "-97% OLD ICE",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "97"
+      ]
+    },
+    {
+      "narration": "Greenland lost ice for the 30th year in a row.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Greenland",
+        "highlight": [
+          "Greenland"
+        ],
+        "color": "blue"
+      },
+      "label": "30 YEARS",
+      "photo": "Greenland ice sheet",
+      "card": "Greenland ice sheet",
+      "keywords": [
+        "30th"
+      ]
+    },
+    {
+      "narration": "But the strangest part is under the water.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -170,
+          72,
+          8
+        ],
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "UNDERWATER",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "under"
+      ]
+    },
+    {
+      "narration": "Arctic seas are turning acidic up to four times faster than the global ocean.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -170,
+          72,
+          8
+        ],
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "4X ACIDIFICATION",
+      "photo": "Arctic ocean",
+      "card": "Arctic ocean",
+      "keywords": [
+        "acidic"
+      ]
+    },
+    {
+      "narration": "The Pacific Arctic just became the first ocean basin with widely corrosive water.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -170,
+          72,
+          8
+        ],
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "CORROSIVE",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "corrosive"
+      ]
+    },
+    {
+      "narration": "Corrosive means shells made of calcium can start to dissolve.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -170,
+          72,
+          8
+        ],
+        "highlight": [],
+        "color": "orange"
+      },
+      "label": "SHELLS DISSOLVE",
+      "photo": "sea snail pteropod",
+      "card": "sea snail pteropod",
+      "keywords": [
+        "dissolve"
+      ]
+    },
+    {
+      "narration": "Those tiny shelled animals feed fish, seals and whales.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -170,
+          72,
+          8
+        ],
+        "highlight": [],
+        "color": "yellow"
+      },
+      "label": "FOOD CHAIN",
+      "photo": "walrus",
+      "card": "walrus",
+      "keywords": [
+        "whales"
+      ]
+    },
+    {
+      "narration": "The Arctic's land is getting greener while its sea gets harder to live in. If you want to learn more about the world, hit the follow button.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Arctic",
+        "highlight": [],
+        "color": "green"
+      },
+      "label": "GREEN LAND, SOUR SEA",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "greener"
+      ]
+    }
+  ]
+}

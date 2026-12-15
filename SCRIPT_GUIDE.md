@@ -68,7 +68,10 @@ Adapted from the claude-shorts-skills writing rules (MIT).
  "scenes": [13 x {"narration": "one sentence", "visual": "satellite map",
                   "map": {"focus": "real country / continent / ocean / World",
                           "highlight": ["0-4 real country names, e.g. United States of America"],
-                          "color": "purple|red|orange|green|blue|yellow"},
+                          "color": "purple|red|orange|green|blue|yellow",
+                          "fx": {"type": "wave|heat|wind|quake|storm|lava|ice|rain", "at": [lon, lat],
+                                 "to": [lon, lat], "color": "red|orange|yellow|blue|cyan|white",
+                                 "spin": "ccw|cw", "radius_deg": 20}},
                   "label": "1-3 CAPS words, e.g. 71% WATER",
                   "photo": "search words for a REAL photo of exactly what the sentence names, in 10+ of 13 scenes, e.g. Burj Al Arab",
                   "card": "the same as a short picture description (fallback if no real photo is found), else empty",
@@ -78,6 +81,16 @@ See queue/000-aliens-invade.json for a full example.
 
 ## Rules
 - Move to a new place most scenes so the camera keeps flying. Use real country names.
+- Real satellite map (owner, 2026-12-15): the map is real satellite imagery and can zoom right in.
+  For a city, island, volcano or landmark use focus [lon, lat, zoom] with zoom 150-500
+  (e.g. Iwo Jima [141.32, 24.78, 320]); countries/oceans by name as before.
+- Animate the idea ON the map with "fx" in 5-8 scenes, anchored to real coordinates: warm water
+  rolling east = wave at->to, trade winds/jet stream = wind at->to, earthquake = quake at the
+  epicentre, cyclone = storm (spin "ccw" north of the equator, "cw" south), eruption = lava,
+  heatwave/drought/fire = heat, cold/ice = ice, floods/monsoon = rain. Only where it shows the fact.
+- Photos are shown as full-screen reveals, so pick ones that fill a phone screen well.
+- No "Twist:" label or forced twist line (owner: sounds artificial). End on the most surprising
+  real fact, said plainly.
 - Photos (owner, 2026-12-15): lots of REAL photos of the exact place or thing being talked
   about, in at least 10 of 13 scenes. The pipeline finds them on Wikimedia Commons and Pexels
   and checks each one with Grok vision. Name concrete things ("Burj Al Arab", "Lake Como

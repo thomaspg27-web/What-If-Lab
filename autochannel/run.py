@@ -392,11 +392,18 @@ def main():
         if not args.dry_run and (snd.get("effects") == "elevenlabs" or snd.get("music")):
             from . import eleven
             eleven.ensure_sound(cfg)
+        from . import mapcam
+        mapcam.SATELLITE = bool(v.get("satellite", True))
+        mapcam.CLOUDS = bool(v.get("satellite_clouds", True))
         assemble.build(workdir, script["scenes"], visuals, narration, words, final, v["width"], v["height"],
                        headline=headline, brand=cfg["channel"].get("name", ""),
                        text_style=v.get("text_style", "breaking"), hook_text=script.get("hook_text", ""),
                        visual_mode=v.get("visual_mode", "images"),
-                       effects=snd.get("effects", "builtin"), use_music=bool(snd.get("music", False)))
+                       effects=snd.get("effects", "builtin"), use_music=bool(snd.get("music", False)),
+                       music_dir=snd.get("music_dir", "assets/music"), music_volume=float(snd.get("music_volume", 0.10)))
+    from . import mapcam as _mc
+    if _mc.CREDIT and _mc.CREDIT not in script.get("photo_credits", ""):
+        script["photo_credits"] = (script.get("photo_credits", "") + "\n" + _mc.CREDIT).strip()
     try:
         secs = assemble.probe_duration(final)
         team.say("video", f"Video cut: {secs:.0f} seconds. Marketing, it's yours.", to="mkt")
@@ -421,6 +428,8 @@ def main():
         team.say("ceo", "Signed off. Marketing, publish it.", to="mkt")
         from . import publish
         wanted = lane.get("platforms") or ["youtube", "tiktok", "instagram"]
+        if os.environ.get("PLATFORMS"):  # one-off override from the Run workflow form
+            wanted = [p.strip().lower() for p in os.environ["PLATFORMS"].split(",") if p.strip()]
         platforms = [p for p in ("youtube", "tiktok", "instagram") if pub.get(p) and p in wanted]
         if not platforms:
             team.say("mgmt", f"No platform is switched on for the {args.lane} lane. Nothing to post.", to="ceo", kind="alert")

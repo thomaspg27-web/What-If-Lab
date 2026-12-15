@@ -9,11 +9,15 @@ mid-screen. Each scene of the script may carry:
   "label": "BRAZIL"            (1-3 words shown at the top)
   "card":  "<image prompt>"    (a picture that pops in; generated elsewhere)
 
-Map data: NASA Blue Marble texture and Natural Earth countries, both public domain.
+Map data: real satellite imagery (Sentinel-2 cloudless 2016 by EOX, CC BY 4.0, with NASA Blue
+Marble as fallback) fetched for each scene, plus Natural Earth countries (public domain).
+Turn off with video.satellite: false (then the bundled Blue Marble texture is used).
 """
 import json
 import math
 import os
+import time
+import io
 import subprocess
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -30,6 +34,105 @@ COLORS = {
 }
 PALETTE = ["purple", "orange", "teal", "red", "green", "pink", "blue", "yellow"]
 
+# Real satellite imagery, fetched per video (WMS in plain lon/lat, so no reprojection needed).
+# Wide views: NASA's cloud-free Blue Marble with a real cloud layer from a recent day (VIIRS),
+# so it looks like an actual photo from orbit. Close-ups: Sentinel-2 at 10 m.
+GIBS = "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi"
+EOX = "https://tiles.maps.eox.at/wms"
+CR_NASA = "NASA Worldview / GIBS (public domain)"
+CR_S2 = "Sentinel-2 cloudless 2016 by EOX IT Services (CC BY 4.0, contains modified Copernicus Sentinel data 2016)"
+SATELLITE = True   # set from config video.satellite
+CLOUDS = True      # set from config video.satellite_clouds
+CLOSE_Z = 22.0     # from this zoom in, use Sentinel-2 (sharp, no clouds)
+CREDIT = ""        # filled once satellite imagery is used, for the description
+ZMAX = 600.0       # deepest zoom (360/zoom degrees across the frame); ~0.6 km across at 600
+
+_DEAD = set()  # sources that failed once this run: don't wait on them again
+
+
+def _get(url, layer, bbox, pw, ph, fmt="image/jpeg", time_=None):
+    import requests
+    if url + layer in _DEAD:
+        return None
+    params = {"service": "WMS", "request": "GetMap", "version": "1.1.1", "styles": "", "srs": "EPSG:4326",
+              "format": fmt, "bbox": ",".join(f"{x:.5f}" for x in bbox), "layers": layer,
+              "width": int(pw), "height": int(ph)}
+    if fmt == "image/png":
+        params["transparent"] = "true"
+    if time_:
+        params["time"] = time_
+    t0 = time.time()
+    try:
+        r = requests.get(url, params=params, timeout=(10, 60),
+                         headers={"User-Agent": "WhatIfLab-map/1.0 (educational videos)"})
+        if r.ok and r.headers.get("content-type", "").startswith("image"):
+            print(f"    satellite: {layer} {int(pw)}x{int(ph)} in {time.time() - t0:.0f} s")
+            return Image.open(io.BytesIO(r.content))
+        print(f"    satellite: {layer} said {r.status_code} {r.text[:120]!r}")
+    except Exception as e:
+        print(f"    satellite: {layer} failed ({str(e)[:120]})")
+    _DEAD.add(url + layer)
+    return None
+
+
+def _clouds(bbox, pw, ph):
+    """Real clouds from a recent day (VIIRS true colour, transparent where the satellite didn't pass)."""
+    import datetime
+    for back in (1, 2):
+        day = (datetime.datetime.utcnow() - datetime.timedelta(days=back)).strftime("%Y-%m-%d")
+        im = _get(GIBS, "VIIRS_NOAA20_CorrectedReflectance_TrueColor", bbox, pw, ph, "image/png", day)
+        if im is not None:
+            return im.convert("RGBA")
+    return None
+
+
+def _wms(bbox, pw, ph, close=False):
+    """Like _wms_one, but a box that crosses the date line (lon < -180 or > 180) is fetched in two
+    pieces and stitched, so the Pacific never shows a smeared or doubled ocean."""
+    lon0, lat0, lon1, lat1 = bbox
+    cut = -180.0 if lon0 < -180 else (180.0 if lon1 > 180 else None)
+    if cut is None:
+        return _wms_one(bbox, pw, ph, close)
+    wl = int(round(pw * (cut - lon0) / (lon1 - lon0)))
+    left = (lon0 + 360, lat0, 180.0, lat1) if cut == -180 else (lon0, lat0, 180.0, lat1)
+    right = (-180.0, lat0, lon1, lat1) if cut == -180 else (-180.0, lat0, lon1 - 360, lat1)
+    a, ca = _wms_one(left, max(16, wl), ph, close)
+    b, cb = _wms_one(right, max(16, int(pw) - wl), ph, close)
+    if a is None or b is None:
+        return None, ""
+    im = Image.new("RGB", (a.width + b.width, int(ph)))
+    im.paste(a, (0, 0))
+    im.paste(b, (a.width, 0))
+    return im, ca or cb
+
+
+def _wms_one(bbox, pw, ph, close=False):
+    """Satellite picture of bbox (lon0, lat0, lon1, lat1) at pw x ph. Returns (PIL image, credit)."""
+    if close:
+        im = _get(EOX, "s2cloudless", bbox, pw, ph)
+        if im is not None:
+            return im.convert("RGB"), CR_S2
+    im = _get(GIBS, "BlueMarble_NextGeneration", bbox, pw, ph)
+    if im is None:
+        im = _get(EOX, "s2cloudless", bbox, pw, ph)
+        return (im.convert("RGB"), CR_S2) if im is not None else (None, "")
+    im = im.convert("RGB")
+    if CLOUDS and not close:
+        cl = _clouds(bbox, pw, ph)
+        if cl is not None:
+            # keep the real-day picture where it has data; Blue Marble fills the gaps between passes
+            im = Image.composite(cl.convert("RGB"), im, cl.getchannel("A").filter(ImageFilter.GaussianBlur(3)))
+    return im, CR_NASA
+
+
+def grade(img):
+    """Light cinematic grade so the satellite picture looks like a real orbital photo, not a flat texture."""
+    from PIL import ImageEnhance
+    img = ImageEnhance.Contrast(img).enhance(1.12)
+    img = ImageEnhance.Color(img).enhance(1.12)
+    return img
+
+
 # lon, lat, zoom (zoom = 360 / degrees of longitude across the frame)
 REGIONS = {
     "world": (-20, 15, 0), "earth": (-20, 15, 0), "globe": (-20, 15, 0), "space": (-20, 15, 0),
@@ -43,6 +146,23 @@ REGIONS = {
     "sahara": (10, 22, 7), "himalayas": (85, 29, 12), "amazon": (-62, -5, 8),
     "equator": (-20, 0, 4.2), "oceania": (140, -20, 5),
 }
+
+
+def _trace(pts, k):
+    """The first fraction k of a polyline's length (for borders that draw themselves)."""
+    if k >= 1:
+        return pts
+    segs = [math.hypot(pts[i + 1][0] - pts[i][0], pts[i + 1][1] - pts[i][1]) for i in range(len(pts) - 1)]
+    goal = sum(segs) * k
+    out, run = [pts[0]], 0.0
+    for i, sl in enumerate(segs):
+        if run + sl >= goal:
+            f = (goal - run) / sl if sl else 0
+            out.append((pts[i][0] + (pts[i + 1][0] - pts[i][0]) * f, pts[i][1] + (pts[i + 1][1] - pts[i][1]) * f))
+            return out
+        run += sl
+        out.append(pts[i + 1])
+    return out
 
 
 def _ease(x):
@@ -62,6 +182,13 @@ class World:
         self.aspect = h / w
         self.zmin = 360 * self.aspect / 172.0
         tex = Image.open(os.path.join(MAP_DIR, "earth.jpg")).convert("RGB")
+        self.details = []
+        if SATELLITE:
+            sat, credit = _wms((-180, -90, 180, 90), 8192, 4096)
+            if sat is not None:
+                tex = grade(sat)
+                self._credit(credit)
+                print(f"    satellite: world map from {credit.split(' (')[0]}")
         self.tw, self.th = tex.size
         wide = Image.new("RGB", (self.tw * 3, self.th))
         for k in range(3):
@@ -79,6 +206,41 @@ class World:
             self.countries.append({"name": c["name"], "names": set(c["names"]), "rings": rings})
         self.font_cache = {}
 
+    def _credit(self, c):
+        global CREDIT
+        if c and c not in CREDIT:
+            CREDIT = (CREDIT + "; " if CREDIT else "Satellite imagery: ") + c
+
+    def add_detail(self, lon, lat, z):
+        """Fetch a sharp satellite patch around a scene's camera (covers drift, push-in and card drop)."""
+        if not SATELLITE or z < 3.0:
+            return
+        vw = 360.0 / z
+        vh = vw * self.aspect
+        pad = 1.9
+        lon0, lon1 = lon - vw * pad / 2, lon + vw * pad / 2
+        lat0, lat1 = max(-90.0, lat - vh * pad / 2 - 0.12 * vh), min(90.0, lat + vh * pad / 2)
+        ppd = 1.25 * self.w / vw  # patch pixels per degree, a bit sharper than the screen
+        pw, ph = (lon1 - lon0) * ppd, (lat1 - lat0) * ppd
+        k = min(1.0, 4096 / max(pw, ph))
+        for d in self.details:  # an earlier patch already covers this view as sharply
+            b = d["bbox"]
+            if b[0] <= lon0 and b[2] >= lon1 and b[1] <= lat0 and b[3] >= lat1 and d["ppd"] >= 0.95 * ppd * k:
+                return
+        pw, ph = max(64, pw * k), max(64, ph * k)
+        img, credit = _wms((lon0, lat0, lon1, lat1), pw, ph, close=z >= CLOSE_Z)
+        if img is None:
+            return
+        self._credit(credit)
+        img = grade(img)
+        mask = Image.new("L", img.size, 0)
+        fx, fy = int(img.size[0] * 0.07), int(img.size[1] * 0.07)
+        ImageDraw.Draw(mask).rectangle((fx, fy, img.size[0] - fx, img.size[1] - fy), fill=255)
+        mask = mask.filter(ImageFilter.GaussianBlur(max(fx, fy) / 2.5))
+        self.details.append({"bbox": (lon0, lat0, lon1, lat1), "img": img, "mask": mask,
+                             "ppd": img.size[0] / (lon1 - lon0)})
+        print(f"    satellite: sharp patch {img.size[0]}x{img.size[1]} around {lon:.2f}, {lat:.2f}")
+
     # ---------- lookups ----------
     def country(self, name):
         n = str(name).strip().lower()
@@ -92,14 +254,14 @@ class World:
 
     def zoom_for(self, lon_span, lat_span, pad=1.45):
         z = 360 / max(lon_span * pad, lat_span * pad / self.aspect, 1e-6)
-        return max(self.zmin, min(40.0, z))
+        return max(self.zmin, min(ZMAX, z))
 
     def resolve(self, m, prev=None):
         """Scene map spec -> (lon, lat, zoom)."""
         focus = (m or {}).get("focus") or ((m or {}).get("highlight") or [None])[0] or "world"
         if isinstance(focus, (list, tuple)) and len(focus) >= 2:
             z = float(focus[2]) if len(focus) > 2 else (prev[2] if prev else 6.0)
-            return float(focus[0]), float(focus[1]), max(self.zmin, min(40.0, z))
+            return float(focus[0]), float(focus[1]), max(self.zmin, min(ZMAX, z))
         key = str(focus).strip().lower()
         if key in REGIONS:
             lon, lat, z = REGIONS[key]
@@ -126,7 +288,29 @@ class World:
         cx = (lon + 180) * px + self.tw
         cy = (90 - lat) * px
         box = (cx - vw * px / 2, cy - vh * px / 2, cx + vw * px / 2, cy + vh * px / 2)
-        return self.tex.transform((self.w, self.h), Image.EXTENT, box, Image.BILINEAR)
+        best, inside = None, False
+        for d in sorted(self.details, key=lambda d: -d["ppd"]):  # sharpest first
+            bb = d["bbox"]
+            mid = (bb[0] + bb[2]) / 2
+            l = lon + min((-360, 0, 360), key=lambda k: abs(lon + k - mid))
+            x0, x1, y0, y1 = l - vw / 2, l + vw / 2, lat - vh / 2, lat + vh / 2
+            if x1 < bb[0] or x0 > bb[2] or y1 < bb[1] or y0 > bb[3]:
+                continue
+            sx = d["img"].size[0] / (bb[2] - bb[0])
+            sy = d["img"].size[1] / (bb[3] - bb[1])
+            pbox = ((x0 - bb[0]) * sx, (bb[3] - y1) * sy, (x1 - bb[0]) * sx, (bb[3] - y0) * sy)
+            fx, fy = 0.07 * (bb[2] - bb[0]), 0.07 * (bb[3] - bb[1])  # feathered edge of the patch
+            if x0 >= bb[0] + fx and x1 <= bb[2] - fx and y0 >= bb[1] + fy and y1 <= bb[3] - fy:
+                return d["img"].transform((self.w, self.h), Image.EXTENT, pbox, Image.BILINEAR)
+            if best is None:
+                best = (d, pbox)
+        img = self.tex.transform((self.w, self.h), Image.EXTENT, box, Image.BILINEAR)
+        if best is not None:  # camera on its way in or out: blend the patch over the world map
+            d, pbox = best
+            pi = d["img"].transform((self.w, self.h), Image.EXTENT, pbox, Image.BILINEAR)
+            pm = d["mask"].transform((self.w, self.h), Image.EXTENT, pbox, Image.BILINEAR)
+            img = Image.composite(pi, img, pm)
+        return img
 
     def project(self, ring, bbox, lon, lat, vw, vh):
         mid = (bbox[0] + bbox[2]) / 2
@@ -146,44 +330,70 @@ class World:
             self.font_cache[size] = ImageFont.truetype(FONT, size)
         return self.font_cache[size]
 
-    def frame(self, cam, highlights, alpha, label, label_t, card, card_t, drop=0.0):
+    def frame(self, cam, highlights, alpha, label, label_t, card=None, card_t=None, drop=0.0,
+              fx=None, fx_t=None, fx_dur=3.0):
         lon, lat, vw, vh = self.view(*cam, drop=drop)
         img = self.base(lon, lat, vw, vh)
-        ov = Image.new("RGBA", (self.w, self.h), (0, 0, 0, 0))
-        d = ImageDraw.Draw(ov)
-        width_px = max(1, int(2 * min(1.0, 8 / (360 / vw))) + 1)
-        for c in self.countries:  # faint borders everywhere
-            for ring, bb in c["rings"]:
-                pts = self.project(ring, bb, lon, lat, vw, vh)
-                if pts and len(pts) > 2:
-                    d.line(pts + [pts[0]], fill=(255, 255, 255, 55), width=width_px)
         if highlights and alpha > 0:
-            mask = Image.new("L", (self.w, self.h), 0)
-            md = ImageDraw.Draw(mask)
-            shapes = []
-            for c, col in highlights:
-                for ring, bb in c["rings"]:
-                    pts = self.project(ring, bb, lon, lat, vw, vh)
-                    if pts and len(pts) > 2:
-                        md.polygon(pts, fill=255)
-                        shapes.append((pts, col))
-            dim = Image.blend(img, Image.new("RGB", img.size, (5, 10, 30)), 0.45 * alpha)
-            img = Image.composite(img, dim, mask)
-            glow = Image.new("RGBA", (self.w, self.h), (0, 0, 0, 0))
-            gd = ImageDraw.Draw(glow)
-            for pts, col in shapes:
-                gd.polygon(pts, fill=col + (int(95 * alpha),))
-                gd.line(pts + [pts[0]], fill=col + (int(230 * alpha),), width=16)
-            glow = glow.filter(ImageFilter.GaussianBlur(5))
-            for pts, col in shapes:
-                ImageDraw.Draw(glow).line(pts + [pts[0]], fill=(255, 255, 255, int(255 * alpha)), width=4)
-            ov = Image.alpha_composite(ov, glow)
-        img = Image.alpha_composite(img.convert("RGBA"), ov)
+            img = self._highlight(img, highlights, alpha, lon, lat, vw, vh, label_t or 0)
+        if fx and fx_t is not None:
+            from . import mapfx
+            img = mapfx.draw(self, fx, (lon, lat, vw, vh), fx_t, fx_dur, img)
+        img = img.convert("RGBA")
+        img = Image.alpha_composite(img, self._vignette())
         if card is not None and card_t is not None:
             img = self._card(img, card, card_t)
         if label and label_t is not None:
             img = self._label(img, label, label_t)
         return img.convert("RGB")
+
+    def _vignette(self):
+        if getattr(self, "_vig", None) is None:
+            small = Image.new("L", (108, 192), 0)
+            d = ImageDraw.Draw(small)
+            for i in range(40):
+                f = i / 40
+                d.ellipse((-30 + 60 * f, -40 + 70 * f, 138 - 60 * f, 232 - 70 * f), fill=int(120 * (1 - f) ** 2))
+            a = small.filter(ImageFilter.GaussianBlur(8)).resize((self.w, self.h), Image.BILINEAR)
+            self._vig = Image.merge("RGBA", (Image.new("L", a.size, 0),) * 3 + (a,))
+        return self._vig
+
+    def _highlight(self, img, highlights, alpha, lon, lat, vw, vh, t):
+        """Spotlight: the rest of the world dims, the place keeps its real colours with a soft tint,
+        and a glowing border draws itself around it."""
+        mask = Image.new("L", (self.w, self.h), 0)
+        md = ImageDraw.Draw(mask)
+        shapes = []
+        for c, col in highlights:
+            for ring, bb in c["rings"]:
+                pts = self.project(ring, bb, lon, lat, vw, vh)
+                if pts and len(pts) > 2:
+                    md.polygon(pts, fill=255)
+                    shapes.append((pts, col))
+        if not shapes:
+            return img
+        soft = mask.filter(ImageFilter.GaussianBlur(3))
+        dim = Image.blend(img, Image.new("RGB", img.size, (4, 8, 20)), 0.55 * alpha)
+        img = Image.composite(img, dim, soft)
+        draw_k = max(0.0, min(1.0, t / 0.7))  # border traces itself around the shape
+        pulse = 0.85 + 0.15 * math.sin(t * 3.2)
+        tint = Image.new("RGBA", (self.w, self.h), (0, 0, 0, 0))
+        td = ImageDraw.Draw(tint)
+        glow = Image.new("RGBA", (self.w, self.h), (0, 0, 0, 0))
+        gd = ImageDraw.Draw(glow)
+        line = Image.new("RGBA", (self.w, self.h), (0, 0, 0, 0))
+        ld = ImageDraw.Draw(line)
+        for pts, col in shapes:
+            td.polygon(pts, fill=col + (int(42 * alpha),))
+            part = _trace(pts + [pts[0]], draw_k)
+            if len(part) > 1:
+                gd.line(part, fill=col + (int(200 * alpha * pulse),), width=22, joint="curve")
+                ld.line(part, fill=(255, 255, 255, int(240 * alpha)), width=3, joint="curve")
+        glow = glow.filter(ImageFilter.GaussianBlur(9))
+        out = Image.alpha_composite(img.convert("RGBA"), tint)
+        out = Image.alpha_composite(out, glow)
+        out = Image.alpha_composite(out, line.filter(ImageFilter.GaussianBlur(0.6)))
+        return out.convert("RGB")
 
     def _card(self, img, card, t):
         s = _back(t / 0.28) if t >= 0 else 0
@@ -232,6 +442,27 @@ def _hero(path, w, h):
     return Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), im, grad.resize((W, H)))
 
 
+def _cutaway(mapimg, photo, t, left, w, h, world, label):
+    """Full-screen photo revealed from the centre in a soft growing circle, slow push-in,
+    then it dissolves back to the map just before the scene ends."""
+    rk = _ease(t / 0.45)
+    out_k = 1.0 - _ease((0.35 - left) / 0.35) if left < 0.35 else 1.0
+    z = 1.0 + 0.06 * min(1.0, t / 3.0)
+    cw, ch = int(photo.width / z), int(photo.height / z)
+    x0, y0 = (photo.width - cw) // 2, (photo.height - ch) // 2
+    img = photo.crop((x0, y0, x0 + cw, y0 + ch)).resize((w, h), Image.BILINEAR)
+    if rk < 1 or out_k < 1:
+        m = Image.new("L", (w // 4, h // 4), 0)
+        r = rk * math.hypot(w, h) / 8 + 1
+        cx, cy = w // 8, h // 8
+        ImageDraw.Draw(m).ellipse((cx - r, cy - r, cx + r, cy + r), fill=int(255 * out_k))
+        m = m.filter(ImageFilter.GaussianBlur(6)).resize((w, h), Image.BILINEAR)
+        img = Image.composite(img, mapimg, m)
+    if label:
+        img = world._label(img.convert("RGBA"), label, 1.0).convert("RGB")
+    return img
+
+
 def make_card(path, w=700):
     """Picture -> rounded card with white border and shadow (RGBA)."""
     im = Image.open(path).convert("RGB")
@@ -264,6 +495,7 @@ def render(scenes, spans, out_path, card_paths=None, w=1080, h=1920, fps=FPS):
         m = s.get("map") or {}
         cam = world.resolve(m, prev)
         cams.append(cam)
+        world.add_detail(*cam)
         prev = cam
         col = COLORS.get(str(m.get("color", "")).lower(), COLORS[PALETTE[i % len(PALETTE)]])
         hl = []
@@ -273,7 +505,8 @@ def render(scenes, spans, out_path, card_paths=None, w=1080, h=1920, fps=FPS):
                 hl.append((c, col))
         hls.append(hl)
         p = card_paths[i] if i < len(card_paths) else None
-        cards.append(make_card(p) if p and os.path.exists(p) and not p.endswith(".mp4") else None)
+        # photos are full-screen cutaways revealed from the map (no more pop-in cards)
+        cards.append(_hero(p, w, h) if i and p and os.path.exists(p) and not p.endswith(".mp4") else None)
 
     total = spans[-1][1] if spans else 10
     n = int(total * fps)
@@ -282,7 +515,7 @@ def render(scenes, spans, out_path, card_paths=None, w=1080, h=1920, fps=FPS):
         if i:
             pops.append((st, "whoosh"))
         if cards[i] is not None and i:
-            pops.append((st + 0.35, "pop"))
+            pops.append((st + max(1.1, 0.45 * (en - st)), "pop"))
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                            "-s", f"{w}x{h}", "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset",
                            "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", out_path],
@@ -319,12 +552,9 @@ def render(scenes, spans, out_path, card_paths=None, w=1080, h=1920, fps=FPS):
         alpha = _ease((tau - T * 0.6) / 0.35) if hls[si] else 0
         label = (scenes[si].get("label") or "").upper()[:24]
         label_t = tau - T * 0.5
-        card_t = tau - 0.35 if cards[si] is not None else None
-        if card_t is not None and en - t < 0.12:
-            card_t = None
-        drop = 0.10 * (_ease(tau / 0.6) if cards[si] is not None else 0)
-        if si and cards[si - 1] is not None and cards[si] is not None:
-            drop = 0.10
+        fx = (scenes[si].get("map") or {}).get("fx") or scenes[si].get("fx")
+        fx_t = tau - T * 0.7 if fx else None
+        photo_at = max(T + 0.7, 0.45 * dur) if cards[si] is not None and dur >= 2.2 else None
         if si == 0 and hero is not None:
             z = 1.0 + 0.10 * (tau / dur)  # slow push-in
             hw, hh = int(w / z), int(h / z)
@@ -333,7 +563,9 @@ def render(scenes, spans, out_path, card_paths=None, w=1080, h=1920, fps=FPS):
             if label:
                 img = world._label(img.convert("RGBA"), label, tau).convert("RGB")
         else:
-            img = world.frame(cam, hls[si], alpha, label, label_t, cards[si], card_t, drop)
+            img = world.frame(cam, hls[si], alpha, label, label_t, fx=fx, fx_t=fx_t, fx_dur=dur - T)
+            if photo_at is not None and tau >= photo_at:
+                img = _cutaway(img, cards[si], tau - photo_at, en - t, w, h, world, label)
         ff.stdin.write(img.tobytes())
     ff.stdin.close()
     if ff.wait() != 0:
