@@ -42,7 +42,7 @@ on:
 permissions:
   contents: write
 
-concurrency: { group: "${{ github.event.inputs.post == 'false' && format('test-{0}', github.run_id) || 'autochannel' }}", cancel-in-progress: false }
+concurrency: { group: "${{ github.event.inputs.post == 'false' && format('test-{0}', github.run_id) || format('autochannel-{0}', github.event.inputs.lane || github.event.schedule) }}", cancel-in-progress: false }
 
 jobs:
   run:
