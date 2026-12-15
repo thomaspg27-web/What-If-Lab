@@ -41,6 +41,9 @@ Adapted from the claude-shorts-skills writing rules (MIT).
 1. **Read `state/lessons.md` first** (if it exists). It is rebuilt from our own videos' 7-day
    YouTube stats: which desks, hooks and A/B variants actually got views. Follow its GOLD lines,
    avoid its ANTI line.
+   Then read `state/reel-playbook.md` (if it exists): Reel Scout's rules from reels that beat their
+   account's median (@pubity, @luxury and reels the owner sends). Use the hook, pacing and ending
+   rules that fit our format; never copy anyone's content.
 2. **Idea filter.** Drop an idea unless: the viewer already knows the place or thing; the video
    removes or reveals ONE hidden condition behind it; two questions fall out of it that the viewer
    will guess at; and at least one answer is a true twist most people would guess wrong.
