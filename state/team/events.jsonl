@@ -121,3 +121,20 @@
 {"t": "2026-12-15T14:23:18Z", "run": "20261215-142315", "from": "trends", "to": "ceo", "kind": "msg", "text": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends"}
 {"t": "2026-12-15T14:26:16Z", "run": "20261215-142315", "from": "trends", "to": "ceo", "kind": "msg", "text": "Added 4 new country facts. Database: 197 countries, 226 facts, 20 news stories."}
 {"t": "2026-12-15T14:26:16Z", "run": "20261215-142315", "from": "trends", "to": "video", "kind": "msg", "text": "Board refreshed. Video Dev and the script writer will use it next."}
+{"t": "2026-12-15T16:37:34Z", "run": "20261215-163734", "from": "ceo", "to": "ops", "kind": "msg", "text": "Opening run 20261215-163734 (live, main lane). Operations, is everyone ready?"}
+{"t": "2026-12-15T16:37:34Z", "run": "20261215-163734", "from": "ops", "to": "ceo", "kind": "msg", "text": "All systems green. 13 scripts in the queue."}
+{"t": "2026-12-15T16:37:34Z", "run": "20261215-163734", "from": "mgmt", "to": "video", "kind": "msg", "text": "Using the next checked script from the queue (13 waiting)."}
+{"t": "2026-12-15T16:37:34Z", "run": "20261215-163734", "from": "trends", "to": "ceo", "kind": "msg", "text": "News desk: 22/22 sources read, 25 stories that could change the planet. Biggest: M5.1 earthquake, 238 km W of Adak, Alaska"}
+{"t": "2026-12-15T16:37:34Z", "run": "20261215-163734", "from": "trends", "to": "ceo", "kind": "msg", "text": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends"}
+{"t": "2026-12-15T16:37:35Z", "run": "20261215-163734", "from": "mgmt", "to": "video", "kind": "msg", "text": "Owner picked this script: 013-kilauea-never-stops.json."}
+{"t": "2026-12-15T16:37:35Z", "run": "20261215-163734", "from": "video", "to": "ceo", "kind": "msg", "text": "Script locked: 'What If Hawaii's Volcano Never Stopped Erupting?' (world, 13 scenes)."}
+{"t": "2026-12-15T16:37:35Z", "run": "20261215-163734", "from": "mgmt", "to": "ceo", "kind": "msg", "text": "Budget OK: about $0.27 for this video."}
+{"t": "2026-12-15T16:37:35Z", "run": "20261215-163734", "from": "ceo", "to": "video", "kind": "msg", "text": "Approved. Video Dev, record and build it."}
+{"t": "2026-12-15T16:37:57Z", "run": "20261215-163734", "from": "video", "to": "ops", "kind": "msg", "text": "Voice done (174 words timed)."}
+{"t": "2026-12-15T16:41:21Z", "run": "20261215-163734", "from": "video", "to": "ops", "kind": "msg", "text": "10 picture cards ready, maps next."}
+{"t": "2026-12-15T16:44:27Z", "run": "20261215-163734", "from": "video", "to": "mkt", "kind": "msg", "text": "Video cut: 59 seconds. Marketing, it's yours."}
+{"t": "2026-12-15T16:44:27Z", "run": "20261215-163734", "from": "mkt", "to": "ceo", "kind": "msg", "text": "Packaged as 'What If Hawaii's Volcano Never Stopped Erupting?' with #shorts #whatif #science #kilauea."}
+{"t": "2026-12-15T16:44:27Z", "run": "20261215-163734", "from": "ceo", "to": "mkt", "kind": "msg", "text": "Signed off. Marketing, publish it."}
+{"t": "2026-12-15T16:44:55Z", "run": "20261215-163734", "from": "mkt", "to": "ceo", "kind": "msg", "text": "Live on youtube, instagram."}
+{"t": "2026-12-15T16:44:55Z", "run": "20261215-163734", "from": "ops", "to": "ceo", "kind": "msg", "text": "Run took 440 s of work. Slowest hand-off: visuals (204 s)."}
+{"t": "2026-12-15T16:44:55Z", "run": "20261215-163734", "from": "ceo", "to": null, "kind": "msg", "text": "Good work, team. See you next slot."}
