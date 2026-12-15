@@ -392,11 +392,16 @@ def main():
         if not args.dry_run and (snd.get("effects") == "elevenlabs" or snd.get("music")):
             from . import eleven
             eleven.ensure_sound(cfg)
+        from . import mapcam
+        mapcam.SATELLITE = bool(v.get("satellite", True))
         assemble.build(workdir, script["scenes"], visuals, narration, words, final, v["width"], v["height"],
                        headline=headline, brand=cfg["channel"].get("name", ""),
                        text_style=v.get("text_style", "breaking"), hook_text=script.get("hook_text", ""),
                        visual_mode=v.get("visual_mode", "images"),
                        effects=snd.get("effects", "builtin"), use_music=bool(snd.get("music", False)))
+    from . import mapcam as _mc
+    if _mc.CREDIT and _mc.CREDIT not in script.get("photo_credits", ""):
+        script["photo_credits"] = (script.get("photo_credits", "") + "\n" + _mc.CREDIT).strip()
     try:
         secs = assemble.probe_duration(final)
         team.say("video", f"Video cut: {secs:.0f} seconds. Marketing, it's yours.", to="mkt")

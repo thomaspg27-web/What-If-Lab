@@ -9,11 +9,15 @@ mid-screen. Each scene of the script may carry:
   "label": "BRAZIL"            (1-3 words shown at the top)
   "card":  "<image prompt>"    (a picture that pops in; generated elsewhere)
 
-Map data: NASA Blue Marble texture and Natural Earth countries, both public domain.
+Map data: real satellite imagery (Sentinel-2 cloudless 2016 by EOX, CC BY 4.0, with NASA Blue
+Marble as fallback) fetched for each scene, plus Natural Earth countries (public domain).
+Turn off with video.satellite: false (then the bundled Blue Marble texture is used).
 """
 import json
 import math
 import os
+import time
+import io
 import subprocess
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -29,6 +33,39 @@ COLORS = {
     "teal": (30, 220, 220), "pink": (255, 80, 180), "white": (240, 240, 240),
 }
 PALETTE = ["purple", "orange", "teal", "red", "green", "pink", "blue", "yellow"]
+
+# Real satellite imagery, fetched per video (WMS in plain lon/lat, so no reprojection needed)
+SAT_SOURCES = [
+    ("Sentinel-2 cloudless 2016 by EOX IT Services (CC BY 4.0, contains modified Copernicus Sentinel data 2016)",
+     "https://tiles.maps.eox.at/wms", {"layers": "s2cloudless"}),
+    ("NASA Blue Marble (public domain)",
+     "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi", {"layers": "BlueMarble_NextGeneration"}),
+]
+SATELLITE = True   # set from config video.satellite
+CREDIT = ""        # filled once satellite imagery is used, for the description
+ZMAX = 600.0       # deepest zoom (360/zoom degrees across the frame); ~0.6 km across at 600
+
+
+def _wms(bbox, pw, ph):
+    """Fetch a satellite picture of bbox (lon0, lat0, lon1, lat1) at pw x ph. Returns (PIL image, credit)."""
+    import requests
+    for credit, url, extra in SAT_SOURCES:
+        params = {"service": "WMS", "request": "GetMap", "version": "1.1.1", "styles": "", "srs": "EPSG:4326",
+                  "format": "image/jpeg", "bbox": ",".join(f"{x:.5f}" for x in bbox),
+                  "width": int(pw), "height": int(ph), **extra}
+        for attempt in range(3):
+            try:
+                r = requests.get(url, params=params, timeout=90,
+                                 headers={"User-Agent": "WhatIfLab-map/1.0 (educational videos)"})
+                if r.ok and r.headers.get("content-type", "").startswith("image"):
+                    return Image.open(io.BytesIO(r.content)).convert("RGB"), credit
+                print(f"    satellite: {url.split('/')[2]} said {r.status_code}")
+                break
+            except Exception as e:
+                print(f"    satellite: {url.split('/')[2]} failed ({e})")
+                time.sleep(2 * (attempt + 1))
+    return None, ""
+
 
 # lon, lat, zoom (zoom = 360 / degrees of longitude across the frame)
 REGIONS = {
@@ -62,6 +99,13 @@ class World:
         self.aspect = h / w
         self.zmin = 360 * self.aspect / 172.0
         tex = Image.open(os.path.join(MAP_DIR, "earth.jpg")).convert("RGB")
+        self.details = []
+        if SATELLITE:
+            sat, credit = _wms((-180, -90, 180, 90), 8192, 4096)
+            if sat is not None:
+                tex = sat
+                self._credit(credit)
+                print(f"    satellite: world map from {credit.split(' (')[0]}")
         self.tw, self.th = tex.size
         wide = Image.new("RGB", (self.tw * 3, self.th))
         for k in range(3):
@@ -79,6 +123,40 @@ class World:
             self.countries.append({"name": c["name"], "names": set(c["names"]), "rings": rings})
         self.font_cache = {}
 
+    def _credit(self, c):
+        global CREDIT
+        if c and c not in CREDIT:
+            CREDIT = (CREDIT + "; " if CREDIT else "Satellite imagery: ") + c
+
+    def add_detail(self, lon, lat, z):
+        """Fetch a sharp satellite patch around a scene's camera (covers drift, push-in and card drop)."""
+        if not SATELLITE or z < 3.0:
+            return
+        vw = 360.0 / z
+        vh = vw * self.aspect
+        pad = 1.9
+        lon0, lon1 = lon - vw * pad / 2, lon + vw * pad / 2
+        lat0, lat1 = max(-90.0, lat - vh * pad / 2 - 0.12 * vh), min(90.0, lat + vh * pad / 2)
+        for d in self.details:  # an earlier patch already covers this view sharply enough
+            b = d["bbox"]
+            if b[0] <= lon0 and b[2] >= lon1 and b[1] <= lat0 and b[3] >= lat1 and d["ppd"] >= 1.1 * self.w / vw:
+                return
+        ppd = 1.25 * self.w / vw  # patch pixels per degree, a bit sharper than the screen
+        pw, ph = (lon1 - lon0) * ppd, (lat1 - lat0) * ppd
+        k = min(1.0, 4096 / max(pw, ph))
+        pw, ph = max(64, pw * k), max(64, ph * k)
+        img, credit = _wms((lon0, lat0, lon1, lat1), pw, ph)
+        if img is None:
+            return
+        self._credit(credit)
+        mask = Image.new("L", img.size, 0)
+        fx, fy = int(img.size[0] * 0.07), int(img.size[1] * 0.07)
+        ImageDraw.Draw(mask).rectangle((fx, fy, img.size[0] - fx, img.size[1] - fy), fill=255)
+        mask = mask.filter(ImageFilter.GaussianBlur(max(fx, fy) / 2.5))
+        self.details.append({"bbox": (lon0, lat0, lon1, lat1), "img": img, "mask": mask,
+                             "ppd": img.size[0] / (lon1 - lon0)})
+        print(f"    satellite: sharp patch {img.size[0]}x{img.size[1]} around {lon:.2f}, {lat:.2f}")
+
     # ---------- lookups ----------
     def country(self, name):
         n = str(name).strip().lower()
@@ -92,14 +170,14 @@ class World:
 
     def zoom_for(self, lon_span, lat_span, pad=1.45):
         z = 360 / max(lon_span * pad, lat_span * pad / self.aspect, 1e-6)
-        return max(self.zmin, min(40.0, z))
+        return max(self.zmin, min(ZMAX, z))
 
     def resolve(self, m, prev=None):
         """Scene map spec -> (lon, lat, zoom)."""
         focus = (m or {}).get("focus") or ((m or {}).get("highlight") or [None])[0] or "world"
         if isinstance(focus, (list, tuple)) and len(focus) >= 2:
             z = float(focus[2]) if len(focus) > 2 else (prev[2] if prev else 6.0)
-            return float(focus[0]), float(focus[1]), max(self.zmin, min(40.0, z))
+            return float(focus[0]), float(focus[1]), max(self.zmin, min(ZMAX, z))
         key = str(focus).strip().lower()
         if key in REGIONS:
             lon, lat, z = REGIONS[key]
@@ -126,7 +204,21 @@ class World:
         cx = (lon + 180) * px + self.tw
         cy = (90 - lat) * px
         box = (cx - vw * px / 2, cy - vh * px / 2, cx + vw * px / 2, cy + vh * px / 2)
-        return self.tex.transform((self.w, self.h), Image.EXTENT, box, Image.BILINEAR)
+        img = self.tex.transform((self.w, self.h), Image.EXTENT, box, Image.BILINEAR)
+        for d in sorted(self.details, key=lambda d: d["ppd"]):  # coarse first, sharpest on top
+            b = d["bbox"]
+            mid = (b[0] + b[2]) / 2
+            l = lon + min((-360, 0, 360), key=lambda k: abs(lon + k - mid))
+            x0, x1, y0, y1 = l - vw / 2, l + vw / 2, lat - vh / 2, lat + vh / 2
+            if x1 < b[0] or x0 > b[2] or y1 < b[1] or y0 > b[3]:
+                continue
+            sx = d["img"].size[0] / (b[2] - b[0])
+            sy = d["img"].size[1] / (b[3] - b[1])
+            pbox = ((x0 - b[0]) * sx, (b[3] - y1) * sy, (x1 - b[0]) * sx, (b[3] - y0) * sy)
+            pi = d["img"].transform((self.w, self.h), Image.EXTENT, pbox, Image.BILINEAR)
+            pm = d["mask"].transform((self.w, self.h), Image.EXTENT, pbox, Image.BILINEAR)
+            img = Image.composite(pi, img, pm)
+        return img
 
     def project(self, ring, bbox, lon, lat, vw, vh):
         mid = (bbox[0] + bbox[2]) / 2
@@ -264,6 +356,7 @@ def render(scenes, spans, out_path, card_paths=None, w=1080, h=1920, fps=FPS):
         m = s.get("map") or {}
         cam = world.resolve(m, prev)
         cams.append(cam)
+        world.add_detail(*cam)
         prev = cam
         col = COLORS.get(str(m.get("color", "")).lower(), COLORS[PALETTE[i % len(PALETTE)]])
         hl = []

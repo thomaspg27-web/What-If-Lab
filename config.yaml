@@ -40,6 +40,7 @@ video:
   speech_speed: 1.15
   visual_mode: "map"          # map = flying satellite map + country highlights + pop-in cards | images
   photos: "real"              # real = real photos (Wikimedia Commons, Pexels) checked by Grok vision | ai = Grok pictures
+  satellite: true             # real satellite imagery on the map (Sentinel-2 cloudless + NASA), sharp down to city level
   card_style: "photo-real, vivid, centered subject, plain background, no text, no letters"
   image_style: >
     clean educational documentary infographic, realistic satellite imagery and maps of Earth
