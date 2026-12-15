@@ -1,80 +1,80 @@
 {
-  "updated": "2026-12-15T16:44:55Z",
+  "updated": "2026-12-15T19:58:24Z",
   "run": {
-    "id": "20261215-163734",
+    "id": "20261215-195137",
     "mode": "live",
-    "started": "2026-12-15T16:37:34Z",
+    "started": "2026-12-15T19:51:37Z",
     "state": "posted",
-    "topic": "What if Kilauea's lava fountains never stopped (Episode 58, Hawaii hotspot)",
-    "title": "What If Hawaii's Volcano Never Stopped Erupting?",
+    "topic": "The record 2026 Super El Nino and what it does to the planet",
+    "title": "The Pacific Just Broke Its All-Time Heat Record",
     "steps": [
       {
         "step": "health",
         "bot": "ops",
         "state": "done",
-        "started": "2026-12-15T16:37:34Z",
-        "seconds": 0.2
+        "started": "2026-12-15T19:51:37Z",
+        "seconds": 0.3
       },
       {
         "step": "plan",
         "bot": "mgmt",
         "state": "done",
-        "started": "2026-12-15T16:37:34Z",
+        "started": "2026-12-15T19:51:38Z",
         "seconds": 0.0
       },
       {
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T16:37:34Z",
+        "started": "2026-12-15T19:51:38Z",
         "seconds": 0.0
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T16:37:34Z",
+        "started": "2026-12-15T19:51:38Z",
         "seconds": 0.0
       },
       {
         "step": "voice",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-15T16:37:35Z",
-        "seconds": 21.3
+        "started": "2026-12-15T19:51:39Z",
+        "seconds": 17.2
       },
       {
         "step": "visuals",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-15T16:37:57Z",
-        "seconds": 204.4
+        "started": "2026-12-15T19:51:56Z",
+        "seconds": 169.1
       },
       {
         "step": "edit",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-15T16:41:21Z",
-        "seconds": 186.0
+        "started": "2026-12-15T19:54:45Z",
+        "seconds": 191.9
       },
       {
         "step": "marketing",
         "bot": "mkt",
         "state": "done",
-        "started": "2026-12-15T16:44:27Z",
+        "started": "2026-12-15T19:57:57Z",
         "seconds": 0.0
       },
       {
         "step": "post",
         "bot": "mkt",
         "state": "done",
-        "started": "2026-12-15T16:44:27Z",
-        "seconds": 27.8
+        "started": "2026-12-15T19:57:57Z",
+        "seconds": 27.2
       }
     ],
-    "ended": "2026-12-15T16:44:55Z",
-    "seconds": 441,
-    "summary": "What If Hawaii's Volcano Never Stopped Erupting?"
+    "ended": "2026-12-15T19:58:24Z",
+    "seconds": 407,
+    "summary": "The Pacific Just Broke Its All-Time Heat Record"
   },
   "bots": {
     "ceo": {
@@ -90,16 +90,16 @@
       "role": "Keeps every bot flowing evenly: health, timing, hand-offs",
       "state": "idle",
       "doing": "",
-      "last": "Run took 440 s of work. Slowest hand-off: visuals (204 s).",
-      "done": 8
+      "last": "Run took 406 s of work. Slowest hand-off: edit (192 s).",
+      "done": 9
     },
     "mgmt": {
       "name": "Management",
       "role": "Queue, budget, schedule and owner commands",
       "state": "idle",
       "doing": "",
-      "last": "Budget OK: about $0.27 for this video.",
-      "done": 8
+      "last": "Budget OK: about $0.23 for this video.",
+      "done": 9
     },
     "trends": {
       "name": "Trends",
@@ -107,15 +107,15 @@
       "state": "idle",
       "doing": "",
       "last": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends",
-      "done": 19
+      "done": 21
     },
     "video": {
       "name": "Video Dev",
       "role": "Script, fact check, voice, maps and edit",
       "state": "idle",
       "doing": "",
-      "last": "Video cut: 59 seconds. Marketing, it's yours.",
-      "done": 22
+      "last": "Video cut: 54 seconds. Marketing, it's yours.",
+      "done": 25
     },
     "mkt": {
       "name": "Marketing",
@@ -123,7 +123,7 @@
       "state": "idle",
       "doing": "",
       "last": "Live on youtube, instagram.",
-      "done": 9
+      "done": 11
     }
   },
   "runs": [
@@ -236,10 +236,21 @@
       "title": "What If Hawaii's Volcano Never Stopped Erupting?",
       "seconds": 441,
       "summary": "What If Hawaii's Volcano Never Stopped Erupting?"
+    },
+    {
+      "id": "20261215-195137",
+      "mode": "live",
+      "started": "2026-12-15T19:51:37Z",
+      "ended": "2026-12-15T19:58:24Z",
+      "state": "posted",
+      "topic": "The record 2026 Super El Nino and what it does to the planet",
+      "title": "The Pacific Just Broke Its All-Time Heat Record",
+      "seconds": 407,
+      "summary": "The Pacific Just Broke Its All-Time Heat Record"
     }
   ],
   "health": {
-    "checked": "2026-12-15T16:37:34Z",
+    "checked": "2026-12-15T19:51:38Z",
     "ok": [
       "keys",
       "ffmpeg"

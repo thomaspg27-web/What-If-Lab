@@ -138,3 +138,20 @@
 {"t": "2026-12-15T16:44:55Z", "run": "20261215-163734", "from": "mkt", "to": "ceo", "kind": "msg", "text": "Live on youtube, instagram."}
 {"t": "2026-12-15T16:44:55Z", "run": "20261215-163734", "from": "ops", "to": "ceo", "kind": "msg", "text": "Run took 440 s of work. Slowest hand-off: visuals (204 s)."}
 {"t": "2026-12-15T16:44:55Z", "run": "20261215-163734", "from": "ceo", "to": null, "kind": "msg", "text": "Good work, team. See you next slot."}
+{"t": "2026-12-15T19:51:37Z", "run": "20261215-195137", "from": "ceo", "to": "ops", "kind": "msg", "text": "Opening run 20261215-195137 (live, main lane). Operations, is everyone ready?"}
+{"t": "2026-12-15T19:51:38Z", "run": "20261215-195137", "from": "ops", "to": "ceo", "kind": "msg", "text": "All systems green. 13 scripts in the queue."}
+{"t": "2026-12-15T19:51:38Z", "run": "20261215-195137", "from": "mgmt", "to": "video", "kind": "msg", "text": "Using the next checked script from the queue (13 waiting)."}
+{"t": "2026-12-15T19:51:38Z", "run": "20261215-195137", "from": "trends", "to": "ceo", "kind": "msg", "text": "News desk: 22/22 sources read, 25 stories that could change the planet. Biggest: M5.1 earthquake, 238 km W of Adak, Alaska"}
+{"t": "2026-12-15T19:51:38Z", "run": "20261215-195137", "from": "trends", "to": "ceo", "kind": "msg", "text": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends"}
+{"t": "2026-12-15T19:51:39Z", "run": "20261215-195137", "from": "mgmt", "to": "video", "kind": "msg", "text": "Owner picked this script: 016-record-el-nino.json."}
+{"t": "2026-12-15T19:51:39Z", "run": "20261215-195137", "from": "video", "to": "ceo", "kind": "msg", "text": "Script locked: 'The Pacific Just Broke Its All-Time Heat Record' (world, 13 scenes)."}
+{"t": "2026-12-15T19:51:39Z", "run": "20261215-195137", "from": "mgmt", "to": "ceo", "kind": "msg", "text": "Budget OK: about $0.23 for this video."}
+{"t": "2026-12-15T19:51:39Z", "run": "20261215-195137", "from": "ceo", "to": "video", "kind": "msg", "text": "Approved. Video Dev, record and build it."}
+{"t": "2026-12-15T19:51:56Z", "run": "20261215-195137", "from": "video", "to": "ops", "kind": "msg", "text": "Voice done (170 words timed)."}
+{"t": "2026-12-15T19:54:45Z", "run": "20261215-195137", "from": "video", "to": "ops", "kind": "msg", "text": "8 picture cards ready, maps next."}
+{"t": "2026-12-15T19:57:57Z", "run": "20261215-195137", "from": "video", "to": "mkt", "kind": "msg", "text": "Video cut: 54 seconds. Marketing, it's yours."}
+{"t": "2026-12-15T19:57:57Z", "run": "20261215-195137", "from": "mkt", "to": "ceo", "kind": "msg", "text": "Packaged as 'The Pacific Just Broke Its All-Time Heat Record' with #shorts #whatif #science #elnino."}
+{"t": "2026-12-15T19:57:57Z", "run": "20261215-195137", "from": "ceo", "to": "mkt", "kind": "msg", "text": "Signed off. Marketing, publish it."}
+{"t": "2026-12-15T19:58:24Z", "run": "20261215-195137", "from": "mkt", "to": "ceo", "kind": "msg", "text": "Live on youtube, instagram."}
+{"t": "2026-12-15T19:58:24Z", "run": "20261215-195137", "from": "ops", "to": "ceo", "kind": "msg", "text": "Run took 406 s of work. Slowest hand-off: edit (192 s)."}
+{"t": "2026-12-15T19:58:24Z", "run": "20261215-195137", "from": "ceo", "to": null, "kind": "msg", "text": "Good work, team. See you next slot."}
