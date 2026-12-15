@@ -1,22 +1,22 @@
-# Trends board 2026-12-15 10:21 UTC
+# Trends board 2026-12-15 14:23 UTC
 
 Read by the daily script task and the Trend Scout. Higher score = bigger effect on the planet.
 
 NEWS DESK (scored for Earth impact):
 1. (28.4) M5.1 earthquake, 238 km W of Adak, Alaska [Alaska] - USGS
-2. (24) Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench - ScienceDaily Earth
-3. (24) Earth's core may be leaking a 4.5-billion-year-old secret [Hawaii] - ScienceDaily Earth
-4. (24) Researchers find evidence of explosive volcanic eruptions deep in the Pacific [Pacific] - Phys.org Earth
-5. (24) Super El Niño may double the chance of La Niña the following year, raising US Atlantic hurricane risk [Indonesia] - Phys.org Earth
-6. (21) Record Heat in California’s Coastal Waters [California] - NASA
-7. (21) Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 609 . [Pacific] - GDACS alerts
-8. (20) Space weather warning: Geomagnetic K-index of 4 expected - NOAA SWPC
-9. (19) Why the icebergs holding back Greenland's glaciers can suddenly break apart [Greenland] - Phys.org Earth
-10. (18) Tropical cyclone in Indian Ocean makes meteorological history [India] - Guardian World
-11. (18) Marine heat waves that threaten some coral reefs can be forecast years in advance - Phys.org Earth
-12. (17) 2027 'virtually certain' to be world's hottest on record, says Met Office - BBC Science
-13. (17) Earth's next ice age may have already begun. Global warming stopped it [Arctic] - ScienceDaily Earth
-14. (16) Deadly earthquake strikes northwest China, leaving widespread destruction | DW News [China] - Al Jazeera, DW News, Guardian World, NPR World
+2. (24) Strongest El Nino on record threatens extreme weather into 2027 - Al Jazeera English
+3. (24) Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench - ScienceDaily Earth
+4. (24) Earth's core may be leaking a 4.5-billion-year-old secret [Hawaii] - ScienceDaily Earth
+5. (24) Hotter Australia faces fire, floods and drought [Australia] - Phys.org Earth
+6. (24) Researchers find evidence of explosive volcanic eruptions deep in the Pacific [Pacific] - Phys.org Earth
+7. (24) Super El Niño may double the chance of La Niña the following year, raising US Atlantic hurricane risk [Indonesia] - Phys.org Earth
+8. (21) Record Heat in California’s Coastal Waters [California] - NASA
+9. (21) Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 609 . [Pacific] - GDACS alerts
+10. (20) Space weather alert: Geomagnetic K-index of 4 - NOAA SWPC
+11. (19) Why the icebergs holding back Greenland's glaciers can suddenly break apart [Greenland] - Phys.org Earth
+12. (18) Tropical cyclone in Indian Ocean makes meteorological history [India] - Guardian World
+13. (18) Marine heat waves that threaten some coral reefs can be forecast years in advance - Phys.org Earth
+14. (17) Earth's next ice age may have already begun. Global warming stopped it [Arctic] - ScienceDaily Earth
 15. (15) Antarctica’s ice cliffs are collapsing faster than expected, but there’s a twist [Antarctica] - ScienceDaily Earth
 16. (15) NASA warns this year's Monster El Niño could be even bigger than legendary 1997 event - ScienceDaily Earth
 17. (14) Cyclones Spinning in Opposite Directions [India] - NASA
@@ -26,8 +26,8 @@ NEWS DESK (scored for Earth impact):
 21. (13.6) M5.4 earthquake, 73 km ENE of Dingxi, China [China] - USGS
 22. (13.6) M5.4 earthquake, 199 km NW of Tobelo, Indonesia [Indonesia] - USGS
 23. (13.2) M5.3 earthquake, 268 km SSE of Tabiauan, Philippines [Philippines] - USGS
-24. (13) Why climate impact research systematically underestimates the role of chance - Phys.org Earth
-25. (13) El Niño's heavy, wet snow can trigger dangerous avalanches—a snow scientist explains why, with safety tips for skiers - Phys.org Earth
+24. (13) Fiji town records no November rain for first time in 100 years - Phys.org Earth
+25. (13) Why climate impact research systematically underestimates the role of chance - Phys.org Earth
 
 SOCIAL DESK (trending on YouTube, TikTok, Instagram):
 - [TikTok, topic] Kilauea Episode 58 lava fountains: USGS said on Dec 14, 2026 that Episode 58 fountained about 500 feet for nearly six hours overnight Dec 13–14, and Euronews and the New York Post ran the footage the same day. Idea: What if Kilauea’s fountains never paused and rebuilt the Hawaiian chain in fast-forward—which island appears next?

@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-15T10:23:40Z",
+  "updated": "2026-12-15T14:26:16Z",
   "run": {
-    "id": "20261215-102110",
+    "id": "20261215-142315",
     "mode": "trends scan (no video)",
-    "started": "2026-12-15T10:21:10Z",
+    "started": "2026-12-15T14:23:15Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T10:21:10Z",
-        "seconds": 2.9
+        "started": "2026-12-15T14:23:15Z",
+        "seconds": 3.3
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T10:21:13Z",
+        "started": "2026-12-15T14:23:18Z",
         "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T10:21:13Z",
-        "seconds": 147.3
+        "started": "2026-12-15T14:23:18Z",
+        "seconds": 177.3
       }
     ],
-    "ended": "2026-12-15T10:23:40Z",
-    "seconds": 150,
+    "ended": "2026-12-15T14:26:16Z",
+    "seconds": 181,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 14
+      "done": 17
     },
     "video": {
       "name": "Video Dev",
@@ -172,6 +172,17 @@
       "title": "",
       "seconds": 150,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261215-142315",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-15T14:23:15Z",
+      "ended": "2026-12-15T14:26:16Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 181,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -199,6 +210,18 @@
       "kind": "monitor"
     },
     {
+      "title": "Strongest El Nino on record threatens extreme weather into 2027",
+      "score": 24,
+      "region": "",
+      "sources": [
+        "Al Jazeera English"
+      ],
+      "lat": null,
+      "lon": null,
+      "link": "https://www.youtube.com/watch?v=S0w0AV_OCIc",
+      "kind": "news channel"
+    },
+    {
       "title": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
       "score": 24,
       "region": "",
@@ -220,6 +243,18 @@
       "lat": 20,
       "lon": -156,
       "link": "https://www.sciencedaily.com/releases/2026/11/261123005336.htm",
+      "kind": "news site"
+    },
+    {
+      "title": "Hotter Australia faces fire, floods and drought",
+      "score": 24,
+      "region": "Australia",
+      "sources": [
+        "Phys.org Earth"
+      ],
+      "lat": -25,
+      "lon": 134,
+      "link": "https://phys.org/news/2026-12-hotter-australia-drought.html",
       "kind": "news site"
     },
     {
@@ -271,7 +306,7 @@
       "kind": "monitor"
     },
     {
-      "title": "Space weather warning: Geomagnetic K-index of 4 expected",
+      "title": "Space weather alert: Geomagnetic K-index of 4",
       "score": 20,
       "region": "",
       "sources": [
@@ -305,30 +340,6 @@
       "lon": 78,
       "link": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
       "kind": "news site"
-    },
-    {
-      "title": "Marine heat waves that threaten some coral reefs can be forecast years in advance",
-      "score": 18,
-      "region": "",
-      "sources": [
-        "Phys.org Earth"
-      ],
-      "lat": null,
-      "lon": null,
-      "link": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html",
-      "kind": "news site"
-    },
-    {
-      "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
-      "score": 17,
-      "region": "",
-      "sources": [
-        "BBC Science"
-      ],
-      "lat": null,
-      "lon": null,
-      "link": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
-      "kind": "news site"
     }
   ],
   "news_sources": {
@@ -351,7 +362,7 @@
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
-    "USGS": 109,
+    "USGS": 108,
     "NASA EONET": 13,
     "NOAA SWPC": 8
   },

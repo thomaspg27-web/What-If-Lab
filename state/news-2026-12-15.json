@@ -18,6 +18,20 @@
    ]
   },
   {
+   "title": "Strongest El Nino on record threatens extreme weather into 2027",
+   "text": "Strongest El Nino on record threatens extreme weather into 2027 \n    \n    \n    The UN weather agency warns that the strongest El Nino on record is expected to affect global weather patterns into March 2027. The phenomenon is raising temperatures and increasing the risk of droughts, floods, heatwaves and wildfires in different parts of the world. Its effects could also worsen food insecurity, with ",
+   "source": "Al Jazeera English",
+   "kind": "news channel",
+   "link": "https://www.youtube.com/watch?v=S0w0AV_OCIc",
+   "when": "2026-12-15T12:33:06+00:00",
+   "score": 24,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "Al Jazeera English"
+   ]
+  },
+  {
    "title": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
    "text": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are generally considered unfavorable for magma formation.",
    "source": "ScienceDaily Earth",
@@ -45,6 +59,22 @@
    "lon": -156,
    "sources": [
     "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Hotter Australia faces fire, floods and drought",
+   "text": "Australia is \"virtually certain\" to get hotter in the coming years, stoking longer wildfires while worsening droughts and marine heat waves that leach life from coral reefs, a milestone climate report warned on Tuesday.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-hotter-australia-drought.html",
+   "when": "Tue, 15 Dec 2026 06:20:04 EST",
+   "score": 24,
+   "avoid": [],
+   "region": "Australia",
+   "lat": -25,
+   "lon": 134,
+   "sources": [
+    "Phys.org Earth"
    ]
   },
   {
@@ -112,12 +142,12 @@
    ]
   },
   {
-   "title": "Space weather warning: Geomagnetic K-index of 4 expected",
+   "title": "Space weather alert: Geomagnetic K-index of 4",
    "text": "solar storm geomagnetic",
    "source": "NOAA SWPC",
    "kind": "monitor",
    "link": "https://www.swpc.noaa.gov/",
-   "when": "2026-12-15 10:06:26.887",
+   "when": "2026-12-15 12:00:09.857",
    "boost": 0,
    "score": 20,
    "avoid": [],
@@ -173,20 +203,6 @@
    ]
   },
   {
-   "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
-   "text": "The warming effect of El Ni\u00f1o stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.",
-   "source": "BBC Science",
-   "kind": "news site",
-   "link": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
-   "when": "Thu, 10 Dec 2026 00:31:09 GMT",
-   "score": 17,
-   "avoid": [],
-   "region": "",
-   "sources": [
-    "BBC Science"
-   ]
-  },
-  {
    "title": "Earth's next ice age may have already begun. Global warming stopped it",
    "text": "Scientists have uncovered surprising evidence that Earth\u2019s next ice age may have already begun, only to be stopped by global warming. By studying ancient plants preserved beneath the Barnes Ice Cap in the Canadian Arctic, researchers discovered that the remnants of a massive ice sheet began expanding again about 2,000 years ago, signaling the possible start of a new glacial period. But by the 1960",
    "source": "ScienceDaily Earth",
@@ -200,25 +216,6 @@
    "lon": 0,
    "sources": [
     "ScienceDaily Earth"
-   ]
-  },
-  {
-   "title": "Deadly earthquake strikes northwest China, leaving widespread destruction | DW News",
-   "text": "Deadly earthquake strikes northwest China, leaving widespread destruction | DW News \n    \n    \n    A race against time in northwestern China. Rescue workers are searching through the rubble of collapsed homes after a deadly earthquake struck the region. But freezing temperatures are making the search for survivors even more difficult. Alex Forrest Whiting speaks to journalist Laura Westbrook.\n\n#dw",
-   "source": "DW News",
-   "kind": "news channel",
-   "link": "https://www.youtube.com/watch?v=F6TUkzOyS8Y",
-   "when": "2026-12-14T17:00:16+00:00",
-   "score": 16,
-   "avoid": [],
-   "region": "China",
-   "lat": 35,
-   "lon": 104,
-   "sources": [
-    "Al Jazeera",
-    "DW News",
-    "Guardian World",
-    "NPR World"
    ]
   },
   {
@@ -363,12 +360,12 @@
    ]
   },
   {
-   "title": "Why climate impact research systematically underestimates the role of chance",
-   "text": "How reliably can future floods, droughts and other climate impacts be assessed? Researchers at Hamburg University of Technology (TU Hamburg) show that a major source of uncertainty has so far received too little attention in climate impact research: natural fluctuations within the climate system.",
+   "title": "Fiji town records no November rain for first time in 100 years",
+   "text": "Parched pockets of Fiji have recorded their lowest November rainfall totals in 100 years, as El Ni\u00f1o fuels a severe drought baking much of the island nation.",
    "source": "Phys.org Earth",
    "kind": "news site",
-   "link": "https://phys.org/news/2026-12-climate-impact-systematically-underestimates-role.html",
-   "when": "Sun, 13 Dec 2026 12:00:01 EST",
+   "link": "https://phys.org/news/2026-12-fiji-town-november-years.html",
+   "when": "Tue, 15 Dec 2026 05:40:06 EST",
    "score": 13,
    "avoid": [],
    "region": "",
@@ -377,12 +374,12 @@
    ]
   },
   {
-   "title": "El Ni\u00f1o's heavy, wet snow can trigger dangerous avalanches\u2014a snow scientist explains why, with safety tips for skiers",
-   "text": "This snow season, El Ni\u00f1o's warmer weather and powerful storms are bringing lots of fresh snow for skiers, snowmobilers and snowboarders across the western U.S., but they're also amplifying the risk of avalanches.",
+   "title": "Why climate impact research systematically underestimates the role of chance",
+   "text": "How reliably can future floods, droughts and other climate impacts be assessed? Researchers at Hamburg University of Technology (TU Hamburg) show that a major source of uncertainty has so far received too little attention in climate impact research: natural fluctuations within the climate system.",
    "source": "Phys.org Earth",
    "kind": "news site",
-   "link": "https://phys.org/news/2026-12-el-nio-heavy-trigger-dangerous.html",
-   "when": "Sun, 13 Dec 2026 09:00:01 EST",
+   "link": "https://phys.org/news/2026-12-climate-impact-systematically-underestimates-role.html",
+   "when": "Sun, 13 Dec 2026 12:00:01 EST",
    "score": 13,
    "avoid": [],
    "region": "",
@@ -411,7 +408,7 @@
   "ScienceDaily Earth": 25,
   "Phys.org Earth": 25,
   "GDACS alerts": 25,
-  "USGS": 109,
+  "USGS": 108,
   "NASA EONET": 13,
   "NOAA SWPC": 8
  }
