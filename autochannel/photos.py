@@ -199,8 +199,9 @@ def category_files(category, depth=1, min_side=1600, max_cats=8, enough=80):
     return out
 
 
-def fetch(cfg, cand, path, subject):
-    """Download one candidate and run the vision check. True/None = usable, False = rejected."""
+def fetch(cfg, cand, path, subject, score=False):
+    """Download one candidate and run the vision check. True/None = usable, False = rejected.
+    With score=True returns the 0-10 beauty score instead (None if it can't be rated, -1 if the download failed)."""
     urls = [cand["url"]] + cand.get("alts", [])
     for k, u in enumerate(urls):
         try:
@@ -208,7 +209,9 @@ def fetch(cfg, cand, path, subject):
             break
         except Exception:
             if k == len(cand.get("alts", [])):
-                return False
+                return -1 if score else False
+    if score:
+        return beauty_score(cfg, path, subject)
     return looks_right(cfg, path, subject) is not False
 
 
@@ -250,6 +253,34 @@ def looks_right(cfg, path, subject):
         return r.json()["choices"][0]["message"]["content"].strip().upper().startswith("YES")
     except Exception as e:
         print(f"    photo check unavailable ({str(e)[:80]})")
+        return None
+
+
+def beauty_score(cfg, path, subject):
+    """Grok vision rates the photo 0-10 for a high-end travel Instagram page (0 = wrong subject).
+    Returns None when the check can't run."""
+    if not os.environ.get("XAI_API_KEY"):
+        return None
+    from . import grok
+    with open(path, "rb") as f:
+        b64 = base64.b64encode(f.read()).decode()
+    try:
+        r = requests.post(f"{grok.API}/chat/completions", headers=grok._headers(), timeout=120, json={
+            "model": cfg.get("models", {}).get("vision", "grok-4.3"), "temperature": 0,
+            "messages": [{"role": "user", "content": [
+                {"type": "image_url", "image_url": {"url": f"data:image/jpeg;base64,{b64}", "detail": "low"}},
+                {"type": "text", "text":
+                    f"Rate this photo of {subject} from 0 to 10 for a high-end travel Instagram page "
+                    "that only posts breathtaking, professional-looking photos. 10 = stunning, sharp, "
+                    f"great light and colour, the place is the hero. Give 0 if it is not {subject}, or is a map, "
+                    "drawing, satellite image, black-and-white, has text or a watermark. Give 4 or less if it "
+                    "is dull, hazy, dark, tilted, a plain sky, or a person, car or road is the main subject. "
+                    "Reply with the number only."}]}]})
+        r.raise_for_status()
+        m = re.search(r"\d+", r.json()["choices"][0]["message"]["content"])
+        return int(m.group(0)) if m else None
+    except Exception as e:
+        print(f"    photo rating unavailable ({str(e)[:80]})")
         return None
 
 

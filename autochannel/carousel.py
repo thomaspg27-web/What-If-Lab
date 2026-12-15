@@ -382,32 +382,36 @@ def make_spotlight(cfg, plan, workdir, dry=False, n_photos=19, w=1080, h=1350, b
             cands += photos.pexels(f"{plan['place']} {plan['country']}", limit=40)
         except Exception as e:
             print(f"    pexels failed: {e}")
-    chosen, tried, misses, switched = [], 0, 0, False
-    k = 0
-    while k < len(cands):
+    # Rate up to ~3x as many photos as needed, keep the best (score >= 7), best first.
+    rated, misses, switched, k = [], 0, False, 0
+    budget = n_photos * 3 + 6
+    while k < len(cands) and budget > 0 and sum(1 for r in rated if r["score"] >= 8) < n_photos:
         c = cands[k]
         k += 1
-        if len(chosen) >= n_photos or tried >= n_photos * 3:
-            break
-        tried += 1
-        p = os.path.join(workdir, f"raw{len(chosen) + 1:02d}.jpg")
-        if photos.fetch(cfg, c, p, f"a beautiful photo of {subject}, the landscape or place itself"):
-            chosen.append({**c, "path": p})
-            misses = 0
-            print(f"    spotlight photo {len(chosen)}: {c['source']} {c['title'][:80]}")
-        else:
+        budget -= 1
+        p = os.path.join(workdir, f"cand{k:03d}.jpg")
+        sc = photos.fetch(cfg, c, p, subject, score=True)
+        if sc == -1:
             misses += 1
-            print(f"    rejected: {c['title'][:80]}")
-        if misses >= 6 and not switched and not dry:  # Commons throttling or poor picks: try Pexels too
+            print(f"    download failed: {c['title'][:80]}")
+        else:
+            sc = 7 if sc is None else sc  # no key (local preview): keep it
+            rated.append({**c, "path": p, "score": sc})
+            print(f"    {sc}/10  {c['source']} {c['title'][:80]}")
+            misses = 0 if sc >= 7 else misses + 1
+        if misses >= 8 and not switched and not dry:  # Commons throttling or poor picks: try Pexels too
             switched = True
             try:
                 extra = photos.pexels(f"{plan['place']} {plan['country']}", limit=40)
             except Exception as e:
                 extra = []
                 print(f"    pexels failed: {e}")
-            print(f"    switching to Pexels ({len(extra)} photos)")
+            print(f"    adding Pexels ({len(extra)} photos)")
             cands = cands[:k] + extra + cands[k:]
-            tried = min(tried, n_photos)
+            budget += len(extra)
+    good = sorted([r for r in rated if r["score"] >= 7], key=lambda r: -r["score"])
+    chosen = good[:n_photos]
+    print(f"    kept {len(chosen)} of {len(rated)} rated photos")
     if dry:
         for k in range(n_photos):
             p = os.path.join(workdir, f"raw{k + 1:02d}.jpg")
