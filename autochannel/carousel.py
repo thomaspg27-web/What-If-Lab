@@ -183,7 +183,20 @@ def photo(cfg, prompt, path, dry, w, h, k, query=None, subject=None, used=None, 
     return Image.open(hit["path"]).convert("RGB")
 
 
-def post(files, caption, tags, idem, first_comment=""):
+def _direct(cfg):
+    return (cfg.get("publish") or {}).get("service", "uploadpost") == "direct"
+
+
+def slide_cap(cfg):
+    """Instagram's own API takes at most 10 slides; Upload-Post took 20."""
+    return int((cfg.get("publish") or {}).get("instagram_max_slides", 10)) if _direct(cfg) else 20
+
+
+def post(files, caption, tags, idem, first_comment="", cfg=None):
+    if cfg is not None and _direct(cfg):
+        from . import instagram
+        link = instagram.carousel(files, (caption + "\n\n" + " ".join("#" + t for t in tags[:5]))[:2200])
+        return {"post_id": link}
     import requests
     data = [("user", os.environ["UPLOADPOST_USER"]), ("platform[]", "instagram"),
             ("instagram_description", (caption + "\n\n" + " ".join("#" + t for t in tags[:5]))[:2200]),  # IG max 5 hashtags
@@ -220,6 +233,7 @@ def main():
         return spotlight_main(cfg, args)
     cc = cfg.get("carousel") or {}
     w, h, n = int(cc.get("width", 1080)), int(cc.get("height", 1350)), int(cc.get("places", 5))
+    n = min(n, (slide_cap(cfg) - 1) // 2)  # cover + 2 slides per place must fit (10 -> 4 places)
     brand = cfg["channel"].get("name", "")
     history = _history()
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d-%H%M%S")
@@ -290,7 +304,7 @@ def main():
     if not (args.dry_run or args.no_post):
         from . import telegram
         try:
-            res = post(files, caption, tags, os.path.basename(workdir))
+            res = post(files, caption, tags, os.path.basename(workdir), cfg=cfg)
             link = res.get("request_id") or res.get("post_id") or "ok"
             print(f"Posted carousel to Instagram: {link}")
             telegram.send(f"Posted carousel: {plan.get('topic', '')} ({', '.join(p['name'] for p in places)})")
@@ -483,7 +497,7 @@ def spotlight_main(cfg, args):
         else:
             print("Spotlight queue empty, Grok is picking a place")
             plan = write_spotlight_with_grok(cfg, [x["place"] for x in hist])
-    files, chosen = make_spotlight(cfg, plan, workdir, args.dry_run, int(sp.get("photos", 19)), w, h, brand)
+    files, chosen = make_spotlight(cfg, plan, workdir, args.dry_run, min(int(sp.get("photos", 19)), slide_cap(cfg) - 1), w, h, brand)
     with open(os.path.join(workdir, "spotlight.json"), "w") as f:
         json.dump({**plan, "photos": [c.get("page") or c.get("url") for c in chosen]}, f, indent=2)
     print(f"Spotlight ready: {len(files)} slides of {plan['place']} in {workdir}")
@@ -498,13 +512,13 @@ def spotlight_main(cfg, args):
     if args.dry_run or args.no_post:
         return
     from . import telegram
-    res = post(files, caption, tags, os.path.basename(workdir))
+    res = post(files, caption, tags, os.path.basename(workdir), cfg=cfg)
     telegram.send(f"Posted spotlight carousel: {plan['place']} ({len(files)} slides)")
     if queued:
         os.makedirs("queue/done", exist_ok=True)
         shutil.move(queued, os.path.join("queue/done", os.path.basename(queued)))
     hist.append({"date": stamp, "place": plan["place"], "country": plan["country"],
-                 "link": res.get("request_id") or "ok"})
+                 "link": res.get("request_id") or res.get("post_id") or "ok"})
     os.makedirs("state", exist_ok=True)
     json.dump(hist, open(SPOT_HISTORY, "w"), indent=2)
 

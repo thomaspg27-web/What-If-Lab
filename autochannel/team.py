@@ -172,7 +172,20 @@ def health_check(team, cfg, history, args):
     paid = cfg.get("mode", "paid") != "free" and not args.dry_run
     need = ["XAI_API_KEY"] if paid else []
     if paid and not args.no_post:
-        need += ["UPLOADPOST_API_KEY", "UPLOADPOST_USER"]
+        pub = cfg.get("publish", {})
+        if pub.get("service", "uploadpost") == "uploadpost":
+            need += ["UPLOADPOST_API_KEY", "UPLOADPOST_USER"]
+        else:  # direct: each platform's own API, only for the platforms this lane posts to
+            lane = (cfg.get("lanes") or {}).get(getattr(args, "lane", "main"), {})
+            wanted = lane.get("platforms") or ["youtube", "tiktok", "instagram"]
+            if os.environ.get("PLATFORMS"):
+                wanted = [p.strip().lower() for p in os.environ["PLATFORMS"].split(",") if p.strip()]
+            keys = {"youtube": ["YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"],
+                    "instagram": ["IG_USER_ID", "IG_PAGE_ID", "IG_ACCESS_TOKEN"],
+                    "tiktok": ["TIKTOK_CLIENT_KEY", "TIKTOK_CLIENT_SECRET", "TIKTOK_REFRESH_TOKEN"]}
+            ready = [p for p in wanted if pub.get(p) and all(os.environ.get(k) for k in keys.get(p, ["-"]))]
+            if not ready:  # post wherever keys exist; a platform without keys is reported after posting
+                need += [k for p in wanted if pub.get(p) for k in keys.get(p, [])]
     missing = [k for k in need if not os.environ.get(k)]
     if missing:
         issues.append("missing secrets: " + ", ".join(missing))

@@ -443,13 +443,30 @@ def main():
                                              pub.get("tiktok_privacy", "PUBLIC_TO_EVERYONE"))
                     links.append(f"posted to {', '.join(platforms)}: {res.get('request_id') or res.get('post_id') or 'ok'}")
                 else:
+                    # direct: each platform's own free API (no Upload-Post). One platform failing
+                    # doesn't stop the others; the run still reports the failure at the end.
                     tags = [t.lstrip("#") for t in script["hashtags"]]
-                    if pub.get("youtube"):
-                        links.append(publish.youtube_upload(final, script["title"], script["description"], tags,
-                                     pub.get("youtube_privacy", "public"), pub.get("ai_disclosure", True)))
-                    if pub.get("tiktok"):
-                        links.append(publish.tiktok_upload(final, script["captions"]["tiktok"],
-                                     pub.get("tiktok_privacy", "PUBLIC_TO_EVERYONE"), pub.get("ai_disclosure", True)))
+                    errors = []
+                    for p in platforms:
+                        try:
+                            if p == "youtube":
+                                links.append(publish.youtube_upload(final, script["title"], script["description"], tags,
+                                             pub.get("youtube_privacy", "public"), pub.get("ai_disclosure", True)))
+                            elif p == "instagram":
+                                from . import instagram
+                                links.append(instagram.reel(final, instagram.video_caption(
+                                    script, cfg.get("marketing", {}).get("follow_line", ""))))
+                            elif p == "tiktok":
+                                links.append(publish.tiktok_upload(final, script["captions"]["tiktok"],
+                                             pub.get("tiktok_privacy", "PUBLIC_TO_EVERYONE"), pub.get("ai_disclosure", True)))
+                        except Exception as e:
+                            errors.append(f"{p}: {e}")
+                            print(f"{p} posting failed: {e}", file=sys.stderr)
+                    if errors:
+                        telegram.send(f"Posted '{script['title']}' with problems: " + "; ".join(errors)
+                                      + (f". Live: {', '.join(links)}" if links else ""))
+                        if not links:
+                            raise RuntimeError("; ".join(errors))
                 telegram.send_video(final, f"Posted: {script['title']}")
             except Exception as e:
                 print(f"Posting failed: {e}", file=sys.stderr)

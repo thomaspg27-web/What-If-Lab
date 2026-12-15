@@ -144,9 +144,12 @@ spotlight:                  # "This might be the most beautiful part of our plan
   photos: 19                # Instagram allows 20 slides: 1 satellite cover + 19 photos
 
 publish:
-  service: "uploadpost"       # uploadpost (recommended, posts public right away) | direct
+  # direct = each platform's own free API (YouTube Data API, Instagram Graph API). Setup: README "Free direct posting".
+  # uploadpost = Upload-Post service (free plan is only 10 uploads a month).
+  service: "direct"
   youtube: true
-  tiktok: true
+  tiktok: false               # on hold: TikTok's free API keeps posts private until TikTok audits the app
+  instagram_max_slides: 10    # Instagram's API takes at most 10 slides per carousel (places -> 4, spotlight -> 9 photos)
   instagram: true             # Instagram on/off switch; which posts go where is set in lanes: above
   youtube_privacy: "public"   # public | unlisted | private
   tiktok_privacy: "PUBLIC_TO_EVERYONE"

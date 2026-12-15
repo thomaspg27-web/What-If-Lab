@@ -11,7 +11,7 @@ Three times a day (9 AM, 1 PM and 7 PM Eastern) a team of bots makes a ~50 secon
 | Voice | Grok TTS | Narration with word-level timing |
 | Animator | Grok Imagine | One image per scene, and the opening scene as a moving clip |
 | Editor | ffmpeg | Zoom motion, karaoke captions, music, 1080x1920 |
-| Poster | Upload-Post | Posts publicly to every platform with the AI label on |
+| Poster | YouTube Data API + Instagram Graph API (free) | Posts straight to each platform, AI label on |
 | Manager | Telegram | Sends you each video. Text it `/pause`, `/resume`, `/topic <idea>` or `/status` |
 
 All of it runs on GitHub Actions, so your computer can be off.
@@ -22,7 +22,7 @@ All of it runs on GitHub Actions, so your computer can be off.
 |---|---|
 | Grok (scout, voice, images, opening clip) | ~$55 |
 | Claude (scripts) | $0, uses your existing Claude plan |
-| Upload-Post Basic (posts to TikTok, YouTube, Instagram) | $24 |
+| Posting (YouTube + Instagram own APIs) | free |
 | GitHub Actions, Telegram | free |
 | **Total** | **~$79/mo** |
 
@@ -35,10 +35,31 @@ Each value in `CAPS` goes into GitHub under **Settings > Secrets and variables >
 1. **Grok**: console.x.ai > API Keys. Add about $60 of credit and turn on auto top-up. -> `XAI_API_KEY`
 2. **Claude**: nothing to buy. A daily scheduled task in your Claude project writes the scripts. If the queue ever runs dry, Grok writes a backup script so posting never stops. (Optional: add `ANTHROPIC_API_KEY` to have the Claude API write the backups instead.)
 3. **Social accounts**: create a YouTube channel and a TikTok account (and Instagram if you want it) named "What If Lab" or your own name.
-4. **Upload-Post**: sign up at upload-post.com on the Basic plan. Create a profile and connect YouTube and TikTok to it by signing in to each. -> `UPLOADPOST_API_KEY`, and the profile name -> `UPLOADPOST_USER`
+4. **Posting**: free, straight through each platform's own API. See "Free direct posting" below.
 5. **Telegram**: in Telegram, message @BotFather and send `/newbot` to get the token -> `TELEGRAM_BOT_TOKEN`. Then send your new bot "hi" so it knows who you are (no chat ID needed).
 6. **GitHub**: put this folder in a private repo and add the secrets above.
 7. **First test**: go to Actions > "Make and post a video" > Run workflow. In about 10 minutes the video arrives on Telegram and goes live.
+
+## Free direct posting (`publish.service: direct`)
+
+**YouTube** (YouTube Data API, about 6 uploads a day free):
+run `python youtube_auth.py` once on your computer (steps are at the top of that file) ->
+`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`. Publish the Google consent screen to
+"In production" or the token dies after 7 days. New Google projects upload as **private** until
+YouTube's free API audit is approved ([form](https://support.google.com/youtube/contact/yt_api_form));
+keep `publish.youtube: false` until then.
+
+**Instagram** (Graph API, 100 posts a day free): the account must be Professional (Creator or
+Business) and linked to a Facebook Page. Run `python tools/instagram_auth.py` (steps at the top
+of that file) -> `IG_USER_ID`, `IG_PAGE_ID`, `IG_ACCESS_TOKEN`. The Page token doesn't expire.
+Reels upload straight from the file. Carousel slides are put on the Page as unpublished photos
+for a moment (Instagram needs a link to fetch), then deleted. The API takes at most 10 slides,
+so the places carousel becomes cover + 4 places and the spotlight cover + 9 photos.
+
+**TikTok** stays off (`publish.tiktok: false`): its free API keeps posts private until TikTok audits the app.
+
+Each platform posts on its own: if one fails, the others still go out and Telegram says what failed.
+`publish.service: uploadpost` switches back to Upload-Post.
 
 ## Settings (`config.yaml`)
 
