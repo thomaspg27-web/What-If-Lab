@@ -52,7 +52,7 @@ jobs:
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
         run: python -m autochannel.run ${{ github.event.inputs.post == 'false' && '--no-post' || '' }}
       - name: Save topic history and team board
-        if: always()
+        if: always() && github.event.inputs.post != 'false'   # test renders don't change the repo
         run: |
           git config user.name "autochannel-bot"
           git config user.email "actions@users.noreply.github.com"
