@@ -1,73 +1,80 @@
 {
-  "updated": "2026-12-15T02:52:13Z",
+  "updated": "2026-12-15T03:05:57Z",
   "run": {
-    "id": "20261215-024456",
-    "mode": "test (no posting)",
-    "started": "2026-12-15T02:44:56Z",
-    "state": "done",
-    "topic": "The coelacanth, the fish back from extinction, found in the Comoros",
-    "title": "The Fish That Was Extinct for 66 Million Years",
+    "id": "20261215-025949",
+    "mode": "live",
+    "started": "2026-12-15T02:59:49Z",
+    "state": "posted",
+    "topic": "Gabon's rainforest and the natural nuclear reactor at Oklo",
+    "title": "Earth Built a Nuclear Reactor 2 Billion Years Ago",
     "steps": [
       {
         "step": "health",
         "bot": "ops",
         "state": "done",
-        "started": "2026-12-15T02:44:56Z",
-        "seconds": 0.4
+        "started": "2026-12-15T02:59:49Z",
+        "seconds": 0.1
       },
       {
         "step": "plan",
         "bot": "mgmt",
         "state": "done",
-        "started": "2026-12-15T02:44:56Z",
+        "started": "2026-12-15T02:59:49Z",
         "seconds": 0.0
       },
       {
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T02:44:56Z",
-        "seconds": 2.0
+        "started": "2026-12-15T02:59:49Z",
+        "seconds": 0.0
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T02:44:58Z",
-        "seconds": 90.7
+        "started": "2026-12-15T02:59:49Z",
+        "seconds": 0.0
       },
       {
         "step": "voice",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-15T02:46:31Z",
-        "seconds": 14.2
+        "started": "2026-12-15T02:59:51Z",
+        "seconds": 16.6
       },
       {
         "step": "visuals",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-15T02:46:45Z",
-        "seconds": 13.9
+        "started": "2026-12-15T03:00:07Z",
+        "seconds": 14.7
       },
       {
         "step": "edit",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-15T02:46:59Z",
-        "seconds": 313.7
+        "started": "2026-12-15T03:00:22Z",
+        "seconds": 327.4
       },
       {
         "step": "marketing",
         "bot": "mkt",
         "state": "done",
-        "started": "2026-12-15T02:52:13Z",
+        "started": "2026-12-15T03:05:49Z",
         "seconds": 0.0
+      },
+      {
+        "step": "post",
+        "bot": "mkt",
+        "state": "done",
+        "started": "2026-12-15T03:05:50Z",
+        "seconds": 7.7
       }
     ],
-    "ended": "2026-12-15T02:52:13Z",
-    "seconds": 437,
-    "summary": "The Fish That Was Extinct for 66 Million Years"
+    "ended": "2026-12-15T03:05:57Z",
+    "seconds": 368,
+    "summary": "Earth Built a Nuclear Reactor 2 Billion Years Ago"
   },
   "bots": {
     "ceo": {
@@ -83,8 +90,8 @@
       "role": "Keeps every bot flowing evenly: health, timing, hand-offs",
       "state": "idle",
       "doing": "",
-      "last": "Run took 435 s of work. Slowest hand-off: edit (314 s).",
-      "done": 6
+      "last": "Run took 366 s of work. Slowest hand-off: edit (327 s).",
+      "done": 7
     },
     "mgmt": {
       "name": "Management",
@@ -92,7 +99,7 @@
       "state": "idle",
       "doing": "",
       "last": "Budget OK: about $0.13 for this video.",
-      "done": 6
+      "done": 7
     },
     "trends": {
       "name": "Trends",
@@ -100,23 +107,23 @@
       "state": "idle",
       "doing": "",
       "last": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends",
-      "done": 6
+      "done": 8
     },
     "video": {
       "name": "Video Dev",
       "role": "Script, fact check, voice, maps and edit",
       "state": "idle",
       "doing": "",
-      "last": "Video cut: 65 seconds. Marketing, it's yours.",
-      "done": 16
+      "last": "Video cut: 62 seconds. Marketing, it's yours.",
+      "done": 19
     },
     "mkt": {
       "name": "Marketing",
       "role": "Titles, hashtags, captions and posting",
       "state": "idle",
       "doing": "",
-      "last": "Packaged as 'The Fish That Was Extinct for 66 Million Years' with #shorts #whatif #science #geography.",
-      "done": 5
+      "last": "Live on youtube, tiktok, instagram.",
+      "done": 7
     }
   },
   "runs": [
@@ -174,10 +181,21 @@
       "title": "The Fish That Was Extinct for 66 Million Years",
       "seconds": 437,
       "summary": "The Fish That Was Extinct for 66 Million Years"
+    },
+    {
+      "id": "20261215-025949",
+      "mode": "live",
+      "started": "2026-12-15T02:59:49Z",
+      "ended": "2026-12-15T03:05:57Z",
+      "state": "posted",
+      "topic": "Gabon's rainforest and the natural nuclear reactor at Oklo",
+      "title": "Earth Built a Nuclear Reactor 2 Billion Years Ago",
+      "seconds": 368,
+      "summary": "Earth Built a Nuclear Reactor 2 Billion Years Ago"
     }
   ],
   "health": {
-    "checked": "2026-12-15T02:44:56Z",
+    "checked": "2026-12-15T02:59:49Z",
     "ok": [
       "keys",
       "ffmpeg"
