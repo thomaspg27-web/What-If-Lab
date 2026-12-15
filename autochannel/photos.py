@@ -149,7 +149,8 @@ def looks_right(cfg, path, subject):
                 {"type": "text", "text":
                     f"Is this a real, high-quality, beautiful photograph whose MAIN subject is: {subject}? "
                     "Answer NO if it shows something else, if a car, person, crowd or random object is "
-                    "the main subject, if it is a map, diagram, drawing, screenshot, collage, old or "
+                    "the main subject, if it is a map, diagram, drawing, screenshot, collage, satellite or "
+                    "space photo, black-and-white, old or "
                     "low-quality photo, has big text or a watermark, or is blurry, dark or ugly. "
                     "It should look good enough for a high-end travel and luxury Instagram page. "
                     "Reply with YES or NO only."}]}]})
