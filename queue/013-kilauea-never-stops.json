@@ -1,0 +1,235 @@
+{
+  "topic": "What if Kilauea's lava fountains never stopped (Episode 58, Hawaii hotspot)",
+  "topic_type": "world",
+  "title": "What If Hawaii's Volcano Never Stopped Erupting?",
+  "description": "Kilauea has fired lava fountains nearly 60 times since December 2024, so what if it never stopped? Visuals and voice are AI-generated.",
+  "hashtags": [
+    "shorts",
+    "whatif",
+    "kilauea",
+    "volcano",
+    "hawaii",
+    "geography",
+    "science"
+  ],
+  "hook_text": "IT WON'T STOP.",
+  "headline": "What if *Kilauea* never stopped?",
+  "scenes": [
+    {
+      "narration": "A Hawaiian volcano has blasted lava skyward nearly sixty times in two years.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -155.5,
+          19.6,
+          30
+        ],
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "NEARLY 60 TIMES",
+      "card": "towering orange lava fountain erupting from a volcanic crater at night, photo-real",
+      "keywords": [
+        "sixty"
+      ]
+    },
+    {
+      "narration": "Since December 2024, Kilauea has erupted in bursts from its summit.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -155.5,
+          19.6,
+          30
+        ],
+        "highlight": [],
+        "color": "orange"
+      },
+      "label": "KILAUEA",
+      "card": "",
+      "keywords": [
+        "Kilauea"
+      ]
+    },
+    {
+      "narration": "Some fountains reached 460 meters, taller than the Empire State Building.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "United States of America",
+        "highlight": [
+          "United States of America"
+        ],
+        "color": "yellow"
+      },
+      "label": "460 METERS",
+      "card": "lava fountain beside a tall skyscraper silhouette for scale, dramatic dusk",
+      "keywords": [
+        "460"
+      ]
+    },
+    {
+      "narration": "So what if it never stopped?",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -155.5,
+          19.6,
+          30
+        ],
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "NEVER STOPS?",
+      "card": "",
+      "keywords": [
+        "never"
+      ]
+    },
+    {
+      "narration": "Hawaii would keep growing: in 2018, lava added about 875 acres of land.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -155.5,
+          19.6,
+          30
+        ],
+        "highlight": [],
+        "color": "green"
+      },
+      "label": "875 ACRES",
+      "card": "black lava flow entering the ocean with white steam clouds, aerial photo",
+      "keywords": [
+        "875"
+      ]
+    },
+    {
+      "narration": "But the islands can't stay over the fire forever.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Pacific Ocean",
+        "highlight": [],
+        "color": "orange"
+      },
+      "label": "MOVING",
+      "card": "",
+      "keywords": [
+        "forever"
+      ]
+    },
+    {
+      "narration": "The magma rises from a hotspot as the Pacific Plate drifts northwest about seven centimeters a year.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Pacific Ocean",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "7 CM A YEAR",
+      "card": "cutaway of glowing magma plume rising beneath an ocean plate, scientific illustration",
+      "keywords": [
+        "hotspot"
+      ]
+    },
+    {
+      "narration": "That conveyor belt built a chain of volcanoes over 6,000 kilometers long.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -178,
+          38,
+          4.5
+        ],
+        "highlight": [],
+        "color": "purple"
+      },
+      "label": "6,000+ KM",
+      "card": "",
+      "keywords": [
+        "6,000"
+      ]
+    },
+    {
+      "narration": "The oldest, near Russia, are about 80 million years old and deep underwater.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Russia",
+        "highlight": [
+          "Russia"
+        ],
+        "color": "teal"
+      },
+      "label": "80 MILLION YEARS",
+      "card": "dark underwater seamount on the deep ocean floor, eerie blue light",
+      "keywords": [
+        "Russia"
+      ]
+    },
+    {
+      "narration": "Measured from the seafloor, Hawaii's Mauna Kea is over 10,000 meters tall, higher than Everest.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Nepal",
+        "highlight": [
+          "Nepal"
+        ],
+        "color": "yellow"
+      },
+      "label": "10,000 M",
+      "card": "",
+      "keywords": [
+        "Everest"
+      ]
+    },
+    {
+      "narration": "And the next island is already rising, 30 kilometers south of the Big Island.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -155.27,
+          18.92,
+          30
+        ],
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "NEXT ISLAND",
+      "card": "underwater volcano venting bubbles and glowing rock on the seafloor",
+      "keywords": [
+        "next"
+      ]
+    },
+    {
+      "narration": "Its summit, Kamaehuakanaloa, is still about 975 meters underwater.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -155.27,
+          18.92,
+          30
+        ],
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "975 M DEEP",
+      "card": "",
+      "keywords": [
+        "975"
+      ]
+    },
+    {
+      "narration": "Twist: even if Kilauea never stopped, that island could take up to 200,000 years to surface. If you want to learn more about the world, hit the follow button.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "green"
+      },
+      "label": "200,000 YEARS",
+      "card": "new volcanic island emerging from the ocean with steam, aerial photo",
+      "keywords": [
+        "200,000"
+      ]
+    }
+  ]
+}
