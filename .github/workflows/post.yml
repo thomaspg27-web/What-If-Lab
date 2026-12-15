@@ -24,6 +24,11 @@ on:
         description: "Optional: make this exact script file, e.g. queue/countries/07-gabon.json"
         type: string
         default: ""
+      variant:
+        description: "A/B test version of the video"
+        type: choice
+        options: [standard, surprise]
+        default: standard
       lane:
         description: "main = YouTube+TikTok video, instagram = Instagram-only video, carousel = 5-places carousel, spotlight = one-place 20-photo carousel"
         type: choice
@@ -55,6 +60,9 @@ jobs:
             "") echo "lane=${{ github.event.inputs.lane || 'main' }}" >> "$GITHUB_OUTPUT" ;;
             *) echo "lane=main" >> "$GITHUB_OUTPUT" ;;
           esac
+          # A/B test: the 1 PM ET YouTube/TikTok video is the "wait till the end for the big surprise" version
+          if [ "${{ github.event.schedule }}" = "0 18 * * *" ]; then echo "variant=surprise" >> "$GITHUB_OUTPUT";
+          else echo "variant=${{ github.event.inputs.variant || 'standard' }}" >> "$GITHUB_OUTPUT"; fi
       - name: Make and post
         env:
           UPLOADPOST_API_KEY: ${{ secrets.UPLOADPOST_API_KEY }}
@@ -68,6 +76,7 @@ jobs:
           SCRIPT_FILE: ${{ github.event.inputs.script }}
           LANE: ${{ steps.lane.outputs.lane }}
           PYTHONUNBUFFERED: "1"
+          VARIANT: ${{ steps.lane.outputs.variant }}
           WIKIMEDIA_CONTACT: ${{ secrets.WIKIMEDIA_CONTACT }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}

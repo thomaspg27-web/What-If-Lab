@@ -193,6 +193,35 @@ def _visuals(cfg, script, workdir, history, narration, words):
     return visuals
 
 
+SURPRISE_LINE = "Wait till the end for the big surprise."
+WORLD_LINE = "Did you know this about our world?"
+
+
+def apply_variant(cfg, script, variant):
+    """A/B test (owner, 2026-12-15): one video a day promises a big surprise up front and asks
+    "Did you know this about our world?" at the end. The surprise is the script's closing twist,
+    a real fact about the topic, so the promise is always paid off."""
+    script = json.loads(json.dumps(script))
+    if variant != "surprise" or len(script.get("scenes", [])) < 4:
+        script["hook_variant"] = "standard"
+        return script
+    sc = script["scenes"]
+    first = sc[0]
+    sc.insert(1, {"narration": SURPRISE_LINE, "visual": first.get("visual", ""),
+                  "map": first.get("map"), "label": "BIG SURPRISE AT THE END",
+                  "card": "", "photo": "", "keywords": ["big surprise"]})
+    last = sc[-1]
+    sign = cfg["channel"].get("sign_off", "")
+    text = last["narration"].strip()
+    if sign and text.endswith(sign):
+        text = text[: -len(sign)].rstrip()
+    i = len(sc) - 1  # the surprise reveal is the last scene's twist; label it
+    last["narration"] = f"{text} {WORLD_LINE}" + (f" {sign}" if sign else "")
+    last["label"] = "THE SURPRISE"
+    script["hook_variant"] = "surprise"
+    return script
+
+
 def estimate_cost(cfg, script):
     """Rough dollars per video, so Management can keep the budget honest."""
     v = cfg["video"]
@@ -213,6 +242,8 @@ def main():
     ap.add_argument("--script", help="with --dry-run: use this script file instead of the sample")
     ap.add_argument("--no-post", action="store_true")
     ap.add_argument("--script-file", default=os.environ.get("SCRIPT_FILE", ""), help="make this exact script (already checked), e.g. one the owner picked")
+    ap.add_argument("--variant", default=os.environ.get("VARIANT") or "standard", choices=["standard", "surprise"],
+                    help="A/B test: surprise = 'wait till the end for the big surprise' version")
     ap.add_argument("--lane", default=os.environ.get("LANE") or "main",
                     help="which lane in config.yaml (main = YouTube+TikTok, instagram = Instagram-only videos)")
     args = ap.parse_args()
@@ -331,6 +362,9 @@ def main():
             if control.get("topics"):
                 control["topics"].pop(0)
                 telegram.save_state(control)
+        script = apply_variant(cfg, script, args.variant)
+        if script.get("hook_variant") == "surprise":
+            team.say("mgmt", "A/B test: this one is the 'wait till the end for the big surprise' version.", to="video")
         team.set(topic=script.get("topic", ""), title=script["title"])
         team.say("video", f"Script locked: '{script['title']}' ({script.get('topic_type', 'science')}, "
                  f"{len(script['scenes'])} scenes).", to="ceo")
@@ -422,7 +456,7 @@ def main():
     if not args.dry_run:
         history.append({"date": stamp, "topic": script["topic"], "title": script["title"],
                         "style": script.get("style", ""), "topic_type": script.get("topic_type", "science"),
-                        "lane": args.lane,
+                        "lane": args.lane, "hook_variant": script.get("hook_variant", "standard"),
                         "links": links})
         json.dump(history, open("history.json", "w"), indent=2)
     steps = team.status["run"]["steps"]

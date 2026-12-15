@@ -29,7 +29,9 @@ Keep each queue at 9 or fewer. Check `history.json`, `state/carousels.json`, eve
    of the most striking thing in the video: it fills the whole screen from the first frame.
    `hook_text` (2-4 words) is on screen from frame 1.
 2-12. Real facts on the map, each one opening the next question. Visit real places.
-13. A twist (a true fact nobody expects), a payoff tied to the hook, then exactly:
+13. A twist (a true fact nobody expects, strong enough to be "the big surprise": one video a
+    day is an A/B test that promises a big surprise at the start, and this twist pays it off),
+    a payoff tied to the hook, then exactly:
     "If you want to learn more about the world, hit the follow button."
 
 See `queue/countries/` for 10 finished examples.
