@@ -1,0 +1,227 @@
+{
+  "topic": "Lake Volta and its underwater forest",
+  "topic_type": "world",
+  "title": "The Forest That Drowned Under Africa's Biggest Man-Made Lake",
+  "description": "Lake Volta in Ghana is one of the largest human-made lakes on Earth, and a whole forest still stands beneath it. Visuals and voice are AI-generated.",
+  "hashtags": [
+    "shorts",
+    "geography",
+    "africa",
+    "ghana",
+    "lake"
+  ],
+  "hook_text": "DROWNED FOREST",
+  "headline": "A forest *under* a lake",
+  "scenes": [
+    {
+      "narration": "In Ghana, there's a lake so big it covers about three and a half percent of the whole country.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Ghana",
+        "highlight": [
+          "Ghana"
+        ],
+        "color": "blue"
+      },
+      "label": "3.6% OF GHANA",
+      "card": "",
+      "keywords": [
+        "three and a half"
+      ]
+    },
+    {
+      "narration": "Lake Volta, one of the largest human-made lakes on Earth by area.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Ghana",
+        "highlight": [
+          "Ghana"
+        ],
+        "color": "blue"
+      },
+      "label": "LAKE VOLTA",
+      "card": "huge calm lake with green hills",
+      "keywords": [
+        "Volta"
+      ]
+    },
+    {
+      "narration": "It didn't exist until the 1960s.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Ghana",
+        "highlight": [
+          "Ghana"
+        ],
+        "color": "orange"
+      },
+      "label": "1960s",
+      "card": "",
+      "keywords": [
+        "1960s"
+      ]
+    },
+    {
+      "narration": "Engineers built the Akosombo Dam across the Volta River.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Ghana",
+        "highlight": [
+          "Ghana"
+        ],
+        "color": "yellow"
+      },
+      "label": "AKOSOMBO DAM",
+      "card": "large hydroelectric dam releasing water",
+      "keywords": [
+        "Akosombo"
+      ]
+    },
+    {
+      "narration": "Water backed up for hundreds of kilometers, flooding valleys, forests, and villages.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Ghana",
+        "highlight": [
+          "Ghana"
+        ],
+        "color": "blue"
+      },
+      "label": "FLOODED",
+      "card": "",
+      "keywords": [
+        "flooding"
+      ]
+    },
+    {
+      "narration": "Around eighty thousand people had to move to new towns.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Ghana",
+        "highlight": [
+          "Ghana"
+        ],
+        "color": "red"
+      },
+      "label": "80,000 MOVED",
+      "card": "",
+      "keywords": [
+        "eighty thousand"
+      ]
+    },
+    {
+      "narration": "In return, the dam powered much of Ghana and its neighbors.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Africa",
+        "highlight": [
+          "Ghana",
+          "Togo",
+          "Benin"
+        ],
+        "color": "yellow"
+      },
+      "label": "POWER",
+      "card": "",
+      "keywords": [
+        "powered"
+      ]
+    },
+    {
+      "narration": "But the flood left something eerie behind.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Ghana",
+        "highlight": [
+          "Ghana"
+        ],
+        "color": "orange"
+      },
+      "label": "SOMETHING EERIE",
+      "card": "",
+      "keywords": [
+        "eerie"
+      ]
+    },
+    {
+      "narration": "Whole forests are still standing underwater.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Ghana",
+        "highlight": [
+          "Ghana"
+        ],
+        "color": "blue"
+      },
+      "label": "UNDERWATER FOREST",
+      "card": "dead tree trunks sticking out of a calm lake at dawn",
+      "keywords": [
+        "underwater"
+      ]
+    },
+    {
+      "narration": "Cut off from air, much of that wood never rotted.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Ghana",
+        "highlight": [
+          "Ghana"
+        ],
+        "color": "green"
+      },
+      "label": "NEVER ROTTED",
+      "card": "",
+      "keywords": [
+        "rotted"
+      ]
+    },
+    {
+      "narration": "Today, divers and special machines harvest timber from the bottom of the lake.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Ghana",
+        "highlight": [
+          "Ghana"
+        ],
+        "color": "yellow"
+      },
+      "label": "UNDERWATER LOGGING",
+      "card": "underwater view of a diver beside a sunken tree trunk",
+      "keywords": [
+        "harvest"
+      ]
+    },
+    {
+      "narration": "Those hidden stumps are also a danger, snagging boats that cross the lake.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Ghana",
+        "highlight": [
+          "Ghana"
+        ],
+        "color": "red"
+      },
+      "label": "HIDDEN STUMPS",
+      "card": "",
+      "keywords": [
+        "stumps"
+      ]
+    },
+    {
+      "narration": "A forest that drowned in the 1960s is still being cut down today, from underwater. If you want to learn more about the world, hit the follow button.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Ghana",
+        "highlight": [
+          "Ghana"
+        ],
+        "color": "green"
+      },
+      "label": "STILL STANDING",
+      "card": "",
+      "keywords": [
+        "underwater"
+      ]
+    }
+  ]
+}

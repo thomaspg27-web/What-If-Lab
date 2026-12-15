@@ -1,0 +1,17 @@
+{
+ "country": "Canada",
+ "continent": "North America",
+ "facts": [
+  {
+   "fact": "Has the longest coastline on Earth, over 200,000 km.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "What If You Walked Canada's Whole Coast?"
+}

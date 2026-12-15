@@ -1,0 +1,17 @@
+{
+ "country": "Bahamas",
+ "continent": "North America",
+ "facts": [
+  {
+   "fact": "Has swimming pigs on Big Major Cay.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "Why Are There Pigs Swimming Here?"
+}

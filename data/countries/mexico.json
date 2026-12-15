@@ -1,0 +1,17 @@
+{
+ "country": "Mexico",
+ "continent": "North America",
+ "facts": [
+  {
+   "fact": "Mexico City is sinking up to about 50 cm a year in places.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "What If Your City Sank 50 cm a Year?"
+}

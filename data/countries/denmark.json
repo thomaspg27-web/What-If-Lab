@@ -1,0 +1,27 @@
+{
+ "country": "Denmark",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "Has a flag used continuously since at least 1625, often called the oldest.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [
+  {
+   "title": "Why the icebergs holding back Greenland's glaciers can suddenly break apart",
+   "date": "2026-12-15",
+   "score": 19,
+   "sources": [
+    "Phys.org Earth"
+   ],
+   "link": "https://phys.org/news/2026-12-icebergs-greenland-glaciers-suddenly.html"
+  }
+ ],
+ "videos": [],
+ "idea_title": "The World's Oldest Flag"
+}

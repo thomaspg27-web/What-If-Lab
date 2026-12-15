@@ -1,0 +1,17 @@
+{
+ "country": "Antigua and Barbuda",
+ "continent": "North America",
+ "facts": [
+  {
+   "fact": "Claims 365 beaches, one for every day of the year.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "A Beach for Every Day"
+}

@@ -1,0 +1,17 @@
+{
+ "country": "Tonga",
+ "continent": "Oceania",
+ "facts": [
+  {
+   "fact": "The 2022 Hunga Tonga eruption sent a pressure wave around the world several times.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "The Eruption Heard Around the World"
+}

@@ -31,7 +31,7 @@ CONSPIRACY_DESK = (
 )
 
 
-def scout(cfg, history, extra_topics=()):
+def scout(cfg, history, extra_topics=(), desks=""):
     today = dt.date.today()
     os.makedirs("state", exist_ok=True)
     cache = f"state/trends-{today.isoformat()}.md"
@@ -53,7 +53,8 @@ def scout(cfg, history, extra_topics=()):
         "launches, strange news) that make a good 'What if' premise. No elections, wars, or "
         "tragedies where people died recently.\n"
         f"{CONSPIRACY_DESK if t.get('conspiracies', True) else ''}"
-        "Then give 15 video ideas ranked by viral potential, mixing the desks. For each: the "
+        + (f"\nOur own desks already scanned today (use them, they are fresh):\n{desks}\n\n" if desks else "")
+        + "Then give 15 video ideas ranked by viral potential, mixing the desks. For each: the "
         "desk letter, the 'What if...' topic, a scroll-stopping first line under 12 words, and one "
         "sentence on why it should perform now (cite the trend). Plain numbered list."
     )

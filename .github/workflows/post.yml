@@ -12,11 +12,15 @@ on:
         description: "Post it? Untick to only make a test video (download it from the run page)"
         type: boolean
         default: true
+      script:
+        description: "Optional: make this exact script file, e.g. queue/countries/07-gabon.json"
+        type: string
+        default: ""
 
 permissions:
   contents: write
 
-concurrency: { group: autochannel, cancel-in-progress: false }
+concurrency: { group: "${{ github.event.inputs.post == 'false' && format('test-{0}', github.run_id) || 'autochannel' }}", cancel-in-progress: false }
 
 jobs:
   run:
@@ -38,6 +42,8 @@ jobs:
           XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          SCRIPT_FILE: ${{ github.event.inputs.script }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
@@ -46,13 +52,13 @@ jobs:
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
         run: python -m autochannel.run ${{ github.event.inputs.post == 'false' && '--no-post' || '' }}
       - name: Save topic history and team board
-        if: always()
+        if: always() && github.event.inputs.post != 'false'   # test renders don't change the repo
         run: |
           git config user.name "autochannel-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add history.json queue state assets
+          git add history.json queue state assets data
           git commit -m "Log video and team board" || echo "nothing to commit"
-          git push
+          git pull --rebase --autostash -q && git push
       - uses: actions/upload-artifact@v4
         if: always()
         with:

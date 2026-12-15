@@ -22,13 +22,13 @@ BOTS = {
     "ceo": {"name": "CEO", "role": "Runs the company, sets each video's brief, final sign-off"},
     "ops": {"name": "Operations", "role": "Keeps every bot flowing evenly: health, timing, hand-offs"},
     "mgmt": {"name": "Management", "role": "Queue, budget, schedule and owner commands"},
-    "trends": {"name": "Trends", "role": "World news, viral topics and conspiracy theories"},
+    "trends": {"name": "Trends", "role": "World news channels, Earth monitors, YouTube/TikTok/Instagram trends, conspiracy theories"},
     "video": {"name": "Video Dev", "role": "Script, fact check, voice, maps and edit"},
     "mkt": {"name": "Marketing", "role": "Titles, hashtags, captions and posting"},
 }
 # Expected seconds per step; Operations flags anything slower than 2x.
 EXPECTED = {"health": 5, "plan": 5, "trends": 120, "script": 120, "voice": 60, "visuals": 240,
-            "edit": 240, "marketing": 30, "post": 90, "signoff": 5}
+            "edit": 240, "news": 60, "social": 180, "research": 240, "marketing": 30, "post": 90, "signoff": 5}
 
 
 def _now():
@@ -56,6 +56,9 @@ class Team:
                      for k, b in BOTS.items()},
             "runs": old.get("runs", [])[-29:],
             "health": old.get("health", {}),
+            "news": old.get("news", []),
+            "news_sources": old.get("news_sources", {}),
+            "social": old.get("social", {}),
         }
         for k, b in old.get("bots", {}).items():
             if k in self.status["bots"]:

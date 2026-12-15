@@ -1,0 +1,228 @@
+{
+  "topic": "Kalandula Falls, Angola's hidden giant",
+  "topic_type": "world",
+  "title": "Africa's Hidden Giant Waterfall",
+  "description": "Kalandula Falls in Angola is twice as tall as Niagara, yet almost nobody has heard of it. Visuals and voice are AI-generated.",
+  "hashtags": [
+    "shorts",
+    "geography",
+    "africa",
+    "angola",
+    "waterfall"
+  ],
+  "hook_text": "HIDDEN GIANT",
+  "headline": "Africa's *hidden* waterfall",
+  "scenes": [
+    {
+      "narration": "Deep inside Angola, there's a giant waterfall almost nobody outside Africa has heard of.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Angola",
+        "highlight": [
+          "Angola"
+        ],
+        "color": "blue"
+      },
+      "label": "HIDDEN GIANT",
+      "card": "huge wide horseshoe waterfall surrounded by green forest",
+      "keywords": [
+        "waterfall"
+      ]
+    },
+    {
+      "narration": "It's called Kalandula, on the Lucala River.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Angola",
+        "highlight": [
+          "Angola"
+        ],
+        "color": "blue"
+      },
+      "label": "KALANDULA",
+      "card": "",
+      "keywords": [
+        "Kalandula"
+      ]
+    },
+    {
+      "narration": "It drops about a hundred and five meters, the height of a thirty-story building.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Angola",
+        "highlight": [
+          "Angola"
+        ],
+        "color": "yellow"
+      },
+      "label": "105 METERS",
+      "card": "",
+      "keywords": [
+        "thirty-story"
+      ]
+    },
+    {
+      "narration": "That's about twice the height of Niagara Falls.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "North America",
+        "highlight": [
+          "United States of America",
+          "Canada"
+        ],
+        "color": "orange"
+      },
+      "label": "2X NIAGARA",
+      "card": "",
+      "keywords": [
+        "twice"
+      ]
+    },
+    {
+      "narration": "And it's around four hundred meters wide, a wall of white water.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Angola",
+        "highlight": [
+          "Angola"
+        ],
+        "color": "blue"
+      },
+      "label": "400 M WIDE",
+      "card": "",
+      "keywords": [
+        "four hundred"
+      ]
+    },
+    {
+      "narration": "In the rainy season, it's one of Africa's largest waterfalls by volume.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Africa",
+        "highlight": [
+          "Angola"
+        ],
+        "color": "blue"
+      },
+      "label": "RAINY SEASON",
+      "card": "",
+      "keywords": [
+        "volume"
+      ]
+    },
+    {
+      "narration": "Under Portuguese rule, it even had another name: the Duke of Braganza Falls.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Europe",
+        "highlight": [
+          "Portugal"
+        ],
+        "color": "green"
+      },
+      "label": "OLD NAME",
+      "card": "",
+      "keywords": [
+        "Duke"
+      ]
+    },
+    {
+      "narration": "Then a long civil war, which ended in 2002, kept visitors away for decades.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Angola",
+        "highlight": [
+          "Angola"
+        ],
+        "color": "red"
+      },
+      "label": "1975-2002",
+      "card": "",
+      "keywords": [
+        "decades"
+      ]
+    },
+    {
+      "narration": "So while Victoria Falls became world famous, Kalandula stayed almost unknown.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Africa",
+        "highlight": [
+          "Zambia",
+          "Zimbabwe",
+          "Angola"
+        ],
+        "color": "orange"
+      },
+      "label": "VICTORIA FALLS",
+      "card": "",
+      "keywords": [
+        "unknown"
+      ]
+    },
+    {
+      "narration": "Its mist feeds rainforest that grows right up to the cliff edge.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Angola",
+        "highlight": [
+          "Angola"
+        ],
+        "color": "green"
+      },
+      "label": "RAINFOREST",
+      "card": "misty green rainforest at the edge of a waterfall",
+      "keywords": [
+        "mist"
+      ]
+    },
+    {
+      "narration": "On sunny mornings, the spray throws rainbows across the whole gorge.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Angola",
+        "highlight": [
+          "Angola"
+        ],
+        "color": "yellow"
+      },
+      "label": "RAINBOWS",
+      "card": "rainbow arching through waterfall spray",
+      "keywords": [
+        "rainbows"
+      ]
+    },
+    {
+      "narration": "It's about a day's drive from the capital, Luanda.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Angola",
+        "highlight": [
+          "Angola"
+        ],
+        "color": "blue"
+      },
+      "label": "LUANDA",
+      "card": "",
+      "keywords": [
+        "Luanda"
+      ]
+    },
+    {
+      "narration": "One of the biggest waterfalls on the continent, hiding in plain sight. If you want to learn more about the world, hit the follow button.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Angola",
+        "highlight": [
+          "Angola"
+        ],
+        "color": "blue"
+      },
+      "label": "KALANDULA",
+      "card": "",
+      "keywords": [
+        "plain sight"
+      ]
+    }
+  ]
+}

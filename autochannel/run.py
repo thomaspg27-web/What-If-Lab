@@ -78,7 +78,8 @@ def _voice(cfg, script, workdir):
         if v.get("tts") == "elevenlabs" and os.environ.get("ELEVENLABS_API_KEY"):
             from . import eleven
             words = eleven.tts(full, narration, v["elevenlabs_voice_id"],
-                               v.get("elevenlabs_model", "eleven_multilingual_v2"), v.get("speech_speed", 1.0))
+                               v.get("elevenlabs_model", "eleven_multilingual_v2"),
+                               v.get("elevenlabs_speed", 1.0))
         else:
             words = grok.tts(full, narration, v["voice_id"], v.get("speech_speed", 1.0))
     except Exception as e:
@@ -174,6 +175,7 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--script", help="with --dry-run: use this script file instead of the sample")
     ap.add_argument("--no-post", action="store_true")
+    ap.add_argument("--script-file", default=os.environ.get("SCRIPT_FILE", ""), help="make this exact script (already checked), e.g. one the owner picked")
     args = ap.parse_args()
 
     from .team import Team, health_check
@@ -221,6 +223,12 @@ def main():
     if not args.dry_run and paid and len(queue) < int(tm.get("min_queue", 3)):
         team.say("mgmt", f"Queue is low ({len(queue)}). The daily script task should top it up.", to="ceo", kind="warn")
 
+    # ---- Trends: news desk + social desk run every slot (cached daily) ------
+    desks = ""
+    if not args.dry_run and paid:
+        from .trends_scan import desks_run
+        desks = desks_run(team, cfg)
+
     # ---- Trends + Video Dev: the script -------------------------------------
     if args.dry_run:
         script = json.load(open(args.script)) if args.script else DRY_SCRIPT
@@ -248,12 +256,15 @@ def main():
                 visuals.append(free.stock_clip(s.get("stock_query") or s["visual"], p, used))
     else:
         from . import checker, scout, writer
-        if queue and not control.get("topics"):
+        if args.script_file:
+            script = json.load(open(args.script_file))
+            team.say("mgmt", f"Owner picked this script: {os.path.basename(args.script_file)}.", to="video")
+        elif queue and not control.get("topics"):
             queued = queue[0]
             script = json.load(open(queued))
         else:
             with team.work("trends", "trends", "Scanning X, world news and conspiracy chatter"):
-                ideas = scout.scout(cfg, history, control.get("topics", []))
+                ideas = scout.scout(cfg, history, control.get("topics", []), desks)
                 if control.get("topics"):
                     ideas = ("OWNER REQUEST, use this topic: " + control["topics"][0] + "\n\n" + ideas)
             first = next((l.strip() for l in ideas.splitlines() if l.strip()[:2].rstrip(".").isdigit()), "")
@@ -298,10 +309,15 @@ def main():
             json.dump(script, f, indent=2)
         final = os.path.join(workdir, "final.mp4")
         headline = script.get("headline") or script["title"]
+        snd = cfg.get("sound") or {}
+        if not args.dry_run and (snd.get("effects") == "elevenlabs" or snd.get("music")):
+            from . import eleven
+            eleven.ensure_sound(cfg)
         assemble.build(workdir, script["scenes"], visuals, narration, words, final, v["width"], v["height"],
                        headline=headline, brand=cfg["channel"].get("name", ""),
                        text_style=v.get("text_style", "breaking"), hook_text=script.get("hook_text", ""),
-                       visual_mode=v.get("visual_mode", "images"))
+                       visual_mode=v.get("visual_mode", "images"),
+                       effects=snd.get("effects", "builtin"), use_music=bool(snd.get("music", False)))
     try:
         secs = assemble.probe_duration(final)
         team.say("video", f"Video cut: {secs:.0f} seconds. Marketing, it's yours.", to="mkt")

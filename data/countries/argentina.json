@@ -1,0 +1,17 @@
+{
+ "country": "Argentina",
+ "continent": "South America",
+ "facts": [
+  {
+   "fact": "Aconcagua is the tallest mountain outside Asia, about 6,961 m.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "The Tallest Mountain Outside Asia"
+}

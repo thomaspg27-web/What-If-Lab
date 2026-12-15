@@ -1,0 +1,228 @@
+{
+  "topic": "Madagascar, the island that built its own world",
+  "topic_type": "world",
+  "title": "The Island Where 90% of Life Exists Nowhere Else",
+  "description": "About 90% of Madagascar's wildlife lives nowhere else on Earth. Here's how one island built its own world. Visuals and voice are AI-generated.",
+  "hashtags": [
+    "shorts",
+    "geography",
+    "africa",
+    "madagascar",
+    "animals",
+    "science"
+  ],
+  "hook_text": "NOWHERE ELSE",
+  "headline": "An island with its *own* world",
+  "scenes": [
+    {
+      "narration": "About ninety percent of the plants and animals on this island live nowhere else on Earth.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Madagascar",
+        "highlight": [
+          "Madagascar"
+        ],
+        "color": "green"
+      },
+      "label": "90% UNIQUE",
+      "card": "",
+      "keywords": [
+        "nowhere else"
+      ]
+    },
+    {
+      "narration": "Madagascar, the fourth biggest island in the world.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Madagascar",
+        "highlight": [
+          "Madagascar"
+        ],
+        "color": "green"
+      },
+      "label": "4TH BIGGEST ISLAND",
+      "card": "",
+      "keywords": [
+        "fourth"
+      ]
+    },
+    {
+      "narration": "It broke away from Africa more than a hundred and fifty million years ago.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Africa",
+        "highlight": [
+          "Madagascar",
+          "Mozambique"
+        ],
+        "color": "orange"
+      },
+      "label": "150+ MILLION YEARS",
+      "card": "",
+      "keywords": [
+        "Africa"
+      ]
+    },
+    {
+      "narration": "Then it split from India, about eighty-eight million years ago.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [
+          "Madagascar",
+          "India"
+        ],
+        "color": "orange"
+      },
+      "label": "88 MILLION YEARS",
+      "card": "",
+      "keywords": [
+        "India"
+      ]
+    },
+    {
+      "narration": "Alone in the ocean, its life started evolving in its own direction.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Madagascar",
+        "highlight": [
+          "Madagascar"
+        ],
+        "color": "blue"
+      },
+      "label": "ISOLATED",
+      "card": "",
+      "keywords": [
+        "own direction"
+      ]
+    },
+    {
+      "narration": "Every wild lemur on Earth lives here, more than a hundred species.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Madagascar",
+        "highlight": [
+          "Madagascar"
+        ],
+        "color": "green"
+      },
+      "label": "100+ LEMURS",
+      "card": "ring-tailed lemur sitting on a branch",
+      "keywords": [
+        "lemur"
+      ]
+    },
+    {
+      "narration": "Like the aye-aye, which taps on wood and listens for grubs inside.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Madagascar",
+        "highlight": [
+          "Madagascar"
+        ],
+        "color": "yellow"
+      },
+      "label": "AYE-AYE",
+      "card": "aye-aye with big eyes and a long thin finger on a branch at night",
+      "keywords": [
+        "aye-aye"
+      ]
+    },
+    {
+      "narration": "Most of the world's baobab tree species grow only here.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Madagascar",
+        "highlight": [
+          "Madagascar"
+        ],
+        "color": "orange"
+      },
+      "label": "BAOBABS",
+      "card": "avenue of giant baobab trees at sunset",
+      "keywords": [
+        "baobab"
+      ]
+    },
+    {
+      "narration": "And until roughly a thousand years ago, it had the biggest bird that ever lived.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Madagascar",
+        "highlight": [
+          "Madagascar"
+        ],
+        "color": "red"
+      },
+      "label": "BIGGEST BIRD EVER",
+      "card": "",
+      "keywords": [
+        "biggest bird"
+      ]
+    },
+    {
+      "narration": "The elephant bird stood about three meters tall.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Madagascar",
+        "highlight": [
+          "Madagascar"
+        ],
+        "color": "red"
+      },
+      "label": "3 METERS TALL",
+      "card": "giant extinct flightless bird standing next to a tree",
+      "keywords": [
+        "three meters"
+      ]
+    },
+    {
+      "narration": "One of its eggs could hold as much as about a hundred and fifty chicken eggs.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Madagascar",
+        "highlight": [
+          "Madagascar"
+        ],
+        "color": "yellow"
+      },
+      "label": "150 EGGS IN ONE",
+      "card": "",
+      "keywords": [
+        "hundred and fifty"
+      ]
+    },
+    {
+      "narration": "Even today, scientists keep finding new species there.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Madagascar",
+        "highlight": [
+          "Madagascar"
+        ],
+        "color": "green"
+      },
+      "label": "NEW SPECIES",
+      "card": "",
+      "keywords": [
+        "new species"
+      ]
+    },
+    {
+      "narration": "An island that drifted away and built a world of its own. If you want to learn more about the world, hit the follow button.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Madagascar",
+        "highlight": [
+          "Madagascar"
+        ],
+        "color": "green"
+      },
+      "label": "MADAGASCAR",
+      "card": "",
+      "keywords": [
+        "own"
+      ]
+    }
+  ]
+}

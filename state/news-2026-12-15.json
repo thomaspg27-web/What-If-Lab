@@ -1,0 +1,422 @@
+{
+ "board": [
+  {
+   "title": "M5.1 earthquake, 238 km W of Adak, Alaska",
+   "text": "tsunami alert",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg",
+   "lat": 51.6345,
+   "lon": 179.9356,
+   "when": "2026-12-11T13:20:00.264000+00:00",
+   "boost": 8.399999999999999,
+   "score": 28.4,
+   "avoid": [],
+   "region": "Alaska",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
+   "text": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are generally considered unfavorable for magma formation.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+   "when": "Wed, 09 Dec 2026 22:10:07 EST",
+   "score": 24,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Earth's core may be leaking a 4.5-billion-year-old secret",
+   "text": "Scientists have discovered an unusual carbon signature in Hawaiian volcanic rocks that suggests some of Earth's carbon originated in ancient meteorites and later escaped from deep within the planet's core. The discovery raises an astonishing possibility: Carbon essential to life may have traveled from space to Earth's depths before emerging through volcanoes billions of years later.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261123005336.htm",
+   "when": "Mon, 23 Nov 2026 00:53:36 EST",
+   "score": 24,
+   "avoid": [],
+   "region": "Hawaii",
+   "lat": 20,
+   "lon": -156,
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Researchers find evidence of explosive volcanic eruptions deep in the Pacific",
+   "text": "The Pacific Ocean is known for the numerous volcanoes that make up its Ring of Fire. While volcanoes on land often feature explosive eruptions, high pressure makes these eruptions unlikely underwater.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-evidence-explosive-volcanic-eruptions-deep.html",
+   "when": "Mon, 14 Dec 2026 17:40:04 EST",
+   "score": 24,
+   "avoid": [],
+   "region": "Pacific",
+   "lat": 0,
+   "lon": -160,
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "Super El Ni\u00f1o may double the chance of La Ni\u00f1a the following year, raising US Atlantic hurricane risk",
+   "text": "So far, this year's El Ni\u00f1o has been called one of the strongest on record, with flooding in California and Peru, extreme temperatures in the Pacific, and worsened drought and fires in places like the Amazon and Indonesia. While this El Ni\u00f1o is predicted to end in early 2027, a new weather concern may be on the horizon later next year. According to a new study published in the Proceedings of the N",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-super-el-nio-chance-la.html",
+   "when": "Mon, 14 Dec 2026 13:10:01 EST",
+   "score": 24,
+   "avoid": [],
+   "region": "Indonesia",
+   "lat": -2,
+   "lon": 118,
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "Hawaii\u2019s Kilauea volcano erupts",
+   "text": "Hawaii\u2019s Kilauea volcano erupts \n    \n    \n    Watch footage as the Kilauea volcano erupts in Hawaii, sending lava and volcanic activity into the air.\n\nNote: This live feed has no audio (mute).\n\nCredit: US. Geological Survey (USGS)\n\nTo enquire about licensing Sky News content, you can find more information here: https://news.sky.com/info/library-sales",
+   "source": "Sky News",
+   "kind": "news channel",
+   "link": "https://www.youtube.com/watch?v=adTGOxrpwGM",
+   "when": "2026-12-14T17:42:37+00:00",
+   "score": 22,
+   "avoid": [],
+   "region": "Hawaii",
+   "lat": 20,
+   "lon": -156,
+   "sources": [
+    "Sky News"
+   ]
+  },
+  {
+   "title": "Record Heat in California\u2019s Coastal Waters",
+   "text": "El Ni\u00f1o\u2019s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+   "source": "NASA",
+   "kind": "news site",
+   "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+   "when": "Mon, 14 Dec 2026 05:01:00 +0000",
+   "score": 21,
+   "avoid": [],
+   "region": "California",
+   "lat": 37,
+   "lon": -120,
+   "sources": [
+    "NASA"
+   ]
+  },
+  {
+   "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 609 .",
+   "text": "From 11/12/2026 to 14/12/2026, a Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h) YANI-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 609 .",
+   "source": "GDACS alerts",
+   "kind": "monitor",
+   "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
+   "when": "Fri, 11 Dec 2026 20:21:00 GMT",
+   "score": 21,
+   "avoid": [],
+   "region": "Pacific",
+   "lat": 0,
+   "lon": -160,
+   "sources": [
+    "GDACS alerts"
+   ]
+  },
+  {
+   "title": "Coastal NSW braces for more powerful thunderstorms after heatwave | ABC NEWS",
+   "text": "Coastal NSW braces for more powerful thunderstorms after heatwave | ABC NEWS \n    \n    \n    The east coast of Australia is bracing for thunderstorms after a long spell of elevated heat. \nHeavy rainfall, damaging winds, flash floods and hail could hit areas from the Mid-North Coast all the way down to Sydney and Wollongong.\nTemperatures are forecast to cool down in Victoria, while the heatwave will",
+   "source": "ABC News Australia",
+   "kind": "news channel",
+   "link": "https://www.youtube.com/watch?v=rpbXegF9BHI",
+   "when": "2026-12-14T21:06:32+00:00",
+   "score": 20,
+   "avoid": [],
+   "region": "Australia",
+   "lat": -25,
+   "lon": 134,
+   "sources": [
+    "ABC News Australia"
+   ]
+  },
+  {
+   "title": "Space weather alert: Geomagnetic K-index of 4",
+   "text": "solar storm geomagnetic",
+   "source": "NOAA SWPC",
+   "kind": "monitor",
+   "link": "https://www.swpc.noaa.gov/",
+   "when": "2026-12-12 05:23:33.830",
+   "boost": 0,
+   "score": 20,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "NOAA SWPC"
+   ]
+  },
+  {
+   "title": "Why the icebergs holding back Greenland's glaciers can suddenly break apart",
+   "text": "Along the coast of Greenland, enormous glaciers flow slowly toward the sea, where towering walls of ice break off into fjords crowded with icebergs. These floating masses of ice may seem like they have one final act\u2014to drift away and melt\u2014but they serve a surprisingly important purpose: helping to slow further disintegration of the glaciers and loss of the Greenland ice sheet.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-icebergs-greenland-glaciers-suddenly.html",
+   "when": "Mon, 14 Dec 2026 10:00:08 EST",
+   "score": 19,
+   "avoid": [],
+   "region": "Greenland",
+   "lat": 72,
+   "lon": -40,
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+   "text": "Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia  Tropical Cyclone Bertrand has emerged as something of a meteorological oddity in the Indian Ocean, becoming the northernmost major tropical cyclone ever recorded in the southern hemisphere. On Monday, it was just over 500km (310 miles) south of the equator. This is unusual as",
+   "source": "Guardian World",
+   "kind": "news site",
+   "link": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+   "when": "Fri, 11 Dec 2026 09:37:53 GMT",
+   "score": 18,
+   "avoid": [],
+   "region": "India",
+   "lat": 21,
+   "lon": 78,
+   "sources": [
+    "Guardian World"
+   ]
+  },
+  {
+   "title": "Marine heat waves that threaten some coral reefs can be forecast years in advance",
+   "text": "A study published in Nature Communications by an international team of scientists from Pusan National University and the IBS Center for Climate Physics (ICCP) in South Korea shows that marine heat waves threatening coral reefs can be predicted months to years in advance.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html",
+   "when": "Sun, 13 Dec 2026 13:40:01 EST",
+   "score": 18,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
+   "text": "The warming effect of El Ni\u00f1o stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.",
+   "source": "BBC Science",
+   "kind": "news site",
+   "link": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
+   "when": "Thu, 10 Dec 2026 00:31:09 GMT",
+   "score": 17,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "BBC Science"
+   ]
+  },
+  {
+   "title": "Earth's next ice age may have already begun. Global warming stopped it",
+   "text": "Scientists have uncovered surprising evidence that Earth\u2019s next ice age may have already begun, only to be stopped by global warming. By studying ancient plants preserved beneath the Barnes Ice Cap in the Canadian Arctic, researchers discovered that the remnants of a massive ice sheet began expanding again about 2,000 years ago, signaling the possible start of a new glacial period. But by the 1960",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261123005350.htm",
+   "when": "Tue, 24 Nov 2026 04:29:15 EST",
+   "score": 17,
+   "avoid": [],
+   "region": "Arctic",
+   "lat": 80,
+   "lon": 0,
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Deadly earthquake strikes northwest China, leaving widespread destruction | DW News",
+   "text": "Deadly earthquake strikes northwest China, leaving widespread destruction | DW News \n    \n    \n    A race against time in northwestern China. Rescue workers are searching through the rubble of collapsed homes after a deadly earthquake struck the region. But freezing temperatures are making the search for survivors even more difficult. Alex Forrest Whiting speaks to journalist Laura Westbrook.\n\n#dw",
+   "source": "DW News",
+   "kind": "news channel",
+   "link": "https://www.youtube.com/watch?v=F6TUkzOyS8Y",
+   "when": "2026-12-14T17:00:16+00:00",
+   "score": 16,
+   "avoid": [],
+   "region": "China",
+   "lat": 35,
+   "lon": 104,
+   "sources": [
+    "DW",
+    "DW News",
+    "Guardian World",
+    "NPR World"
+   ]
+  },
+  {
+   "title": "Antarctica\u2019s ice cliffs are collapsing faster than expected, but there\u2019s a twist",
+   "text": "A surprising new study suggests Antarctica's towering ice cliffs may be less vulnerable to catastrophic collapse than scientists once feared. After tracking more than 15,000 ice cliffs, researchers discovered that even the tallest cliffs, which can collapse at alarming speeds, often stabilize rather than triggering an unstoppable chain reaction. Underwater ridges, surrounding water, and broken ice",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261117033925.htm",
+   "when": "Thu, 19 Nov 2026 04:51:15 EST",
+   "score": 15,
+   "avoid": [],
+   "region": "Antarctica",
+   "lat": -80,
+   "lon": 0,
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "NASA warns this year's Monster El Ni\u00f1o could be even bigger than legendary 1997 event",
+   "text": "NASA scientists warn that the rapidly intensifying 2026 El Ni\u00f1o could surpass the historic 1997-98 event, which triggered devastating weather extremes around the world. Satellite data reveal striking similarities between the two, raising the possibility of major rainfall and flooding this winter, although the exact impacts remain uncertain.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261114202227.htm",
+   "when": "Sun, 15 Nov 2026 08:53:25 EST",
+   "score": 15,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Cyclones Spinning in Opposite Directions",
+   "text": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. Learn more. Text credit: NASA/Kathryn [&#8230;]",
+   "source": "NASA",
+   "kind": "news site",
+   "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+   "when": "Mon, 14 Dec 2026 19:08:48 +0000",
+   "score": 14,
+   "avoid": [],
+   "region": "India",
+   "lat": 21,
+   "lon": 78,
+   "sources": [
+    "NASA"
+   ]
+  },
+  {
+   "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
+   "text": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away. Simulations suggest that passing seismic waves can increase fluid pressure inside geological faults, gradually weakening them without directly causing a rupture. This vulnerability can persist long after the waves have passed, potentially explaining mysterious delayed e",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
+   "when": "Wed, 09 Dec 2026 07:31:22 EST",
+   "score": 14,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Facing extinction, the world\u2019s largest sea turtle is making a surprising move",
+   "text": "The world\u2019s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador\u2019s cooler coastline, where researchers have recorded unprecedented nesting activity and promising hatching rates. The discovery offers a rare glimmer of hope for a critically endangered population that has declined by more than 90% since the 1980s.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+   "when": "Fri, 27 Nov 2026 23:03:17 EST",
+   "score": 14,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin",
+   "text": "The pace of Earth's warming has increased in recent years, and there's no mystery about the cause. People burning vast amounts of fossil fuels have increased the amount of heat-trapping greenhouse gas pollution in the atmosphere to levels not seen in more than a million years.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html",
+   "when": "Sun, 13 Dec 2026 18:30:01 EST",
+   "score": 14,
+   "avoid": [],
+   "region": "Arctic",
+   "lat": 80,
+   "lon": 0,
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "M5.4 earthquake, 73 km ENE of Dingxi, China",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
+   "lat": 35.8443,
+   "lon": 105.3684,
+   "when": "2026-12-13T21:13:20.947000+00:00",
+   "boost": 3.6000000000000014,
+   "score": 13.6,
+   "avoid": [],
+   "region": "China",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.4 earthquake, 199 km NW of Tobelo, Indonesia",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ua",
+   "lat": 2.803,
+   "lon": 126.5693,
+   "when": "2026-12-12T11:20:40.920000+00:00",
+   "boost": 3.6000000000000014,
+   "score": 13.6,
+   "avoid": [],
+   "region": "Indonesia",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.3 earthquake, 268 km SSE of Tabiauan, Philippines",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh77",
+   "lat": 3.8238,
+   "lon": 122.9091,
+   "when": "2026-12-09T11:07:18.213000+00:00",
+   "boost": 3.1999999999999993,
+   "score": 13.2,
+   "avoid": [],
+   "region": "Philippines",
+   "sources": [
+    "USGS"
+   ]
+  }
+ ],
+ "counts": {
+  "Al Jazeera English": 15,
+  "DW News": 15,
+  "France 24 English": 15,
+  "Sky News": 15,
+  "WION": 15,
+  "ABC News Australia": 15,
+  "NBC News": 15,
+  "CBS News": 15,
+  "BBC World": 25,
+  "BBC Science": 25,
+  "Al Jazeera": 25,
+  "NPR World": 10,
+  "DW": 25,
+  "Guardian World": 25,
+  "Guardian Environment": 25,
+  "NASA": 10,
+  "ScienceDaily Earth": 25,
+  "Phys.org Earth": 25,
+  "GDACS alerts": 25,
+  "USGS": 106,
+  "NASA EONET": 13,
+  "NOAA SWPC": 8
+ }
+}

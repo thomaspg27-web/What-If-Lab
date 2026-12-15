@@ -1,0 +1,17 @@
+{
+ "country": "Vanuatu",
+ "continent": "Oceania",
+ "facts": [
+  {
+   "fact": "Has an underwater post office.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "Mail a Letter Underwater"
+}

@@ -1,0 +1,229 @@
+{
+  "topic": "Ganvie, Benin's town on stilts",
+  "topic_type": "world",
+  "title": "The Town Built on a Lake to Escape Slave Raiders",
+  "description": "Ganvie in Benin is a town of over 20,000 people built on stilts in a lake, and the reason why is unforgettable. Visuals and voice are AI-generated.",
+  "hashtags": [
+    "shorts",
+    "geography",
+    "africa",
+    "benin",
+    "history"
+  ],
+  "hook_text": "NO ROADS",
+  "headline": "A town built on *water*",
+  "scenes": [
+    {
+      "narration": "In West Africa, there's a town of over twenty thousand people with no roads at all.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Benin",
+        "highlight": [
+          "Benin"
+        ],
+        "color": "blue"
+      },
+      "label": "NO ROADS",
+      "card": "village of wooden houses on stilts over a calm lake with canoes",
+      "keywords": [
+        "no roads"
+      ]
+    },
+    {
+      "narration": "It's called Ganvie, and it's built entirely on stilts in the middle of a lake.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Benin",
+        "highlight": [
+          "Benin"
+        ],
+        "color": "blue"
+      },
+      "label": "GANVIE",
+      "card": "",
+      "keywords": [
+        "stilts"
+      ]
+    },
+    {
+      "narration": "Lake Nokoue, in southern Benin, just north of the city of Cotonou.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Benin",
+        "highlight": [
+          "Benin"
+        ],
+        "color": "yellow"
+      },
+      "label": "LAKE NOKOUE",
+      "card": "",
+      "keywords": [
+        "Nokoue"
+      ]
+    },
+    {
+      "narration": "Every home, school, and church stands on wooden poles above the water.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Benin",
+        "highlight": [
+          "Benin"
+        ],
+        "color": "blue"
+      },
+      "label": "ON STILTS",
+      "card": "wooden stilt houses above water at sunrise",
+      "keywords": [
+        "poles"
+      ]
+    },
+    {
+      "narration": "So why would anyone build a whole town here?",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Benin",
+        "highlight": [
+          "Benin"
+        ],
+        "color": "orange"
+      },
+      "label": "WHY HERE?",
+      "card": "",
+      "keywords": [
+        "why"
+      ]
+    },
+    {
+      "narration": "The answer goes back hundreds of years, to the era of the slave trade.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Africa",
+        "highlight": [
+          "Benin",
+          "Togo",
+          "Nigeria"
+        ],
+        "color": "red"
+      },
+      "label": "SLAVE TRADE",
+      "card": "",
+      "keywords": [
+        "slave trade"
+      ]
+    },
+    {
+      "narration": "Raiders captured people along this coast and sold them to European ships.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Africa",
+        "highlight": [
+          "Benin",
+          "Togo",
+          "Nigeria"
+        ],
+        "color": "red"
+      },
+      "label": "THE SLAVE COAST",
+      "card": "old wooden sailing ships anchored off a tropical coast",
+      "keywords": [
+        "European ships"
+      ]
+    },
+    {
+      "narration": "Local tradition says the raiders' beliefs forbade them from fighting on water.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Benin",
+        "highlight": [
+          "Benin"
+        ],
+        "color": "orange"
+      },
+      "label": "NO FIGHTING ON WATER",
+      "card": "",
+      "keywords": [
+        "water"
+      ]
+    },
+    {
+      "narration": "So the Tofinu people moved out onto the lake, where no one could follow.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Benin",
+        "highlight": [
+          "Benin"
+        ],
+        "color": "green"
+      },
+      "label": "SAFE",
+      "card": "",
+      "keywords": [
+        "lake"
+      ]
+    },
+    {
+      "narration": "It worked, and the town kept growing for centuries.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Benin",
+        "highlight": [
+          "Benin"
+        ],
+        "color": "green"
+      },
+      "label": "CENTURIES",
+      "card": "",
+      "keywords": [
+        "centuries"
+      ]
+    },
+    {
+      "narration": "Today, children paddle canoes to school, and the market floats.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Benin",
+        "highlight": [
+          "Benin"
+        ],
+        "color": "blue"
+      },
+      "label": "FLOATING MARKET",
+      "card": "women selling fruit from wooden canoes on a lake",
+      "keywords": [
+        "market"
+      ]
+    },
+    {
+      "narration": "Travelers call it the Venice of Africa.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Benin",
+        "highlight": [
+          "Benin"
+        ],
+        "color": "yellow"
+      },
+      "label": "VENICE OF AFRICA",
+      "card": "",
+      "keywords": [
+        "Venice"
+      ]
+    },
+    {
+      "narration": "A whole town, born because the one place no one would follow you was the water. If you want to learn more about the world, hit the follow button.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Benin",
+        "highlight": [
+          "Benin"
+        ],
+        "color": "blue"
+      },
+      "label": "GANVIE",
+      "card": "",
+      "keywords": [
+        "water"
+      ]
+    }
+  ]
+}

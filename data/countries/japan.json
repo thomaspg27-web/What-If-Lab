@@ -1,0 +1,17 @@
+{
+ "country": "Japan",
+ "continent": "Asia",
+ "facts": [
+  {
+   "fact": "Has around 100,000 earthquakes a year big enough for instruments to detect, most too small to feel.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "What If the Ground Shook Every 5 Minutes?"
+}

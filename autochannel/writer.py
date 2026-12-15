@@ -87,17 +87,18 @@ Topics already used: {', '.join(h['topic'] for h in history[-60:]) or 'none'}
 Ideas from our trend researcher:
 {ideas}
 
-Pick the single craziest idea that can still be explained with real science, then write the video.
+Pick the idea that teaches the most surprising true thing about the world, then write the video.
 
 Format (every video follows it, it is our brand):
 {ch.get('format', '')}
 
 Rules:
 - Exactly {v['scenes']} scenes, about {words} words of narration in total.
-- Scene 1 narration is the hook: the What If plus a sarcastic jab, under 2 seconds to grasp. No greeting.
-- Voice: a smart, dry, sarcastic documentary narrator. Every scene teaches one real fact
-  (a number, a place, a mechanism) and lands one short joke. Informative first, funny second.
-- Clean humor: no swearing, no gore, no politics, no jokes about real people.
+- Scene 1 narration is the hook: a mystery or surprising claim, under 2 seconds to grasp. No greeting.
+- Voice: a clear, curious documentary narrator. Not jokey. Every scene teaches one real fact
+  (a number, a place, a cause) and makes the viewer want the next one: open questions,
+  "but here's what almost nobody knows", reveals. Make it feel like information nobody has heard.
+- Clean: no swearing, no gore, no politics, no real living people.
 - Every claim must be scientifically accurate; say "scientists think" where it is uncertain.
   For fictional premises (aliens), keep the consequences grounded in real physics and biology.
 - topic_type: science, world or conspiracy (from the idea's desk).
@@ -105,7 +106,7 @@ Rules:
   with real physics, make clear it is a hypothetical, and land on what the evidence really
   shows. Never claim or imply the theory is true. Never touch health, vaccines, elections,
   real living people or recent tragedies.
-- Last scene: twist, sarcastic callback to the opening, then "Follow for more."
+- Last scene: twist, a payoff that ties back to the hook, then exactly: "If you want to learn more about the world, hit the follow button."
 {MAP_RULES if v.get('visual_mode') == 'map' else ''}- visual: one map, satellite view, cross-section or diagram that explains that scene's fact,
   in this style: {v['image_style']}. Describe shapes, arrows, highlighted regions and
   zoom level. Never ask for text, labels, numbers, logos or people.

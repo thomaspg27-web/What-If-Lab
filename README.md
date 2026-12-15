@@ -76,3 +76,18 @@ Every run is handled by six bots that hand work to each other (`autochannel/team
 
 Their messages are saved to `state/team/` after every run, shown as a team report on each
 GitHub Actions run page, available in Telegram with `/team`, and shown on the What If Lab HQ dashboard.
+
+### Trends desks
+- **News desk** (`autochannel/news.py`, free, no keys): newest videos from free world-news channels on YouTube
+  (Al Jazeera, DW, France 24, Sky, WION, ABC Australia, NBC, CBS), world/science/environment news sites,
+  and Earth monitors (USGS earthquakes, NASA EONET fires/storms/volcanoes, GDACS disaster alerts,
+  NOAA space weather). Every story gets an Earth-impact score; politics, wars and deaths are left out.
+- **Social desk** (`autochannel/social.py`): YouTube trending charts and the week's most-viewed
+  "What if" Shorts (needs a free `YOUTUBE_API_KEY` secret), plus Grok searching what's trending on TikTok
+  and Instagram (twice a day, ~$0.10/day).
+- `.github/workflows/trends.yml` refreshes both every 4 hours into `state/trends-board.md`. It never posts.
+
+### Country fact database
+`data/countries/` holds one file per country (197): facts, news stories filed by the news desk,
+and videos made. Every Trends scan files new stories under the countries they mention and
+researches 2 new sourced facts for the countries with the fewest.

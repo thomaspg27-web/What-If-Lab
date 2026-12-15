@@ -1,0 +1,225 @@
+{
+  "topic": "The ocean-swimming hippos of the Bijagos islands",
+  "topic_type": "world",
+  "title": "Hippos That Live by the Ocean",
+  "description": "In Guinea-Bissau's Bijagos islands, hippos cross salt water between islands, and that's not the only strange thing there. Visuals and voice are AI-generated.",
+  "hashtags": [
+    "shorts",
+    "geography",
+    "africa",
+    "guineabissau",
+    "animals"
+  ],
+  "hook_text": "SEA HIPPOS",
+  "headline": "Hippos in the *ocean*",
+  "scenes": [
+    {
+      "narration": "Off the coast of West Africa, there are hippos that cross the ocean.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Africa",
+        "highlight": [
+          "Guinea-Bissau"
+        ],
+        "color": "blue"
+      },
+      "label": "SEA HIPPOS",
+      "card": "hippo standing in ocean surf on a beach",
+      "keywords": [
+        "ocean"
+      ]
+    },
+    {
+      "narration": "They live in the Bijagos islands of Guinea-Bissau.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Guinea-Bissau",
+        "highlight": [
+          "Guinea-Bissau"
+        ],
+        "color": "green"
+      },
+      "label": "BIJAGOS",
+      "card": "",
+      "keywords": [
+        "Bijagos"
+      ]
+    },
+    {
+      "narration": "It's a chain of about eighty-eight islands, and only around twenty have people.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Guinea-Bissau",
+        "highlight": [
+          "Guinea-Bissau"
+        ],
+        "color": "yellow"
+      },
+      "label": "88 ISLANDS",
+      "card": "",
+      "keywords": [
+        "eighty-eight"
+      ]
+    },
+    {
+      "narration": "On Orango Island, the hippos live in freshwater lagoons.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Guinea-Bissau",
+        "highlight": [
+          "Guinea-Bissau"
+        ],
+        "color": "green"
+      },
+      "label": "ORANGO",
+      "card": "",
+      "keywords": [
+        "Orango"
+      ]
+    },
+    {
+      "narration": "But to reach other islands, they move through the salty Atlantic.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Guinea-Bissau",
+        "highlight": [
+          "Guinea-Bissau"
+        ],
+        "color": "blue"
+      },
+      "label": "SALT WATER",
+      "card": "",
+      "keywords": [
+        "Atlantic"
+      ]
+    },
+    {
+      "narration": "Strange, because hippos can't really swim. They walk and bounce along the bottom.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Guinea-Bissau",
+        "highlight": [
+          "Guinea-Bissau"
+        ],
+        "color": "orange"
+      },
+      "label": "CAN'T SWIM",
+      "card": "",
+      "keywords": [
+        "can't"
+      ]
+    },
+    {
+      "narration": "Researchers think they cross shallow channels between sandbanks, timing the tides.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Guinea-Bissau",
+        "highlight": [
+          "Guinea-Bissau"
+        ],
+        "color": "blue"
+      },
+      "label": "RIDING THE TIDE",
+      "card": "",
+      "keywords": [
+        "tides"
+      ]
+    },
+    {
+      "narration": "And the hippos aren't the only surprise here.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Guinea-Bissau",
+        "highlight": [
+          "Guinea-Bissau"
+        ],
+        "color": "yellow"
+      },
+      "label": "MORE",
+      "card": "",
+      "keywords": [
+        "surprise"
+      ]
+    },
+    {
+      "narration": "Poilao Island is one of the biggest green sea turtle nesting beaches in Africa.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Guinea-Bissau",
+        "highlight": [
+          "Guinea-Bissau"
+        ],
+        "color": "green"
+      },
+      "label": "SEA TURTLES",
+      "card": "green sea turtle crawling on a beach at night",
+      "keywords": [
+        "turtle"
+      ]
+    },
+    {
+      "narration": "On Orango, tradition says it's the women who choose their husbands.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Guinea-Bissau",
+        "highlight": [
+          "Guinea-Bissau"
+        ],
+        "color": "orange"
+      },
+      "label": "WOMEN CHOOSE",
+      "card": "",
+      "keywords": [
+        "women"
+      ]
+    },
+    {
+      "narration": "Many islands have no roads and no cars at all.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Guinea-Bissau",
+        "highlight": [
+          "Guinea-Bissau"
+        ],
+        "color": "yellow"
+      },
+      "label": "NO CARS",
+      "card": "",
+      "keywords": [
+        "no cars"
+      ]
+    },
+    {
+      "narration": "UNESCO protects the whole archipelago as a biosphere reserve.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Guinea-Bissau",
+        "highlight": [
+          "Guinea-Bissau"
+        ],
+        "color": "green"
+      },
+      "label": "PROTECTED",
+      "card": "",
+      "keywords": [
+        "UNESCO"
+      ]
+    },
+    {
+      "narration": "Ocean hippos, turtle beaches, and island traditions, on a chain most people have never heard of. If you want to learn more about the world, hit the follow button.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Guinea-Bissau",
+        "highlight": [
+          "Guinea-Bissau"
+        ],
+        "color": "blue"
+      },
+      "label": "BIJAGOS",
+      "card": "",
+      "keywords": [
+        "hippos"
+      ]
+    }
+  ]
+}

@@ -11,18 +11,19 @@ free:
 channel:
   name: "What If Lab"
   niche: >
-    Crazy "What if...?" science explainers with sarcastic humor: alien invasions,
-    the Moon vanishing, Earth stopping, oceans draining, the human body pushed to extremes.
-    Told like a map-and-diagram geography documentary (satellite maps, cross-sections,
-    clean diagrams) by a narrator who is genuinely informative but dry, sarcastic and funny.
+    A channel that teaches people about the world: surprising true facts about every country,
+    what's happening to the planet right now (earthquakes, volcanoes, storms, ice, oceans),
+    and big "What if...?" science questions. Told like a satellite-map geography documentary
+    by a clear, curious narrator who makes each fact feel like something nobody has heard before.
   audience: "curious 13-35 year olds who scroll Shorts and TikTok"
   avoid: "medical or financial advice, real people, gore, fear-mongering, made-up facts, swearing, politics"
   format: >
-    Line 1: the crazy What If as a punchy question plus a sarcastic jab (no greeting).
-    Then 6-7 beats, each one real fact with a number, place or mechanism, shown on a map
-    or diagram, followed by a dry one-liner joke. Escalate from first minutes to years.
-    Near the end: a twist, a true fact nobody expects. Last line: a sarcastic closer
-    that calls back to the opening, then "Follow for more."
+    Line 1: a hook that opens a mystery or a surprising claim (no greeting).
+    Then real facts with numbers, places and causes, shown on the map, each one raising the
+    next question so the viewer keeps watching ("So why...?", "But here's what almost nobody knows").
+    Near the end: a twist, a true fact nobody expects. Last line: a one-sentence payoff that
+    ties back to the hook, then "If you want to learn more about the world, hit the follow button."
+  sign_off: "If you want to learn more about the world, hit the follow button."
 
 video:
   target_seconds: 45          # explainer Shorts land 40-50 s
@@ -30,9 +31,10 @@ video:
   width: 1080
   height: 1920
   voice_id: "orion"           # Grok TTS voice (GET /v1/tts/voices). Falls back to rex if unavailable.
-  tts: "grok"                    # grok | elevenlabs (needs ELEVENLABS_API_KEY secret; falls back to Grok)
+  tts: "elevenlabs"              # grok | elevenlabs (needs ELEVENLABS_API_KEY secret; falls back to Grok)
   elevenlabs_voice_id: "MnXpgT0t34GbXS2z7PH2"   # the Voice ID from elevenlabs.io > Voice Library > your voice
-  elevenlabs_model: "eleven_multilingual_v2"
+  elevenlabs_model: "eleven_v4"     # the model Alan's ElevenLabs preview uses (multilingual_v2 sounded robotic)
+  elevenlabs_speed: 1.0       # 1.0 = the voice exactly as on the ElevenLabs site (speech_speed is for Grok)
   speech_speed: 1.15
   visual_mode: "map"          # map = flying satellite map + country highlights + pop-in cards | images
   card_style: "photo-real, vivid, centered subject, plain background, no text, no letters"
@@ -45,6 +47,12 @@ video:
   animated_scenes: 0          # 0 = maps/diagrams with slow zoom (explainer look). 1-8 = AI video clips.
   clip_seconds: 6             # fallback length; clips are normally sized to their scene
   clip_resolution: "720p"     # 720p ~$0.03/s, 480p ~$0.02/s (Grok Imagine Video 1.5 Lite)
+
+sound:
+  effects: "off"              # builtin = soft whoosh on camera moves | elevenlabs = whoosh/pop/boom kit | off
+  music: false                # true = quiet music bed from assets/music (made once with ElevenLabs)
+  music_tracks: 3             # how many background tracks to keep (one is picked at random per video)
+  music_seconds: 60
 
 mascot:
   enabled: false              # explainer style has no character
@@ -67,11 +75,23 @@ trends:
   world_news: true            # Trends desk B: big things happening around the world
   conspiracies: true          # Trends desk C: "What if <theory> were TRUE?" (always debunked with real science)
 
+news:
+  min_score: 5                # Earth-impact score a story needs to reach the Trends board
+  top: 25
+
+countries:
+  research_per_scan: 2        # each Trends scan (every 4 h) adds 2 sourced facts to the 2 countries with the fewest (~$0.02)
+
+social:
+  regions: ["US", "GB", "CA", "AU", "IN"]          # YouTube trending charts to read
+  youtube_searches: ["what if", "what would happen if", "earth news"]
+  refresh_hours_utc: [12, 0]  # TikTok/Instagram Grok search twice a day (~$0.05 each)
+
 marketing:
-  polish: true                # Grok pitches 3 sharper titles (~$0.001/video)
+  polish: false               # true = Grok rewrites the title (off: keep the script's own title)
   max_tags: 8
-  cta: "Follow for a new What If every day."
-  pinned_comment: "What should we break next? Best idea gets a video."
+  cta: "Follow to learn something new about the world every day."
+  pinned_comment: "Which country should we explore next? Best answer gets a video."
   conspiracy_note: "This is a hypothetical. The video ends with what the evidence actually shows."
 
 team:

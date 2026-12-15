@@ -1,0 +1,17 @@
+{
+ "country": "Netherlands",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "About a quarter of it is below sea level.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "What If the Dikes Broke?"
+}
