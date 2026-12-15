@@ -1,80 +1,80 @@
 {
-  "updated": "2026-12-15T19:58:24Z",
+  "updated": "2026-12-15T20:58:38Z",
   "run": {
-    "id": "20261215-195137",
+    "id": "20261215-203334",
     "mode": "live",
-    "started": "2026-12-15T19:51:37Z",
-    "state": "posted",
-    "topic": "The record 2026 Super El Nino and what it does to the planet",
-    "title": "The Pacific Just Broke Its All-Time Heat Record",
+    "started": "2026-12-15T20:33:34Z",
+    "state": "failed",
+    "topic": "Iwo Jima's 2026 eruption added 125 acres of new land",
+    "title": "A Volcano Just Made Iwo Jima Bigger",
     "steps": [
       {
         "step": "health",
         "bot": "ops",
         "state": "done",
-        "started": "2026-12-15T19:51:37Z",
-        "seconds": 0.3
+        "started": "2026-12-15T20:33:34Z",
+        "seconds": 0.7
       },
       {
         "step": "plan",
         "bot": "mgmt",
         "state": "done",
-        "started": "2026-12-15T19:51:38Z",
+        "started": "2026-12-15T20:33:35Z",
         "seconds": 0.0
       },
       {
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T19:51:38Z",
+        "started": "2026-12-15T20:33:35Z",
         "seconds": 0.0
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T19:51:38Z",
+        "started": "2026-12-15T20:33:35Z",
         "seconds": 0.0
       },
       {
         "step": "voice",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-15T19:51:39Z",
-        "seconds": 17.2
+        "started": "2026-12-15T20:33:37Z",
+        "seconds": 12.2
       },
       {
         "step": "visuals",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-15T19:51:56Z",
-        "seconds": 169.1
+        "started": "2026-12-15T20:33:49Z",
+        "seconds": 1299.8
       },
       {
         "step": "edit",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-15T19:54:45Z",
-        "seconds": 191.9
+        "started": "2026-12-15T20:55:29Z",
+        "seconds": 187.1
       },
       {
         "step": "marketing",
         "bot": "mkt",
         "state": "done",
-        "started": "2026-12-15T19:57:57Z",
+        "started": "2026-12-15T20:58:36Z",
         "seconds": 0.0
       },
       {
         "step": "post",
         "bot": "mkt",
-        "state": "done",
-        "started": "2026-12-15T19:57:57Z",
-        "seconds": 27.2
+        "state": "failed",
+        "started": "2026-12-15T20:58:36Z",
+        "seconds": 2.3
       }
     ],
-    "ended": "2026-12-15T19:58:24Z",
-    "seconds": 407,
-    "summary": "The Pacific Just Broke Its All-Time Heat Record"
+    "ended": "2026-12-15T20:58:38Z",
+    "seconds": 1504,
+    "summary": "posting failed: Upload-Post failed (429): {'success': False, 'message': 'This upload (2 platforms) would exceed your monthly limit of 10"
   },
   "bots": {
     "ceo": {
@@ -82,7 +82,7 @@
       "role": "Runs the company, sets each video's brief, final sign-off",
       "state": "idle",
       "doing": "",
-      "last": "Good work, team. See you next slot.",
+      "last": "Signed off. Marketing, publish it.",
       "done": 0
     },
     "ops": {
@@ -90,8 +90,8 @@
       "role": "Keeps every bot flowing evenly: health, timing, hand-offs",
       "state": "idle",
       "doing": "",
-      "last": "Run took 406 s of work. Slowest hand-off: edit (192 s).",
-      "done": 9
+      "last": "Marketing failed at post: Upload-Post failed (429): {'success': False, 'message': 'This upload (2 platforms) would exceed your monthly limit of 10 uploads. You have 0 upload(s) remaining this period. Paid plans have unlimited ",
+      "done": 10
     },
     "mgmt": {
       "name": "Management",
@@ -99,7 +99,7 @@
       "state": "idle",
       "doing": "",
       "last": "Budget OK: about $0.23 for this video.",
-      "done": 9
+      "done": 10
     },
     "trends": {
       "name": "Trends",
@@ -107,23 +107,23 @@
       "state": "idle",
       "doing": "",
       "last": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends",
-      "done": 21
+      "done": 23
     },
     "video": {
       "name": "Video Dev",
       "role": "Script, fact check, voice, maps and edit",
       "state": "idle",
       "doing": "",
-      "last": "Video cut: 54 seconds. Marketing, it's yours.",
-      "done": 25
+      "last": "Video cut: 52 seconds. Marketing, it's yours.",
+      "done": 28
     },
     "mkt": {
       "name": "Marketing",
       "role": "Titles, hashtags, captions and posting",
-      "state": "idle",
+      "state": "blocked",
       "doing": "",
-      "last": "Live on youtube, instagram.",
-      "done": 11
+      "last": "Packaged as 'A Volcano Just Made Iwo Jima Bigger' with #shorts #whatif #science #iwojima.",
+      "done": 12
     }
   },
   "runs": [
@@ -247,10 +247,21 @@
       "title": "The Pacific Just Broke Its All-Time Heat Record",
       "seconds": 407,
       "summary": "The Pacific Just Broke Its All-Time Heat Record"
+    },
+    {
+      "id": "20261215-203334",
+      "mode": "live",
+      "started": "2026-12-15T20:33:34Z",
+      "ended": "2026-12-15T20:58:38Z",
+      "state": "failed",
+      "topic": "Iwo Jima's 2026 eruption added 125 acres of new land",
+      "title": "A Volcano Just Made Iwo Jima Bigger",
+      "seconds": 1504,
+      "summary": "posting failed: Upload-Post failed (429): {'success': False, 'message': 'This upload (2 platforms) would exceed your monthly limit of 10"
     }
   ],
   "health": {
-    "checked": "2026-12-15T19:51:38Z",
+    "checked": "2026-12-15T20:33:34Z",
     "ok": [
       "keys",
       "ffmpeg"
