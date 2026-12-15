@@ -87,6 +87,26 @@ def _clouds(bbox, pw, ph):
 
 
 def _wms(bbox, pw, ph, close=False):
+    """Like _wms_one, but a box that crosses the date line (lon < -180 or > 180) is fetched in two
+    pieces and stitched, so the Pacific never shows a smeared or doubled ocean."""
+    lon0, lat0, lon1, lat1 = bbox
+    cut = -180.0 if lon0 < -180 else (180.0 if lon1 > 180 else None)
+    if cut is None:
+        return _wms_one(bbox, pw, ph, close)
+    wl = int(round(pw * (cut - lon0) / (lon1 - lon0)))
+    left = (lon0 + 360, lat0, 180.0, lat1) if cut == -180 else (lon0, lat0, 180.0, lat1)
+    right = (-180.0, lat0, lon1, lat1) if cut == -180 else (-180.0, lat0, lon1 - 360, lat1)
+    a, ca = _wms_one(left, max(16, wl), ph, close)
+    b, cb = _wms_one(right, max(16, int(pw) - wl), ph, close)
+    if a is None or b is None:
+        return None, ""
+    im = Image.new("RGB", (a.width + b.width, int(ph)))
+    im.paste(a, (0, 0))
+    im.paste(b, (a.width, 0))
+    return im, ca or cb
+
+
+def _wms_one(bbox, pw, ph, close=False):
     """Satellite picture of bbox (lon0, lat0, lon1, lat1) at pw x ph. Returns (PIL image, credit)."""
     if close:
         im = _get(EOX, "s2cloudless", bbox, pw, ph)
