@@ -485,10 +485,12 @@ def spotlight_main(cfg, args):
     tags = [re.sub(r"[^a-z0-9]", "", t.lower()) for t in plan.get("hashtags", [])][:12]
     from .photos import credits_line
     credit = credits_line(chosen)
+    if credit:  # owner: no sources in the comments; licence credit goes at the end of the caption
+        caption += "\n\n" + credit
     if args.dry_run or args.no_post:
         return
     from . import telegram
-    res = post(files, caption, tags, os.path.basename(workdir), first_comment=credit)
+    res = post(files, caption, tags, os.path.basename(workdir))
     telegram.send(f"Posted spotlight carousel: {plan['place']} ({len(files)} slides)")
     if queued:
         os.makedirs("queue/done", exist_ok=True)
