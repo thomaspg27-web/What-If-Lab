@@ -57,6 +57,9 @@ def package(cfg, script, team=None):
 
     if script.get("photo_credits") and script["photo_credits"] not in desc:
         desc += "\n\n" + script["photo_credits"]
+    follow = m.get("follow_line", "")
+    if follow:
+        desc = desc.replace(follow, "").rstrip() + "\n\n" + follow
     script.update(title=title, hashtags=tags, description=desc)
     script["captions"] = {
         "youtube": title,

@@ -94,7 +94,8 @@ social:
 marketing:
   polish: false               # true = Grok rewrites the title (off: keep the script's own title)
   max_tags: 8
-  cta: "Follow to learn something new about the world every day."
+  cta: ""                    # owner 2026-12-15: caption ends with the follow line below instead
+  follow_line: "Follow for more."   # always the last line of the caption
   pinned_comment: "Which country should we explore next? Best answer gets a video."
   conspiracy_note: "This is a hypothetical. The video ends with what the evidence actually shows."
 
