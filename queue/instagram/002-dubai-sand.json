@@ -11,11 +11,11 @@
     "engineering",
     "facts"
   ],
-  "hook_text": "AN ISLAND FROM NOTHING",
+  "hook_text": "A DESERT BUYING SAND?",
   "headline": "Dubai's *sand* problem",
   "scenes": [
     {
-      "narration": "Dubai built an island shaped like a palm tree, starting from open sea.",
+      "narration": "Dubai is surrounded by desert, and it still has to buy sand.",
       "visual": "satellite map",
       "map": {
         "focus": "United Arab Emirates",
@@ -24,15 +24,15 @@
         ],
         "color": "yellow"
       },
-      "label": "PALM JUMEIRAH",
+      "label": "DUBAI",
       "card": "aerial view of a palm tree shaped artificial island in turquoise sea",
       "keywords": [
-        "palm tree"
+        "buy sand"
       ],
-      "photo": "Palm Jumeirah aerial"
+      "photo": "Palm Jumeirah"
     },
     {
-      "narration": "Ships sprayed about 94 million cubic metres of seabed sand into place.",
+      "narration": "It started with an island shaped like a palm tree, built where there was only sea, from 94 million cubic metres of seabed sand.",
       "visual": "satellite map",
       "map": {
         "focus": "United Arab Emirates",
@@ -41,7 +41,7 @@
         ],
         "color": "orange"
       },
-      "label": "94M CUBIC M",
+      "label": "PALM JUMEIRAH",
       "card": "dredging ship spraying a high arc of sand into the sea",
       "keywords": [
         "94 million"

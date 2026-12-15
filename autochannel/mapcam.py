@@ -215,6 +215,23 @@ class World:
         return img
 
 
+def _hero(path, w, h):
+    """Photo cover-cropped to the full frame, a little larger for the push-in, with dark top and
+    bottom so the label and captions stay readable."""
+    im = Image.open(path).convert("RGB")
+    W, H = int(w * 1.12), int(h * 1.12)
+    sc = max(W / im.width, H / im.height)
+    im = im.resize((max(W, int(im.width * sc)), max(H, int(im.height * sc))), Image.LANCZOS)
+    x, y = (im.width - W) // 2, (im.height - H) // 2
+    im = im.crop((x, y, x + W, y + H))
+    grad = Image.new("L", (1, H))
+    for yy in range(H):
+        f = yy / H
+        a = 150 * max(0.0, 1 - f / 0.22) + 170 * max(0.0, (f - 0.62) / 0.38)
+        grad.putpixel((0, yy), int(min(200, a)))
+    return Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), im, grad.resize((W, H)))
+
+
 def make_card(path, w=700):
     """Picture -> rounded card with white border and shadow (RGBA)."""
     im = Image.open(path).convert("RGB")
@@ -264,13 +281,16 @@ def render(scenes, spans, out_path, card_paths=None, w=1080, h=1920, fps=FPS):
     for i, (st, en) in enumerate(spans):
         if i:
             pops.append((st, "whoosh"))
-        if cards[i] is not None:
+        if cards[i] is not None and i:
             pops.append((st + 0.35, "pop"))
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                            "-s", f"{w}x{h}", "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset",
                            "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", out_path],
                           stdin=subprocess.PIPE)
-    space = (cams[0][0], cams[0][1], world.zmin) if cams else (0, 0, world.zmin)
+    space = cams[0] if cams else (0, 0, world.zmin)  # no slow flight in from space: start on the place
+    hero = None  # scene 1 with a photo: the photo fills the screen from frame 1 (strong hook)
+    if card_paths and card_paths[0] and os.path.exists(card_paths[0]) and not card_paths[0].endswith(".mp4"):
+        hero = _hero(card_paths[0], w, h)
     si = 0
     for f in range(n):
         t = f / fps
@@ -305,7 +325,15 @@ def render(scenes, spans, out_path, card_paths=None, w=1080, h=1920, fps=FPS):
         drop = 0.10 * (_ease(tau / 0.6) if cards[si] is not None else 0)
         if si and cards[si - 1] is not None and cards[si] is not None:
             drop = 0.10
-        img = world.frame(cam, hls[si], alpha, label, label_t, cards[si], card_t, drop)
+        if si == 0 and hero is not None:
+            z = 1.0 + 0.10 * (tau / dur)  # slow push-in
+            hw, hh = int(w / z), int(h / z)
+            x0, y0 = (hero.width - hw) // 2, (hero.height - hh) // 2
+            img = hero.crop((x0, y0, x0 + hw, y0 + hh)).resize((w, h), Image.BILINEAR)
+            if label:
+                img = world._label(img.convert("RGBA"), label, tau).convert("RGB")
+        else:
+            img = world.frame(cam, hls[si], alpha, label, label_t, cards[si], card_t, drop)
         ff.stdin.write(img.tobytes())
     ff.stdin.close()
     if ff.wait() != 0:

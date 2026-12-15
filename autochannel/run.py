@@ -89,7 +89,20 @@ def _voice(cfg, script, workdir):
         except Exception as e2:
             print(f"    Grok {v['voice_id']} failed ({e2}), using rex")
             words = grok.tts(full, narration, "rex", v.get("speech_speed", 1.0))
-    return narration, words
+    return _trim_lead(narration, words)
+
+
+def _trim_lead(narration, words, keep=0.05):
+    """Voice starts on the very first frame: cut any silence before the first word."""
+    if not words or words[0][1] <= keep + 0.05:
+        return narration, words
+    cut = words[0][1] - keep
+    tmp = narration + ".trim.mp3"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{cut:.3f}", "-i", narration,
+                    "-c:a", "libmp3lame", "-q:a", "2", tmp], check=True)
+    os.replace(tmp, narration)
+    print(f"    trimmed {cut:.2f} s of silence before the first word")
+    return narration, [(w, max(0.0, a - cut), max(0.0, b - cut)) for w, a, b in words]
 
 
 def _visuals(cfg, script, workdir, history, narration, words):

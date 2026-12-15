@@ -11,11 +11,11 @@
     "geography",
     "facts"
   ],
-  "hook_text": "6,300 TONNES OF GOLD",
+  "hook_text": "NOT AMERICA'S GOLD",
   "headline": "The *gold* under New York",
   "scenes": [
     {
-      "narration": "There's a room in New York holding more gold than almost anywhere on Earth.",
+      "narration": "Over 6,000 tonnes of gold sit under New York, and almost none of it is America's.",
       "visual": "satellite map",
       "map": {
         "focus": "United States of America",
@@ -24,12 +24,12 @@
         ],
         "color": "yellow"
       },
-      "label": "NEW YORK",
-      "card": "stacked gold bars glowing in a dark underground vault",
+      "label": "UNDER NEW YORK",
+      "card": "stacked gold bars glowing in a dark vault",
       "keywords": [
-        "gold"
+        "6,000 tonnes"
       ],
-      "photo": "gold bars"
+      "photo": "gold bars stacked"
     },
     {
       "narration": "It sits about 80 feet under the streets of Manhattan.",
@@ -86,7 +86,7 @@
       "keywords": [
         "507,000"
       ],
-      "photo": "gold bars stacked"
+      "photo": "gold bullion bars"
     },
     {
       "narration": "Together they weigh around 6,300 tonnes.",

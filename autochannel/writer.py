@@ -98,7 +98,9 @@ Format (every video follows it, it is our brand):
 
 Rules:
 - Exactly {v['scenes']} scenes, about {words} words of narration in total.
-- Scene 1 narration is the hook: a mystery or surprising claim, under 2 seconds to grasp. No greeting.
+- Scene 1 narration is the hook: the single most shocking fact or question of the whole video,
+  at most 12 words, no slow setup, no greeting (viewers decide in 3 seconds). Scene 1 MUST have
+  a photo of the most striking thing in the video: it fills the screen from the first frame.
 - Voice: a clear, curious documentary narrator. Not jokey. Every scene teaches one real fact
   (a number, a place, a cause) and makes the viewer want the next one: open questions,
   "but here's what almost nobody knows", reveals. Make it feel like information nobody has heard.

@@ -22,7 +22,11 @@ Keep each queue at 9 or fewer. Check `history.json`, `state/carousels.json`, eve
 - Length: 130-160 words, 13 scenes of ONE short sentence each, about 40-50 seconds (voice runs at 1.1x).
 
 ## Script shape (13 scenes)
-1. Hook: a mystery or surprising claim. No greeting.
+1. Hook (owner, 2026-12-15: half the viewers left after 4 s on the first reel): the single most
+   shocking fact or question of the whole video, in at most 12 words, said in the first 3 seconds.
+   Never a slow setup ("Almost nine tenths of..."), never a greeting. Scene 1 MUST have a `photo`
+   of the most striking thing in the video: it fills the whole screen from the first frame.
+   `hook_text` (2-4 words) is on screen from frame 1.
 2-12. Real facts on the map, each one opening the next question. Visit real places.
 13. A twist (a true fact nobody expects), a payoff tied to the hook, then exactly:
     "If you want to learn more about the world, hit the follow button."
