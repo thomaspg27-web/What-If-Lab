@@ -99,7 +99,9 @@ def uploadpost(path, script, platforms, ai_disclosure=True, youtube_privacy="pub
                tiktok_privacy="PUBLIC_TO_EVERYONE"):
     """One call posts to YouTube Shorts, TikTok and Instagram Reels. Returns the JSON response."""
     tags = [t.lstrip("#") for t in script["hashtags"]]
-    caption = f"{script['title']} " + " ".join(f"#{t}" for t in tags)
+    # Instagram/TikTok show "title" as the caption: use the full caption (owner wants the fun,
+    # location caption ending "Follow for more." there too), YouTube gets its own short title.
+    caption = (script.get("description") or script["title"]).strip() + "\n\n" + " ".join(f"#{t}" for t in tags)
     data = [("user", os.environ["UPLOADPOST_USER"]), ("title", caption[:2200]),
             ("youtube_title", script["title"][:100]),
             ("description", script["description"] + "\n\n" + " ".join(f"#{t}" for t in tags)),

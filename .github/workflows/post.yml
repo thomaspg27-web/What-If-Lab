@@ -36,7 +36,7 @@ on:
       lane:
         description: "main = YouTube+TikTok video, instagram = Instagram-only video, carousel = 5-places carousel, spotlight = one-place 20-photo carousel"
         type: choice
-        options: [main, instagram, carousel, spotlight]
+        options: [main, instagram, carousel, spotlight, upload]
         default: main
 
 permissions:
@@ -91,7 +91,9 @@ jobs:
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
         run: |
-          if [ "$LANE" = "carousel" ] || [ "$LANE" = "spotlight" ]; then
+          if [ "$LANE" = "upload" ]; then
+            python -m autochannel.upload_file ${{ github.event.inputs.post == 'false' && '--no-post' || '' }}
+          elif [ "$LANE" = "carousel" ] || [ "$LANE" = "spotlight" ]; then
             python -m autochannel.carousel ${{ github.event.inputs.post == 'false' && '--no-post' || '' }}
           else
             python -m autochannel.run ${{ github.event.inputs.post == 'false' && '--no-post' || '' }}
