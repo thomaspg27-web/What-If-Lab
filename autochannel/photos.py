@@ -120,6 +120,89 @@ def wikipedia_lead(query, min_w=900):
     return [{"url": src, "alts": alts, "page": page, "title": js.get("title", query), "source": "Wikipedia", "credit": credit}]
 
 
+def _api(params, tries=6):
+    """Commons API call with polite backoff (Wikimedia rate-limits busy shared IPs)."""
+    for wait in (0, 5, 10, 20, 30, 45)[:tries]:
+        time.sleep(wait)
+        try:
+            r = requests.get(COMMONS, headers=UA, timeout=60, params={"format": "json", "maxlag": 5, **params})
+            js = r.json()
+        except ValueError:
+            continue
+        if "error" not in js:
+            return js
+    raise RuntimeError("Wikimedia Commons busy")
+
+
+def _thumbs(ii):
+    """Standard-size thumbnail URLs (1920 first, 1280 fallback) for a Commons imageinfo record."""
+    url = ii["url"].split("?")[0]
+    after = url.split("/wikipedia/commons/", 1)[1]
+    name = after.rsplit("/", 1)[-1]
+    base = "https://upload.wikimedia.org/wikipedia/commons/thumb/" + after
+    if ii.get("width", 0) <= 1920:
+        return url, []
+    return f"{base}/1920px-{name}", [f"{base}/1280px-{name}"]
+
+
+def category_files(category, depth=1, min_side=1600, max_cats=25):
+    """Free-licence photos filed under a Commons category (and its sub-categories).
+    Category membership is curated by people, so every file really is of that place."""
+    cats, seen_cats, out, seen = [category], set(), [], set()
+    level = 0
+    while cats and level <= depth:
+        nxt = []
+        for cat in cats[:max_cats]:
+            if cat in seen_cats:
+                continue
+            seen_cats.add(cat)
+            try:
+                js = _api({"action": "query", "generator": "categorymembers", "gcmtitle": f"Category:{cat}",
+                           "gcmtype": "file|subcat", "gcmlimit": 200, "prop": "imageinfo",
+                           "iiprop": "url|size|mime|extmetadata",
+                           "iiextmetadatafilter": "LicenseShortName|Artist"})
+            except Exception as e:
+                print(f"    category '{cat}' skipped: {e}")
+                continue
+            for p in (js.get("query") or {}).get("pages", {}).values():
+                title = p.get("title", "")
+                if title.startswith("Category:"):
+                    nxt.append(title[len("Category:"):])
+                    continue
+                ii = (p.get("imageinfo") or [{}])[0]
+                meta = ii.get("extmetadata") or {}
+                lic = (meta.get("LicenseShortName") or {}).get("value", "")
+                if ii.get("mime") != "image/jpeg" or min(ii.get("width", 0), ii.get("height", 0)) < min_side:
+                    continue
+                ratio = ii["width"] / max(1, ii["height"])
+                if not 0.55 <= ratio <= 1.8 or BAD_TITLE.search(title) or not OK_LICENSES.search(lic.strip()):
+                    continue
+                if title in seen:
+                    continue
+                seen.add(title)
+                artist = re.sub(r"<[^>]+>", "", (meta.get("Artist") or {}).get("value", "")).strip()[:60]
+                pd = bool(re.match(r"^(cc0|public domain|pd)", lic, re.I))
+                url, alts = _thumbs(ii)
+                out.append({"url": url, "alts": alts, "page": ii.get("descriptionurl", ""), "title": title,
+                            "source": "Wikimedia Commons", "pixels": ii["width"] * ii["height"],
+                            "credit": "" if pd else f"{artist or 'Unknown'} / Wikimedia Commons ({lic})"})
+        cats, level = nxt, level + 1
+    out.sort(key=lambda c: -c["pixels"])  # biggest (usually best) photos first
+    return out
+
+
+def fetch(cfg, cand, path, subject):
+    """Download one candidate and run the vision check. True/None = usable, False = rejected."""
+    for k, u in enumerate([cand["url"]] + cand.get("alts", [])):
+        try:
+            _shrink(_download(u, path), 2000)
+            break
+        except Exception:
+            if k == len(cand.get("alts", [])):
+                return False
+    return looks_right(cfg, path, subject) is not False
+
+
 def pexels(query, limit=10):
     key = os.environ.get("PEXELS_API_KEY")
     if not key:

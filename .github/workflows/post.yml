@@ -12,6 +12,8 @@ on:
     - cron: "0 23 * * *"
     # Instagram carousel ("Places you have to visit in the world"): 3 PM ET
     - cron: "0 20 * * *"
+    # Instagram spotlight carousel ("This might be the most beautiful part of our planet"): 8 PM ET
+    - cron: "0 1 * * *"
   workflow_dispatch:      # "Run workflow" button for a manual post
     inputs:
       post:
@@ -23,9 +25,9 @@ on:
         type: string
         default: ""
       lane:
-        description: "main = YouTube+TikTok video, instagram = Instagram-only video, carousel = Instagram photo carousel"
+        description: "main = YouTube+TikTok video, instagram = Instagram-only video, carousel = 5-places carousel, spotlight = one-place 20-photo carousel"
         type: choice
-        options: [main, instagram, carousel]
+        options: [main, instagram, carousel, spotlight]
         default: main
 
 permissions:
@@ -49,6 +51,7 @@ jobs:
           case "${{ github.event.schedule }}" in
             "0 16 * * *"|"0 23 * * *") echo "lane=instagram" >> "$GITHUB_OUTPUT" ;;
             "0 20 * * *") echo "lane=carousel" >> "$GITHUB_OUTPUT" ;;
+            "0 1 * * *") echo "lane=spotlight" >> "$GITHUB_OUTPUT" ;;
             "") echo "lane=${{ github.event.inputs.lane || 'main' }}" >> "$GITHUB_OUTPUT" ;;
             *) echo "lane=main" >> "$GITHUB_OUTPUT" ;;
           esac
@@ -72,7 +75,7 @@ jobs:
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
         run: |
-          if [ "$LANE" = "carousel" ]; then
+          if [ "$LANE" = "carousel" ] || [ "$LANE" = "spotlight" ]; then
             python -m autochannel.carousel ${{ github.event.inputs.post == 'false' && '--no-post' || '' }}
           else
             python -m autochannel.run ${{ github.event.inputs.post == 'false' && '--no-post' || '' }}
@@ -85,6 +88,15 @@ jobs:
           git add history.json queue state assets data
           git commit -m "Log video and team board" || echo "nothing to commit"
           git pull --rebase --autostash -q && git push
+      - name: Save preview slides to a branch (test carousels only)
+        if: always() && github.event.inputs.post == 'false' && (steps.lane.outputs.lane == 'carousel' || steps.lane.outputs.lane == 'spotlight')
+        run: |
+          mkdir -p /tmp/preview && cp out/*/slide*.jpg /tmp/preview/ 2>/dev/null || exit 0
+          git config user.name "autochannel-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout --orphan "preview/${{ github.run_id }}"
+          git rm -rq --cached . && rm -rf queue autochannel assets data state
+          cp /tmp/preview/*.jpg . && git add *.jpg && git commit -qm "Preview slides" && git push -q origin "preview/${{ github.run_id }}"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

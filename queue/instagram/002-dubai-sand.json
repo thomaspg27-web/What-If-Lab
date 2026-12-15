@@ -32,7 +32,7 @@
       "photo": "Palm Jumeirah"
     },
     {
-      "narration": "It started with an island shaped like a palm tree, built where there was only sea, from 94 million cubic metres of seabed sand.",
+      "narration": "It started with a palm-shaped island, sprayed up from 94 million cubic metres of seabed sand.",
       "visual": "satellite map",
       "map": {
         "focus": "United Arab Emirates",
@@ -49,7 +49,7 @@
       "photo": "dredger rainbowing sand"
     },
     {
-      "narration": "Then 7 million tonnes of rock built an 11 kilometre wall around it.",
+      "narration": "Then 7 million tonnes of rock formed an 11 kilometre wall around it.",
       "visual": "satellite map",
       "map": {
         "focus": "United Arab Emirates",
@@ -84,7 +84,7 @@
       "photo": "Palm Jumeirah"
     },
     {
-      "narration": "Just down the coast, the Burj Al Arab stands on its own man-made island.",
+      "narration": "Down the coast, the Burj Al Arab stands on its own man-made island.",
       "visual": "satellite map",
       "map": {
         "focus": "United Arab Emirates",
@@ -169,7 +169,7 @@
       "photo": "Dubai skyline"
     },
     {
-      "narration": "Dubai sits beside one of the biggest sand deserts on the planet.",
+      "narration": "Yet Dubai sits beside one of the biggest sand deserts on Earth.",
       "visual": "satellite map",
       "map": {
         "focus": "Middle East",
@@ -183,9 +183,9 @@
       "label": "ENDLESS SAND",
       "card": "endless red sand dunes under a clear sky",
       "keywords": [
-        "desert"
+        "deserts"
       ],
-      "photo": "Rub' al Khali dunes"
+      "photo": "sand dunes desert"
     },
     {
       "narration": "But wind rounds desert sand into smooth grains that don't grip in concrete.",
@@ -203,7 +203,7 @@
       "photo": "sand grains macro"
     },
     {
-      "narration": "Builders need rough sand, and some has been shipped from as far as Australia.",
+      "narration": "Builders need rough sand, so some has been shipped in from as far as Australia.",
       "visual": "satellite map",
       "map": {
         "focus": "World",

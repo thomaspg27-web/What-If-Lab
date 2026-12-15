@@ -182,11 +182,13 @@ def photo(cfg, prompt, path, dry, w, h, k, query=None, subject=None, used=None, 
     return Image.open(hit["path"]).convert("RGB")
 
 
-def post(files, caption, tags, idem):
+def post(files, caption, tags, idem, first_comment=""):
     import requests
     data = [("user", os.environ["UPLOADPOST_USER"]), ("platform[]", "instagram"),
             ("instagram_description", (caption + "\n\n" + " ".join("#" + t for t in tags))[:2200]),
             ("title", caption[:200]), ("is_ai_generated", "true"), ("async_upload", "true")]
+    if first_comment:
+        data.append(("instagram_first_comment", first_comment[:2200]))
     handles = [open(f, "rb") for f in files]
     try:
         r = requests.post("https://api.upload-post.com/api/upload_photos", timeout=900,
@@ -209,8 +211,12 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--no-post", action="store_true")
     ap.add_argument("--file", default=os.environ.get("SCRIPT_FILE", ""), help="make this exact carousel file")
+    ap.add_argument("--kind", default="spotlight" if os.environ.get("LANE") == "spotlight" else "places",
+                    choices=["places", "spotlight"])
     args = ap.parse_args()
     cfg = yaml.safe_load(open(args.config))
+    if args.kind == "spotlight":
+        return spotlight_main(cfg, args)
     cc = cfg.get("carousel") or {}
     w, h, n = int(cc.get("width", 1080)), int(cc.get("height", 1350)), int(cc.get("places", 5))
     brand = cfg["channel"].get("name", "")
@@ -298,6 +304,176 @@ def main():
                         "places": [p["name"] for p in places], "link": link})
         os.makedirs(os.path.dirname(HISTORY), exist_ok=True)
         json.dump(history, open(HISTORY, "w"), indent=2)
+
+
+
+# ---------------------------------------------------------------------------------------------
+# Spotlight carousel: one place, satellite cover + up to 19 beautiful real photos (20 slides).
+# JSON in queue/spotlights/: {"type": "spotlight", "place": "Lofoten", "country": "Norway",
+#   "lat": 68.2, "lon": 14.0, "category": "Lofoten" (Wikimedia Commons category),
+#   "caption": "what/where it is + the story behind it, ending 'Have you visited here?'",
+#   "hashtags": [...]}
+# ---------------------------------------------------------------------------------------------
+SPOT_TEXT = "THIS MIGHT BE THE MOST BEAUTIFUL PART OF OUR PLANET"
+SPOT_BAD = r"(museum|painting|digibok|kanstad|drawing|engraving|postcard|lithograph|nasjonalbiblioteket|\bNG\.M\b|"\
+           r"archive|1[89]\d\d|museet|interior|selfie|portrait|wedding|food)"
+
+
+def spotlight_cover(photo_img, lat, lon, place, country, w, h, brand):
+    from . import globe
+    import math
+    bg = _fit(photo_img, w, h).filter(ImageFilter.GaussianBlur(18))
+    bg = Image.blend(bg, Image.new("RGB", (w, h), (2, 6, 18)), 0.62).convert("RGBA")
+    d = ImageDraw.Draw(bg)
+    big = _font(78)
+    lines = _wrap(d, SPOT_TEXT, big, w - 120)
+    y = 70
+    for i, ln in enumerate(lines):
+        _text(d, (w // 2, y), ln, big, YELLOW if "BEAUTIFUL" in ln else (255, 255, 255), 5, "ma")
+        y += 88
+    # satellite globe, lower left
+    R = 300
+    cx, cy = 360, y + 80 + R
+    lat0, lon0 = max(-45.0, min(45.0, lat * 0.85)), lon
+    glow = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    ImageDraw.Draw(glow).ellipse([cx - R - 20, cy - R - 20, cx + R + 20, cy + R + 20], fill=(70, 150, 255, 120))
+    bg.alpha_composite(glow.filter(ImageFilter.GaussianBlur(22)))
+    bg.alpha_composite(globe._render_globe(lat0, lon0, R), (cx - R, cy - R))
+    px, py, _ = globe._project(lat, lon, lat0, lon0, R, cx, cy)
+    d = ImageDraw.Draw(bg)
+    for r, a in ((30, 80), (19, 150)):
+        d.ellipse([px - r, py - r, px + r, py + r], outline=YELLOW + (a,), width=5)
+    d.ellipse([px - 10, py - 10, px + 10, py + 10], fill=YELLOW, outline=(0, 0, 0), width=3)
+    # high-res photo card, right, with a line from the pin
+    cw, chh = 470, 588
+    card = _fit(photo_img, cw, chh)
+    m = Image.new("L", (cw, chh), 0)
+    ImageDraw.Draw(m).rounded_rectangle((0, 0, cw - 1, chh - 1), 28, fill=255)
+    frame = Image.new("RGBA", (cw + 16, chh + 16), (0, 0, 0, 0))
+    ImageDraw.Draw(frame).rounded_rectangle((0, 0, cw + 15, chh + 15), 34, fill=(255, 255, 255, 255))
+    frame.paste(card, (8, 8), m)
+    fx, fy = w - cw - 16 - 50, cy - (chh + 16) // 2 + 40
+    d.line([(px, py), (fx + 4, fy + (chh + 16) // 2)], fill=YELLOW, width=6)
+    sh = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((fx + 10, fy + 16, fx + cw + 26, fy + chh + 32), 34, fill=(0, 0, 0, 150))
+    bg.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))
+    bg.alpha_composite(frame, (fx, fy))
+    d = ImageDraw.Draw(bg)
+    _text(d, (w // 2, h - 120), "SWIPE TO SEE IT", _font(44), (235, 235, 235), 3, "mm")
+    if brand:
+        _text(d, (w // 2, h - 62), brand.upper(), _font(30), (200, 200, 200), 2, "mm")
+    return bg.convert("RGB")
+
+
+def spotlight_slide(photo_img, i, n, w, h, brand):
+    img = _fit(photo_img, w, h)
+    d = ImageDraw.Draw(img)
+    _text(d, (w - 40, 40), f"{i}/{n}", _font(32), (255, 255, 255), 3, "ra")
+    return img
+
+
+def make_spotlight(cfg, plan, workdir, dry=False, n_photos=19, w=1080, h=1350, brand=""):
+    from . import photos
+    subject = f"{plan['place']} in {plan['country']}"
+    cands = [] if dry else photos.category_files(plan.get("category") or plan["place"])
+    cands = [c for c in cands if not re.search(SPOT_BAD, c["title"], re.I)]
+    if not dry and len(cands) < n_photos:
+        cands += photos.pexels(f"{plan['place']} {plan['country']}", limit=40)
+    chosen = []
+    for c in cands:
+        if len(chosen) >= n_photos:
+            break
+        p = os.path.join(workdir, f"raw{len(chosen) + 1:02d}.jpg")
+        if photos.fetch(cfg, c, p, f"a beautiful photo of {subject}, the landscape or place itself"):
+            chosen.append({**c, "path": p})
+            print(f"    spotlight photo {len(chosen)}: {c['title'][:80]}")
+        else:
+            print(f"    rejected: {c['title'][:80]}")
+    if dry:
+        for k in range(n_photos):
+            p = os.path.join(workdir, f"raw{k + 1:02d}.jpg")
+            photo(cfg, "", p, True, w, h, k).save(p)
+            chosen.append({"path": p, "credit": "", "url": p})
+    if len(chosen) < 9:
+        raise SystemExit(f"Only {len(chosen)} good photos of {subject}; skipping (needs at least 9)")
+    lat, lon = plan.get("lat"), plan.get("lon")
+    if lat is None or lon is None:
+        from . import globe
+        lat, lon = globe.country_center(globe.find_country(plan["country"]))
+    files = [os.path.join(workdir, "slide01.jpg")]
+    spotlight_cover(Image.open(chosen[0]["path"]).convert("RGB"), float(lat), float(lon), plan["place"],
+                    plan["country"], w, h, brand).save(files[0], quality=93)
+    total = len(chosen) + 1
+    for k, c in enumerate(chosen, 2):
+        files.append(os.path.join(workdir, f"slide{k:02d}.jpg"))
+        spotlight_slide(Image.open(c["path"]).convert("RGB"), k, total, w, h, brand).save(files[-1], quality=93)
+    return files, chosen
+
+
+SPOT_HISTORY = "state/spotlights.json"
+
+
+def write_spotlight_with_grok(cfg, used):
+    from . import grok
+    text = grok.chat(cfg["models"].get("scout", "grok-4.7"),
+                     "You plan viral Instagram travel carousels. Return only valid JSON: "
+                     '{"place": str, "country": str, "lat": float, "lon": float, "category": str, '
+                     '"caption": str, "hashtags": [str]}',
+                     "Pick ONE breathtaking real place on Earth (a region, national park, island, lake, "
+                     "mountain range or famous natural site) that has hundreds of photos on Wikimedia "
+                     f"Commons. Do not use: {', '.join(used[-200:]) or 'none'}. category = its exact "
+                     "Wikimedia Commons category name. caption = 3-5 short sentences: what and where it "
+                     "is, how it formed or the story behind it, one surprising true fact, and end exactly "
+                     "with 'Have you visited here?'. 8-12 hashtags without #.", temperature=0.9)
+    m = re.search(r"\{.*\}", text, re.S)
+    return json.loads(m.group(0) if m else text)
+
+
+def spotlight_main(cfg, args):
+    cc = cfg.get("carousel") or {}
+    sp = cfg.get("spotlight") or {}
+    w, h = int(cc.get("width", 1080)), int(cc.get("height", 1350))
+    brand = cfg["channel"].get("name", "")
+    hist = json.load(open(SPOT_HISTORY)) if os.path.exists(SPOT_HISTORY) else []
+    stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d-%H%M%S")
+    workdir = os.path.join("out", stamp + "-spotlight")
+    os.makedirs(workdir, exist_ok=True)
+    queued = None
+    if args.dry_run:
+        plan = {"place": "Lofoten", "country": "Norway", "lat": 68.2, "lon": 14.0, "category": "Lofoten",
+                "caption": "Test. Have you visited here?", "hashtags": ["travel"]}
+    elif args.file:
+        plan = json.load(open(args.file))
+    else:
+        queue = sorted(glob.glob(os.path.join(sp.get("queue", "queue/spotlights"), "*.json")))
+        if queue:
+            queued = queue[0]
+            plan = json.load(open(queued))
+        else:
+            print("Spotlight queue empty, Grok is picking a place")
+            plan = write_spotlight_with_grok(cfg, [x["place"] for x in hist])
+    files, chosen = make_spotlight(cfg, plan, workdir, args.dry_run, int(sp.get("photos", 19)), w, h, brand)
+    with open(os.path.join(workdir, "spotlight.json"), "w") as f:
+        json.dump({**plan, "photos": [c.get("page") or c.get("url") for c in chosen]}, f, indent=2)
+    print(f"Spotlight ready: {len(files)} slides of {plan['place']} in {workdir}")
+    caption = plan["caption"].strip()
+    if "Have you visited here?" not in caption:
+        caption += "\n\nHave you visited here?"
+    tags = [re.sub(r"[^a-z0-9]", "", t.lower()) for t in plan.get("hashtags", [])][:12]
+    from .photos import credits_line
+    credit = credits_line(chosen)
+    if args.dry_run or args.no_post:
+        return
+    from . import telegram
+    res = post(files, caption, tags, os.path.basename(workdir), first_comment=credit)
+    telegram.send(f"Posted spotlight carousel: {plan['place']} ({len(files)} slides)")
+    if queued:
+        os.makedirs("queue/done", exist_ok=True)
+        shutil.move(queued, os.path.join("queue/done", os.path.basename(queued)))
+    hist.append({"date": stamp, "place": plan["place"], "country": plan["country"],
+                 "link": res.get("request_id") or "ok"})
+    os.makedirs("state", exist_ok=True)
+    json.dump(hist, open(SPOT_HISTORY, "w"), indent=2)
 
 
 if __name__ == "__main__":

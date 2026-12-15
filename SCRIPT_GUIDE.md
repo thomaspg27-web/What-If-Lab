@@ -7,6 +7,7 @@ Every day write:
   that went to YouTube, and the other way round.
 - **1 carousel for Instagram** into `queue/carousels/` ("Places you have to visit in the world",
   see "Carousel" at the end).
+- **1 spotlight carousel for Instagram** into `queue/spotlights/` (see "Spotlight" at the end).
 Keep each queue at 9 or fewer. Check `history.json`, `state/carousels.json`, every queue folder
 (including `queue/hold/`) and `queue/done/` so no topic or place repeats.
 
@@ -95,3 +96,13 @@ and crazy places, all in different countries. JSON in `queue/carousels/NNN-slug.
  "places": [5 x {"name": "Hallstatt", "country": "Austria",
                  "line": "one true, specific sentence under 16 words",
                  "photo": "picture prompt: the place, view, time of day, no people, no text"}]}
+
+## Spotlight (Instagram photo post, 1 a day)
+Cover: satellite globe + a photo + "THIS MIGHT BE THE MOST BEAUTIFUL PART OF OUR PLANET", then 19
+real photos of ONE breathtaking place, taken from its Wikimedia Commons category and checked by
+Grok vision. Pick places with hundreds of photos on Commons (national parks, islands, lakes,
+mountain ranges, famous natural sites). JSON in `queue/spotlights/NNN-slug.json`:
+{"type": "spotlight", "place": "Lofoten", "country": "Norway", "lat": 68.2, "lon": 14.0,
+ "category": "exact Wikimedia Commons category, e.g. Lofoten",
+ "caption": "3-5 short sentences: what and where it is, how it formed or its story, one surprising true fact, ending exactly: Have you visited here?",
+ "hashtags": [8-12, no #]}

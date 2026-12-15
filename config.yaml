@@ -35,7 +35,8 @@ video:
   tts: "elevenlabs"              # grok | elevenlabs (needs ELEVENLABS_API_KEY secret; falls back to Grok)
   elevenlabs_voice_id: "MnXpgT0t34GbXS2z7PH2"   # the Voice ID from elevenlabs.io > Voice Library > your voice
   elevenlabs_model: "eleven_v4"     # the model Alan's ElevenLabs preview uses (multilingual_v2 sounded robotic)
-  elevenlabs_speed: 1.1       # a bit faster than the site preview (1.0); ElevenLabs allows 0.7-1.2
+  elevenlabs_speed: 1.15      # faster than the site preview (1.0); ElevenLabs allows 0.7-1.2
+  voice_tempo: 1.1            # then sped up again without changing pitch: ~1.26x overall, aim 40-50 s
   speech_speed: 1.15
   visual_mode: "map"          # map = flying satellite map + country highlights + pop-in cards | images
   photos: "real"              # real = real photos (Wikimedia Commons, Pexels) checked by Grok vision | ai = Grok pictures
@@ -105,6 +106,7 @@ team:
 #   main:      3 videos a day -> YouTube Shorts + TikTok (not Instagram)
 #   instagram: 2 videos a day -> Instagram Reels only (their own videos)
 #   carousel:  1 photo post a day -> Instagram ("Places you have to visit in the world" + 5 places)
+#   spotlight: 1 photo post a day -> Instagram (one place: satellite cover + 19 real photos)
 lanes:
   main:
     queue: "queue"
@@ -126,6 +128,10 @@ carousel:
   width: 1080
   height: 1350              # Instagram portrait 4:5
   photo_style: "breathtaking travel photograph, golden hour, ultra detailed, realistic, no text, no people in focus"   # only for the AI fallback
+
+spotlight:                  # "This might be the most beautiful part of our planet" + 19 photos of one place
+  queue: "queue/spotlights"
+  photos: 19                # Instagram allows 20 slides: 1 satellite cover + 19 photos
 
 publish:
   service: "uploadpost"       # uploadpost (recommended, posts public right away) | direct

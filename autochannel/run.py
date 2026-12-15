@@ -89,7 +89,19 @@ def _voice(cfg, script, workdir):
         except Exception as e2:
             print(f"    Grok {v['voice_id']} failed ({e2}), using rex")
             words = grok.tts(full, narration, "rex", v.get("speech_speed", 1.0))
-    return _trim_lead(narration, words)
+    narration, words = _trim_lead(narration, words)
+    return _tempo(narration, words, float(v.get("voice_tempo", 1.0)))
+
+
+def _tempo(narration, words, tempo):
+    """Speed the finished voice up without changing its pitch (ffmpeg atempo)."""
+    if abs(tempo - 1.0) < 0.01:
+        return narration, words
+    tmp = narration + ".tempo.mp3"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", narration, "-filter:a", f"atempo={tempo:.3f}",
+                    "-c:a", "libmp3lame", "-q:a", "2", tmp], check=True)
+    os.replace(tmp, narration)
+    return narration, [(w, a / tempo, b / tempo) for w, a, b in words]
 
 
 def _trim_lead(narration, words, keep=0.05):
