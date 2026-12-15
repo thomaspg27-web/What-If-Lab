@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       url:
-        description: "Optional: a reel link to watch now (Instagram, TikTok or YouTube Shorts)"
+        description: "Optional: a reel or YouTube video link to watch now (Instagram, TikTok, YouTube)"
         type: string
         default: ""
 
@@ -24,7 +24,9 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg
-      - run: pip install requests pyyaml yt-dlp
+      - uses: denoland/setup-deno@v2   # yt-dlp needs a JavaScript runtime for YouTube
+        with: { deno-version: v2.x }
+      - run: pip install requests pyyaml "yt-dlp[default]"
       - name: Watch reels and update the playbook
         env:
           XAI_API_KEY: ${{ secrets.XAI_API_KEY }}

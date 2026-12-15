@@ -1,7 +1,8 @@
 """Reel Scout: watches reels so the Writer and the video bots learn what works.
 
 Two inputs:
-  1. Reels the owner sends: paste a reel link to the Telegram bot (or /reel <link>), or start the
+  1. Reels and YouTube videos the owner sends (long videos too: up to 24 frames at scene changes, the
+     video's own captions first, speech-to-text only when there are none): paste a link to the Telegram bot (or /reel <link>), or start the
      "Reel Scout" workflow by hand with a link. Links wait in state/reels/inbox.json.
   2. Watched accounts (config reel_scout.accounts, e.g. pubity, luxury): their reels from the last
      30 days, fetched with Apify's Instagram reel scraper (APIFY_TOKEN secret).
@@ -46,7 +47,7 @@ EVAL = f"{DIR}/eval.json"
 PLAYBOOK = "state/reel-playbook.md"
 APIFY = "https://api.apify.com/v2/acts/{actor}/run-sync-get-dataset-items"
 LINK = re.compile(r"https?://(?:www\.)?(?:instagram\.com/(?:reel|reels|p)/[\w-]+|tiktok\.com/\S+|vm\.tiktok\.com/\S+|"
-                  r"youtube\.com/shorts/[\w-]+|youtu\.be/[\w-]+)\S*", re.I)
+                  r"(?:m\.)?youtube\.com/(?:shorts/[\w-]+|watch\?\S+)|youtu\.be/[\w-]+)\S*", re.I)
 
 
 # ---------- small helpers ----------
@@ -64,7 +65,8 @@ def _save(path, data):
 
 
 def reel_id(url):
-    m = re.search(r"/(?:reel|reels|p|shorts)/([\w-]+)", url) or re.search(r"/video/(\d+)", url)
+    m = re.search(r"/(?:reel|reels|p|shorts)/([\w-]+)", url) or re.search(r"/video/(\d+)", url) or \
+        re.search(r"[?&]v=([\w-]{6,})", url) or re.search(r"youtu\.be/([\w-]+)", url)
     return m.group(1) if m else hashlib.sha1(url.encode()).hexdigest()[:12]
 
 
@@ -170,10 +172,32 @@ def download(row, folder):
             open(path, "wb").write(r.content)
             return path
     if shutil.which("yt-dlp"):
-        _run(["yt-dlp", "-q", "--no-playlist", "-f", "mp4/best[height<=1280]", "-o", path, row["url"]], timeout=300)
+        # YouTube: also grab the video's own captions (free, better than speech-to-text); 720p max
+        _run(["yt-dlp", "-q", "--no-playlist", "-f", "bv*[height<=720][ext=mp4]+ba[ext=m4a]/b[height<=720]/best",
+              "--merge-output-format", "mp4", "--write-subs", "--write-auto-subs", "--sub-langs", "en.*,en",
+              "--sub-format", "vtt", "-o", path, row["url"]], timeout=900)
         if os.path.exists(path):
             return path
     return None
+
+
+def captions(folder):
+    """Text of the video's own captions, if yt-dlp found any (YouTube). Returns (text, [(word, start)])."""
+    subs = sorted(glob.glob(os.path.join(folder, "*.vtt")), key=lambda p: ("orig" not in p, "auto" in p))
+    if not subs:
+        return "", []
+    words, seen_lines = [], []
+    for block in open(subs[0], encoding="utf-8", errors="ignore").read().split("\n\n"):
+        m = re.search(r"(\d+):(\d+):([\d.]+) -->", block)
+        if not m:
+            continue
+        start = round(int(m.group(1)) * 3600 + int(m.group(2)) * 60 + float(m.group(3)), 1)
+        for line in block.split("\n")[1:]:
+            line = re.sub(r"<[^>]+>", "", line).strip()
+            if line and line not in seen_lines[-3:]:   # auto captions repeat the previous line
+                seen_lines.append(line)
+                words += [(w, start) for w in line.split()]
+    return " ".join(w for w, _ in words), words
 
 
 def probe_seconds(path):
@@ -191,9 +215,19 @@ def cut_times(path, threshold=0.3):
     return [round(float(t), 2) for t in re.findall(r"pts_time:([\d.]+)", err)]
 
 
-def frames(path, seconds, folder, n=8):
-    """Frames at 0.3 s, 1.5 s, 3 s (the hook) and spread over the rest."""
-    times = [0.3, 1.5, 3.0] + [3.0 + (seconds - 3.5) * i / (n - 3) for i in range(1, n - 2)]
+def frames(path, seconds, folder, n=8, cuts=None):
+    """Frames at 0.3 s, 1.5 s, 3 s (the hook), then spread over the rest. Long videos (over 90 s) get up to
+    24 frames, taken just after scene changes where there are enough of them (idea from claude-video, MIT)."""
+    if seconds > 90:
+        n = 24
+        after = [c + 0.4 for c in (cuts or []) if c > 4]
+        if len(after) >= n - 3:
+            step = len(after) / (n - 3)
+            times = [0.3, 1.5, 3.0] + [after[int(i * step)] for i in range(n - 3)]
+        else:
+            times = [0.3, 1.5, 3.0] + [3.0 + (seconds - 3.5) * i / (n - 3) for i in range(1, n - 2)]
+    else:
+        times = [0.3, 1.5, 3.0] + [3.0 + (seconds - 3.5) * i / (n - 3) for i in range(1, n - 2)]
     out = []
     for i, t in enumerate(t for t in times if t < max(seconds - 0.2, 0.4)):
         f = os.path.join(folder, f"f{i}.jpg")
@@ -210,7 +244,7 @@ def transcribe(path, folder):
     if not key:
         return "", []
     mp3 = os.path.join(folder, "a.mp3")
-    _run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-vn", "-ac", "1", "-b:a", "64k", mp3])
+    _run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-vn", "-ac", "1", "-b:a", "64k", "-t", "1800", mp3])
     if not os.path.exists(mp3):
         return "", []  # no audio track
     try:
@@ -255,8 +289,10 @@ def breakdown(cfg, row, log=print):
             return None
         secs = probe_seconds(path)
         cuts = cut_times(path)
-        text, words = transcribe(path, tmp)
-        shots = frames(path, secs, tmp)
+        text, words = captions(tmp)
+        if not text:
+            text, words = transcribe(path, tmp)
+        shots = frames(path, secs, tmp, cuts=cuts)
         timed = " ".join(f"[{s:.1f}]{w}" if s is not None and i % 6 == 0 else w
                          for i, (w, s) in enumerate(words)) or text or "(no speech)"
         content = []
@@ -265,10 +301,10 @@ def breakdown(cfg, row, log=print):
             content += [{"type": "text", "text": f"Frame at {t}s:"},
                         {"type": "image_url", "image_url": {"url": f"data:image/jpeg;base64,{b64}", "detail": "low"}}]
         content.append({"type": "text", "text": (
-            f"This is a {secs:.0f}-second reel from @{row.get('account') or 'unknown'} "
+            f"This is a {secs:.0f}-second {'video' if secs > 90 else 'reel'} from @{row.get('account') or 'unknown'} "
             f"({row.get('views', 0):,} views, {row.get('ratio', '?')}x the account's median).\n"
             f"Hard cuts at: {cuts[:60]} ({len(cuts)} cuts, {len(cuts) / max(secs, 1):.2f} per second)\n"
-            f"Transcript with [seconds]: {timed[:4000]}\nCaption: {row.get('caption', '')[:800]}\n\n"
+            f"Transcript with [seconds]: {timed[:4000 if secs <= 90 else 14000]}\nCaption: {row.get('caption', '')[:800]}\n\n"
             "Break down how this reel is made, from the frames, the transcript and the cut times. "
             "Report only what you can see or hear; write '' when unsure. Return only JSON:\n" + BREAKDOWN_FIELDS)})
         r = requests.post(f"{grok.API}/chat/completions", headers=grok._headers(), timeout=300, json={

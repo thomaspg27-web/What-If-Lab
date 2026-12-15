@@ -6,7 +6,7 @@ Commands (send them to your bot):
   /topic <idea>     make a video about this next
   /status           last posts and queue
   /team             what each bot on the team is doing
-  /reel <link>      Reel Scout watches this reel (or just paste/share a reel link)
+  /reel <link>      Reel Scout watches this reel or YouTube video (or just paste/share the link)
 Commands are read at the start of each scheduled run.
 """
 import json
