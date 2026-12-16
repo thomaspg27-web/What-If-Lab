@@ -1,4 +1,4 @@
-# Trends board 2026-12-16 09:26 UTC
+# Trends board 2026-12-16 13:31 UTC
 
 Read by the daily script task and the Trend Scout. Higher score = bigger effect on the planet.
 
@@ -11,23 +11,23 @@ NEWS DESK (scored for Earth impact):
 6. (20) Space weather alert: Geomagnetic K-index of 4 - NOAA SWPC
 7. (18) Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km. [Japan] - GDACS alerts, USGS
 8. (17) Earth's next ice age may have already begun. Global warming stopped it [Arctic] - ScienceDaily Earth
-9. (16) Paraguay Floods: Nanawa Streets Flooded As Pilcomayo River Level Rises | WION Climate Tracker - WION
-10. (15) Antarctica’s ice cliffs are collapsing faster than expected, but there’s a twist [Antarctica] - ScienceDaily Earth
-11. (15) NASA warns this year's Monster El Niño could be even bigger than legendary 1997 event - ScienceDaily Earth
-12. (15) Signs of a huge historic earthquake are disappearing on islands off the Chilean coast [Chile] - Phys.org Earth
-13. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
-14. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
-15. (14) Heat with reach: How, exactly, can an El Niño in the Pacific Ocean drive drought in Australia? [Australia] - Phys.org Earth
-16. (13.6) M5.4 earthquake, 91 km SW of El Palmarcito, Mexico [Mexico] - USGS
-17. (13.6) M5.4 earthquake, 73 km ENE of Dingxi, China [China] - USGS
-18. (13.2) M5.3 earthquake, 24 km NW of Norsup, Vanuatu - USGS
-19. (13.2) M5.3 earthquake, 268 km SSE of Tabiauan, Philippines [Philippines] - USGS
-20. (13) Raoni: Tireless defender of the Amazon dies aged 94 • FRANCE 24 English [Amazon] - France 24 English
-21. (13) China Quake Survivors Battle Biting Cold: Homes Destroyed, Survivors Exposed To Freezing Weather [China] - WION
-22. (13) Tropical Cyclone Yani (Severe Storms) - NASA EONET
-23. (12.8) M5.2 earthquake, 77 km ENE of Hihifo, Tonga [Tonga] - USGS
-24. (12.8) M5.2 earthquake, 129 km ENE of Mocímboa, Mozambique - USGS
-25. (12.8) M5.2 earthquake, 8 km NNW of Minto, Alaska [Alaska] - USGS
+9. (15) Antarctica’s ice cliffs are collapsing faster than expected, but there’s a twist [Antarctica] - ScienceDaily Earth
+10. (15) NASA warns this year's Monster El Niño could be even bigger than legendary 1997 event - ScienceDaily Earth
+11. (15) Signs of a huge historic earthquake are disappearing on islands off the Chilean coast [Chile] - Phys.org Earth
+12. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
+13. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
+14. (14) Heat with reach: How, exactly, can an El Niño in the Pacific Ocean drive drought in Australia? [Australia] - Phys.org Earth
+15. (13.6) M5.4 earthquake, 91 km SW of El Palmarcito, Mexico [Mexico] - USGS
+16. (13.6) M5.4 earthquake, 73 km ENE of Dingxi, China [China] - USGS
+17. (13.2) M5.3 earthquake, 24 km NW of Norsup, Vanuatu - USGS
+18. (13) Tropical Cyclone Yani (Severe Storms) - NASA EONET
+19. (12.8) M5.2 earthquake, southeast of Easter Island - USGS
+20. (12.8) M5.2 earthquake, 77 km ENE of Hihifo, Tonga [Tonga] - USGS
+21. (12.8) M5.2 earthquake, 129 km ENE of Mocímboa, Mozambique - USGS
+22. (12.8) M5.2 earthquake, 8 km NNW of Minto, Alaska [Alaska] - USGS
+23. (12.4) M5.1 earthquake, 5 km NE of San Andrés Paxtlán, Mexico [Mexico] - USGS
+24. (12.4) M5.1 earthquake, Pulau Pulau Tanimbar, Indonesia [Indonesia] - USGS
+25. (12) Underwater currents carry an estimated 120 metric tons of microplastics through Congo Canyon each year [Congo] - Phys.org Earth
 
 SOCIAL DESK (trending on YouTube, TikTok, Instagram):
 - [TikTok, format] Earth zoom-out (Higgsfield + CapCut): Discover pages refreshed Dec 14, 2026 still show Earth-to-multiverse zooms at 6.3M views and a no-cut light-speed departure from Earth at 10.1M views, with CapCut template tutorials in the same cluster. Idea: What if the camera kept zooming from your street to the edge of the observable universe — how many kilometers, and how many empty voids, sit between each real stop?

@@ -128,20 +128,6 @@
    ]
   },
   {
-   "title": "Paraguay Floods: Nanawa Streets Flooded As Pilcomayo River Level Rises | WION Climate Tracker",
-   "text": "Paraguay Floods: Nanawa Streets Flooded As Pilcomayo River Level Rises | WION Climate Tracker \n    \n    \n    Severe storms have battered Paraguay, bringing heavy rain and powerful winds. The extreme weather has caused damage and disrupted daily life, with authorities monitoring the situation and assessing the impact. Emergency teams are responding as affected communities face difficult conditions.",
-   "source": "WION",
-   "kind": "news channel",
-   "link": "https://www.youtube.com/watch?v=921rBdz0vU0",
-   "when": "2026-12-16T08:39:03+00:00",
-   "score": 16,
-   "avoid": [],
-   "region": "",
-   "sources": [
-    "WION"
-   ]
-  },
-  {
    "title": "Antarctica\u2019s ice cliffs are collapsing faster than expected, but there\u2019s a twist",
    "text": "A surprising new study suggests Antarctica's towering ice cliffs may be less vulnerable to catastrophic collapse than scientists once feared. After tracking more than 15,000 ice cliffs, researchers discovered that even the tallest cliffs, which can collapse at alarming speeds, often stabilize rather than triggering an unstoppable chain reaction. Underwater ridges, surrounding water, and broken ice",
    "source": "ScienceDaily Earth",
@@ -283,69 +269,37 @@
    ]
   },
   {
-   "title": "M5.3 earthquake, 268 km SSE of Tabiauan, Philippines",
-   "text": "",
-   "source": "USGS",
-   "kind": "monitor",
-   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh77",
-   "lat": 3.8238,
-   "lon": 122.9091,
-   "when": "2026-12-09T11:07:18.213000+00:00",
-   "boost": 3.1999999999999993,
-   "score": 13.2,
-   "avoid": [],
-   "region": "Philippines",
-   "sources": [
-    "USGS"
-   ]
-  },
-  {
-   "title": "Raoni: Tireless defender of the Amazon dies aged 94 \u2022 FRANCE 24 English",
-   "text": "Raoni: Tireless defender of the Amazon dies aged 94 \u2022 FRANCE 24 English \n    \n    \n    \ud83c\udf33 Raoni Metuktire, the legendary Indigenous leader and tireless defender of the Amazon rainforest, has died aged 94.\n\nFor decades, he fought to protect Indigenous lands and traditions, bringing the fight against deforestation to the world stage.\n\nHis legacy lives on in the fight to preserve the Amazon. \ud83c\udf0e\n\n#Raoni",
-   "source": "France 24 English",
-   "kind": "news channel",
-   "link": "https://www.youtube.com/shorts/nbMLQI30bqo",
-   "when": "2026-12-15T16:31:10+00:00",
-   "score": 13,
-   "avoid": [],
-   "region": "Amazon",
-   "lat": -4,
-   "lon": -62,
-   "sources": [
-    "France 24 English"
-   ]
-  },
-  {
-   "title": "China Quake Survivors Battle Biting Cold: Homes Destroyed, Survivors Exposed To Freezing Weather",
-   "text": "China Quake Survivors Battle Biting Cold: Homes Destroyed, Survivors Exposed To Freezing Weather \n    \n    \n    Survivors of a powerful earthquake in China are facing freezing temperatures after homes were damaged or destroyed, leaving many exposed to the biting cold. With shelter conditions becoming increasingly difficult, affected families are struggling to cope with the harsh winter weather.\n\n#",
-   "source": "WION",
-   "kind": "news channel",
-   "link": "https://www.youtube.com/watch?v=7YH2Hpcj63U",
-   "when": "2026-12-16T08:17:35+00:00",
-   "score": 13,
-   "avoid": [],
-   "region": "China",
-   "lat": 35,
-   "lon": 104,
-   "sources": [
-    "WION"
-   ]
-  },
-  {
    "title": "Tropical Cyclone Yani (Severe Storms)",
    "text": "Severe Storms",
    "source": "NASA EONET",
    "kind": "monitor",
    "link": "https://www.metoc.navy.mil/jtwc/products/sh0727.tcw",
-   "lon": -165.5,
-   "lat": -11.8,
-   "when": "2026-12-15T18:00:00Z",
+   "lon": -165.2,
+   "lat": -11.4,
+   "when": "2026-12-16T06:00:00Z",
    "boost": 3,
    "score": 13,
    "avoid": [],
    "region": "",
    "sources": [
     "NASA EONET"
+   ]
+  },
+  {
+   "title": "M5.2 earthquake, southeast of Easter Island",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ik",
+   "lat": -35.9789,
+   "lon": -100.7414,
+   "when": "2026-12-16T10:53:59.428000+00:00",
+   "boost": 2.8000000000000007,
+   "score": 12.8,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "USGS"
    ]
   },
   {
@@ -397,6 +351,56 @@
    "region": "Alaska",
    "sources": [
     "USGS"
+   ]
+  },
+  {
+   "title": "M5.1 earthquake, 5 km NE of San Andr\u00e9s Paxtl\u00e1n, Mexico",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z",
+   "lat": 16.248,
+   "lon": -96.469,
+   "when": "2026-12-13T22:09:50.130000+00:00",
+   "boost": 2.3999999999999986,
+   "score": 12.4,
+   "avoid": [],
+   "region": "Mexico",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.1 earthquake, Pulau Pulau Tanimbar, Indonesia",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhj",
+   "lat": -7.9559,
+   "lon": 130.2902,
+   "when": "2026-12-10T16:22:13.584000+00:00",
+   "boost": 2.3999999999999986,
+   "score": 12.4,
+   "avoid": [],
+   "region": "Indonesia",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "Underwater currents carry an estimated 120 metric tons of microplastics through Congo Canyon each year",
+   "text": "Plastic pollution does not stop at the coastline or at the ocean surface. Microplastics originating from human activities and transported to the sea by rivers can be carried through deep-sea canyon systems to depths of several thousand meters. The deep sea is therefore by no means protected from the impacts of human activity.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-underwater-currents-metric-tons-microplastics.html",
+   "when": "Tue, 15 Dec 2026 15:00:04 EST",
+   "score": 12,
+   "avoid": [],
+   "region": "Congo",
+   "lat": -2,
+   "lon": 23,
+   "sources": [
+    "Phys.org Earth"
    ]
   }
  ],

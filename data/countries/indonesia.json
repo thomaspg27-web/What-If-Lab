@@ -29,6 +29,15 @@
     "USGS"
    ],
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ua"
+  },
+  {
+   "title": "M5.1 earthquake, Pulau Pulau Tanimbar, Indonesia",
+   "date": "2026-12-16",
+   "score": 12.4,
+   "sources": [
+    "USGS"
+   ],
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhj"
   }
  ],
  "videos": [],

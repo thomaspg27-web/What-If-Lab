@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Bolivia is home to Victoria boliviana, the world’s largest waterlily, whose leaves have reached 3.2 meters across, and the species sat unrecognized in a herbarium for 177 years before it was named in 2022.",
+   "source": "https://www.kew.org/about-us/press-media/new-giant-waterlily",
+   "added": "2026-12-16",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "One Upper Cretaceous surface in Torotoro National Park preserves 16,600 theropod dinosaur footprints and 1,378 swim tracks.",
+   "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0335973",
+   "added": "2026-12-16",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

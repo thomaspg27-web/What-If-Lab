@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-16T09:28:31Z",
+  "updated": "2026-12-16T13:33:02Z",
   "run": {
-    "id": "20261216-092604",
+    "id": "20261216-133112",
     "mode": "trends scan (no video)",
-    "started": "2026-12-16T09:26:04Z",
+    "started": "2026-12-16T13:31:12Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-16T09:26:04Z",
-        "seconds": 1.9
+        "started": "2026-12-16T13:31:12Z",
+        "seconds": 5.0
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-16T09:26:06Z",
+        "started": "2026-12-16T13:31:17Z",
         "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-16T09:26:06Z",
-        "seconds": 145.4
+        "started": "2026-12-16T13:31:17Z",
+        "seconds": 104.4
       }
     ],
-    "ended": "2026-12-16T09:28:31Z",
-    "seconds": 147,
+    "ended": "2026-12-16T13:33:02Z",
+    "seconds": 110,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 32
+      "done": 35
     },
     "video": {
       "name": "Video Dev",
@@ -238,6 +238,17 @@
       "title": "",
       "seconds": 147,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261216-133112",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-16T13:31:12Z",
+      "ended": "2026-12-16T13:33:02Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 110,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -350,18 +361,6 @@
       "kind": "news site"
     },
     {
-      "title": "Paraguay Floods: Nanawa Streets Flooded As Pilcomayo River Level Rises | WION Climate Tracker",
-      "score": 16,
-      "region": "",
-      "sources": [
-        "WION"
-      ],
-      "lat": null,
-      "lon": null,
-      "link": "https://www.youtube.com/watch?v=921rBdz0vU0",
-      "kind": "news channel"
-    },
-    {
       "title": "Antarctica\u2019s ice cliffs are collapsing faster than expected, but there\u2019s a twist",
       "score": 15,
       "region": "Antarctica",
@@ -395,6 +394,18 @@
       "lat": -33,
       "lon": -71,
       "link": "https://phys.org/news/2026-12-huge-historic-earthquake-islands-chilean.html",
+      "kind": "news site"
+    },
+    {
+      "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
+      "score": 14,
+      "region": "",
+      "sources": [
+        "ScienceDaily Earth"
+      ],
+      "lat": null,
+      "lon": null,
+      "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
       "kind": "news site"
     }
   ],
