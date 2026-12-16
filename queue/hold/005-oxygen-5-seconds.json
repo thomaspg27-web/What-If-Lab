@@ -1,0 +1,73 @@
+{
+  "topic": "What if Earth lost oxygen for 5 seconds",
+  "title": "What Happens If Earth Loses Oxygen for 5 Seconds?",
+  "description": "Dummy finds out how much of the world is held together by oxygen. Voice and video are AI-assisted.",
+  "hashtags": [
+    "shorts",
+    "whatif",
+    "science",
+    "oxygen",
+    "chemistry",
+    "dummy"
+  ],
+  "hook_text": "NO OXYGEN?",
+  "headline": "What if *oxygen* vanished?",
+  "scenes": [
+    {
+      "narration": "What happens if every oxygen atom on Earth disappears for five seconds? Dummy volunteered.",
+      "visual": "Dummy holding his breath with puffed cheeks in a sunny park",
+      "stock_query": "park",
+      "keywords": [
+        "five"
+      ]
+    },
+    {
+      "narration": "Second one. The ozone layer is made of oxygen. It's gone. Dummy gets an instant sunburn.",
+      "visual": "Dummy glowing bright red under a harsh sun",
+      "stock_query": "sun bright",
+      "keywords": [
+        "sunburn"
+      ]
+    },
+    {
+      "narration": "Second two. Concrete crumbles. Oxygen is part of the chemistry holding it together.",
+      "visual": "Dummy leaning on a concrete wall that crumbles into dust",
+      "stock_query": "concrete",
+      "keywords": [
+        "crumbles"
+      ]
+    },
+    {
+      "narration": "Second three. Earth's crust is almost half oxygen by weight. The ground drops. So does Dummy.",
+      "visual": "Dummy falling as the ground sinks beneath him",
+      "stock_query": "ground",
+      "keywords": [
+        "half"
+      ]
+    },
+    {
+      "narration": "Second four. Water is hydrogen and oxygen. The oceans turn to hydrogen gas.",
+      "visual": "Dummy in a rowboat as the ocean vanishes beneath it",
+      "stock_query": "ocean",
+      "keywords": [
+        "hydrogen"
+      ]
+    },
+    {
+      "narration": "Dummy doesn't breathe. He's still not okay. He's held together by oxygen too.",
+      "visual": "Dummy's bolts and pieces floating apart in the air",
+      "stock_query": "pieces",
+      "keywords": [
+        "too"
+      ]
+    },
+    {
+      "narration": "Second five. The oxygen is back. The concrete isn't. Experiment over. Dummy's fine. Probably.",
+      "visual": "Dummy reassembled crooked, sitting in a pile of rubble, thumbs up",
+      "stock_query": "rubble",
+      "keywords": [
+        "back"
+      ]
+    }
+  ]
+}

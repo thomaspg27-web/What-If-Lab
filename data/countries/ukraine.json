@@ -1,0 +1,17 @@
+{
+ "country": "Ukraine",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "Arsenalna in Kyiv is the deepest metro station, about 105 m down.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "The World's Deepest Subway Station"
+}

@@ -1,0 +1,32 @@
+{
+ "country": "Angola",
+ "continent": "Africa",
+ "facts": [
+  {
+   "fact": "Kalandula Falls is one of Africa's largest waterfalls by volume, over 100 m wide.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  },
+  {
+   "fact": "Kalandula Falls drops about 105 m, roughly twice the height of Niagara Falls, and is about 400 m wide.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [
+  {
+   "title": "Africa's Hidden Giant Waterfall",
+   "file": "queue/countries/02-angola.json",
+   "status": "script",
+   "date": "2026-12-14"
+  }
+ ],
+ "idea_title": "What If a Waterfall Was Wider Than a Football Field?"
+}

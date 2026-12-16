@@ -1,0 +1,17 @@
+{
+ "country": "Syria",
+ "continent": "Asia",
+ "facts": [
+  {
+   "fact": "Damascus is one of the oldest continuously inhabited capitals on Earth.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "One of the Oldest Capitals Ever"
+}

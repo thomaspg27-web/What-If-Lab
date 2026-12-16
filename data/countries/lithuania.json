@@ -1,0 +1,17 @@
+{
+ "country": "Lithuania",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "The Hill of Crosses holds over 100,000 crosses.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "The Hill With 100,000 Crosses"
+}

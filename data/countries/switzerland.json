@@ -1,0 +1,17 @@
+{
+ "country": "Switzerland",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "Has enough nuclear shelters for its whole population.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "What If Everyone Had a Bunker?"
+}

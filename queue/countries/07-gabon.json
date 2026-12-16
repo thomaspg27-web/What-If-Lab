@@ -1,0 +1,226 @@
+{
+  "topic": "Gabon's rainforest and the natural nuclear reactor at Oklo",
+  "topic_type": "world",
+  "title": "Earth Built a Nuclear Reactor 2 Billion Years Ago",
+  "description": "Gabon is almost all rainforest, but the strangest thing there is underground: the only natural nuclear reactors ever found. Visuals and voice are AI-generated.",
+  "hashtags": [
+    "shorts",
+    "geography",
+    "africa",
+    "gabon",
+    "science",
+    "nuclear"
+  ],
+  "hook_text": "NATURAL REACTOR",
+  "headline": "Earth's own *nuclear reactor*",
+  "scenes": [
+    {
+      "narration": "Almost nine tenths of Gabon is covered in rainforest.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Gabon",
+        "highlight": [
+          "Gabon"
+        ],
+        "color": "green"
+      },
+      "label": "88% FOREST",
+      "card": "dense green rainforest canopy with mist",
+      "keywords": [
+        "rainforest"
+      ]
+    },
+    {
+      "narration": "That's one of the highest shares of any country on Earth.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Africa",
+        "highlight": [
+          "Gabon"
+        ],
+        "color": "green"
+      },
+      "label": "TOP FORESTED",
+      "card": "",
+      "keywords": [
+        "highest"
+      ]
+    },
+    {
+      "narration": "It's home to forest elephants, the smaller cousins of savanna elephants.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Gabon",
+        "highlight": [
+          "Gabon"
+        ],
+        "color": "green"
+      },
+      "label": "FOREST ELEPHANTS",
+      "card": "forest elephant walking out of a jungle",
+      "keywords": [
+        "elephants"
+      ]
+    },
+    {
+      "narration": "Its forests soak up more carbon than the whole country puts out.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Gabon",
+        "highlight": [
+          "Gabon"
+        ],
+        "color": "blue"
+      },
+      "label": "CARBON NEGATIVE",
+      "card": "",
+      "keywords": [
+        "carbon"
+      ]
+    },
+    {
+      "narration": "But the strangest thing in Gabon is underground.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Gabon",
+        "highlight": [
+          "Gabon"
+        ],
+        "color": "orange"
+      },
+      "label": "UNDERGROUND",
+      "card": "",
+      "keywords": [
+        "underground"
+      ]
+    },
+    {
+      "narration": "In 1972, scientists testing uranium from a mine at Oklo found something impossible.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Gabon",
+        "highlight": [
+          "Gabon"
+        ],
+        "color": "yellow"
+      },
+      "label": "OKLO, 1972",
+      "card": "",
+      "keywords": [
+        "impossible"
+      ]
+    },
+    {
+      "narration": "Some of its nuclear fuel was already used up, as if it had been through a reactor.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Gabon",
+        "highlight": [
+          "Gabon"
+        ],
+        "color": "red"
+      },
+      "label": "ALREADY USED",
+      "card": "",
+      "keywords": [
+        "used up"
+      ]
+    },
+    {
+      "narration": "And it had. About two billion years ago.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Gabon",
+        "highlight": [
+          "Gabon"
+        ],
+        "color": "red"
+      },
+      "label": "2 BILLION YEARS",
+      "card": "",
+      "keywords": [
+        "two billion"
+      ]
+    },
+    {
+      "narration": "Groundwater seeped into a rich uranium deposit and started a natural chain reaction.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Gabon",
+        "highlight": [
+          "Gabon"
+        ],
+        "color": "orange"
+      },
+      "label": "CHAIN REACTION",
+      "card": "glowing blue water in a dark underground rock cave",
+      "keywords": [
+        "chain reaction"
+      ]
+    },
+    {
+      "narration": "The water slowed the neutrons. When it boiled off, the reaction stopped.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Gabon",
+        "highlight": [
+          "Gabon"
+        ],
+        "color": "blue"
+      },
+      "label": "ON / OFF",
+      "card": "",
+      "keywords": [
+        "boiled"
+      ]
+    },
+    {
+      "narration": "It switched itself on and off like this for hundreds of thousands of years.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Gabon",
+        "highlight": [
+          "Gabon"
+        ],
+        "color": "yellow"
+      },
+      "label": "100,000s OF YEARS",
+      "card": "",
+      "keywords": [
+        "on and off"
+      ]
+    },
+    {
+      "narration": "Oklo is the only place on Earth where natural nuclear reactors have ever been found.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [
+          "Gabon"
+        ],
+        "color": "red"
+      },
+      "label": "THE ONLY ONE",
+      "card": "",
+      "keywords": [
+        "only"
+      ]
+    },
+    {
+      "narration": "Long before humans split the atom, the planet did it by itself, in Gabon. If you want to learn more about the world, hit the follow button.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Gabon",
+        "highlight": [
+          "Gabon"
+        ],
+        "color": "green"
+      },
+      "label": "GABON",
+      "card": "",
+      "keywords": [
+        "planet"
+      ]
+    }
+  ]
+}
