@@ -336,6 +336,10 @@ def main():
         from . import checker, scout, writer
         if args.script_file:
             script = json.load(open(args.script_file))
+            if not args.no_post and any(h.get("title") == script.get("title") and
+                                        any("posted to" in str(l) for l in h.get("links", [])) for h in history):
+                # a stuck "queued" GitHub run can wake up hours later: never post the same video twice
+                raise SystemExit(f"Already posted '{script.get('title')}', not posting it again.")
             team.say("mgmt", f"Owner picked this script: {os.path.basename(args.script_file)}.", to="video")
         elif queue and not control.get("topics"):
             queued = queue[0]
