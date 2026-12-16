@@ -45,6 +45,7 @@ SATELLITE = True   # set from config video.satellite
 CLOUDS = True      # set from config video.satellite_clouds
 CLOSE_Z = 22.0     # from this zoom in, use Sentinel-2 (sharp, no clouds)
 CREDIT = ""        # filled once satellite imagery is used, for the description
+ROUTES = True      # glowing travel lines between consecutive places (owner 2026-12-16, mult.dev look)
 ZMAX = 600.0       # deepest zoom (360/zoom degrees across the frame); ~0.6 km across at 600
 
 _DEAD = set()  # sources that failed once this run: don't wait on them again
@@ -333,11 +334,17 @@ class World:
         return self.font_cache[size]
 
     def frame(self, cam, highlights, alpha, label, label_t, card=None, card_t=None, drop=0.0,
-              fx=None, fx_t=None, fx_dur=3.0):
+              fx=None, fx_t=None, fx_dur=3.0, route=None):
         lon, lat, vw, vh = self.view(*cam, drop=drop)
         img = self.base(lon, lat, vw, vh)
         if highlights and alpha > 0:
             img = self._highlight(img, highlights, alpha, lon, lat, vw, vh, label_t or 0)
+        if route:  # (from, to, progress, alpha): glowing travel line between places
+            from . import mapfx
+            try:
+                img = mapfx.route(self, (lon, lat, vw, vh), route[0], route[1], route[2], img, route[3])
+            except Exception as e:  # never lose a video over a decoration
+                print(f"    route line skipped: {e}")
         if fx and fx_t is not None:
             from . import mapfx
             img = mapfx.draw(self, fx, (lon, lat, vw, vh), fx_t, fx_dur, img)
@@ -569,7 +576,15 @@ def render(scenes, spans, out_path, card_paths=None, w=1080, h=1920, fps=FPS):
             if label:
                 img = world._label(img.convert("RGBA"), label, tau).convert("RGB")
         else:
-            img = world.frame(cam, hls[si], alpha, label, label_t, fx=fx, fx_t=fx_t, fx_dur=dur - T)
+            rt = None
+            if si > 0 and ROUTES and (scenes[si].get("map") or {}).get("route", True) is not False:
+                pa = (scenes[si].get("map") or {}).get("route_from") or p[:2]
+                dl = ((q[0] - pa[0] + 180) % 360) - 180
+                if 1.5 < math.hypot(dl, q[1] - pa[1]) < 200:
+                    prog = _ease(min(1.0, tau / max(0.3, T * 1.25)))
+                    fade = min(1.0, (en - t) / 0.35)
+                    rt = (tuple(pa), (q[0], q[1]), prog, max(0.0, fade))
+            img = world.frame(cam, hls[si], alpha, label, label_t, fx=fx, fx_t=fx_t, fx_dur=dur - T, route=rt)
             if photo_at is not None and tau >= photo_at:
                 img = _cutaway(img, cards[si], tau - photo_at, en - t, w, h, world, label)
         ff.stdin.write(img.tobytes())
