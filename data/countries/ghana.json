@@ -1,0 +1,40 @@
+{
+ "country": "Ghana",
+ "continent": "Africa",
+ "facts": [
+  {
+   "fact": "Lake Volta is one of the largest human-made lakes on Earth by area.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  },
+  {
+   "fact": "About 80,000 people were relocated when Lake Volta flooded behind the Akosombo Dam in the 1960s.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  },
+  {
+   "fact": "Trees drowned by Lake Volta are still harvested from underwater.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [
+  {
+   "title": "The Forest That Drowned Under Africa's Biggest Man-Made Lake",
+   "file": "queue/countries/08-ghana.json",
+   "status": "script",
+   "date": "2026-12-14"
+  }
+ ],
+ "idea_title": "What If You Built a Lake Bigger Than a Country?"
+}

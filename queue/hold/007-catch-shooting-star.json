@@ -1,0 +1,73 @@
+{
+  "topic": "What if you caught a shooting star",
+  "title": "What Happens If You Catch a Shooting Star?",
+  "description": "Dummy brings a baseball glove to the Geminids meteor shower. Voice and video are AI-assisted.",
+  "hashtags": [
+    "shorts",
+    "whatif",
+    "science",
+    "space",
+    "geminids",
+    "dummy"
+  ],
+  "hook_text": "CATCH A STAR?",
+  "headline": "What if you *caught* a shooting star?",
+  "scenes": [
+    {
+      "narration": "What happens if you try to catch a shooting star? Dummy volunteered. He brought a glove.",
+      "visual": "Dummy on a hill at night holding up a baseball glove toward meteors",
+      "stock_query": "night sky stars",
+      "keywords": [
+        "glove"
+      ]
+    },
+    {
+      "narration": "Problem one. It's moving about 35 kilometers per second. Around forty times faster than a rifle bullet.",
+      "visual": "Dummy squinting as a streak of light zooms overhead",
+      "stock_query": "meteor",
+      "keywords": [
+        "forty"
+      ]
+    },
+    {
+      "narration": "Problem two. It's about 100 kilometers above his head. Dummy brought a ladder. A short one.",
+      "visual": "Dummy on top of a small ladder reaching toward the sky",
+      "stock_query": "ladder",
+      "keywords": [
+        "100"
+      ]
+    },
+    {
+      "narration": "Problem three. That light isn't fire. A speck smaller than sand heats the air into a glowing streak and vaporizes.",
+      "visual": "Dummy staring at an empty glove, a tiny puff of smoke",
+      "stock_query": "smoke",
+      "keywords": [
+        "vaporizes"
+      ]
+    },
+    {
+      "narration": "This week's Geminids can show over a hundred an hour under perfectly dark skies. Dummy misses every one.",
+      "visual": "Dummy swinging his glove wildly as many meteors fly past",
+      "stock_query": "meteor shower",
+      "keywords": [
+        "hundred"
+      ]
+    },
+    {
+      "narration": "He already caught some. Scientists estimate over 5,000 tons of space dust land on Earth every year.",
+      "visual": "Dummy finding glittery dust on his roof",
+      "stock_query": "roof",
+      "keywords": [
+        "5,000"
+      ]
+    },
+    {
+      "narration": "Dummy frames his roof dust. Experiment over. Dummy's fine. Probably.",
+      "visual": "Dummy proudly holding a picture frame full of dust",
+      "stock_query": "picture frame",
+      "keywords": [
+        "dust"
+      ]
+    }
+  ]
+}

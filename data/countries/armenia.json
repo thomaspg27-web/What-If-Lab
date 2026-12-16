@@ -1,0 +1,33 @@
+{
+ "country": "Armenia",
+ "continent": "Asia",
+ "facts": [
+  {
+   "fact": "Has one of the oldest known wineries, about 6,100 years old, found in a cave.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  },
+  {
+   "fact": "Though a small country, Armenia has more plant species—more than 3,000—than the vast Russian Plain, because its highlands sit where several biogeographic regions meet.",
+   "source": "https://www.britannica.com/place/Armenia",
+   "added": "2026-12-15",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "A lava flow in Armenia’s Azat River canyon, dated to about 127,000 years ago, cooled and cracked into kilometers of hexagonal columns known as the Basalt Organ.",
+   "source": "https://whc.unesco.org/en/tentativelists/6808/",
+   "added": "2026-12-15",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "The 6,000-Year-Old Cave Winery"
+}

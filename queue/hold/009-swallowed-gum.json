@@ -1,0 +1,73 @@
+{
+  "topic": "What if you swallowed gum",
+  "title": "What Happens If You Swallow Gum?",
+  "description": "Dummy swallows gum to test the seven-year myth. Not medical advice. Voice and video are AI-assisted.",
+  "hashtags": [
+    "shorts",
+    "whatif",
+    "science",
+    "body",
+    "myths",
+    "dummy"
+  ],
+  "hook_text": "7 YEARS?",
+  "headline": "What if you *swallowed gum*?",
+  "scenes": [
+    {
+      "narration": "What happens if you swallow your gum? Dummy volunteered.",
+      "visual": "Dummy gulping with a shocked face, a gum wrapper in hand",
+      "stock_query": "chewing gum",
+      "keywords": [
+        "swallow"
+      ]
+    },
+    {
+      "narration": "Everyone told him it stays inside for seven years. Dummy made a calendar.",
+      "visual": "Dummy pinning a huge seven-year calendar to his wall",
+      "stock_query": "calendar",
+      "keywords": [
+        "seven"
+      ]
+    },
+    {
+      "narration": "Minute one. Gum base can't be digested. Your stomach can't break it down. That part is true.",
+      "visual": "Dummy looking at an x-ray of his tummy with a pink blob",
+      "stock_query": "stomach",
+      "keywords": [
+        "digested"
+      ]
+    },
+    {
+      "narration": "Hour six. But your gut doesn't need to break it down. It just keeps everything moving along.",
+      "visual": "Dummy riding a tiny pink blob down a winding water slide",
+      "stock_query": "water slide",
+      "keywords": [
+        "moving"
+      ]
+    },
+    {
+      "narration": "Day two. Like other things you can't digest, it usually passes through in a few days.",
+      "visual": "Dummy crossing off just two days on the seven-year calendar",
+      "stock_query": "calendar",
+      "keywords": [
+        "few"
+      ]
+    },
+    {
+      "narration": "Problems are rare and usually involve swallowing lots of gum at once, mostly in kids.",
+      "visual": "Dummy pushing away a giant mountain of gum",
+      "stock_query": "gum",
+      "keywords": [
+        "lots"
+      ]
+    },
+    {
+      "narration": "Dummy throws away the calendar. Six years, three hundred sixty-three days early. Experiment over. Dummy's fine. Probably.",
+      "visual": "Dummy tossing the calendar into a trash can, celebrating",
+      "stock_query": "trash can",
+      "keywords": [
+        "early"
+      ]
+    }
+  ]
+}

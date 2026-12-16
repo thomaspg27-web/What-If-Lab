@@ -1,0 +1,33 @@
+{
+ "country": "Argentina",
+ "continent": "South America",
+ "facts": [
+  {
+   "fact": "Aconcagua is the tallest mountain outside Asia, about 6,961 m.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  },
+  {
+   "fact": "In Patagonia, the salt lake Laguna del Carbón lies about 105 meters below sea level and is the lowest point in the Western Hemisphere.",
+   "source": "https://www.ign.gob.ar/MedicionesGranBajoSanJulian",
+   "added": "2026-12-15",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "At Península Valdés, a small population of orcas deliberately strands itself on the beach to catch sea lion and elephant seal pups.",
+   "source": "https://whc.unesco.org/en/list/937/",
+   "added": "2026-12-15",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "The Tallest Mountain Outside Asia"
+}

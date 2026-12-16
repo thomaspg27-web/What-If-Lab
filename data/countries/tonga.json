@@ -1,0 +1,27 @@
+{
+ "country": "Tonga",
+ "continent": "Oceania",
+ "facts": [
+  {
+   "fact": "The 2022 Hunga Tonga eruption sent a pressure wave around the world several times.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [
+  {
+   "title": "M5.2 earthquake, 77 km ENE of Hihifo, Tonga",
+   "date": "2026-12-15",
+   "score": 12.8,
+   "sources": [
+    "USGS"
+   ],
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m"
+  }
+ ],
+ "videos": [],
+ "idea_title": "The Eruption Heard Around the World"
+}

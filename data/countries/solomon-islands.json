@@ -1,0 +1,27 @@
+{
+ "country": "Solomon Islands",
+ "continent": "Oceania",
+ "facts": [
+  {
+   "fact": "Kavachi is an underwater volcano with sharks living in its crater.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [
+  {
+   "title": "M5.1 earthquake, 108 km WNW of Gizo, Solomon Islands",
+   "date": "2026-12-15",
+   "score": 12.4,
+   "sources": [
+    "USGS"
+   ],
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u639"
+  }
+ ],
+ "videos": [],
+ "idea_title": "Sharks Inside a Volcano"
+}

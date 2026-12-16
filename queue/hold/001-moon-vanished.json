@@ -1,0 +1,73 @@
+{
+  "topic": "What if the Moon disappeared",
+  "title": "What Happens If the Moon Vanishes Tonight?",
+  "description": "Dummy tests what Earth loses without the Moon, from tides to our tilt. Voice and video are AI-assisted.",
+  "hashtags": [
+    "shorts",
+    "whatif",
+    "science",
+    "space",
+    "moon",
+    "dummy"
+  ],
+  "hook_text": "NO MORE MOON?",
+  "headline": "What if the *Moon* vanished?",
+  "scenes": [
+    {
+      "narration": "What happens if the Moon vanishes tonight? Dummy volunteered.",
+      "visual": "Dummy on a rooftop at night, proudly pointing at an empty dark sky where the Moon should be",
+      "stock_query": "night sky city",
+      "keywords": [
+        "Moon"
+      ]
+    },
+    {
+      "narration": "Night one. With no moonlight, nights get far darker. Dummy walks straight into a lamppost.",
+      "visual": "Dummy bonking his head on a lamppost on a pitch-dark street",
+      "stock_query": "dark street night",
+      "keywords": [
+        "darker"
+      ]
+    },
+    {
+      "narration": "Morning. Tides shrink to about a third of their size. Only the Sun's pull is left. Dummy's surf trip is cancelled.",
+      "visual": "Dummy holding a surfboard, staring at a flat, calm ocean",
+      "stock_query": "calm ocean shore",
+      "keywords": [
+        "third"
+      ]
+    },
+    {
+      "narration": "Month one. Corals that time their spawning by the Moon miss the signal. The reef is confused. So is Dummy.",
+      "visual": "Dummy snorkeling over a colorful coral reef, scratching his head",
+      "stock_query": "coral reef",
+      "keywords": [
+        "Corals"
+      ]
+    },
+    {
+      "narration": "Scientists think that without the Moon steadying it, Earth's tilt could wobble wildly over millions of years.",
+      "visual": "Dummy balancing on top of a giant wobbling globe like a spinning top",
+      "stock_query": "earth from space",
+      "keywords": [
+        "wobble"
+      ]
+    },
+    {
+      "narration": "The Moon is already leaving us. It drifts about four centimeters farther away every year.",
+      "visual": "Dummy with a tape measure stretched toward a small Moon in space",
+      "stock_query": "moon in space",
+      "keywords": [
+        "four"
+      ]
+    },
+    {
+      "narration": "Dummy just sped things up a bit. Experiment over. Dummy's fine. Probably.",
+      "visual": "Dummy waving goodbye to the Moon as it floats away, giving a thumbs up",
+      "stock_query": "moon night sky",
+      "keywords": [
+        "Probably"
+      ]
+    }
+  ]
+}

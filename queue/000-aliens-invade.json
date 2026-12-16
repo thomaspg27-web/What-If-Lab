@@ -1,0 +1,224 @@
+{
+  "topic": "What if aliens invaded Earth",
+  "title": "What If Aliens Invaded Earth Tomorrow?",
+  "description": "What real science says would happen if aliens tried to invade Earth, from finding us to surviving our microbes. Visuals and voice are AI-generated.",
+  "hashtags": [
+    "shorts",
+    "whatif",
+    "science",
+    "aliens",
+    "space",
+    "astronomy"
+  ],
+  "hook_text": "ALIENS. TOMORROW.",
+  "headline": "What if *aliens* invaded?",
+  "scenes": [
+    {
+      "narration": "What if aliens invaded Earth tomorrow? Bold move. We can't even agree on pizza toppings.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "purple"
+      },
+      "label": "INVASION",
+      "card": "glowing alien mothership above Earth's atmosphere, cinematic",
+      "keywords": [
+        "aliens"
+      ]
+    },
+    {
+      "narration": "First they land where every movie says they land: New York.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "United States of America",
+        "highlight": [
+          "United States of America"
+        ],
+        "color": "red"
+      },
+      "label": "NEW YORK",
+      "card": "",
+      "keywords": [
+        "New York"
+      ]
+    },
+    {
+      "narration": "Bad news for them. Their radio signal took four years to get here.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "North America",
+        "highlight": [
+          "United States of America",
+          "Canada"
+        ],
+        "color": "blue"
+      },
+      "label": "4 YEARS",
+      "card": "giant radio telescope dish at night",
+      "keywords": [
+        "four"
+      ]
+    },
+    {
+      "narration": "Customer support from Proxima Centauri is brutal.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "NO REFUNDS",
+      "card": "",
+      "keywords": [
+        "brutal"
+      ]
+    },
+    {
+      "narration": "Next problem: seventy-one percent of this planet is ocean.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Pacific Ocean",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "71% WATER",
+      "card": "",
+      "keywords": [
+        "seventy-one"
+      ]
+    },
+    {
+      "narration": "Land in the Pacific and you meet one very confused whale.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Pacific Ocean",
+        "highlight": [
+          "Japan"
+        ],
+        "color": "blue"
+      },
+      "label": "OOPS",
+      "card": "confused humpback whale breaching next to a sinking flying saucer",
+      "keywords": [
+        "whale"
+      ]
+    },
+    {
+      "narration": "So they try the Sahara instead. Fifty degrees in the shade.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Sahara",
+        "highlight": [
+          "Algeria",
+          "Libya",
+          "Egypt",
+          "Mali"
+        ],
+        "color": "orange"
+      },
+      "label": "SAHARA",
+      "card": "",
+      "keywords": [
+        "Sahara"
+      ]
+    },
+    {
+      "narration": "There is no shade.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Egypt",
+        "highlight": [
+          "Egypt"
+        ],
+        "color": "orange"
+      },
+      "label": "0 SHADE",
+      "card": "melting alien spacesuit helmet on hot desert sand",
+      "keywords": [
+        "shade"
+      ]
+    },
+    {
+      "narration": "Then Siberia. Minus sixty in winter. The welcome committee is a bear.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Russia",
+        "highlight": [
+          "Russia"
+        ],
+        "color": "blue"
+      },
+      "label": "-60°C",
+      "card": "brown bear in snow staring at a small flying saucer",
+      "keywords": [
+        "bear"
+      ]
+    },
+    {
+      "narration": "But the real army is invisible. You carry thirty-eight trillion bacteria.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Brazil",
+        "highlight": [
+          "Brazil"
+        ],
+        "color": "green"
+      },
+      "label": "38 TRILLION",
+      "card": "",
+      "keywords": [
+        "trillion"
+      ]
+    },
+    {
+      "narration": "Alien immune systems have never met a single one.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "India",
+        "highlight": [
+          "India",
+          "China"
+        ],
+        "color": "green"
+      },
+      "label": "GAME OVER",
+      "card": "glowing green bacteria under a microscope",
+      "keywords": [
+        "never"
+      ]
+    },
+    {
+      "narration": "Tardigrades survived ten days in open space in 2007.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Europe",
+        "highlight": [
+          "Germany",
+          "France",
+          "Italy"
+        ],
+        "color": "yellow"
+      },
+      "label": "TARDIGRADES",
+      "card": "microscopic tardigrade water bear floating in space",
+      "keywords": [
+        "tardigrades"
+      ]
+    },
+    {
+      "narration": "Earth's toughest residents are half a millimeter long. Still no pizza deal. Follow for more.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "purple"
+      },
+      "label": "FOLLOW",
+      "card": "",
+      "keywords": [
+        "pizza"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+ "country": "Australia",
+ "continent": "Oceania",
+ "facts": [
+  {
+   "fact": "Is wider than the Moon: about 4,000 km versus the Moon's 3,475 km.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  },
+  {
+   "fact": "Australia is the fastest-moving continent on Earth, drifting northeast at about seven centimetres every year.",
+   "source": "https://www.ga.gov.au/education/natural-hazards/earthquake",
+   "added": "2026-12-15",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "The Trans-Australian Railway includes the world’s longest stretch of perfectly straight track, running dead straight for 478 kilometres across the Nullarbor Plain.",
+   "source": "https://www.guinnessworldrecords.com/world-records/62987-longest-railroad-straight",
+   "added": "2026-12-15",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  }
+ ],
+ "news": [
+  {
+   "title": "Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions",
+   "date": "2026-12-14",
+   "score": 15,
+   "sources": [
+    "Guardian Environment"
+   ],
+   "link": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions"
+  },
+  {
+   "title": "Coastal NSW braces for more powerful thunderstorms after heatwave | ABC NEWS",
+   "date": "2026-12-15",
+   "score": 20,
+   "sources": [
+    "ABC News Australia"
+   ],
+   "link": "https://www.youtube.com/watch?v=rpbXegF9BHI"
+  },
+  {
+   "title": "Hotter Australia faces fire, floods and drought",
+   "date": "2026-12-15",
+   "score": 24,
+   "sources": [
+    "Phys.org Earth"
+   ],
+   "link": "https://phys.org/news/2026-12-hotter-australia-drought.html"
+  },
+  {
+   "title": "Heat with reach: How, exactly, can an El Niño in the Pacific Ocean drive drought in Australia?",
+   "date": "2026-12-16",
+   "score": 14,
+   "sources": [
+    "Phys.org Earth"
+   ],
+   "link": "https://phys.org/news/2026-12-el-nio-pacific-ocean-drought.html"
+  }
+ ],
+ "videos": [],
+ "idea_title": "Australia Is Wider Than the Moon"
+}

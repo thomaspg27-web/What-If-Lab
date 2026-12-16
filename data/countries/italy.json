@@ -1,0 +1,17 @@
+{
+ "country": "Italy",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "Has two independent countries inside it: Vatican City and San Marino.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "The Country With Two Countries Inside"
+}

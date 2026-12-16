@@ -1,0 +1,17 @@
+{
+ "country": "Vietnam",
+ "continent": "Asia",
+ "facts": [
+  {
+   "fact": "Son Doong is the world's biggest cave, with its own jungle and clouds inside.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "What If a Cave Had Its Own Weather?"
+}
