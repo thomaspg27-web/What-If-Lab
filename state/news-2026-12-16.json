@@ -95,6 +95,22 @@
    ]
   },
   {
+   "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+   "text": "Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia  Tropical Cyclone Bertrand has emerged as something of a meteorological oddity in the Indian Ocean, becoming the northernmost major tropical cyclone ever recorded in the southern hemisphere. On Monday, it was just over 500km (310 miles) south of the equator. This is unusual as",
+   "source": "Guardian World",
+   "kind": "news site",
+   "link": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+   "when": "Fri, 11 Dec 2026 09:37:53 GMT",
+   "score": 18,
+   "avoid": [],
+   "region": "India",
+   "lat": 21,
+   "lon": 78,
+   "sources": [
+    "Guardian World"
+   ]
+  },
+  {
    "title": "Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km.",
    "text": "On 12/16/2026 1:00:47 AM, an earthquake occurred in Bonin Islands, Japan Region potentially affecting No people affected in 100km. The earthquake had Magnitude 5.7M, Depth:550.078km.",
    "source": "GDACS alerts",
@@ -384,23 +400,6 @@
    "sources": [
     "USGS"
    ]
-  },
-  {
-   "title": "M5.1 earthquake, 5 km NE of San Andr\u00e9s Paxtl\u00e1n, Mexico",
-   "text": "",
-   "source": "USGS",
-   "kind": "monitor",
-   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z",
-   "lat": 16.248,
-   "lon": -96.469,
-   "when": "2026-12-13T22:09:50.130000+00:00",
-   "boost": 2.3999999999999986,
-   "score": 12.4,
-   "avoid": [],
-   "region": "Mexico",
-   "sources": [
-    "USGS"
-   ]
   }
  ],
  "counts": {
@@ -423,7 +422,7 @@
   "ScienceDaily Earth": 25,
   "Phys.org Earth": 25,
   "GDACS alerts": 25,
-  "USGS": 117,
+  "USGS": 116,
   "NASA EONET": 13,
   "NOAA SWPC": 8
  }

@@ -22,24 +22,27 @@ channel:
     Line 1: a hook that opens a mystery or a surprising claim (no greeting).
     Then real facts with numbers, places and causes, shown on the map, each one raising the
     next question so the viewer keeps watching ("So why...?", "But here's what almost nobody knows").
-    Near the end: a twist, a true fact nobody expects. Last line: a one-sentence payoff that
+    Near the end: the most interesting fact of the story, said plainly (never announce it as a
+    "twist"). Last line: a one-sentence payoff that
     ties back to the hook, then "If you want to learn more about the world, hit the follow button."
   sign_off: "If you want to learn more about the world, hit the follow button."
 
 video:
   target_seconds: 45          # explainer Shorts land 40-50 s
-  scenes: 13                  # map mode: one sentence per scene, ~3 s each (fast cuts)
+  scenes: 15                  # map mode: one sentence per scene, ~3 s each (fast cuts)
   width: 1080
   height: 1920
   voice_id: "orion"           # Grok TTS voice (GET /v1/tts/voices). Falls back to rex if unavailable.
   tts: "elevenlabs"              # grok | elevenlabs (needs ELEVENLABS_API_KEY secret; falls back to Grok)
-  elevenlabs_voice_id: "MnXpgT0t34GbXS2z7PH2"   # the Voice ID from elevenlabs.io > Voice Library > your voice
+  elevenlabs_voice_id: "DODLEQrClDo8wCz460ld"   # owner's pick 2026-12-15 (was Alan MnXpgT0t34GbXS2z7PH2)
   elevenlabs_model: "eleven_v4"     # the model Alan's ElevenLabs preview uses (multilingual_v2 sounded robotic)
   elevenlabs_speed: 1.15      # faster than the site preview (1.0); ElevenLabs allows 0.7-1.2
   voice_tempo: 1.22           # then sped up without changing pitch (eleven_v4 barely follows speed); aim 40-50 s
   speech_speed: 1.15
   visual_mode: "map"          # map = flying satellite map + country highlights + pop-in cards | images
   photos: "real"              # real = real photos (Wikimedia Commons, Pexels) checked by Grok vision | ai = Grok pictures
+  satellite: true             # real satellite imagery on the map (NASA real-day clouds wide, Sentinel-2 close), sharp down to city level
+  satellite_clouds: true      # real clouds from a recent day on wide views (looks like an actual photo from orbit)
   card_style: "photo-real, vivid, centered subject, plain background, no text, no letters"
   image_style: >
     clean educational documentary infographic, realistic satellite imagery and maps of Earth
@@ -149,3 +152,26 @@ publish:
   tiktok_privacy: "PUBLIC_TO_EVERYONE"
   # AI disclosure: both platforms require labeling realistic AI content.
   ai_disclosure: true
+
+# 7-day lessons (autochannel/lessons.py): our YouTube channel id (UC...). Optional: when empty, videos
+# are found by their exact title, and the channel id is remembered in state/video-stats.json.
+stats:
+  youtube_channel_id: ""
+
+# Reel Scout (autochannel/reels.py, workflow reels.yml): watches reels the owner sends (Telegram link or
+# /reel <link>) and the accounts below, then writes state/reel-playbook.md for the Writer and Checker.
+# Needs APIFY_TOKEN for Instagram accounts (owner TikTok/YouTube links work without it), XAI_API_KEY,
+# and ELEVENLABS_API_KEY for transcripts. About $3-6 a month at these settings.
+reel_scout:
+  enabled: true
+  accounts: ["pubity", "luxury"]
+  window_days: 30             # only learn from the last 30 days
+  reels_per_account: 24       # reels listed per account per run (Apify charges per reel listed)
+  outlier_ratio: 1.5          # outlier = at least 1.5x that account's median views
+  outliers_per_account: 4
+  flops_per_account: 2        # the weakest reels, so the playbook learns what NOT to do
+  max_new_per_run: 12         # reels watched per run; each is watched only once, ever
+  min_reels: 6                # reels needed before the first playbook
+  min_eval_pairs: 3           # below this, a new playbook is kept without the eval vote
+  apify_actor: "apify~instagram-reel-scraper"
+  apify_post_actor: "apify~instagram-scraper"

@@ -121,72 +121,21 @@
 {"t": "2026-12-15T14:23:18Z", "run": "20261215-142315", "from": "trends", "to": "ceo", "kind": "msg", "text": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends"}
 {"t": "2026-12-15T14:26:16Z", "run": "20261215-142315", "from": "trends", "to": "ceo", "kind": "msg", "text": "Added 4 new country facts. Database: 197 countries, 226 facts, 20 news stories."}
 {"t": "2026-12-15T14:26:16Z", "run": "20261215-142315", "from": "trends", "to": "video", "kind": "msg", "text": "Board refreshed. Video Dev and the script writer will use it next."}
-{"t": "2026-12-15T16:37:34Z", "run": "20261215-163734", "from": "ceo", "to": "ops", "kind": "msg", "text": "Opening run 20261215-163734 (live, main lane). Operations, is everyone ready?"}
-{"t": "2026-12-15T16:37:34Z", "run": "20261215-163734", "from": "ops", "to": "ceo", "kind": "msg", "text": "All systems green. 13 scripts in the queue."}
-{"t": "2026-12-15T16:37:34Z", "run": "20261215-163734", "from": "mgmt", "to": "video", "kind": "msg", "text": "Using the next checked script from the queue (13 waiting)."}
-{"t": "2026-12-15T16:37:34Z", "run": "20261215-163734", "from": "trends", "to": "ceo", "kind": "msg", "text": "News desk: 22/22 sources read, 25 stories that could change the planet. Biggest: M5.1 earthquake, 238 km W of Adak, Alaska"}
-{"t": "2026-12-15T16:37:34Z", "run": "20261215-163734", "from": "trends", "to": "ceo", "kind": "msg", "text": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends"}
-{"t": "2026-12-15T16:37:35Z", "run": "20261215-163734", "from": "mgmt", "to": "video", "kind": "msg", "text": "Owner picked this script: 013-kilauea-never-stops.json."}
-{"t": "2026-12-15T16:37:35Z", "run": "20261215-163734", "from": "video", "to": "ceo", "kind": "msg", "text": "Script locked: 'What If Hawaii's Volcano Never Stopped Erupting?' (world, 13 scenes)."}
-{"t": "2026-12-15T16:37:35Z", "run": "20261215-163734", "from": "mgmt", "to": "ceo", "kind": "msg", "text": "Budget OK: about $0.27 for this video."}
-{"t": "2026-12-15T16:37:35Z", "run": "20261215-163734", "from": "ceo", "to": "video", "kind": "msg", "text": "Approved. Video Dev, record and build it."}
-{"t": "2026-12-15T16:37:57Z", "run": "20261215-163734", "from": "video", "to": "ops", "kind": "msg", "text": "Voice done (174 words timed)."}
-{"t": "2026-12-15T16:41:21Z", "run": "20261215-163734", "from": "video", "to": "ops", "kind": "msg", "text": "10 picture cards ready, maps next."}
-{"t": "2026-12-15T16:44:27Z", "run": "20261215-163734", "from": "video", "to": "mkt", "kind": "msg", "text": "Video cut: 59 seconds. Marketing, it's yours."}
-{"t": "2026-12-15T16:44:27Z", "run": "20261215-163734", "from": "mkt", "to": "ceo", "kind": "msg", "text": "Packaged as 'What If Hawaii's Volcano Never Stopped Erupting?' with #shorts #whatif #science #kilauea."}
-{"t": "2026-12-15T16:44:27Z", "run": "20261215-163734", "from": "ceo", "to": "mkt", "kind": "msg", "text": "Signed off. Marketing, publish it."}
-{"t": "2026-12-15T16:44:55Z", "run": "20261215-163734", "from": "mkt", "to": "ceo", "kind": "msg", "text": "Live on youtube, instagram."}
-{"t": "2026-12-15T16:44:55Z", "run": "20261215-163734", "from": "ops", "to": "ceo", "kind": "msg", "text": "Run took 440 s of work. Slowest hand-off: visuals (204 s)."}
-{"t": "2026-12-15T16:44:55Z", "run": "20261215-163734", "from": "ceo", "to": null, "kind": "msg", "text": "Good work, team. See you next slot."}
-{"t": "2026-12-15T19:51:37Z", "run": "20261215-195137", "from": "ceo", "to": "ops", "kind": "msg", "text": "Opening run 20261215-195137 (live, main lane). Operations, is everyone ready?"}
-{"t": "2026-12-15T19:51:38Z", "run": "20261215-195137", "from": "ops", "to": "ceo", "kind": "msg", "text": "All systems green. 13 scripts in the queue."}
-{"t": "2026-12-15T19:51:38Z", "run": "20261215-195137", "from": "mgmt", "to": "video", "kind": "msg", "text": "Using the next checked script from the queue (13 waiting)."}
-{"t": "2026-12-15T19:51:38Z", "run": "20261215-195137", "from": "trends", "to": "ceo", "kind": "msg", "text": "News desk: 22/22 sources read, 25 stories that could change the planet. Biggest: M5.1 earthquake, 238 km W of Adak, Alaska"}
-{"t": "2026-12-15T19:51:38Z", "run": "20261215-195137", "from": "trends", "to": "ceo", "kind": "msg", "text": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends"}
-{"t": "2026-12-15T19:51:39Z", "run": "20261215-195137", "from": "mgmt", "to": "video", "kind": "msg", "text": "Owner picked this script: 016-record-el-nino.json."}
-{"t": "2026-12-15T19:51:39Z", "run": "20261215-195137", "from": "video", "to": "ceo", "kind": "msg", "text": "Script locked: 'The Pacific Just Broke Its All-Time Heat Record' (world, 13 scenes)."}
-{"t": "2026-12-15T19:51:39Z", "run": "20261215-195137", "from": "mgmt", "to": "ceo", "kind": "msg", "text": "Budget OK: about $0.23 for this video."}
-{"t": "2026-12-15T19:51:39Z", "run": "20261215-195137", "from": "ceo", "to": "video", "kind": "msg", "text": "Approved. Video Dev, record and build it."}
-{"t": "2026-12-15T19:51:56Z", "run": "20261215-195137", "from": "video", "to": "ops", "kind": "msg", "text": "Voice done (170 words timed)."}
-{"t": "2026-12-15T19:54:45Z", "run": "20261215-195137", "from": "video", "to": "ops", "kind": "msg", "text": "8 picture cards ready, maps next."}
-{"t": "2026-12-15T19:57:57Z", "run": "20261215-195137", "from": "video", "to": "mkt", "kind": "msg", "text": "Video cut: 54 seconds. Marketing, it's yours."}
-{"t": "2026-12-15T19:57:57Z", "run": "20261215-195137", "from": "mkt", "to": "ceo", "kind": "msg", "text": "Packaged as 'The Pacific Just Broke Its All-Time Heat Record' with #shorts #whatif #science #elnino."}
-{"t": "2026-12-15T19:57:57Z", "run": "20261215-195137", "from": "ceo", "to": "mkt", "kind": "msg", "text": "Signed off. Marketing, publish it."}
-{"t": "2026-12-15T19:58:24Z", "run": "20261215-195137", "from": "mkt", "to": "ceo", "kind": "msg", "text": "Live on youtube, instagram."}
-{"t": "2026-12-15T19:58:24Z", "run": "20261215-195137", "from": "ops", "to": "ceo", "kind": "msg", "text": "Run took 406 s of work. Slowest hand-off: edit (192 s)."}
-{"t": "2026-12-15T19:58:24Z", "run": "20261215-195137", "from": "ceo", "to": null, "kind": "msg", "text": "Good work, team. See you next slot."}
-{"t": "2026-12-15T20:33:34Z", "run": "20261215-203334", "from": "ceo", "to": "ops", "kind": "msg", "text": "Opening run 20261215-203334 (live, main lane). Operations, is everyone ready?"}
-{"t": "2026-12-15T20:33:34Z", "run": "20261215-203334", "from": "ops", "to": "ceo", "kind": "msg", "text": "All systems green. 13 scripts in the queue."}
-{"t": "2026-12-15T20:33:35Z", "run": "20261215-203334", "from": "mgmt", "to": "video", "kind": "msg", "text": "Using the next checked script from the queue (13 waiting)."}
-{"t": "2026-12-15T20:33:35Z", "run": "20261215-203334", "from": "trends", "to": "ceo", "kind": "msg", "text": "News desk: 22/22 sources read, 25 stories that could change the planet. Biggest: M5.1 earthquake, 238 km W of Adak, Alaska"}
-{"t": "2026-12-15T20:33:35Z", "run": "20261215-203334", "from": "trends", "to": "ceo", "kind": "msg", "text": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends"}
-{"t": "2026-12-15T20:33:37Z", "run": "20261215-203334", "from": "mgmt", "to": "video", "kind": "msg", "text": "Owner picked this script: 017-iwo-jima-new-land.json."}
-{"t": "2026-12-15T20:33:37Z", "run": "20261215-203334", "from": "video", "to": "ceo", "kind": "msg", "text": "Script locked: 'A Volcano Just Made Iwo Jima Bigger' (world, 13 scenes)."}
-{"t": "2026-12-15T20:33:37Z", "run": "20261215-203334", "from": "mgmt", "to": "ceo", "kind": "msg", "text": "Budget OK: about $0.23 for this video."}
-{"t": "2026-12-15T20:33:37Z", "run": "20261215-203334", "from": "ceo", "to": "video", "kind": "msg", "text": "Approved. Video Dev, record and build it."}
-{"t": "2026-12-15T20:33:49Z", "run": "20261215-203334", "from": "video", "to": "ops", "kind": "msg", "text": "Voice done (158 words timed)."}
-{"t": "2026-12-15T20:55:29Z", "run": "20261215-203334", "from": "ops", "to": "video", "kind": "warn", "text": "visuals took 1300 s (expected under 480 s). Watching it."}
-{"t": "2026-12-15T20:55:29Z", "run": "20261215-203334", "from": "video", "to": "ops", "kind": "msg", "text": "8 picture cards ready, maps next."}
-{"t": "2026-12-15T20:58:36Z", "run": "20261215-203334", "from": "video", "to": "mkt", "kind": "msg", "text": "Video cut: 52 seconds. Marketing, it's yours."}
-{"t": "2026-12-15T20:58:36Z", "run": "20261215-203334", "from": "mkt", "to": "ceo", "kind": "msg", "text": "Packaged as 'A Volcano Just Made Iwo Jima Bigger' with #shorts #whatif #science #iwojima."}
-{"t": "2026-12-15T20:58:36Z", "run": "20261215-203334", "from": "ceo", "to": "mkt", "kind": "msg", "text": "Signed off. Marketing, publish it."}
-{"t": "2026-12-15T20:58:38Z", "run": "20261215-203334", "from": "ops", "to": "ceo", "kind": "alert", "text": "Marketing failed at post: Upload-Post failed (429): {'success': False, 'message': 'This upload (2 platforms) would exceed your monthly limit of 10 uploads. You have 0 upload(s) remaining this period. Paid plans have unlimited "}
-{"t": "2026-12-16T02:41:38Z", "run": "20261216-024138", "from": "ceo", "to": "ops", "kind": "msg", "text": "Opening run 20261216-024138 (live, main lane). Operations, is everyone ready?"}
-{"t": "2026-12-16T02:41:38Z", "run": "20261216-024138", "from": "ops", "to": "ceo", "kind": "msg", "text": "All systems green. 13 scripts in the queue."}
-{"t": "2026-12-16T02:41:39Z", "run": "20261216-024138", "from": "mgmt", "to": "video", "kind": "msg", "text": "Using the next checked script from the queue (13 waiting)."}
-{"t": "2026-12-16T02:41:41Z", "run": "20261216-024138", "from": "trends", "to": "ceo", "kind": "msg", "text": "News desk: 22/22 sources read, 25 stories that could change the planet. Biggest: M5.1 earthquake, 238 km W of Adak, Alaska"}
-{"t": "2026-12-16T02:41:42Z", "run": "20261216-024138", "from": "trends", "to": "mgmt", "kind": "msg", "text": "Filed 10 news stories into the country fact database."}
-{"t": "2026-12-16T02:43:36Z", "run": "20261216-024138", "from": "trends", "to": "ceo", "kind": "msg", "text": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends"}
-{"t": "2026-12-16T02:43:38Z", "run": "20261216-024138", "from": "mgmt", "to": "video", "kind": "msg", "text": "Owner picked this script: 017-iwo-jima-new-land.json."}
-{"t": "2026-12-16T02:43:38Z", "run": "20261216-024138", "from": "video", "to": "ceo", "kind": "msg", "text": "Script locked: 'A Volcano Just Made Iwo Jima Bigger' (world, 13 scenes)."}
-{"t": "2026-12-16T02:43:38Z", "run": "20261216-024138", "from": "mgmt", "to": "ceo", "kind": "msg", "text": "Budget OK: about $0.23 for this video."}
-{"t": "2026-12-16T02:43:38Z", "run": "20261216-024138", "from": "ceo", "to": "video", "kind": "msg", "text": "Approved. Video Dev, record and build it."}
-{"t": "2026-12-16T02:43:53Z", "run": "20261216-024138", "from": "video", "to": "ops", "kind": "msg", "text": "Voice done (158 words timed)."}
-{"t": "2026-12-16T03:04:14Z", "run": "20261216-024138", "from": "ops", "to": "video", "kind": "warn", "text": "visuals took 1221 s (expected under 480 s). Watching it."}
-{"t": "2026-12-16T03:04:14Z", "run": "20261216-024138", "from": "video", "to": "ops", "kind": "msg", "text": "8 picture cards ready, maps next."}
-{"t": "2026-12-16T03:07:02Z", "run": "20261216-024138", "from": "video", "to": "mkt", "kind": "msg", "text": "Video cut: 52 seconds. Marketing, it's yours."}
-{"t": "2026-12-16T03:07:02Z", "run": "20261216-024138", "from": "mkt", "to": "ceo", "kind": "msg", "text": "Packaged as 'A Volcano Just Made Iwo Jima Bigger' with #shorts #whatif #science #iwojima."}
-{"t": "2026-12-16T03:07:02Z", "run": "20261216-024138", "from": "ceo", "to": "mkt", "kind": "msg", "text": "Signed off. Marketing, publish it."}
-{"t": "2026-12-16T03:07:05Z", "run": "20261216-024138", "from": "mkt", "to": "ceo", "kind": "msg", "text": "Live on youtube, instagram."}
-{"t": "2026-12-16T03:07:05Z", "run": "20261216-024138", "from": "ops", "to": "ceo", "kind": "msg", "text": "Run took 1525 s of work. Slowest hand-off: visuals (1221 s)."}
-{"t": "2026-12-16T03:07:05Z", "run": "20261216-024138", "from": "ceo", "to": null, "kind": "msg", "text": "Good work, team. See you next slot."}
+{"t": "2026-12-15T17:57:07Z", "run": "20261215-175707", "from": "ceo", "to": "trends", "kind": "msg", "text": "Trends, refresh the board between videos."}
+{"t": "2026-12-15T17:57:27Z", "run": "20261215-175707", "from": "trends", "to": "ceo", "kind": "msg", "text": "News desk: 20/22 sources read, 25 stories that could change the planet. Biggest: M5.1 earthquake, 238 km W of Adak, Alaska"}
+{"t": "2026-12-15T17:57:27Z", "run": "20261215-175707", "from": "trends", "to": "mgmt", "kind": "msg", "text": "Filed 3 news stories into the country fact database."}
+{"t": "2026-12-15T17:57:27Z", "run": "20261215-175707", "from": "trends", "to": "ceo", "kind": "msg", "text": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends"}
+{"t": "2026-12-15T18:00:04Z", "run": "20261215-175707", "from": "trends", "to": "ceo", "kind": "msg", "text": "Added 4 new country facts. Database: 197 countries, 230 facts, 23 news stories."}
+{"t": "2026-12-15T18:00:04Z", "run": "20261215-175707", "from": "trends", "to": "video", "kind": "msg", "text": "Board refreshed. Video Dev and the script writer will use it next."}
+{"t": "2026-12-15T21:44:07Z", "run": "20261215-214407", "from": "ceo", "to": "trends", "kind": "msg", "text": "Trends, refresh the board between videos."}
+{"t": "2026-12-15T21:44:12Z", "run": "20261215-214407", "from": "trends", "to": "ceo", "kind": "msg", "text": "News desk: 22/22 sources read, 25 stories that could change the planet. Biggest: M5.1 earthquake, 238 km W of Adak, Alaska"}
+{"t": "2026-12-15T21:44:12Z", "run": "20261215-214407", "from": "trends", "to": "mgmt", "kind": "msg", "text": "Filed 3 news stories into the country fact database."}
+{"t": "2026-12-15T21:44:12Z", "run": "20261215-214407", "from": "trends", "to": "ceo", "kind": "msg", "text": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends"}
+{"t": "2026-12-15T21:45:55Z", "run": "20261215-214407", "from": "trends", "to": "ceo", "kind": "msg", "text": "Added 4 new country facts. Database: 197 countries, 234 facts, 26 news stories."}
+{"t": "2026-12-15T21:45:55Z", "run": "20261215-214407", "from": "trends", "to": "video", "kind": "msg", "text": "Board refreshed. Video Dev and the script writer will use it next."}
+{"t": "2026-12-16T01:42:13Z", "run": "20261216-014213", "from": "ceo", "to": "trends", "kind": "msg", "text": "Trends, refresh the board between videos."}
+{"t": "2026-12-16T01:42:17Z", "run": "20261216-014213", "from": "trends", "to": "ceo", "kind": "msg", "text": "News desk: 22/22 sources read, 25 stories that could change the planet. Biggest: M5.1 earthquake, 238 km W of Adak, Alaska"}
+{"t": "2026-12-16T01:42:17Z", "run": "20261216-014213", "from": "trends", "to": "mgmt", "kind": "msg", "text": "Filed 4 news stories into the country fact database."}
+{"t": "2026-12-16T01:44:08Z", "run": "20261216-014213", "from": "trends", "to": "ceo", "kind": "msg", "text": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends"}
+{"t": "2026-12-16T01:45:48Z", "run": "20261216-014213", "from": "trends", "to": "ceo", "kind": "msg", "text": "Added 4 new country facts. Database: 197 countries, 238 facts, 30 news stories."}
+{"t": "2026-12-16T01:45:48Z", "run": "20261216-014213", "from": "trends", "to": "video", "kind": "msg", "text": "Board refreshed. Video Dev and the script writer will use it next."}

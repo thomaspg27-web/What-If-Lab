@@ -199,7 +199,7 @@ WORLD_LINE = "Did you know this about our world?"
 
 def apply_variant(cfg, script, variant):
     """A/B test (owner, 2026-12-15): one video a day promises a big surprise up front and asks
-    "Did you know this about our world?" at the end. The surprise is the script's closing twist,
+    "Did you know this about our world?" at the end. The surprise is the script's closing fact,
     a real fact about the topic, so the promise is always paid off."""
     script = json.loads(json.dumps(script))
     has_wait = any("wait till the end" in x.get("narration", "").lower() for x in script.get("scenes", [])[:4])
@@ -216,7 +216,7 @@ def apply_variant(cfg, script, variant):
     text = last["narration"].strip()
     if sign and text.endswith(sign):
         text = text[: -len(sign)].rstrip()
-    i = len(sc) - 1  # the surprise reveal is the last scene's twist; label it
+    i = len(sc) - 1  # the surprise reveal is the last scene's closing fact; label it
     last["narration"] = f"{text} {WORLD_LINE}" + (f" {sign}" if sign else "")
     last["label"] = "THE SURPRISE"
     script["hook_variant"] = "surprise"
@@ -393,12 +393,18 @@ def main():
         if not args.dry_run and (snd.get("effects") == "elevenlabs" or snd.get("music")):
             from . import eleven
             eleven.ensure_sound(cfg)
+        from . import mapcam
+        mapcam.SATELLITE = bool(v.get("satellite", True))
+        mapcam.CLOUDS = bool(v.get("satellite_clouds", True))
         assemble.build(workdir, script["scenes"], visuals, narration, words, final, v["width"], v["height"],
                        headline=headline, brand=cfg["channel"].get("name", ""),
                        text_style=v.get("text_style", "breaking"), hook_text=script.get("hook_text", ""),
                        visual_mode=v.get("visual_mode", "images"),
                        effects=snd.get("effects", "builtin"), use_music=bool(snd.get("music", False)),
                        music_dir=snd.get("music_dir", "assets/music"), music_volume=float(snd.get("music_volume", 0.10)))
+    from . import mapcam as _mc
+    if _mc.CREDIT and _mc.CREDIT not in script.get("photo_credits", ""):
+        script["photo_credits"] = (script.get("photo_credits", "") + "\n" + _mc.CREDIT).strip()
     try:
         secs = assemble.probe_duration(final)
         team.say("video", f"Video cut: {secs:.0f} seconds. Marketing, it's yours.", to="mkt")

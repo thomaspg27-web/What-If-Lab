@@ -186,7 +186,7 @@ def photo(cfg, prompt, path, dry, w, h, k, query=None, subject=None, used=None, 
 def post(files, caption, tags, idem, first_comment=""):
     import requests
     data = [("user", os.environ["UPLOADPOST_USER"]), ("platform[]", "instagram"),
-            ("instagram_description", (caption + "\n\n" + " ".join("#" + t for t in tags))[:2200]),
+            ("instagram_description", (caption + "\n\n" + " ".join("#" + t for t in tags[:5]))[:2200]),  # IG max 5 hashtags
             ("title", caption[:200]), ("is_ai_generated", "true"), ("async_upload", "true")]
     # Owner, 2026-12-16: the bot never posts a first comment.
     handles = [open(f, "rb") for f in files]
