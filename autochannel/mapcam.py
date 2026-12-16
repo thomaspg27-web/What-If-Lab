@@ -24,7 +24,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAP_DIR = os.path.join(ROOT, "assets", "map")
-FONT = os.path.join(ROOT, "assets", "fonts", "Poppins-ExtraBold.ttf")
+FONT = os.path.join(ROOT, "assets", "fonts", "Montserrat-SemiBold.ttf")
 FPS = 30
 
 COLORS = {
