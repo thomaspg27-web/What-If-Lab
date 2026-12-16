@@ -14,7 +14,7 @@
   "headline": "A town built on *water*",
   "scenes": [
     {
-      "narration": "I bet you've never heard of a town where nobody walks anywhere.",
+      "narration": "There's a town of 20,000 people where nobody walks anywhere.",
       "visual": "satellite map",
       "map": {
         "focus": "Benin",
@@ -23,14 +23,14 @@
         ],
         "color": "blue"
       },
-      "label": "BET YOU DIDN'T KNOW",
+      "label": "TRUE STORY",
       "card": "village of wooden houses on stilts over a calm lake with canoes",
       "keywords": [
         "bet"
       ]
     },
     {
-      "narration": "In West Africa, there's a town of over twenty thousand people with no roads at all.",
+      "narration": "There isn't a single road in the whole town.",
       "visual": "satellite map",
       "map": {
         "focus": "Benin",

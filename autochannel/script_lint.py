@@ -59,7 +59,9 @@ def recent_scripts(skip_path="", n=3):
     return out
 
 
-BAIT = re.compile(r"(?i)\b(bet you|you didn't know|you can't (name|guess)|nobody (knows|tells you|has ever)|almost nobody)\b")
+BAIT = re.compile(r"(?i)\b(bet you|you didn't know|you can't (name|guess)|nobody (knows|tells you|has ever)|almost nobody)\b"
+                  r"|^\s*(\d+|three|four|five|seven|ten) (places|things|countries|cities|reasons|ways|animals|facts)\b"  # numbered claim
+                  r"|\b(only|never|nobody|biggest|largest|deepest|tallest|oldest|no one|isn't|can't|doesn't|record|ever)\b")  # bold claim
 
 
 def lint(script, recent=()):
@@ -78,7 +80,7 @@ def lint(script, recent=()):
     # Owner, 2026-12-16: line 1 is a bait line to the viewer ("I bet you a million dollars you didn't
     # know this about the world."), and an early "Wait till the end to see ..." line keeps them watching.
     if not BAIT.search(hook):
-        warns.append("line 1 isn't a bait line to the viewer (e.g. \"I bet you didn't know ...\")")
+        warns.append("line 1 isn't a bait line, bold claim or numbered claim (see SCRIPT_GUIDE Bait hooks)")
     if not any(re.search(r"(?i)wait (till|until) the end", s.get("narration", "")) for s in scenes[1:4]):
         fails.append("no 'Wait till the end to see ...' line in scenes 2-4 (owner rule)")
     if re.match(r"(?i)\s*(hey|hi|welcome|today|in this video|have you ever)", hook):

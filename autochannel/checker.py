@@ -14,7 +14,7 @@ from .writer import SCRIPT_SCHEMA
 
 # criterion -> (weight, what a 10 looks like)
 RUBRIC = {
-    "hook": (2.0, "scene 1 is a bait line to the viewer ('I bet you didn't know...'), scene 2 a tease that doesn't give it away, "
+    "hook": (2.0, "scene 1 is a bait line ('I bet you didn't know...'), a bold claim paid off at the end, or a numbered claim ('3 places...') with a credibility line naming the source; scene 2 a tease that doesn't give it away, "
                   "scene 3 a 'wait till the end to see...' line the ending pays off; grabs in under 3 s, "
                   "no greeting or setup, shows the mystery without answering it"),
     "substance": (2.0, "every scene teaches one real, checkable fact (a number, a place, a cause); no filler, "

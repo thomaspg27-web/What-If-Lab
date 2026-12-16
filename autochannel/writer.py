@@ -129,7 +129,11 @@ Rules:
   at most 12 words), no slow setup, no greeting (viewers decide in 3 seconds). Scene 1 MUST have
   a photo of the most striking thing in the video: it fills the screen from the first frame.
 - Bait hooks for retention (owner rule, 2026-12-16), honest:
-  scene 1 is a bait line spoken to the viewer, max 16 words, e.g. "I bet you a million dollars you
+  scene 1 uses one of three hook formats, rotated (never the same as the last video): a bait line
+  spoken to the viewer, a bold true claim with its payoff at the end ("There's a town of 20,000
+  people where nobody walks anywhere."), or a numbered claim ("3 places on Earth where you'd weigh
+  less.") that delivers exactly that many with the best one last and one credibility line naming
+  the source ("NASA satellite data shows..."). For the bait line: max 16 words, e.g. "I bet you a million dollars you
   didn't know this about the world." or "I bet you didn't know some hippos live in the ocean."
   (vary it, never the same as the recent videos); scene 2 teases it without giving it away; scene 3 is a
   retention line like "Wait till the end to see how." and the last scene MUST show exactly that;

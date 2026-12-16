@@ -14,7 +14,7 @@
   "headline": "Africa's *biggest* country",
   "scenes": [
     {
-      "narration": "I bet you a million dollars you can't name Africa's biggest country.",
+      "narration": "Africa's biggest country isn't the one you think, and it's hiding something.",
       "visual": "satellite map",
       "map": {
         "focus": "Africa",
@@ -25,7 +25,7 @@
         ],
         "color": "red"
       },
-      "label": "BET YOU DIDN'T KNOW",
+      "label": "TRUE STORY",
       "card": "",
       "keywords": [
         "bet"

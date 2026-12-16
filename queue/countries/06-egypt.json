@@ -15,7 +15,7 @@
   "headline": "The *longest* world record",
   "scenes": [
     {
-      "narration": "I bet you can't guess what held the world's height record for 4,000 years.",
+      "narration": "One building held the world's height record for almost 4,000 years.",
       "visual": "satellite map",
       "map": {
         "focus": "Egypt",
@@ -24,14 +24,14 @@
         ],
         "color": "yellow"
       },
-      "label": "BET YOU DIDN'T KNOW",
+      "label": "TRUE STORY",
       "card": "the Great Pyramid of Giza at golden hour",
       "keywords": [
         "bet"
       ]
     },
     {
-      "narration": "For almost four thousand years, the tallest structure on Earth stood in Egypt.",
+      "narration": "No tower, castle or cathedral could beat it.",
       "visual": "satellite map",
       "map": {
         "focus": "Egypt",

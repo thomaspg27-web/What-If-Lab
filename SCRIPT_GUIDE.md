@@ -45,6 +45,13 @@ No announced "twist".
   million dollars you didn't know this about the world.", "I bet you didn't know some hippos live
   in the ocean.", "I bet you can't name Africa's biggest country." Max 16 words, about this video's
   topic, then line 2 teases it without giving it away. Vary the wording; don't reuse the last 3 scripts' line 1.
+- **Two more hook formats** (owner, 2026-12-16), rotate all three so the feed doesn't repeat:
+  - *Bold claim + payoff:* line 1 is a bold, true claim ("There's a town of 20,000 people where
+    nobody walks anywhere."), and the last scene pays it off.
+  - *Numbered claim + payoff + credibility:* line 1 promises a count ("3 places on Earth where
+    you'd weigh less."), the video delivers exactly that many, the payoff is the last one, and one
+    line names the source ("NASA satellite data shows...", "A 2024 study in Nature found...").
+  Each still gets the "Wait till the end to see..." line by scene 3.
 - **Line 3 is a retention line** (owner, 2026-12-16), e.g. "Wait till the end to see how.",
   "Wait till the end to see why nobody knows about it." The ending MUST show exactly that thing.
 - So a script is 15 scenes: bait hook, a tease, wait line, then the 12-scene story below.
