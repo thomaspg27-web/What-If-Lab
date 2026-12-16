@@ -36,8 +36,8 @@ video:
   tts: "elevenlabs"              # grok | elevenlabs (needs ELEVENLABS_API_KEY secret; falls back to Grok)
   elevenlabs_voice_id: "DODLEQrClDo8wCz460ld"   # owner's pick 2026-12-15 (was Alan MnXpgT0t34GbXS2z7PH2)
   elevenlabs_model: "eleven_v4"     # the model Alan's ElevenLabs preview uses (multilingual_v2 sounded robotic)
-  elevenlabs_speed: 1.15      # faster than the site preview (1.0); ElevenLabs allows 0.7-1.2
-  voice_tempo: 1.22           # then sped up without changing pitch (eleven_v4 barely follows speed); aim 40-50 s
+  elevenlabs_speed: 1.2       # faster than the site preview (1.0); ElevenLabs allows 0.7-1.2
+  voice_tempo: 1.32           # then sped up without changing pitch (eleven_v4 barely follows speed); aim 40-50 s
   speech_speed: 1.15
   visual_mode: "map"          # map = flying satellite map + country highlights + pop-in cards | images
   photos: "real"              # real = real photos (Wikimedia Commons, Pexels) checked by Grok vision | ai = Grok pictures

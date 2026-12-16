@@ -49,7 +49,7 @@ def _download(url, path, waits=(0, 4, 10)):
     return path
 
 
-def commons(query, min_w=1000, limit=12):
+def commons(query, min_w=2400, limit=12):
     """Real photos from Wikimedia Commons with a free licence, best match first."""
     js = {}
     for wait in (0, 4, 10, 20, 40):  # Wikimedia rate-limits shared IPs; back off and retry
@@ -85,7 +85,7 @@ def commons(query, min_w=1000, limit=12):
     return out
 
 
-def wikipedia_lead(query, min_w=900):
+def wikipedia_lead(query, min_w=2000):
     """The main photo of the Wikipedia article named `query` (e.g. 'Hallstatt', 'Burj Khalifa').
     Only files hosted on Wikimedia Commons are used: Commons holds free-licence files only, while
     files kept on Wikipedia itself are often 'fair use' and not ours to post."""
@@ -126,10 +126,10 @@ def wikipedia_lead(query, min_w=900):
     if credit:
         return []  # CC BY / BY-SA needs a credit line, which the owner doesn't want
     base = "https://upload.wikimedia.org/wikipedia/commons/"
-    if img.get("width", 0) > 1920:  # a standard 1920 px thumbnail instead of the huge original
+    if img.get("width", 0) > 2560:  # a standard 1920 px thumbnail instead of the huge original
         name = path_part.rsplit('/', 1)[-1]
-        src = f"{base}thumb/{path_part}/1920px-{name}"
-        alts = [f"{base}thumb/{path_part}/1280px-{name}"]  # standard size that is almost always cached
+        src = f"{base}thumb/{path_part}/2560px-{name}"
+        alts = [f"{base}thumb/{path_part}/1920px-{name}"]  # standard size that is almost always cached
     else:
         src, alts = base + path_part, []
     return [{"url": src, "alts": alts, "page": page, "title": js.get("title", query), "source": "Wikipedia", "credit": credit}]
@@ -155,9 +155,9 @@ def _thumbs(ii):
     after = url.split("/wikipedia/commons/", 1)[1]
     name = after.rsplit("/", 1)[-1]
     base = "https://upload.wikimedia.org/wikipedia/commons/thumb/" + after
-    if ii.get("width", 0) <= 1920:
+    if ii.get("width", 0) <= 2560:
         return url, []
-    return f"{base}/1920px-{name}", [f"{base}/1280px-{name}"]
+    return f"{base}/2560px-{name}", [f"{base}/1920px-{name}"]
 
 
 def category_files(category, depth=1, min_side=1600, max_cats=8, enough=80):
@@ -232,9 +232,10 @@ def pexels(query, limit=10):
     r = requests.get("https://api.pexels.com/v1/search", headers={"Authorization": key}, timeout=60,
                      params={"query": query, "per_page": limit})
     r.raise_for_status()
-    return [{"url": p["src"].get("large2x") or p["src"]["original"], "page": p.get("url", ""),
-             "title": p.get("alt", ""), "source": "Pexels", "credit": ""}
-            for p in r.json().get("photos", []) if p.get("width", 0) >= 1000]
+    # Owner, 2026-12-16: 4K photos. Pexels originals are mostly 4000-6000 px; take ~4K versions.
+    return [{"url": p["src"]["original"] + "?auto=compress&cs=tinysrgb&w=3840", "alts": [p["src"].get("large2x", "")],
+             "page": p.get("url", ""), "title": p.get("alt", ""), "source": "Pexels", "credit": ""}
+            for p in r.json().get("photos", []) if max(p.get("width", 0), p.get("height", 0)) >= 3000]
 
 
 def looks_right(cfg, path, subject):
@@ -294,7 +295,7 @@ def beauty_score(cfg, path, subject):
         return None
 
 
-def _shrink(path, max_side=1600):
+def _shrink(path, max_side=2560):
     from PIL import Image
     im = Image.open(path).convert("RGB")
     if max(im.size) > max_side:
