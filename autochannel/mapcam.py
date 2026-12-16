@@ -518,7 +518,7 @@ def render(scenes, spans, out_path, card_paths=None, w=1080, h=1920, fps=FPS):
             globe.close()
 
 
-def _globe_frame(world, globe, cam, hls, alpha, route, label, label_t, wait=None):
+def _globe_frame(world, globe, cam, hls, alpha, route, label, label_t, wait=None, reuse=False):
     """One 3D globe frame with the same overlays as the flat map (label, vignette, credit)."""
     hl = []
     if hls and alpha > 0:
@@ -529,7 +529,12 @@ def _globe_frame(world, globe, cam, hls, alpha, route, label, label_t, wait=None
     rt = None
     if route:
         rt = (route[0], route[1], route[2], route[3], (255, 214, 60))
-    img = globe.frame(cam[0], cam[1], cam[2], route=rt, highlights=hl, wait=wait).convert("RGBA")
+    if reuse and getattr(globe, "_last", None) is not None:
+        raw = globe._last  # 3D drawn at 15 fps (CPU-only renderer); text and photos still move at 30
+    else:
+        raw = grade(globe.frame(cam[0], cam[1], cam[2], route=rt, highlights=hl, wait=wait))
+        globe._last = raw
+    img = raw.convert("RGBA")
     img = Image.alpha_composite(img, world._vignette())
     if label and label_t is not None:
         img = world._label(img, label, label_t)
@@ -656,7 +661,8 @@ def _render(scenes, spans, out_path, card_paths, w, h, fps, globe):
                 img = Image.new("RGB", (w, h))
             elif globe is not None:
                 img = _globe_frame(world, globe, cam, hls[si], alpha, rt, label, label_t,
-                                   wait=2500 if tau < 1.5 / fps else None)
+                                   wait=2500 if tau < 1.5 / fps else None,
+                                   reuse=(f % 2 == 1 and tau >= 1.5 / fps))
             else:
                 img = world.frame(cam, hls[si], alpha, label, label_t, fx=fx, fx_t=fx_t, fx_dur=dur - T, route=rt)
             if photo_at is not None and tau >= photo_at:

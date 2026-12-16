@@ -32,6 +32,9 @@ globe.depthTestAgainstTerrain = false;
 globe.maximumScreenSpaceError = 1.5;      // sharper tiles
 globe.tileCacheSize = 400;
 scene.fog.enabled = true;
+scene.fog.density = 0.6e-4;                 // less haze when tilted
+if (scene.atmosphere) { scene.atmosphere.brightnessShift = -0.18; scene.atmosphere.saturationShift = 0.12; }
+globe.atmosphereLightIntensity = 6.0;
 scene.verticalExaggeration = 1.4;
 scene.screenSpaceCameraController.enableInputs = false;
 window.__errors = [];
