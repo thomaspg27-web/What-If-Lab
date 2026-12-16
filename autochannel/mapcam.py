@@ -600,6 +600,7 @@ def _render(scenes, spans, out_path, card_paths, w, h, fps, globe):
     if card_paths and card_paths[0] and os.path.exists(card_paths[0]) and not card_paths[0].endswith(".mp4"):
         hero = _hero(card_paths[0], w, h)
     si = 0
+    _t0 = time.time()
     for f in range(n):
         t = f / fps
         while si < len(spans) - 1 and t >= spans[si][1]:
@@ -661,6 +662,8 @@ def _render(scenes, spans, out_path, card_paths, w, h, fps, globe):
             if photo_at is not None and tau >= photo_at:
                 img = _cutaway(img, cards[si], tau - photo_at, en - t, w, h, world, label)
         ff.stdin.write(img.tobytes())
+        if globe is not None and f % 150 == 149:
+            print(f"    3D globe: frame {f + 1}/{n}, {time.time() - _t0:.0f} s so far", flush=True)
     ff.stdin.close()
     if ff.wait() != 0:
         raise RuntimeError("ffmpeg failed while rendering the map track")
