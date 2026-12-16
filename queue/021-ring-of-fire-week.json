@@ -15,7 +15,7 @@
   "headline": "The *Ring of Fire*",
   "scenes": [
     {
-      "narration": "I bet you didn't know the ground under you is moving almost every hour.",
+      "narration": "I bet you didn't know the Earth shook almost 100 times this week.",
       "visual": "satellite map",
       "map": {
         "focus": "World",
@@ -30,7 +30,7 @@
       ]
     },
     {
-      "narration": "Nearly 100 strong earthquakes can hit Earth in a single week.",
+      "narration": "And almost all of them hit the same giant shape on the map.",
       "visual": "satellite map",
       "map": {
         "focus": "World",
