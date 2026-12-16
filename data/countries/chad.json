@@ -1,0 +1,40 @@
+{
+ "country": "Chad",
+ "continent": "Africa",
+ "facts": [
+  {
+   "fact": "Lake Chad has shrunk by about 90% since the 1960s.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  },
+  {
+   "fact": "About 7,000 years ago 'Mega-Chad' may have been larger than today's Caspian Sea.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  },
+  {
+   "fact": "Dust from the Bodele Depression, an old lakebed, crosses the Atlantic and brings phosphorus to the Amazon.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [
+  {
+   "title": "The Lake That Vanished Now Feeds the Amazon",
+   "file": "queue/countries/04-chad.json",
+   "status": "script",
+   "date": "2026-12-14"
+  }
+ ],
+ "idea_title": "What If 90% of a Giant Lake Disappeared?"
+}

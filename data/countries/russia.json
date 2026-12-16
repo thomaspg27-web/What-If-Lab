@@ -1,0 +1,17 @@
+{
+ "country": "Russia",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "Spans 11 time zones.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "What If You Crossed 11 Time Zones by Train?"
+}

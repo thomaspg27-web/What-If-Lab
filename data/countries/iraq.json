@@ -1,0 +1,17 @@
+{
+ "country": "Iraq",
+ "continent": "Asia",
+ "facts": [
+  {
+   "fact": "Mesopotamia here is where writing was invented, about 5,000 years ago.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "Where Writing Was Invented"
+}

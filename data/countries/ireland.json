@@ -1,0 +1,17 @@
+{
+ "country": "Ireland",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "Has no native snakes.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "Why Ireland Has No Snakes"
+}

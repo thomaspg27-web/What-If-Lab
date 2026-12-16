@@ -1,0 +1,33 @@
+{
+ "country": "Austria",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "Its Vienna zoo, opened in 1752, is the oldest operating zoo.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  },
+  {
+   "fact": "Vienna’s Alpine spring water reaches the city through mains up to 180 kilometres long, flowing by gravity alone without a single pump.",
+   "source": "https://www.wien.gv.at/umwelt/wiener-wasser-herkunft",
+   "added": "2026-12-15",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "The roughly 30,000-year-old Venus of Willendorf was carved from oolitic limestone found nowhere near its Lower Austrian discovery site, and the closest match is stone from near Lake Garda in Italy.",
+   "source": "https://www.nature.com/articles/s41598-022-06799-z",
+   "added": "2026-12-15",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "The World's Oldest Zoo"
+}

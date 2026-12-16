@@ -1,0 +1,560 @@
+{
+  "updated": "2026-12-16T03:29:27Z",
+  "run": {
+    "id": "20261216-032619",
+    "mode": "live",
+    "started": "2026-12-16T03:26:19Z",
+    "state": "posted",
+    "topic": "Explosive volcanic eruption found near Challenger Deep, the deepest ever",
+    "title": "A Volcano Exploded at the Bottom of the Ocean",
+    "steps": [
+      {
+        "step": "health",
+        "bot": "ops",
+        "state": "done",
+        "started": "2026-12-16T03:26:19Z",
+        "seconds": 0.1
+      },
+      {
+        "step": "plan",
+        "bot": "mgmt",
+        "state": "done",
+        "started": "2026-12-16T03:26:19Z",
+        "seconds": 0.0
+      },
+      {
+        "step": "news",
+        "bot": "trends",
+        "state": "done",
+        "started": "2026-12-16T03:26:19Z",
+        "seconds": 0.0
+      },
+      {
+        "step": "social",
+        "bot": "trends",
+        "state": "done",
+        "started": "2026-12-16T03:26:19Z",
+        "seconds": 0.0
+      },
+      {
+        "step": "voice",
+        "bot": "video",
+        "state": "done",
+        "started": "2026-12-16T03:26:21Z",
+        "seconds": 12.2
+      },
+      {
+        "step": "visuals",
+        "bot": "video",
+        "state": "done",
+        "started": "2026-12-16T03:26:33Z",
+        "seconds": 103.7
+      },
+      {
+        "step": "edit",
+        "bot": "video",
+        "state": "done",
+        "started": "2026-12-16T03:28:16Z",
+        "seconds": 66.4
+      },
+      {
+        "step": "marketing",
+        "bot": "mkt",
+        "state": "done",
+        "started": "2026-12-16T03:29:23Z",
+        "seconds": 0.0
+      },
+      {
+        "step": "post",
+        "bot": "mkt",
+        "state": "done",
+        "started": "2026-12-16T03:29:23Z",
+        "seconds": 3.7
+      }
+    ],
+    "ended": "2026-12-16T03:29:27Z",
+    "seconds": 188,
+    "summary": "A Volcano Exploded at the Bottom of the Ocean"
+  },
+  "bots": {
+    "ceo": {
+      "name": "CEO",
+      "role": "Runs the company, sets each video's brief, final sign-off",
+      "state": "idle",
+      "doing": "",
+      "last": "Good work, team. See you next slot.",
+      "done": 0
+    },
+    "ops": {
+      "name": "Operations",
+      "role": "Keeps every bot flowing evenly: health, timing, hand-offs",
+      "state": "idle",
+      "doing": "",
+      "last": "Run took 186 s of work. Slowest hand-off: visuals (104 s).",
+      "done": 12
+    },
+    "mgmt": {
+      "name": "Management",
+      "role": "Queue, budget, schedule and owner commands",
+      "state": "idle",
+      "doing": "",
+      "last": "Budget OK: about $0.17 for this video.",
+      "done": 12
+    },
+    "trends": {
+      "name": "Trends",
+      "role": "World news channels, Earth monitors, YouTube/TikTok/Instagram trends, conspiracy theories",
+      "state": "idle",
+      "doing": "",
+      "last": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends",
+      "done": 27
+    },
+    "video": {
+      "name": "Video Dev",
+      "role": "Script, fact check, voice, maps and edit",
+      "state": "idle",
+      "doing": "",
+      "last": "Video cut: 38 seconds. Marketing, it's yours.",
+      "done": 34
+    },
+    "mkt": {
+      "name": "Marketing",
+      "role": "Titles, hashtags, captions and posting",
+      "state": "idle",
+      "doing": "",
+      "last": "Live on youtube, tiktok, instagram.",
+      "done": 16
+    }
+  },
+  "runs": [
+    {
+      "id": "20261214-052335",
+      "mode": "test (no posting)",
+      "started": "2026-12-14T05:23:35Z",
+      "ended": "2026-12-14T05:28:48Z",
+      "state": "done",
+      "topic": "What if aliens invaded Earth",
+      "title": "What If Aliens Invaded Earth?",
+      "seconds": 313,
+      "summary": "What If Aliens Invaded Earth?"
+    },
+    {
+      "id": "20261214-055205",
+      "mode": "test (no posting)",
+      "started": "2026-12-14T05:52:05Z",
+      "ended": "2026-12-14T05:57:13Z",
+      "state": "done",
+      "topic": "What if aliens invaded Earth",
+      "title": "What If Aliens Invaded and Met Our Microbes?",
+      "seconds": 308,
+      "summary": "What If Aliens Invaded and Met Our Microbes?"
+    },
+    {
+      "id": "20261214-055849",
+      "mode": "test (no posting)",
+      "started": "2026-12-14T05:58:49Z",
+      "ended": "2026-12-14T06:05:05Z",
+      "state": "done",
+      "topic": "What if aliens invaded Earth",
+      "title": "What If Aliens Invaded Earth?",
+      "seconds": 376,
+      "summary": "What If Aliens Invaded Earth?"
+    },
+    {
+      "id": "20261214-063338",
+      "mode": "test (no posting)",
+      "started": "2026-12-14T06:33:38Z",
+      "ended": "2026-12-14T06:39:38Z",
+      "state": "done",
+      "topic": "Gabon's rainforest and the natural nuclear reactor at Oklo",
+      "title": "Earth Built a Nuclear Reactor 2 Billion Years Ago",
+      "seconds": 360,
+      "summary": "Earth Built a Nuclear Reactor 2 Billion Years Ago"
+    },
+    {
+      "id": "20261215-024456",
+      "mode": "test (no posting)",
+      "started": "2026-12-15T02:44:56Z",
+      "ended": "2026-12-15T02:52:13Z",
+      "state": "done",
+      "topic": "The coelacanth, the fish back from extinction, found in the Comoros",
+      "title": "The Fish That Was Extinct for 66 Million Years",
+      "seconds": 437,
+      "summary": "The Fish That Was Extinct for 66 Million Years"
+    },
+    {
+      "id": "20261215-025949",
+      "mode": "live",
+      "started": "2026-12-15T02:59:49Z",
+      "ended": "2026-12-15T03:05:57Z",
+      "state": "posted",
+      "topic": "Gabon's rainforest and the natural nuclear reactor at Oklo",
+      "title": "Earth Built a Nuclear Reactor 2 Billion Years Ago",
+      "seconds": 368,
+      "summary": "Earth Built a Nuclear Reactor 2 Billion Years Ago"
+    },
+    {
+      "id": "20261215-061540",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-15T06:15:40Z",
+      "ended": "2026-12-15T06:17:59Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 139,
+      "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261215-102110",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-15T10:21:10Z",
+      "ended": "2026-12-15T10:23:40Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 150,
+      "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261215-142315",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-15T14:23:15Z",
+      "ended": "2026-12-15T14:26:16Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 181,
+      "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261215-163734",
+      "mode": "live",
+      "started": "2026-12-15T16:37:34Z",
+      "ended": "2026-12-15T16:44:55Z",
+      "state": "posted",
+      "topic": "What if Kilauea's lava fountains never stopped (Episode 58, Hawaii hotspot)",
+      "title": "What If Hawaii's Volcano Never Stopped Erupting?",
+      "seconds": 441,
+      "summary": "What If Hawaii's Volcano Never Stopped Erupting?"
+    },
+    {
+      "id": "20261215-195137",
+      "mode": "live",
+      "started": "2026-12-15T19:51:37Z",
+      "ended": "2026-12-15T19:58:24Z",
+      "state": "posted",
+      "topic": "The record 2026 Super El Nino and what it does to the planet",
+      "title": "The Pacific Just Broke Its All-Time Heat Record",
+      "seconds": 407,
+      "summary": "The Pacific Just Broke Its All-Time Heat Record"
+    },
+    {
+      "id": "20261215-203334",
+      "mode": "live",
+      "started": "2026-12-15T20:33:34Z",
+      "ended": "2026-12-15T20:58:38Z",
+      "state": "failed",
+      "topic": "Iwo Jima's 2026 eruption added 125 acres of new land",
+      "title": "A Volcano Just Made Iwo Jima Bigger",
+      "seconds": 1504,
+      "summary": "posting failed: Upload-Post failed (429): {'success': False, 'message': 'This upload (2 platforms) would exceed your monthly limit of 10"
+    },
+    {
+      "id": "20261216-024138",
+      "mode": "live",
+      "started": "2026-12-16T02:41:38Z",
+      "ended": "2026-12-16T03:07:05Z",
+      "state": "posted",
+      "topic": "Iwo Jima's 2026 eruption added 125 acres of new land",
+      "title": "A Volcano Just Made Iwo Jima Bigger",
+      "seconds": 1527,
+      "summary": "A Volcano Just Made Iwo Jima Bigger"
+    },
+    {
+      "id": "20261216-032619",
+      "mode": "live",
+      "started": "2026-12-16T03:26:19Z",
+      "ended": "2026-12-16T03:29:27Z",
+      "state": "posted",
+      "topic": "Explosive volcanic eruption found near Challenger Deep, the deepest ever",
+      "title": "A Volcano Exploded at the Bottom of the Ocean",
+      "seconds": 188,
+      "summary": "A Volcano Exploded at the Bottom of the Ocean"
+    }
+  ],
+  "health": {
+    "checked": "2026-12-16T03:26:19Z",
+    "ok": [
+      "keys",
+      "ffmpeg"
+    ],
+    "issues": [],
+    "queue": 13,
+    "recent_failures": 1,
+    "score": 90
+  },
+  "news": [
+    {
+      "title": "M5.1 earthquake, 238 km W of Adak, Alaska",
+      "score": 28.4,
+      "region": "Alaska",
+      "sources": [
+        "USGS"
+      ],
+      "lat": 51.6345,
+      "lon": 179.9356,
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg",
+      "kind": "monitor"
+    },
+    {
+      "title": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
+      "score": 24,
+      "region": "",
+      "sources": [
+        "ScienceDaily Earth"
+      ],
+      "lat": null,
+      "lon": null,
+      "link": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+      "kind": "news site"
+    },
+    {
+      "title": "Earth's core may be leaking a 4.5-billion-year-old secret",
+      "score": 24,
+      "region": "Hawaii",
+      "sources": [
+        "ScienceDaily Earth"
+      ],
+      "lat": 20,
+      "lon": -156,
+      "link": "https://www.sciencedaily.com/releases/2026/11/261123005336.htm",
+      "kind": "news site"
+    },
+    {
+      "title": "King tides are returning to California for Christmas\u2014how El Ni\u00f1o, storms and sea level rise can worsen flooding",
+      "score": 23,
+      "region": "California",
+      "sources": [
+        "Phys.org Earth"
+      ],
+      "lat": 37,
+      "lon": -120,
+      "link": "https://phys.org/news/2026-12-king-tides-california-christmas-el.html",
+      "kind": "news site"
+    },
+    {
+      "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 609 .",
+      "score": 21,
+      "region": "Pacific",
+      "sources": [
+        "GDACS alerts"
+      ],
+      "lat": 0,
+      "lon": -160,
+      "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
+      "kind": "monitor"
+    },
+    {
+      "title": "Space weather alert: Geomagnetic K-index of 4",
+      "score": 20,
+      "region": "",
+      "sources": [
+        "NOAA SWPC"
+      ],
+      "lat": null,
+      "lon": null,
+      "link": "https://www.swpc.noaa.gov/",
+      "kind": "monitor"
+    },
+    {
+      "title": "Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km.",
+      "score": 18,
+      "region": "Japan",
+      "sources": [
+        "GDACS alerts",
+        "USGS"
+      ],
+      "lat": 36,
+      "lon": 138,
+      "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582816",
+      "kind": "monitor"
+    },
+    {
+      "title": "Earth's next ice age may have already begun. Global warming stopped it",
+      "score": 17,
+      "region": "Arctic",
+      "sources": [
+        "ScienceDaily Earth"
+      ],
+      "lat": 80,
+      "lon": 0,
+      "link": "https://www.sciencedaily.com/releases/2026/11/261123005350.htm",
+      "kind": "news site"
+    },
+    {
+      "title": "Antarctica\u2019s ice cliffs are collapsing faster than expected, but there\u2019s a twist",
+      "score": 15,
+      "region": "Antarctica",
+      "sources": [
+        "ScienceDaily Earth"
+      ],
+      "lat": -80,
+      "lon": 0,
+      "link": "https://www.sciencedaily.com/releases/2026/11/261117033925.htm",
+      "kind": "news site"
+    },
+    {
+      "title": "NASA warns this year's Monster El Ni\u00f1o could be even bigger than legendary 1997 event",
+      "score": 15,
+      "region": "",
+      "sources": [
+        "ScienceDaily Earth"
+      ],
+      "lat": null,
+      "lon": null,
+      "link": "https://www.sciencedaily.com/releases/2026/11/261114202227.htm",
+      "kind": "news site"
+    },
+    {
+      "title": "Signs of a huge historic earthquake are disappearing on islands off the Chilean coast",
+      "score": 15,
+      "region": "Chile",
+      "sources": [
+        "Phys.org Earth"
+      ],
+      "lat": -33,
+      "lon": -71,
+      "link": "https://phys.org/news/2026-12-huge-historic-earthquake-islands-chilean.html",
+      "kind": "news site"
+    },
+    {
+      "title": "Cyclones Spinning in Opposite Directions",
+      "score": 14,
+      "region": "India",
+      "sources": [
+        "NASA"
+      ],
+      "lat": 21,
+      "lon": 78,
+      "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+      "kind": "news site"
+    }
+  ],
+  "news_sources": {
+    "Al Jazeera English": 15,
+    "DW News": 15,
+    "France 24 English": 15,
+    "Sky News": 15,
+    "WION": 15,
+    "ABC News Australia": 15,
+    "NBC News": 15,
+    "CBS News": 15,
+    "BBC World": 25,
+    "BBC Science": 25,
+    "Al Jazeera": 25,
+    "NPR World": 10,
+    "DW": 25,
+    "Guardian World": 25,
+    "Guardian Environment": 25,
+    "NASA": 10,
+    "ScienceDaily Earth": 25,
+    "Phys.org Earth": 25,
+    "GDACS alerts": 25,
+    "USGS": 117,
+    "NASA EONET": 13,
+    "NOAA SWPC": 8
+  },
+  "social": {
+    "youtube": [],
+    "tiktok_instagram": [
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "Geminid meteor shower peak",
+        "why": "TikTok\u2019s Meteor Dec 2026 and Astro Space pages, both updated 14 Dec 2026, are full of peak-night clips, including a \u201cTONIGHT (Dec 13-14) is the best meteor shower\u201d Geminids explainer listed at 2.1M views.",
+        "whatif": "What if every bright streak you saw on 13\u201314 Dec was a chip of asteroid 3200 Phaethon \u2014 and one the size of a bus hit a city instead of burning up at 35 km/s?"
+      },
+      {
+        "platform": "TikTok",
+        "type": "format",
+        "name": "Earth-to-multiverse zoom-out",
+        "why": "TikTok\u2019s Earth Zoom Out discover page, updated 14 Dec 2026, lists She Gleam\u2019s \u201cZoom Out from Earth to the Multiverse\u201d at 6.3M views and a Space Videos zoom edit at 1.6M.",
+        "whatif": "What if the zoom didn\u2019t stop at the Milky Way \u2014 how many countries, storms and gold vaults fit inside one pixel before the next galaxy appears?"
+      },
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "Roman Space Telescope first images",
+        "why": "On TikTok\u2019s Astro Space page updated 14 Dec 2026, ASTRO ALEXANDRA\u2019s \u201cNASA released the first seven images from the Roman Space Telescope\u201d clip is listed at 1.6M views, a week after the 7 Dec unveiling.",
+        "whatif": "What if Roman\u2019s 300-megapixel camera, which needs half a million 4K screens to show one frame, had been aimed at Earth instead of Carina?"
+      },
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "Gansu earthquake, 62 dead",
+        "why": "TikTok\u2019s #earthquakes tag, updated 14 Dec 2026, is carrying same-day clips of the shallow Huining quake (China M5.8 / USGS M5.4) that killed 62 people and flattened mud-brick villages in snow.",
+        "whatif": "What if a magnitude 5.8 hit 10 km under your city at \u221215\u00b0C \u2014 which walls fail in under 30 seconds, and why did this one kill dozens while bigger quakes often don\u2019t?"
+      },
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "Astronomical telescopes search spike",
+        "why": "TokConnect\u2019s 15 Dec 2026 pull of TikTok Creator Search Insights shows \u201castronomical telescopes and observatories\u201d at 6.4M pooled searches, up more than 1,000% in seven days, with no videos listed.",
+        "whatif": "What if the telescope everyone is searching for could see the Roman images from a backyard \u2014 how many light-years of detail are you actually missing?"
+      },
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "15 December meteor-impact rumor",
+        "why": "TikTok\u2019s Meteor Dec 2026 page, updated 14 Dec 2026, includes creators debunking a viral claim that a meteorite would hit Earth on 15 Dec 2026, noting NASA lists no significant impact risk that day.",
+        "whatif": "What if that \u201cimpact tomorrow\u201d post were real \u2014 how many hours of warning would the planet actually get, and which map would light up first?"
+      },
+      {
+        "platform": "TikTok",
+        "type": "format",
+        "name": "Earth Update patch-notes meme",
+        "why": "TikTok\u2019s Earth Update meme page, updated 7 Dec 2026, shows \u201cnew 2026 earth update\u201d and patch-note edits listed at 1.5M views, framing real events as game buffs and nerfs.",
+        "whatif": "What if Earth shipped a December patch \u2014 polar-vortex nerf, El Ni\u00f1o buff, new quasi-moon \u2014 and you had to survive the changelog with real numbers?"
+      },
+      {
+        "platform": "TikTok",
+        "type": "sound",
+        "name": "Through the shake of an earthquake",
+        "why": "TikTok\u2019s earthquake-dance discover page, updated 14 Dec 2026, shows Kinlee Weaver\u2019s \u201cThrough the SHAKE of an Earthquake\u201d at 271.2K views as creators copy the \u201cI would never fall\u201d sound.",
+        "whatif": "What if that dance shake was a real M5.8 \u2014 how many seconds of motion separate a viral step from a village of collapsed houses?"
+      },
+      {
+        "platform": "Instagram",
+        "type": "hashtag",
+        "name": "#physics",
+        "why": "Virlo\u2019s Instagram hashtag table dated 15 Dec 2026 counts #physics on 351 Reels and 73.1M views in seven days, up 71% from the week before, one of the fastest-rising tags.",
+        "whatif": "What if one physics law ran the whole planet \u2014 how a 35 km/s meteor, a 10 km quake and a palace of gold are the same equation at different scales?"
+      },
+      {
+        "platform": "Instagram",
+        "type": "hashtag",
+        "name": "#simulation",
+        "why": "Virlo\u2019s 15 Dec 2026 Instagram ranking shows #simulation on 386 Reels and 45M views in seven days, up 89% week over week, the second-fastest riser on the list.",
+        "whatif": "What if you could scrub a satellite simulation of this week \u2014 Gansu at 05:13, Geminids at 14:00 UTC, Florida under an El Ni\u00f1o jet \u2014 and pause on the one frame nobody posted?"
+      },
+      {
+        "platform": "Instagram",
+        "type": "hashtag",
+        "name": "#oddlysatisfying",
+        "why": "Virlo\u2019s week-to-15-Dec-2026 count puts #oddlysatisfying on 395 Reels and 76.7M views, up 43% versus the prior week, a format science loops already ride.",
+        "whatif": "What if the satisfying loop was real satellite data \u2014 ice retreating, a lava fountain, or a gold vault door cycling \u2014 and the last frame was the number that breaks the calm?"
+      },
+      {
+        "platform": "Instagram",
+        "type": "topic",
+        "name": "AI dwarf planet while hunting Planet Nine",
+        "why": "The Guardian (9 Dec 2026) and Smithsonian (15 Dec 2026) report that Claude, asked to find Planet Nine, surfaced candidate Tess TNO-2 \u2014 about 700\u2013900 km across \u2014 in public TESS data in five hours; WION posted a vertical cut the same day.",
+        "whatif": "What if the AI had actually found Planet Nine instead of a third-of-Pluto dwarf \u2014 how would every country\u2019s night sky, and every \u201cninth planet\u201d conspiracy, have to be redrawn?"
+      }
+    ],
+    "notes": {
+      "YouTube": "no YOUTUBE_API_KEY (free from Google Cloud), skipped",
+      "TikTok + Instagram": "16 trends"
+    }
+  }
+}

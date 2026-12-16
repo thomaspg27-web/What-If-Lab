@@ -1,0 +1,429 @@
+{
+ "board": [
+  {
+   "title": "M5.1 earthquake, 238 km W of Adak, Alaska",
+   "text": "tsunami alert",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg",
+   "lat": 51.6345,
+   "lon": 179.9356,
+   "when": "2026-12-11T13:20:00.264000+00:00",
+   "boost": 8.399999999999999,
+   "score": 28.4,
+   "avoid": [],
+   "region": "Alaska",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
+   "text": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are generally considered unfavorable for magma formation.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+   "when": "Wed, 09 Dec 2026 22:10:07 EST",
+   "score": 24,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Earth's core may be leaking a 4.5-billion-year-old secret",
+   "text": "Scientists have discovered an unusual carbon signature in Hawaiian volcanic rocks that suggests some of Earth's carbon originated in ancient meteorites and later escaped from deep within the planet's core. The discovery raises an astonishing possibility: Carbon essential to life may have traveled from space to Earth's depths before emerging through volcanoes billions of years later.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261123005336.htm",
+   "when": "Mon, 23 Nov 2026 00:53:36 EST",
+   "score": 24,
+   "avoid": [],
+   "region": "Hawaii",
+   "lat": 20,
+   "lon": -156,
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "King tides are returning to California for Christmas\u2014how El Ni\u00f1o, storms and sea level rise can worsen flooding",
+   "text": "The king tides that swamped the California coast in November 2026 broke records at tide gauges as they flooded coastal streets and homes and battered piers and seawalls. Now, another round is on the way Dec. 23\u201325, and a third is coming Jan. 21\u201322, 2027.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-king-tides-california-christmas-el.html",
+   "when": "Tue, 15 Dec 2026 16:50:04 EST",
+   "score": 23,
+   "avoid": [],
+   "region": "California",
+   "lat": 37,
+   "lon": -120,
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 609 .",
+   "text": "From 11/12/2026 to 15/12/2026, a Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h) YANI-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 609 .",
+   "source": "GDACS alerts",
+   "kind": "monitor",
+   "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
+   "when": "Fri, 11 Dec 2026 20:21:00 GMT",
+   "score": 21,
+   "avoid": [],
+   "region": "Pacific",
+   "lat": 0,
+   "lon": -160,
+   "sources": [
+    "GDACS alerts"
+   ]
+  },
+  {
+   "title": "Space weather alert: Geomagnetic K-index of 4",
+   "text": "solar storm geomagnetic",
+   "source": "NOAA SWPC",
+   "kind": "monitor",
+   "link": "https://www.swpc.noaa.gov/",
+   "when": "2026-12-15 12:00:09.857",
+   "boost": 0,
+   "score": 20,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "NOAA SWPC"
+   ]
+  },
+  {
+   "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+   "text": "Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia  Tropical Cyclone Bertrand has emerged as something of a meteorological oddity in the Indian Ocean, becoming the northernmost major tropical cyclone ever recorded in the southern hemisphere. On Monday, it was just over 500km (310 miles) south of the equator. This is unusual as",
+   "source": "Guardian World",
+   "kind": "news site",
+   "link": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+   "when": "Fri, 11 Dec 2026 09:37:53 GMT",
+   "score": 18,
+   "avoid": [],
+   "region": "India",
+   "lat": 21,
+   "lon": 78,
+   "sources": [
+    "Guardian World"
+   ]
+  },
+  {
+   "title": "Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km.",
+   "text": "On 12/16/2026 1:00:47 AM, an earthquake occurred in Bonin Islands, Japan Region potentially affecting No people affected in 100km. The earthquake had Magnitude 5.7M, Depth:550.078km.",
+   "source": "GDACS alerts",
+   "kind": "monitor",
+   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582816",
+   "when": "Wed, 16 Dec 2026 01:12:49 GMT",
+   "score": 18,
+   "avoid": [],
+   "region": "Japan",
+   "lat": 36,
+   "lon": 138,
+   "sources": [
+    "GDACS alerts",
+    "USGS"
+   ]
+  },
+  {
+   "title": "Earth's next ice age may have already begun. Global warming stopped it",
+   "text": "Scientists have uncovered surprising evidence that Earth\u2019s next ice age may have already begun, only to be stopped by global warming. By studying ancient plants preserved beneath the Barnes Ice Cap in the Canadian Arctic, researchers discovered that the remnants of a massive ice sheet began expanding again about 2,000 years ago, signaling the possible start of a new glacial period. But by the 1960",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261123005350.htm",
+   "when": "Tue, 24 Nov 2026 04:29:15 EST",
+   "score": 17,
+   "avoid": [],
+   "region": "Arctic",
+   "lat": 80,
+   "lon": 0,
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Antarctica\u2019s ice cliffs are collapsing faster than expected, but there\u2019s a twist",
+   "text": "A surprising new study suggests Antarctica's towering ice cliffs may be less vulnerable to catastrophic collapse than scientists once feared. After tracking more than 15,000 ice cliffs, researchers discovered that even the tallest cliffs, which can collapse at alarming speeds, often stabilize rather than triggering an unstoppable chain reaction. Underwater ridges, surrounding water, and broken ice",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261117033925.htm",
+   "when": "Thu, 19 Nov 2026 04:51:15 EST",
+   "score": 15,
+   "avoid": [],
+   "region": "Antarctica",
+   "lat": -80,
+   "lon": 0,
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "NASA warns this year's Monster El Ni\u00f1o could be even bigger than legendary 1997 event",
+   "text": "NASA scientists warn that the rapidly intensifying 2026 El Ni\u00f1o could surpass the historic 1997-98 event, which triggered devastating weather extremes around the world. Satellite data reveal striking similarities between the two, raising the possibility of major rainfall and flooding this winter, although the exact impacts remain uncertain.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261114202227.htm",
+   "when": "Sun, 15 Nov 2026 08:53:25 EST",
+   "score": 15,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Signs of a huge historic earthquake are disappearing on islands off the Chilean coast",
+   "text": "The 1960 Chile earthquake is the largest earthquake ever recorded by instruments. The magnitude 9.5 megathrust event led to meter-scale deformation of the Earth's crust, in some cases raising offshore islands out of the ocean by nearly 6 meters (20 feet).",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-huge-historic-earthquake-islands-chilean.html",
+   "when": "Tue, 15 Dec 2026 19:20:04 EST",
+   "score": 15,
+   "avoid": [],
+   "region": "Chile",
+   "lat": -33,
+   "lon": -71,
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "Cyclones Spinning in Opposite Directions",
+   "text": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. Learn more. Text credit: NASA/Kathryn [&#8230;]",
+   "source": "NASA",
+   "kind": "news site",
+   "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+   "when": "Mon, 14 Dec 2026 19:08:48 +0000",
+   "score": 14,
+   "avoid": [],
+   "region": "India",
+   "lat": 21,
+   "lon": 78,
+   "sources": [
+    "NASA"
+   ]
+  },
+  {
+   "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
+   "text": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away. Simulations suggest that passing seismic waves can increase fluid pressure inside geological faults, gradually weakening them without directly causing a rupture. This vulnerability can persist long after the waves have passed, potentially explaining mysterious delayed e",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
+   "when": "Wed, 09 Dec 2026 07:31:22 EST",
+   "score": 14,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Facing extinction, the world\u2019s largest sea turtle is making a surprising move",
+   "text": "The world\u2019s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador\u2019s cooler coastline, where researchers have recorded unprecedented nesting activity and promising hatching rates. The discovery offers a rare glimmer of hope for a critically endangered population that has declined by more than 90% since the 1980s.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+   "when": "Fri, 27 Nov 2026 23:03:17 EST",
+   "score": 14,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Heat with reach: How, exactly, can an El Ni\u00f1o in the Pacific Ocean drive drought in Australia?",
+   "text": "Right now, a powerful El Ni\u00f1o is in effect across the tropical Pacific Ocean. Extreme weather has followed across much of the world.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-el-nio-pacific-ocean-drought.html",
+   "when": "Tue, 15 Dec 2026 18:50:01 EST",
+   "score": 14,
+   "avoid": [],
+   "region": "Australia",
+   "lat": -25,
+   "lon": 134,
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "M5.4 earthquake, 73 km ENE of Dingxi, China",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
+   "lat": 35.8443,
+   "lon": 105.3684,
+   "when": "2026-12-13T21:13:20.947000+00:00",
+   "boost": 3.6000000000000014,
+   "score": 13.6,
+   "avoid": [],
+   "region": "China",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.3 earthquake, 24 km NW of Norsup, Vanuatu",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1",
+   "lat": -15.9244,
+   "lon": 167.218,
+   "when": "2026-12-15T19:12:27.705000+00:00",
+   "boost": 3.1999999999999993,
+   "score": 13.2,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.3 earthquake, 268 km SSE of Tabiauan, Philippines",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh77",
+   "lat": 3.8238,
+   "lon": 122.9091,
+   "when": "2026-12-09T11:07:18.213000+00:00",
+   "boost": 3.1999999999999993,
+   "score": 13.2,
+   "avoid": [],
+   "region": "Philippines",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "Raoni: Tireless defender of the Amazon dies aged 94 \u2022 FRANCE 24 English",
+   "text": "Raoni: Tireless defender of the Amazon dies aged 94 \u2022 FRANCE 24 English \n    \n    \n    \ud83c\udf33 Raoni Metuktire, the legendary Indigenous leader and tireless defender of the Amazon rainforest, has died aged 94.\n\nFor decades, he fought to protect Indigenous lands and traditions, bringing the fight against deforestation to the world stage.\n\nHis legacy lives on in the fight to preserve the Amazon. \ud83c\udf0e\n\n#Raoni",
+   "source": "France 24 English",
+   "kind": "news channel",
+   "link": "https://www.youtube.com/shorts/nbMLQI30bqo",
+   "when": "2026-12-15T16:31:10+00:00",
+   "score": 13,
+   "avoid": [],
+   "region": "Amazon",
+   "lat": -4,
+   "lon": -62,
+   "sources": [
+    "France 24 English"
+   ]
+  },
+  {
+   "title": "Tropical Cyclone Yani (Severe Storms)",
+   "text": "Severe Storms",
+   "source": "NASA EONET",
+   "kind": "monitor",
+   "link": "https://www.metoc.navy.mil/jtwc/products/sh0727.tcw",
+   "lon": -165.5,
+   "lat": -11.8,
+   "when": "2026-12-15T18:00:00Z",
+   "boost": 3,
+   "score": 13,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "NASA EONET"
+   ]
+  },
+  {
+   "title": "M5.2 earthquake, 77 km ENE of Hihifo, Tonga",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m",
+   "lat": -15.6923,
+   "lon": -173.1255,
+   "when": "2026-12-14T02:09:23.581000+00:00",
+   "boost": 2.8000000000000007,
+   "score": 12.8,
+   "avoid": [],
+   "region": "Tonga",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.2 earthquake, 129 km ENE of Moc\u00edmboa, Mozambique",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u9",
+   "lat": -10.8544,
+   "lon": 41.4425,
+   "when": "2026-12-12T11:17:20.823000+00:00",
+   "boost": 2.8000000000000007,
+   "score": 12.8,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.2 earthquake, 8 km NNW of Minto, Alaska",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
+   "lat": 65.228,
+   "lon": -149.4,
+   "when": "2026-12-11T05:00:44.616000+00:00",
+   "boost": 2.8000000000000007,
+   "score": 12.8,
+   "avoid": [],
+   "region": "Alaska",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.1 earthquake, 108 km WNW of Gizo, Solomon Islands",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u639",
+   "lat": -7.5759,
+   "lon": 156.0153,
+   "when": "2026-12-14T04:55:58.474000+00:00",
+   "boost": 2.3999999999999986,
+   "score": 12.4,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "USGS"
+   ]
+  }
+ ],
+ "counts": {
+  "Al Jazeera English": 15,
+  "DW News": 15,
+  "France 24 English": 15,
+  "Sky News": 15,
+  "WION": 15,
+  "ABC News Australia": 15,
+  "NBC News": 15,
+  "CBS News": 15,
+  "BBC World": 25,
+  "BBC Science": 25,
+  "Al Jazeera": 25,
+  "NPR World": 10,
+  "DW": 25,
+  "Guardian World": 25,
+  "Guardian Environment": 25,
+  "NASA": 10,
+  "ScienceDaily Earth": 25,
+  "Phys.org Earth": 25,
+  "GDACS alerts": 25,
+  "USGS": 116,
+  "NASA EONET": 13,
+  "NOAA SWPC": 8
+ }
+}
