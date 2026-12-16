@@ -1,80 +1,80 @@
 {
-  "updated": "2026-12-16T06:54:28Z",
+  "updated": "2026-12-16T09:40:55Z",
   "run": {
-    "id": "20261216-064712",
+    "id": "20261216-093125",
     "mode": "live",
-    "started": "2026-12-16T06:47:12Z",
+    "started": "2026-12-16T09:31:25Z",
     "state": "posted",
-    "topic": "Twin cyclones Kaani and Bertrand spun in opposite directions across the equator",
-    "title": "Two Cyclones Spun in Opposite Directions",
+    "topic": "2026 Arctic Report Card: record greening and the first extensively corrosive ocean basin",
+    "title": "The Arctic Just Turned Green",
     "steps": [
       {
         "step": "health",
         "bot": "ops",
         "state": "done",
-        "started": "2026-12-16T06:47:12Z",
-        "seconds": 0.3
+        "started": "2026-12-16T09:31:25Z",
+        "seconds": 0.4
       },
       {
         "step": "plan",
         "bot": "mgmt",
         "state": "done",
-        "started": "2026-12-16T06:47:13Z",
+        "started": "2026-12-16T09:31:25Z",
         "seconds": 0.0
       },
       {
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-16T06:47:13Z",
+        "started": "2026-12-16T09:31:25Z",
         "seconds": 0.0
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-16T06:47:13Z",
+        "started": "2026-12-16T09:31:26Z",
         "seconds": 0.0
       },
       {
         "step": "voice",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-16T06:47:14Z",
-        "seconds": 20.9
+        "started": "2026-12-16T09:31:27Z",
+        "seconds": 21.8
       },
       {
         "step": "visuals",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-16T06:47:35Z",
-        "seconds": 0.5
+        "started": "2026-12-16T09:31:49Z",
+        "seconds": 91.4
       },
       {
         "step": "edit",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-16T06:47:35Z",
-        "seconds": 387.0
+        "started": "2026-12-16T09:33:21Z",
+        "seconds": 431.6
       },
       {
         "step": "marketing",
         "bot": "mkt",
         "state": "done",
-        "started": "2026-12-16T06:54:03Z",
+        "started": "2026-12-16T09:40:32Z",
         "seconds": 0.0
       },
       {
         "step": "post",
         "bot": "mkt",
         "state": "done",
-        "started": "2026-12-16T06:54:03Z",
-        "seconds": 25.2
+        "started": "2026-12-16T09:40:32Z",
+        "seconds": 22.9
       }
     ],
-    "ended": "2026-12-16T06:54:28Z",
-    "seconds": 435,
-    "summary": "Two Cyclones Spun in Opposite Directions"
+    "ended": "2026-12-16T09:40:55Z",
+    "seconds": 570,
+    "summary": "The Arctic Just Turned Green"
   },
   "bots": {
     "ceo": {
@@ -90,16 +90,16 @@
       "role": "Keeps every bot flowing evenly: health, timing, hand-offs",
       "state": "idle",
       "doing": "",
-      "last": "Run took 434 s of work. Slowest hand-off: edit (387 s).",
-      "done": 13
+      "last": "Run took 568 s of work. Slowest hand-off: edit (432 s).",
+      "done": 14
     },
     "mgmt": {
       "name": "Management",
       "role": "Queue, budget, schedule and owner commands",
       "state": "idle",
       "doing": "",
-      "last": "Budget OK: about $0.09 for this video.",
-      "done": 13
+      "last": "Budget OK: about $0.21 for this video.",
+      "done": 14
     },
     "trends": {
       "name": "Trends",
@@ -107,15 +107,15 @@
       "state": "idle",
       "doing": "",
       "last": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends",
-      "done": 29
+      "done": 31
     },
     "video": {
       "name": "Video Dev",
       "role": "Script, fact check, voice, maps and edit",
       "state": "idle",
       "doing": "",
-      "last": "Video cut: 55 seconds. Marketing, it's yours.",
-      "done": 37
+      "last": "Video cut: 54 seconds. Marketing, it's yours.",
+      "done": 40
     },
     "mkt": {
       "name": "Marketing",
@@ -123,7 +123,7 @@
       "state": "idle",
       "doing": "",
       "last": "Live on youtube, tiktok, instagram.",
-      "done": 18
+      "done": 20
     }
   },
   "runs": [
@@ -291,10 +291,21 @@
       "title": "Two Cyclones Spun in Opposite Directions",
       "seconds": 435,
       "summary": "Two Cyclones Spun in Opposite Directions"
+    },
+    {
+      "id": "20261216-093125",
+      "mode": "live",
+      "started": "2026-12-16T09:31:25Z",
+      "ended": "2026-12-16T09:40:55Z",
+      "state": "posted",
+      "topic": "2026 Arctic Report Card: record greening and the first extensively corrosive ocean basin",
+      "title": "The Arctic Just Turned Green",
+      "seconds": 570,
+      "summary": "The Arctic Just Turned Green"
     }
   ],
   "health": {
-    "checked": "2026-12-16T06:47:12Z",
+    "checked": "2026-12-16T09:31:25Z",
     "ok": [
       "keys",
       "ffmpeg"
