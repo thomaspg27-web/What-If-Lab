@@ -49,6 +49,25 @@
       ]
     },
     {
+      "narration": "Wait till the end to see how.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          142.2,
+          11.35,
+          14
+        ],
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "WAIT TILL THE END",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "end"
+      ]
+    },
+    {
       "narration": "Deep in the Mariana Trench, the water pressure would crush a car flat.",
       "visual": "satellite map",
       "map": {
