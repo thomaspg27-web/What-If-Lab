@@ -1,0 +1,13 @@
+name: Upload-Post status check
+on:
+  push:
+    branches: [claude/upload-status]
+    paths: [tools/uploadpost_status_ids.txt]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests && python tools/uploadpost_status.py $(cat tools/uploadpost_status_ids.txt)
+        env:
+          UPLOADPOST_API_KEY: ${{ secrets.UPLOADPOST_API_KEY }}
