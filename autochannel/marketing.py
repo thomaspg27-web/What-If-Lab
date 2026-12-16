@@ -55,8 +55,8 @@ def package(cfg, script, team=None):
             desc += "\n\n" + note
             notes.append("added the 'hypothetical' note for a conspiracy topic")
 
-    if script.get("photo_credits") and script["photo_credits"] not in desc:
-        desc += "\n\n" + script["photo_credits"]
+    # Owner, 2026-12-16: no source or credit lines in captions or comments, ever. Only
+    # attribution-free media (public domain / CC0 / Pexels / NASA / our own music) is used.
     follow = m.get("follow_line", "")
     if follow:
         desc = desc.replace(follow, "").rstrip() + "\n\n" + follow
