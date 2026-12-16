@@ -14,6 +14,22 @@
   "headline": "A town built on *water*",
   "scenes": [
     {
+      "narration": "I bet you've never heard of a town where nobody walks anywhere.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Benin",
+        "highlight": [
+          "Benin"
+        ],
+        "color": "blue"
+      },
+      "label": "BET YOU DIDN'T KNOW",
+      "card": "village of wooden houses on stilts over a calm lake with canoes",
+      "keywords": [
+        "bet"
+      ]
+    },
+    {
       "narration": "In West Africa, there's a town of over twenty thousand people with no roads at all.",
       "visual": "satellite map",
       "map": {
@@ -28,6 +44,23 @@
       "keywords": [
         "no roads"
       ]
+    },
+    {
+      "narration": "Wait till the end to see why they built it there.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Benin",
+        "highlight": [
+          "Benin"
+        ],
+        "color": "blue"
+      },
+      "label": "WAIT TILL THE END",
+      "card": "",
+      "keywords": [
+        "end"
+      ],
+      "photo": ""
     },
     {
       "narration": "It's called Ganvie, and it's built entirely on stilts in the middle of a lake.",

@@ -202,7 +202,8 @@ def apply_variant(cfg, script, variant):
     "Did you know this about our world?" at the end. The surprise is the script's closing fact,
     a real fact about the topic, so the promise is always paid off."""
     script = json.loads(json.dumps(script))
-    if variant != "surprise" or len(script.get("scenes", [])) < 4:
+    has_wait = any("wait till the end" in x.get("narration", "").lower() for x in script.get("scenes", [])[:4])
+    if variant != "surprise" or has_wait or len(script.get("scenes", [])) < 4:
         script["hook_variant"] = "standard"
         return script
     sc = script["scenes"]

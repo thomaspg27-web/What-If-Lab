@@ -15,6 +15,20 @@
   "headline": "The fish that *came back*",
   "scenes": [
     {
+      "narration": "I bet you didn't know a fish from the dinosaur age is still alive.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "BET YOU DIDN'T KNOW",
+      "card": "large blue coelacanth fish with white spots and lobed fins in deep water",
+      "keywords": [
+        "bet"
+      ]
+    },
+    {
       "narration": "For decades, scientists believed this fish died out with the dinosaurs.",
       "visual": "satellite map",
       "map": {
@@ -27,6 +41,21 @@
       "keywords": [
         "dinosaurs"
       ]
+    },
+    {
+      "narration": "Wait till the end to see who knew about it all along.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "WAIT TILL THE END",
+      "card": "",
+      "keywords": [
+        "end"
+      ],
+      "photo": ""
     },
     {
       "narration": "It's called the coelacanth, and its family goes back about four hundred million years.",
@@ -125,7 +154,7 @@
       ]
     },
     {
-      "narration": "Local fishermen had been catching them all along.",
+      "narration": "But local fishermen had been catching them all along.",
       "visual": "satellite map",
       "map": {
         "focus": "Comoros",

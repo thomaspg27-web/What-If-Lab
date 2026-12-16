@@ -15,6 +15,23 @@
   "headline": "Dubai's *sand* problem",
   "scenes": [
     {
+      "narration": "I bet you didn't know Dubai has to buy sand.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "United Arab Emirates",
+        "highlight": [
+          "United Arab Emirates"
+        ],
+        "color": "yellow"
+      },
+      "label": "BET YOU DIDN'T KNOW",
+      "card": "aerial view of a palm tree shaped artificial island in turquoise sea",
+      "keywords": [
+        "bet"
+      ],
+      "photo": "Palm Jumeirah"
+    },
+    {
       "narration": "Dubai is surrounded by desert, and it still has to buy sand.",
       "visual": "satellite map",
       "map": {
@@ -30,6 +47,23 @@
         "buy sand"
       ],
       "photo": "Palm Jumeirah"
+    },
+    {
+      "narration": "Wait till the end to see why.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "United Arab Emirates",
+        "highlight": [
+          "United Arab Emirates"
+        ],
+        "color": "yellow"
+      },
+      "label": "WAIT TILL THE END",
+      "card": "",
+      "keywords": [
+        "end"
+      ],
+      "photo": ""
     },
     {
       "narration": "It started with a palm-shaped island, sprayed up from 94 million cubic metres of seabed sand.",
@@ -152,7 +186,7 @@
       "photo": "Burj Khalifa"
     },
     {
-      "narration": "So here's the strange part.",
+      "narration": "So why would a desert city buy sand?",
       "visual": "satellite map",
       "map": {
         "focus": "Middle East",

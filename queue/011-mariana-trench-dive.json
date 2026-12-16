@@ -16,6 +16,20 @@
   "headline": "What if you sank to the *deepest* spot?",
   "scenes": [
     {
+      "narration": "Almost nobody knows what's waiting at the bottom of the ocean.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Pacific Ocean",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "BET YOU DIDN'T KNOW",
+      "card": "small research submersible sinking into dark blue ocean depths",
+      "keywords": [
+        "bet"
+      ]
+    },
+    {
       "narration": "What if you sank all the way to the bottom of the Mariana Trench?",
       "visual": "satellite map",
       "map": {
@@ -28,6 +42,21 @@
       "keywords": [
         "Mariana"
       ]
+    },
+    {
+      "narration": "Wait till the end to see what's still hiding down there.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Pacific Ocean",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "WAIT TILL THE END",
+      "card": "",
+      "keywords": [
+        "end"
+      ],
+      "photo": ""
     },
     {
       "narration": "You'd start near Guam, above the Challenger Deep.",
@@ -114,7 +143,7 @@
       ]
     },
     {
-      "narration": "Geologists were surprised, because the mantle here is usually too cool to melt.",
+      "narration": "But geologists were stunned, because the mantle here is usually too cool to melt.",
       "visual": "satellite map",
       "map": {
         "focus": "Philippines",

@@ -14,6 +14,22 @@
   "headline": "Hippos in the *ocean*",
   "scenes": [
     {
+      "narration": "I bet you didn't know some hippos live in the ocean.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Africa",
+        "highlight": [
+          "Guinea-Bissau"
+        ],
+        "color": "blue"
+      },
+      "label": "BET YOU DIDN'T KNOW",
+      "card": "hippo standing in ocean surf on a beach",
+      "keywords": [
+        "bet"
+      ]
+    },
+    {
       "narration": "Off the coast of West Africa, there are hippos that cross the ocean.",
       "visual": "satellite map",
       "map": {
@@ -28,6 +44,23 @@
       "keywords": [
         "ocean"
       ]
+    },
+    {
+      "narration": "Wait till the end to see how they get between islands.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Africa",
+        "highlight": [
+          "Guinea-Bissau"
+        ],
+        "color": "blue"
+      },
+      "label": "WAIT TILL THE END",
+      "card": "",
+      "keywords": [
+        "end"
+      ],
+      "photo": ""
     },
     {
       "narration": "They live in the Bijagos islands of Guinea-Bissau.",

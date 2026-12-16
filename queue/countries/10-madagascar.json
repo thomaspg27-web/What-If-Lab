@@ -15,6 +15,22 @@
   "headline": "An island with its *own* world",
   "scenes": [
     {
+      "narration": "I bet you didn't know one island has animals that live nowhere else on Earth.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Madagascar",
+        "highlight": [
+          "Madagascar"
+        ],
+        "color": "green"
+      },
+      "label": "BET YOU DIDN'T KNOW",
+      "card": "",
+      "keywords": [
+        "bet"
+      ]
+    },
+    {
       "narration": "About ninety percent of the plants and animals on this island live nowhere else on Earth.",
       "visual": "satellite map",
       "map": {
@@ -29,6 +45,23 @@
       "keywords": [
         "nowhere else"
       ]
+    },
+    {
+      "narration": "Wait till the end to see the biggest bird that ever lived.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Madagascar",
+        "highlight": [
+          "Madagascar"
+        ],
+        "color": "green"
+      },
+      "label": "WAIT TILL THE END",
+      "card": "",
+      "keywords": [
+        "end"
+      ],
+      "photo": ""
     },
     {
       "narration": "Madagascar, the fourth biggest island in the world.",
@@ -145,7 +178,7 @@
       ]
     },
     {
-      "narration": "And until roughly a thousand years ago, it had the biggest bird that ever lived.",
+      "narration": "But until roughly a thousand years ago, it had the biggest bird that ever lived.",
       "visual": "satellite map",
       "map": {
         "focus": "Madagascar",

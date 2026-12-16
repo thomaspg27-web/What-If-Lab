@@ -16,6 +16,20 @@
   "headline": "What if the *ice age* already started?",
   "scenes": [
     {
+      "narration": "I bet you didn't know we might already be living in the next ice age.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "BET YOU DIDN'T KNOW",
+      "card": "vast white ice sheet under a pale sky, aerial photo",
+      "keywords": [
+        "bet"
+      ]
+    },
+    {
       "narration": "Scientists think the next ice age may have begun 2,000 years ago.",
       "visual": "satellite map",
       "map": {
@@ -28,6 +42,21 @@
       "keywords": [
         "2,000"
       ]
+    },
+    {
+      "narration": "Wait till the end to see how much the world would change.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "WAIT TILL THE END",
+      "card": "",
+      "keywords": [
+        "end"
+      ],
+      "photo": ""
     },
     {
       "narration": "The clue is under the Barnes Ice Cap, on Canada's Baffin Island.",
@@ -135,7 +164,7 @@
       ]
     },
     {
-      "narration": "Then, about 2,000 years ago, the ice crept forward and buried them.",
+      "narration": "But about 2,000 years ago, the ice crept forward and buried them.",
       "visual": "satellite map",
       "map": {
         "focus": [

@@ -11,11 +11,26 @@
     "deepsea",
     "geography"
   ],
-  "hook_text": "IMPOSSIBLE ERUPTION",
+  "hook_text": "BET YOU DIDN'T KNOW",
   "headline": "The *deepest* eruption",
   "scenes": [
     {
-      "narration": "Scientists just found a volcano that exploded 6,000 metres under the ocean.",
+      "narration": "I bet you a million dollars you didn't know this about the world.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "yellow"
+      },
+      "label": "$1,000,000 BET",
+      "photo": "Mariana Trench",
+      "card": "Mariana Trench",
+      "keywords": [
+        "million"
+      ]
+    },
+    {
+      "narration": "Something just exploded at the bottom of the deepest place on Earth.",
       "visual": "satellite map",
       "map": {
         "focus": [
@@ -26,49 +41,49 @@
         "highlight": [],
         "color": "red"
       },
-      "label": "6,000 M DOWN",
+      "label": "IT EXPLODED",
       "photo": "Mariana Trench",
       "card": "Mariana Trench",
       "keywords": [
-        "6,000"
+        "exploded"
       ]
     },
     {
-      "narration": "It's in the Mariana Trench, the deepest scar on the planet.",
+      "narration": "Wait till the end to see how.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          142.2,
+          11.35,
+          14
+        ],
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "WAIT TILL THE END",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "end"
+      ]
+    },
+    {
+      "narration": "Deep in the Mariana Trench, the water pressure would crush a car flat.",
       "visual": "satellite map",
       "map": {
         "focus": "Pacific Ocean",
         "highlight": [],
         "color": "blue"
       },
-      "label": "MARIANA TRENCH",
-      "photo": "Guam",
-      "card": "Guam",
-      "keywords": [
-        "deepest"
-      ]
-    },
-    {
-      "narration": "Its bottom, Challenger Deep, sits almost 11 kilometres down.",
-      "visual": "satellite map",
-      "map": {
-        "focus": [
-          142.2,
-          11.35,
-          14
-        ],
-        "highlight": [],
-        "color": "blue"
-      },
-      "label": "11 KM DEEP",
+      "label": "CRUSHING PRESSURE",
       "photo": "deep sea submersible",
       "card": "deep sea submersible",
       "keywords": [
-        "11"
+        "crush"
       ]
     },
     {
-      "narration": "A robot sub collected rocks from the trench walls.",
+      "narration": "Down there, nothing should be able to explode.",
       "visual": "satellite map",
       "map": {
         "focus": [
@@ -77,17 +92,17 @@
           14
         ],
         "highlight": [],
-        "color": "yellow"
+        "color": "red"
       },
-      "label": "ROBOT SUB",
-      "photo": "remotely operated underwater vehicle",
-      "card": "remotely operated underwater vehicle",
+      "label": "IMPOSSIBLE",
+      "photo": "",
+      "card": "",
       "keywords": [
-        "robot"
+        "nothing"
       ]
     },
     {
-      "narration": "Inside, they found volcanic glass and shattered ash layers.",
+      "narration": "But a robot sub just pulled up rocks full of shattered volcanic glass.",
       "visual": "satellite map",
       "map": {
         "focus": [
@@ -106,7 +121,7 @@
       ]
     },
     {
-      "narration": "That texture only forms in an explosive eruption.",
+      "narration": "That glass only forms in a violent blast.",
       "visual": "satellite map",
       "map": {
         "focus": [
@@ -117,72 +132,15 @@
         "highlight": [],
         "color": "red"
       },
-      "label": "EXPLOSIVE",
+      "label": "VIOLENT BLAST",
       "photo": "pyroclastic flow",
       "card": "pyroclastic flow",
       "keywords": [
-        "explosive"
+        "blast"
       ]
     },
     {
-      "narration": "Here's the problem: down there, the water pressure is about 600 times stronger than at the surface.",
-      "visual": "satellite map",
-      "map": {
-        "focus": [
-          142.2,
-          11.35,
-          14
-        ],
-        "highlight": [],
-        "color": "blue"
-      },
-      "label": "600X PRESSURE",
-      "photo": "",
-      "card": "",
-      "keywords": [
-        "600"
-      ]
-    },
-    {
-      "narration": "Pressure like that should crush gas bubbles before anything can explode.",
-      "visual": "satellite map",
-      "map": {
-        "focus": [
-          142.2,
-          11.35,
-          14
-        ],
-        "highlight": [],
-        "color": "red"
-      },
-      "label": "SHOULD BE IMPOSSIBLE",
-      "photo": "",
-      "card": "",
-      "keywords": [
-        "crush"
-      ]
-    },
-    {
-      "narration": "And there's no chain of volcanoes there to feed it.",
-      "visual": "satellite map",
-      "map": {
-        "focus": [
-          142.2,
-          11.35,
-          14
-        ],
-        "highlight": [],
-        "color": "orange"
-      },
-      "label": "NO VOLCANOES",
-      "photo": "",
-      "card": "",
-      "keywords": [
-        "no chain"
-      ]
-    },
-    {
-      "narration": "The blast marks stretch about 100 kilometres along the trench.",
+      "narration": "The blast marks stretch about 100 kilometres along the trench floor.",
       "visual": "satellite map",
       "map": {
         "focus": [
@@ -216,7 +174,26 @@
       ]
     },
     {
-      "narration": "And the glass looks young, so it may not be finished.",
+      "narration": "And the craziest part isn't how deep it is.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          142.2,
+          11.35,
+          14
+        ],
+        "highlight": [],
+        "color": "orange"
+      },
+      "label": "CRAZIEST PART",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "craziest"
+      ]
+    },
+    {
+      "narration": "The glass looks young, which means it may not be finished.",
       "visual": "satellite map",
       "map": {
         "focus": [
@@ -235,7 +212,7 @@
       ]
     },
     {
-      "narration": "The deepest place on Earth may also be hiding a live volcano. If you want to learn more about the world, hit the follow button.",
+      "narration": "The deepest place on Earth might be hiding a live volcano. If you want to learn more about the world, hit the follow button.",
       "visual": "satellite map",
       "map": {
         "focus": [

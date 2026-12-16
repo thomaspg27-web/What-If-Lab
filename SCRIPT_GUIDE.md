@@ -22,7 +22,7 @@ Keep each queue at 9 or fewer. Check `history.json`, `state/carousels.json`, eve
   to the planet right now (use `state/trends-board.md`), (3) big What If science questions.
 - Length: 130-160 words, 13 scenes of ONE short sentence each, about 40-50 seconds (voice runs at 1.1x).
 
-## Script shape (13 scenes)
+## Script shape (15 scenes: bait hook + wait line, see "Bait hooks", then the 13 below)
 1. Hook (owner, 2026-12-15: half the viewers left after 4 s on the first reel): the single most
    shocking fact or question of the whole video, in at most 12 words, said in the first 3 seconds.
    Never a slow setup ("Almost nine tenths of..."), never a greeting. Scene 1 MUST have a `photo`
@@ -38,15 +38,20 @@ Keep each queue at 9 or fewer. Check `history.json`, `state/carousels.json`, eve
 
 See `queue/countries/` for 10 finished examples.
 
-## Bait hooks (owner, 2026-12-15: keep retention high)
-Give the viewer a reason to stay at every point, but only with promises the video really keeps,
-and in the narrator's normal voice (no hype, no "you won't believe", no announced "twist").
+## Bait hooks (owner, 2026-12-15/16: keep retention high)
+Give the viewer a reason to stay at every point, but only with promises the video really keeps.
+No announced "twist".
+- **Line 1 is a bait hook spoken straight to the viewer** (owner, 2026-12-16), e.g. "I bet you a
+  million dollars you didn't know this about the world.", "I bet you didn't know some hippos live
+  in the ocean.", "I bet you can't name Africa's biggest country." Max 16 words, about this video's
+  topic, then line 2 is the most shocking fact. Vary the wording; don't reuse the last 3 scripts' line 1.
+- **Line 3 is a retention line** (owner, 2026-12-16), e.g. "Wait till the end to see how.",
+  "Wait till the end to see why nobody knows about it." The ending MUST show exactly that thing.
+- So a script is 15 scenes: bait hook, shocking fact, wait line, then the 12-scene story below.
 - **Open a loop in the hook** that only the ending closes: a question, a number with no reason
   yet, or a claim that sounds impossible ("This town has 20,000 people and no roads.").
-- **Plant the payoff early:** by scene 3, tell the viewer something better is coming, in a
-  plain sentence tied to the topic ("And that's not even the strangest part of this lake.",
-  "The real reason is hiding 4 km down."). Never promise what the video doesn't deliver.
-- **Re-hook in the middle** (one line in scenes 5-9), right where people swipe: a new question
+- Never promise what the video doesn't deliver.
+- **Re-hook in the middle** (one line in scenes 6-11), right where people swipe: a new question
   or a "but" that raises the stakes ("So why hasn't it happened yet?", "But the numbers get worse
   further north.").
 - **Hold the best fact for last:** order the facts so they get more surprising, and close the
