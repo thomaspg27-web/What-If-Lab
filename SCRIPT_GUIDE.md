@@ -52,6 +52,9 @@ No announced "twist".
     you'd weigh less."), the video delivers exactly that many, the payoff is the last one, and one
     line names the source ("NASA satellite data shows...", "A 2024 study in Nature found...").
   Each still gets the "Wait till the end to see..." line by scene 3.
+- **First 6 seconds = lines 1-3** (owner, 2026-12-16: target 90% still watching at 6 s). Line 1
+  max 14 words and the hook is spoken from frame 1; lines 2-3 max 10 words each. No setup, no
+  context, no "so", no names the viewer doesn't know yet. Lines 1 and 2 both get a real photo.
 - **Line 3 is a retention line** (owner, 2026-12-16), e.g. "Wait till the end to see how.",
   "Wait till the end to see why nobody knows about it." The ending MUST show exactly that thing.
 - So a script is 15 scenes: bait hook, a tease, wait line, then the 12-scene story below.
