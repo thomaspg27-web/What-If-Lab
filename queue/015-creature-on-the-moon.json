@@ -15,6 +15,20 @@
   "headline": "What if a *creature* lived on the Moon?",
   "scenes": [
     {
+      "narration": "I bet you've seen the creature on the Moon, but nobody tells you this.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "purple"
+      },
+      "label": "BET YOU DIDN'T KNOW",
+      "card": "full Moon rising over a dark ocean horizon, long lens photo",
+      "keywords": [
+        "bet"
+      ]
+    },
+    {
       "narration": "Clips of a creature on the Moon are everywhere, so what if one were real?",
       "visual": "satellite map",
       "map": {
@@ -27,6 +41,21 @@
       "keywords": [
         "creature"
       ]
+    },
+    {
+      "narration": "Wait till the end to see what really made it to the Moon.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "purple"
+      },
+      "label": "WAIT TILL THE END",
+      "card": "",
+      "keywords": [
+        "end"
+      ],
+      "photo": ""
     },
     {
       "narration": "It's a hypothetical, so let's test it with real science.",
@@ -99,7 +128,7 @@
       ]
     },
     {
-      "narration": "So where would a creature hide? Underground.",
+      "narration": "So where could a creature even hide?",
       "visual": "satellite map",
       "map": {
         "focus": "World",

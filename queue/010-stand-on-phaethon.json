@@ -16,6 +16,20 @@
   "headline": "What if you stood on a *meteor* maker?",
   "scenes": [
     {
+      "narration": "I bet you a million dollars you don't know where shooting stars come from.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "purple"
+      },
+      "label": "BET YOU DIDN'T KNOW",
+      "card": "bright meteor streaks over a dark mountain sky at night, long exposure",
+      "keywords": [
+        "bet"
+      ]
+    },
+    {
       "narration": "What if you stood on the rock that makes the Geminid shooting stars?",
       "visual": "satellite map",
       "map": {
@@ -28,6 +42,21 @@
       "keywords": [
         "Geminid"
       ]
+    },
+    {
+      "narration": "Wait till the end to see who's going to visit it.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "purple"
+      },
+      "label": "WAIT TILL THE END",
+      "card": "",
+      "keywords": [
+        "end"
+      ],
+      "photo": ""
     },
     {
       "narration": "At their December peak, dark northern skies catch about fifty an hour.",

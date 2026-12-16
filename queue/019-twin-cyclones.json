@@ -15,6 +15,21 @@
   "headline": "Twin *cyclones*",
   "scenes": [
     {
+      "narration": "I bet you didn't know storms on Earth follow one rule they can never break.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Indian Ocean",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "BET YOU DIDN'T KNOW",
+      "photo": "tropical cyclone from space",
+      "card": "tropical cyclone from space",
+      "keywords": [
+        "bet"
+      ]
+    },
+    {
       "narration": "Two cyclones just spun in opposite directions, right next to each other.",
       "visual": "satellite map",
       "map": {
@@ -27,6 +42,21 @@
       "card": "tropical cyclone from space",
       "keywords": [
         "opposite"
+      ]
+    },
+    {
+      "narration": "Wait till the end to see what it is.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Indian Ocean",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "WAIT TILL THE END",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "end"
       ]
     },
     {
@@ -120,7 +150,7 @@
       ]
     },
     {
-      "narration": "Why? Earth's spin twists moving air in opposite ways on each side of the equator.",
+      "narration": "So why? Earth's spin twists moving air in opposite ways on each side of the equator.",
       "visual": "satellite map",
       "map": {
         "focus": "World",
@@ -135,7 +165,7 @@
       ]
     },
     {
-      "narration": "Right at the equator, that twist drops to zero, so cyclones almost never form there.",
+      "narration": "Right at the equator, that effect drops to zero, so cyclones almost never form there.",
       "visual": "satellite map",
       "map": {
         "focus": "Equator",

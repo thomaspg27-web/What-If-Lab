@@ -10,9 +10,25 @@
     "ghana",
     "lake"
   ],
-  "hook_text": "DROWNED FOREST",
+  "hook_text": "WHAT IS DOWN THERE?",
   "headline": "A forest *under* a lake",
   "scenes": [
+    {
+      "narration": "I bet you didn't know what's still standing at the bottom of this lake.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Ghana",
+        "highlight": [
+          "Ghana"
+        ],
+        "color": "blue"
+      },
+      "label": "BET YOU DIDN'T KNOW",
+      "card": "",
+      "keywords": [
+        "bet"
+      ]
+    },
     {
       "narration": "In Ghana, there's a lake so big it covers about three and a half percent of the whole country.",
       "visual": "satellite map",
@@ -28,6 +44,23 @@
       "keywords": [
         "three and a half"
       ]
+    },
+    {
+      "narration": "Wait till the end to see what people are doing with it.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Ghana",
+        "highlight": [
+          "Ghana"
+        ],
+        "color": "blue"
+      },
+      "label": "WAIT TILL THE END",
+      "card": "",
+      "keywords": [
+        "end"
+      ],
+      "photo": ""
     },
     {
       "narration": "Lake Volta, one of the largest human-made lakes on Earth by area.",

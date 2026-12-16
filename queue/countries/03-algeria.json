@@ -14,6 +14,24 @@
   "headline": "Africa's *biggest* country",
   "scenes": [
     {
+      "narration": "I bet you a million dollars you can't name Africa's biggest country.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Africa",
+        "highlight": [
+          "Egypt",
+          "Nigeria",
+          "South Africa"
+        ],
+        "color": "red"
+      },
+      "label": "BET YOU DIDN'T KNOW",
+      "card": "",
+      "keywords": [
+        "bet"
+      ]
+    },
+    {
       "narration": "The biggest country in Africa isn't Egypt, Nigeria, or South Africa.",
       "visual": "satellite map",
       "map": {
@@ -30,6 +48,25 @@
       "keywords": [
         "biggest"
       ]
+    },
+    {
+      "narration": "Wait till the end to see what's hiding under the sand.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Africa",
+        "highlight": [
+          "Egypt",
+          "Nigeria",
+          "South Africa"
+        ],
+        "color": "red"
+      },
+      "label": "WAIT TILL THE END",
+      "card": "",
+      "keywords": [
+        "end"
+      ],
+      "photo": ""
     },
     {
       "narration": "It's Algeria.",

@@ -14,12 +14,17 @@ from .writer import SCRIPT_SCHEMA
 
 # criterion -> (weight, what a 10 looks like)
 RUBRIC = {
-    "hook": (2.0, "scene 1 grabs in under 3 s: the single most shocking fact or question, max 12 words, "
+    "hook": (2.0, "scene 1 is a bait line to the viewer ('I bet you didn't know...'), scene 2 a tease that doesn't give it away, "
+                  "scene 3 a 'wait till the end to see...' line the ending pays off; grabs in under 3 s, "
                   "no greeting or setup, shows the mystery without answering it"),
     "substance": (2.0, "every scene teaches one real, checkable fact (a number, a place, a cause); no filler, "
                        "no repeats, no size word without its number ('huge', 'tons of'), no hype without a fact, "
                        "nothing everybody already knows"),
-    "curiosity": (1.5, "each answer opens the next question ('so why...?', 'but...'); a number is explained a "
+    "curiosity": (1.5, "bait hooks: scenes 1-3 tease the main thing without giving it away, the middle builds "
+                       "anticipation, and the reveal lands in the last 1-2 scenes; the hook opens a loop only the ending closes; scene 3 says "
+                       "wait till the end to see ...; one re-hook (new question or a stakes-raising 'but') in "
+                       "scenes 6-11; every promise is paid off; no hype or announced twist; "
+                       "each answer opens the next question ('so why...?', 'but...'); a number is explained a "
                        "line later; the viewer always has a reason to stay for the next scene"),
     "ending": (1.5, "ends naturally on the most interesting fact the story was building to, said plainly "
                     "(never announced as a 'twist' or bolted on), and the payoff ties back to the hook"),

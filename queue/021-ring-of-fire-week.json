@@ -15,6 +15,21 @@
   "headline": "The *Ring of Fire*",
   "scenes": [
     {
+      "narration": "I bet you didn't feel the ground move this week, but it did, again and again.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "BET YOU DIDN'T KNOW",
+      "photo": "earthquake damaged road",
+      "card": "earthquake damaged road",
+      "keywords": [
+        "bet"
+      ]
+    },
+    {
       "narration": "Nearly 100 strong earthquakes can hit Earth in a single week.",
       "visual": "satellite map",
       "map": {
@@ -27,6 +42,21 @@
       "card": "earthquake damaged road",
       "keywords": [
         "100"
+      ]
+    },
+    {
+      "narration": "Wait till the end to see why it never stops.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "WAIT TILL THE END",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "end"
       ]
     },
     {
@@ -124,7 +154,7 @@
       ]
     },
     {
-      "narration": "The plates get stuck, build up strain, then snap.",
+      "narration": "But the plates get stuck, build up strain, then snap.",
       "visual": "satellite map",
       "map": {
         "focus": "Pacific Ocean",

@@ -16,6 +16,20 @@
   "headline": "What if you saw the galaxy's *center*?",
   "scenes": [
     {
+      "narration": "Nobody has ever seen the middle of our galaxy with their own eyes.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "purple"
+      },
+      "label": "BET YOU DIDN'T KNOW",
+      "card": "dense glowing star field at the heart of a spiral galaxy",
+      "keywords": [
+        "bet"
+      ]
+    },
+    {
       "narration": "What if you could see straight into the center of our galaxy?",
       "visual": "satellite map",
       "map": {
@@ -28,6 +42,21 @@
       "keywords": [
         "center"
       ]
+    },
+    {
+      "narration": "Wait till the end to see how small the monster in the middle really is.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "purple"
+      },
+      "label": "WAIT TILL THE END",
+      "card": "",
+      "keywords": [
+        "end"
+      ],
+      "photo": ""
     },
     {
       "narration": "NASA's new Roman Space Telescope just did: 300 million stars in one mosaic.",

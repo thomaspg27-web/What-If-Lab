@@ -15,6 +15,22 @@
   "headline": "The *longest* world record",
   "scenes": [
     {
+      "narration": "I bet you can't guess what held the world's height record for 4,000 years.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Egypt",
+        "highlight": [
+          "Egypt"
+        ],
+        "color": "yellow"
+      },
+      "label": "BET YOU DIDN'T KNOW",
+      "card": "the Great Pyramid of Giza at golden hour",
+      "keywords": [
+        "bet"
+      ]
+    },
+    {
       "narration": "For almost four thousand years, the tallest structure on Earth stood in Egypt.",
       "visual": "satellite map",
       "map": {
@@ -29,6 +45,23 @@
       "keywords": [
         "tallest"
       ]
+    },
+    {
+      "narration": "Wait till the end to see how long that record really lasted.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Egypt",
+        "highlight": [
+          "Egypt"
+        ],
+        "color": "yellow"
+      },
+      "label": "WAIT TILL THE END",
+      "card": "",
+      "keywords": [
+        "end"
+      ],
+      "photo": ""
     },
     {
       "narration": "The Great Pyramid of Giza, finished around 2560 BC.",
@@ -127,7 +160,7 @@
       ]
     },
     {
-      "narration": "And it didn't always look sandy brown.",
+      "narration": "But it didn't always look sandy brown.",
       "visual": "satellite map",
       "map": {
         "focus": "Egypt",
