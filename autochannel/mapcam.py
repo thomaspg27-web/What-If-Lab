@@ -108,21 +108,23 @@ def _wms(bbox, pw, ph, close=False):
 
 def _wms_one(bbox, pw, ph, close=False):
     """Satellite picture of bbox (lon0, lat0, lon1, lat1) at pw x ph. Returns (PIL image, credit)."""
+    # Owner, 2026-12-16: no credit lines anywhere, so only imagery that needs no attribution.
+    # EOX Sentinel-2 cloudless is CC BY 4.0 (needs a credit), so it is no longer used. Close-ups
+    # use NASA's public-domain Landsat WELD mosaic, falling back to Blue Marble.
     if close:
-        im = _get(EOX, "s2cloudless", bbox, pw, ph)
+        im = _get(GIBS, "Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual", bbox, pw, ph)
         if im is not None:
-            return im.convert("RGB"), CR_S2
+            return im.convert("RGB"), ""
     im = _get(GIBS, "BlueMarble_NextGeneration", bbox, pw, ph)
     if im is None:
-        im = _get(EOX, "s2cloudless", bbox, pw, ph)
-        return (im.convert("RGB"), CR_S2) if im is not None else (None, "")
+        return None, ""
     im = im.convert("RGB")
     if CLOUDS and not close:
         cl = _clouds(bbox, pw, ph)
         if cl is not None:
             # keep the real-day picture where it has data; Blue Marble fills the gaps between passes
             im = Image.composite(cl.convert("RGB"), im, cl.getchannel("A").filter(ImageFilter.GaussianBlur(3)))
-    return im, CR_NASA
+    return im, ""
 
 
 def grade(img):

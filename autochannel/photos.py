@@ -21,7 +21,7 @@ UA = {"User-Agent": "WhatIfLabBot/1.0 (automated educational video pipeline"
       + (f"; {os.environ['WIKIMEDIA_CONTACT']}" if os.environ.get("WIKIMEDIA_CONTACT") else "") + ")"}
 _last = [0.0]
 COMMONS = "https://commons.wikimedia.org/w/api.php"
-OK_LICENSES = re.compile(r"^(cc0|public domain|pd|cc by(-sa)? ?[1-4]\.0|cc by(-sa)?$|cc-by(-sa)?-[1-4]\.0)", re.I)
+OK_LICENSES = re.compile(r"^(cc0|public domain|pd\b|pd-)", re.I)  # owner 2026-12-16: no credit lines anywhere, so only files that need no attribution
 BAD_TITLE = re.compile(r"\b(map|logo|flag|coat of arms|diagram|chart|plan|svg|drawing|sketch|stamp|coin|"
                        r"poster|seal|icon|graph|locator|emblem|signature|scan|document|text)\b", re.I)
 CAMERA = ("professional photograph shot on a Canon EOS R5 with an 85mm f/1.4 lens, natural light, "
@@ -122,7 +122,9 @@ def wikipedia_lead(query, min_w=900):
         artist = re.sub(r"<[^>]+>", "", (meta.get("Artist") or {}).get("value", "")).strip()[:60]
         credit = "" if re.match(r"^(cc0|public domain|pd)", lic, re.I) else f"{artist or 'Unknown'} / Wikimedia Commons ({lic})"
     except Exception:
-        pass
+        return []  # licence unknown: skip it (owner: no credit lines, so attribution-free files only)
+    if credit:
+        return []  # CC BY / BY-SA needs a credit line, which the owner doesn't want
     base = "https://upload.wikimedia.org/wikipedia/commons/"
     if img.get("width", 0) > 1920:  # a standard 1920 px thumbnail instead of the huge original
         name = path_part.rsplit('/', 1)[-1]
