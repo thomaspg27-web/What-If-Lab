@@ -41,9 +41,9 @@ video:
   speech_speed: 1.15
   visual_mode: "map"          # map = flying satellite map + country highlights + pop-in cards | images
   photos: "real"              # real = real photos (Wikimedia Commons, Pexels) checked by Grok vision | ai = Grok pictures
-  satellite: true             # real satellite imagery on the map (NASA real-day clouds wide, Sentinel-2 close), sharp down to city level
-  globe3d: true               # 3D CesiumJS globe, Earth-Studio look (owner 2026-12-16); falls back to the flat map
-  satellite_clouds: true      # real clouds from a recent day on wide views (looks like an actual photo from orbit)
+  satellite: false             # OFF (owner 2026-12-16: the realistic-map videos "suck"); bundled Blue Marble map like the first posts
+  globe3d: false               # OFF (owner disliked it 2026-12-16)
+  satellite_clouds: false     # real clouds from a recent day on wide views (looks like an actual photo from orbit)
   card_style: "photo-real, vivid, centered subject, plain background, no text, no letters"
   image_style: >
     clean educational documentary infographic, realistic satellite imagery and maps of Earth
