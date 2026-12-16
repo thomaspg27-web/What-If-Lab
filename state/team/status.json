@@ -1,80 +1,80 @@
 {
-  "updated": "2026-12-16T03:07:05Z",
+  "updated": "2026-12-16T03:29:27Z",
   "run": {
-    "id": "20261216-024138",
+    "id": "20261216-032619",
     "mode": "live",
-    "started": "2026-12-16T02:41:38Z",
+    "started": "2026-12-16T03:26:19Z",
     "state": "posted",
-    "topic": "Iwo Jima's 2026 eruption added 125 acres of new land",
-    "title": "A Volcano Just Made Iwo Jima Bigger",
+    "topic": "Explosive volcanic eruption found near Challenger Deep, the deepest ever",
+    "title": "A Volcano Exploded at the Bottom of the Ocean",
     "steps": [
       {
         "step": "health",
         "bot": "ops",
         "state": "done",
-        "started": "2026-12-16T02:41:38Z",
-        "seconds": 0.6
+        "started": "2026-12-16T03:26:19Z",
+        "seconds": 0.1
       },
       {
         "step": "plan",
         "bot": "mgmt",
         "state": "done",
-        "started": "2026-12-16T02:41:39Z",
+        "started": "2026-12-16T03:26:19Z",
         "seconds": 0.0
       },
       {
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-16T02:41:39Z",
-        "seconds": 2.9
+        "started": "2026-12-16T03:26:19Z",
+        "seconds": 0.0
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-16T02:41:42Z",
-        "seconds": 114.7
+        "started": "2026-12-16T03:26:19Z",
+        "seconds": 0.0
       },
       {
         "step": "voice",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-16T02:43:38Z",
-        "seconds": 15.2
+        "started": "2026-12-16T03:26:21Z",
+        "seconds": 12.2
       },
       {
         "step": "visuals",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-16T02:43:53Z",
-        "seconds": 1221.1
+        "started": "2026-12-16T03:26:33Z",
+        "seconds": 103.7
       },
       {
         "step": "edit",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-16T03:04:14Z",
-        "seconds": 168.0
+        "started": "2026-12-16T03:28:16Z",
+        "seconds": 66.4
       },
       {
         "step": "marketing",
         "bot": "mkt",
         "state": "done",
-        "started": "2026-12-16T03:07:02Z",
+        "started": "2026-12-16T03:29:23Z",
         "seconds": 0.0
       },
       {
         "step": "post",
         "bot": "mkt",
         "state": "done",
-        "started": "2026-12-16T03:07:02Z",
-        "seconds": 2.3
+        "started": "2026-12-16T03:29:23Z",
+        "seconds": 3.7
       }
     ],
-    "ended": "2026-12-16T03:07:05Z",
-    "seconds": 1527,
-    "summary": "A Volcano Just Made Iwo Jima Bigger"
+    "ended": "2026-12-16T03:29:27Z",
+    "seconds": 188,
+    "summary": "A Volcano Exploded at the Bottom of the Ocean"
   },
   "bots": {
     "ceo": {
@@ -90,16 +90,16 @@
       "role": "Keeps every bot flowing evenly: health, timing, hand-offs",
       "state": "idle",
       "doing": "",
-      "last": "Run took 1525 s of work. Slowest hand-off: visuals (1221 s).",
-      "done": 11
+      "last": "Run took 186 s of work. Slowest hand-off: visuals (104 s).",
+      "done": 12
     },
     "mgmt": {
       "name": "Management",
       "role": "Queue, budget, schedule and owner commands",
       "state": "idle",
       "doing": "",
-      "last": "Budget OK: about $0.23 for this video.",
-      "done": 11
+      "last": "Budget OK: about $0.17 for this video.",
+      "done": 12
     },
     "trends": {
       "name": "Trends",
@@ -107,23 +107,23 @@
       "state": "idle",
       "doing": "",
       "last": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends",
-      "done": 25
+      "done": 27
     },
     "video": {
       "name": "Video Dev",
       "role": "Script, fact check, voice, maps and edit",
       "state": "idle",
       "doing": "",
-      "last": "Video cut: 52 seconds. Marketing, it's yours.",
-      "done": 31
+      "last": "Video cut: 38 seconds. Marketing, it's yours.",
+      "done": 34
     },
     "mkt": {
       "name": "Marketing",
       "role": "Titles, hashtags, captions and posting",
       "state": "idle",
       "doing": "",
-      "last": "Live on youtube, instagram.",
-      "done": 14
+      "last": "Live on youtube, tiktok, instagram.",
+      "done": 16
     }
   },
   "runs": [
@@ -269,10 +269,21 @@
       "title": "A Volcano Just Made Iwo Jima Bigger",
       "seconds": 1527,
       "summary": "A Volcano Just Made Iwo Jima Bigger"
+    },
+    {
+      "id": "20261216-032619",
+      "mode": "live",
+      "started": "2026-12-16T03:26:19Z",
+      "ended": "2026-12-16T03:29:27Z",
+      "state": "posted",
+      "topic": "Explosive volcanic eruption found near Challenger Deep, the deepest ever",
+      "title": "A Volcano Exploded at the Bottom of the Ocean",
+      "seconds": 188,
+      "summary": "A Volcano Exploded at the Bottom of the Ocean"
     }
   ],
   "health": {
-    "checked": "2026-12-16T02:41:38Z",
+    "checked": "2026-12-16T03:26:19Z",
     "ok": [
       "keys",
       "ffmpeg"

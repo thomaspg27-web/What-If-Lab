@@ -190,3 +190,20 @@
 {"t": "2026-12-16T03:07:05Z", "run": "20261216-024138", "from": "mkt", "to": "ceo", "kind": "msg", "text": "Live on youtube, instagram."}
 {"t": "2026-12-16T03:07:05Z", "run": "20261216-024138", "from": "ops", "to": "ceo", "kind": "msg", "text": "Run took 1525 s of work. Slowest hand-off: visuals (1221 s)."}
 {"t": "2026-12-16T03:07:05Z", "run": "20261216-024138", "from": "ceo", "to": null, "kind": "msg", "text": "Good work, team. See you next slot."}
+{"t": "2026-12-16T03:26:19Z", "run": "20261216-032619", "from": "ceo", "to": "ops", "kind": "msg", "text": "Opening run 20261216-032619 (live, main lane). Operations, is everyone ready?"}
+{"t": "2026-12-16T03:26:19Z", "run": "20261216-032619", "from": "ops", "to": "ceo", "kind": "msg", "text": "All systems green. 13 scripts in the queue."}
+{"t": "2026-12-16T03:26:19Z", "run": "20261216-032619", "from": "mgmt", "to": "video", "kind": "msg", "text": "Using the next checked script from the queue (13 waiting)."}
+{"t": "2026-12-16T03:26:19Z", "run": "20261216-032619", "from": "trends", "to": "ceo", "kind": "msg", "text": "News desk: 22/22 sources read, 25 stories that could change the planet. Biggest: M5.1 earthquake, 238 km W of Adak, Alaska"}
+{"t": "2026-12-16T03:26:19Z", "run": "20261216-032619", "from": "trends", "to": "ceo", "kind": "msg", "text": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends"}
+{"t": "2026-12-16T03:26:21Z", "run": "20261216-032619", "from": "mgmt", "to": "video", "kind": "msg", "text": "Owner picked this script: 018-deepest-eruption.json."}
+{"t": "2026-12-16T03:26:21Z", "run": "20261216-032619", "from": "video", "to": "ceo", "kind": "msg", "text": "Script locked: 'A Volcano Exploded at the Bottom of the Ocean' (world, 12 scenes)."}
+{"t": "2026-12-16T03:26:21Z", "run": "20261216-032619", "from": "mgmt", "to": "ceo", "kind": "msg", "text": "Budget OK: about $0.17 for this video."}
+{"t": "2026-12-16T03:26:21Z", "run": "20261216-032619", "from": "ceo", "to": "video", "kind": "msg", "text": "Approved. Video Dev, record and build it."}
+{"t": "2026-12-16T03:26:33Z", "run": "20261216-032619", "from": "video", "to": "ops", "kind": "msg", "text": "Voice done (138 words timed)."}
+{"t": "2026-12-16T03:28:16Z", "run": "20261216-032619", "from": "video", "to": "ops", "kind": "msg", "text": "5 picture cards ready, maps next."}
+{"t": "2026-12-16T03:29:23Z", "run": "20261216-032619", "from": "video", "to": "mkt", "kind": "msg", "text": "Video cut: 38 seconds. Marketing, it's yours."}
+{"t": "2026-12-16T03:29:23Z", "run": "20261216-032619", "from": "mkt", "to": "ceo", "kind": "msg", "text": "Packaged as 'A Volcano Exploded at the Bottom of the Ocean' with #shorts #whatif #science #marianatrench."}
+{"t": "2026-12-16T03:29:23Z", "run": "20261216-032619", "from": "ceo", "to": "mkt", "kind": "msg", "text": "Signed off. Marketing, publish it."}
+{"t": "2026-12-16T03:29:27Z", "run": "20261216-032619", "from": "mkt", "to": "ceo", "kind": "msg", "text": "Live on youtube, tiktok, instagram."}
+{"t": "2026-12-16T03:29:27Z", "run": "20261216-032619", "from": "ops", "to": "ceo", "kind": "msg", "text": "Run took 186 s of work. Slowest hand-off: visuals (104 s)."}
+{"t": "2026-12-16T03:29:27Z", "run": "20261216-032619", "from": "ceo", "to": null, "kind": "msg", "text": "Good work, team. See you next slot."}
