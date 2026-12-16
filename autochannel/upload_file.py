@@ -15,10 +15,16 @@ def main():
     if not meta_path:
         sys.exit("upload lane needs a script file (the JSON describing the video)")
     meta = json.load(open(meta_path))
+    if "video" not in meta:  # status-only file
+        for rid in meta.get("check_status", []):
+            publish.print_status(rid)
+        return
     platforms = [p.strip() for p in (os.environ.get("PLATFORMS") or "youtube,instagram").split(",") if p.strip()]
     if "--no-post" in sys.argv:
         print(f"Test only: would post {meta['video']} to {', '.join(platforms)}")
         return
+    for rid in meta.get("check_status", []):
+        publish.print_status(rid)
     res = publish.uploadpost(meta["video"], meta, platforms, ai_disclosure=meta.get("ai_disclosure", True))
     print(f"posted to {', '.join(platforms)}: {res.get('request_id') or res.get('post_id') or res}")
     hist = "state/uploads.json"
