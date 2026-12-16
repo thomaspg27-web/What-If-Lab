@@ -134,7 +134,7 @@ def _visuals(cfg, script, workdir, history, narration, words):
                         from . import photos
                         hit = photos.find(cfg, query or s["card"], p, subject=query or s["card"],
                                           ai_prompt=s.get("card") or query, aspect="4:3", used=used,
-                                          ai_fallback=False, context=s.get("narration", ""))
+                                          ai_fallback=False, context=s.get("narration", ""), tries=2)
                         found.append(hit)
                     else:
                         grok.image(cfg["models"]["image"], f"{s.get('card') or query}. {v.get('card_style', '')}", p,
