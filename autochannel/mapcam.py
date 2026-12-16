@@ -650,7 +650,10 @@ def _render(scenes, spans, out_path, card_paths, w, h, fps, globe):
                     prog = _ease(min(1.0, tau / max(0.3, T * 1.25)))
                     fade = min(1.0, (en - t) / 0.35)
                     rt = (tuple(pa), (q[0], q[1]), prog, max(0.0, fade))
-            if globe is not None:
+            covered = (photo_at is not None and tau >= photo_at + 0.5 and (en - t) > 0.4)
+            if globe is not None and covered:  # the full-screen photo hides the map: skip the 3D render
+                img = Image.new("RGB", (w, h))
+            elif globe is not None:
                 img = _globe_frame(world, globe, cam, hls[si], alpha, rt, label, label_t,
                                    wait=2500 if tau < 1.5 / fps else None)
             else:

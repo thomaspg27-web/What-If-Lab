@@ -77,7 +77,7 @@ let routeEnt = [], hlEnt = [], hlKey = "", hlAlpha = 0;
 window.G = {
   async init() {
     await addImagery();
-    if (!OFFLINE) viewer.terrainProvider = terrarium();
+    if (!OFFLINE || P.get("terrain") === "1") viewer.terrainProvider = terrarium();
     return true;
   },
   // lon, lat of the point to look at; range in metres; pitch in degrees (-90 = straight down)
