@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-16T01:45:48Z",
+  "updated": "2026-12-16T05:15:55Z",
   "run": {
-    "id": "20261216-014213",
+    "id": "20261216-051335",
     "mode": "trends scan (no video)",
-    "started": "2026-12-16T01:42:13Z",
+    "started": "2026-12-16T05:13:35Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-16T01:42:13Z",
-        "seconds": 4.0
+        "started": "2026-12-16T05:13:35Z",
+        "seconds": 4.2
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-16T01:42:17Z",
-        "seconds": 110.8
+        "started": "2026-12-16T05:13:39Z",
+        "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-16T01:44:08Z",
-        "seconds": 100.5
+        "started": "2026-12-16T05:13:39Z",
+        "seconds": 135.9
       }
     ],
-    "ended": "2026-12-16T01:45:48Z",
-    "seconds": 216,
+    "ended": "2026-12-16T05:15:55Z",
+    "seconds": 140,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 26
+      "done": 29
     },
     "video": {
       "name": "Video Dev",
@@ -216,6 +216,17 @@
       "title": "",
       "seconds": 216,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261216-051335",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-16T05:13:35Z",
+      "ended": "2026-12-16T05:15:55Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 140,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -303,18 +314,6 @@
       "kind": "monitor"
     },
     {
-      "title": "Tropical cyclone in Indian Ocean makes meteorological history",
-      "score": 18,
-      "region": "India",
-      "sources": [
-        "Guardian World"
-      ],
-      "lat": 21,
-      "lon": 78,
-      "link": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
-      "kind": "news site"
-    },
-    {
       "title": "Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km.",
       "score": 18,
       "region": "Japan",
@@ -374,6 +373,18 @@
       "lon": -71,
       "link": "https://phys.org/news/2026-12-huge-historic-earthquake-islands-chilean.html",
       "kind": "news site"
+    },
+    {
+      "title": "Cyclones Spinning in Opposite Directions",
+      "score": 14,
+      "region": "India",
+      "sources": [
+        "NASA"
+      ],
+      "lat": 21,
+      "lon": 78,
+      "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+      "kind": "news site"
     }
   ],
   "news_sources": {
@@ -396,7 +407,7 @@
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
-    "USGS": 116,
+    "USGS": 119,
     "NASA EONET": 13,
     "NOAA SWPC": 8
   },

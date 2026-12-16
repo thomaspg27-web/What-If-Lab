@@ -45,6 +45,21 @@
       ]
     },
     {
+      "narration": "Wait till the end to see why it never stops.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "WAIT TILL THE END",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "end"
+      ]
+    },
+    {
       "narration": "Each one is magnitude 4.5 or bigger, strong enough to feel.",
       "visual": "satellite map",
       "map": {
@@ -139,7 +154,7 @@
       ]
     },
     {
-      "narration": "The plates get stuck, build up strain, then snap.",
+      "narration": "But the plates get stuck, build up strain, then snap.",
       "visual": "satellite map",
       "map": {
         "focus": "Pacific Ocean",

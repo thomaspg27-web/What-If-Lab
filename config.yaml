@@ -29,7 +29,7 @@ channel:
 
 video:
   target_seconds: 45          # explainer Shorts land 40-50 s
-  scenes: 13                  # map mode: one sentence per scene, ~3 s each (fast cuts)
+  scenes: 15                  # map mode: one sentence per scene, ~3 s each (fast cuts)
   width: 1080
   height: 1920
   voice_id: "orion"           # Grok TTS voice (GET /v1/tts/voices). Falls back to rex if unavailable.

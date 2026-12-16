@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Five survey markers in Belarus belong to the Struve Geodetic Arc, a 2,820-kilometer chain of 19th-century triangulation points that provided the first accurate measurement of a long meridian and helped establish the exact size and shape of the Earth.",
+   "source": "https://whc.unesco.org/en/list/1187/",
+   "added": "2026-12-16",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "Belarus has more than 20,800 rivers and streams with a combined length of 90,600 kilometers, about twice the circumference of the Earth at the equator.",
+   "source": "https://president.gov.by/en/president/detjam/nature",
+   "added": "2026-12-16",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

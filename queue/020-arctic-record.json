@@ -15,6 +15,21 @@
   "headline": "The Arctic is *changing*",
   "scenes": [
     {
+      "narration": "Something strange just happened at the top of the world.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Arctic",
+        "highlight": [],
+        "color": "green"
+      },
+      "label": "BET YOU DIDN'T KNOW",
+      "photo": "Arctic tundra",
+      "card": "Arctic tundra",
+      "keywords": [
+        "bet"
+      ]
+    },
+    {
       "narration": "The Arctic was greener in 2026 than ever recorded.",
       "visual": "satellite map",
       "map": {
@@ -27,6 +42,21 @@
       "card": "Arctic tundra",
       "keywords": [
         "greener"
+      ]
+    },
+    {
+      "narration": "Wait till the end to see what's happening under the water.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Arctic",
+        "highlight": [],
+        "color": "green"
+      },
+      "label": "WAIT TILL THE END",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "end"
       ]
     },
     {

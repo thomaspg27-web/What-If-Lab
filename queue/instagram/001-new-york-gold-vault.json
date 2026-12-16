@@ -15,6 +15,23 @@
   "headline": "The *gold* under New York",
   "scenes": [
     {
+      "narration": "I bet you didn't know what's hiding 80 feet under the streets of New York.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "United States of America",
+        "highlight": [
+          "United States of America"
+        ],
+        "color": "yellow"
+      },
+      "label": "BET YOU DIDN'T KNOW",
+      "card": "stacked gold bars glowing in a dark vault",
+      "keywords": [
+        "bet"
+      ],
+      "photo": "gold bars stacked"
+    },
+    {
       "narration": "Over 6,000 tonnes of gold sit under New York, and almost none of it is America's.",
       "visual": "satellite map",
       "map": {
@@ -30,6 +47,23 @@
         "6,000 tonnes"
       ],
       "photo": "gold bars stacked"
+    },
+    {
+      "narration": "Wait till the end to see who can't store gold there.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "United States of America",
+        "highlight": [
+          "United States of America"
+        ],
+        "color": "yellow"
+      },
+      "label": "WAIT TILL THE END",
+      "card": "",
+      "keywords": [
+        "end"
+      ],
+      "photo": ""
     },
     {
       "narration": "It sits about 80 feet under the streets of Manhattan.",
@@ -229,7 +263,7 @@
       "photo": "bank vault"
     },
     {
-      "narration": "No private person can store gold there, no matter how rich they are. If you want to learn more about the world, hit the follow button.",
+      "narration": "And no private person can store gold there, no matter how rich they are. If you want to learn more about the world, hit the follow button.",
       "visual": "satellite map",
       "map": {
         "focus": "World",

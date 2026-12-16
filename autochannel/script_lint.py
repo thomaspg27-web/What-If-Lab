@@ -59,6 +59,9 @@ def recent_scripts(skip_path="", n=3):
     return out
 
 
+BAIT = re.compile(r"(?i)\b(bet you|you didn't know|you can't (name|guess)|nobody (knows|tells you|has ever)|almost nobody)\b")
+
+
 def lint(script, recent=()):
     """Return (fails, warns): lists of plain-English problems."""
     fails, warns = [], []
@@ -66,12 +69,18 @@ def lint(script, recent=()):
     if len(scenes) < 3:
         return ["fewer than 3 scenes"], []
     total = sum(len(words(s.get("narration", ""))) for s in scenes)
-    if not 120 <= total <= 170:
-        warns.append(f"narration is {total} words (aim 130-160)")
+    if not 130 <= total <= 195:
+        warns.append(f"narration is {total} words (aim 140-185)")
 
     hook = scenes[0].get("narration", "")
-    if len(words(hook)) > 12:
-        fails.append(f"hook is {len(words(hook))} words, max 12: \"{hook}\"")
+    if len(words(hook)) > 16:
+        fails.append(f"hook is {len(words(hook))} words, max 16: \"{hook}\"")
+    # Owner, 2026-12-16: line 1 is a bait line to the viewer ("I bet you a million dollars you didn't
+    # know this about the world."), and an early "Wait till the end to see ..." line keeps them watching.
+    if not BAIT.search(hook):
+        warns.append("line 1 isn't a bait line to the viewer (e.g. \"I bet you didn't know ...\")")
+    if not any(re.search(r"(?i)wait (till|until) the end", s.get("narration", "")) for s in scenes[1:4]):
+        fails.append("no 'Wait till the end to see ...' line in scenes 2-4 (owner rule)")
     if re.match(r"(?i)\s*(hey|hi|welcome|today|in this video|have you ever)", hook):
         fails.append("hook starts with a greeting or slow setup")
     if not scenes[0].get("photo"):
@@ -98,10 +107,15 @@ def lint(script, recent=()):
         if i not in (1, len(scenes)) and not n.strip().endswith("?"):
             has_number = bool(re.search(r"\d|\b(one|two|three|four|five|six|seven|eight|nine|ten|hundred|thousand|million|billion|trillion|half|twice|double|triple)\b", low))
             has_name = bool(re.search(r"(?<!^)(?<![.!?] )\b[A-Z][a-z]+", n.strip()))
-            if not has_number and not has_name:
+            if not has_number and not has_name and not re.search(r"(?i)wait (till|until) the end|\bbet you\b", n):
                 warns.append(f"scene {i} has no number or named place/thing (filler?): \"{n}\"")
         if n.count(".") + n.count("?") + n.count("!") > 2 and i != len(scenes):
             warns.append(f"scene {i} is more than one sentence")
+
+    # Bait hooks (owner, 2026-12-15): a re-hook in the middle, where people swipe.
+    REHOOK = r"\?\s*$|^(but|so why|so what|yet|still,)\b|not even|strangest|real reason|gets (worse|stranger|bigger)|that's not all"
+    if len(scenes) >= 11 and not any(re.search(REHOOK, s.get("narration", "").strip(), re.I) for s in scenes[5:11]):
+        warns.append("no re-hook in scenes 6-11 (a new question or a stakes-raising 'but' keeps people from swiping)")
 
     photos = sum(1 for s in scenes if s.get("photo"))
     if photos < 10 and len(scenes) >= 13:
@@ -112,7 +126,10 @@ def lint(script, recent=()):
         rs = r.get("scenes") or []
         if not rs or r.get("title") == script.get("title"):
             continue
-        if _frame(rs[0].get("narration", "")) == _frame(hook):
+        # The bait opener ("I bet you ...") is the owner's format, so compare the whole line, not
+        # its first words; the rule is just "don't say the same line 1 as a recent video".
+        if (hook.strip().lower() == rs[0].get("narration", "").strip().lower()) if BAIT.search(hook) \
+                else _frame(rs[0].get("narration", "")) == _frame(hook):
             fails.append(f"hook opens like a recent video ('{_frame(hook)}...', see \"{r.get('title', '')}\")")
         if ending and _frame(_ending(r)) == _frame(ending):
             fails.append(f"ending opens like a recent video ('{_frame(ending)}...', see \"{r.get('title', '')}\")")
