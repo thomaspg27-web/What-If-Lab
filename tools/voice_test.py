@@ -7,7 +7,7 @@ os.makedirs("out/voice-test", exist_ok=True)
 vs = requests.get("https://api.elevenlabs.io/v1/voices", headers=H, timeout=60).json().get("voices", [])
 for v in vs:
     print("VOICE", v["voice_id"], v["name"], v.get("category"), json.dumps(v.get("labels"))[:160])
-PREFER = ["Clyde", "Bill", "Brian", "Callum"]
+PREFER = ["Adam"]
 pick = None
 for want in PREFER:
     pick = next((v for v in vs if v["name"].lower().startswith(want.lower())), None)
