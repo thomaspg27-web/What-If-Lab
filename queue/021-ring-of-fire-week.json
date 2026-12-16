@@ -23,7 +23,7 @@
         "color": "red"
       },
       "label": "BET YOU DIDN'T KNOW",
-      "photo": "earthquake damaged road",
+      "photo": "earthquake damage",
       "card": "earthquake damaged road",
       "keywords": [
         "bet"
@@ -33,13 +33,13 @@
       "narration": "And almost all of them hit the same giant shape on the map.",
       "visual": "satellite map",
       "map": {
-        "focus": "World",
+        "focus": "Pacific Ocean",
         "highlight": [],
         "color": "red"
       },
       "label": "~100 PER WEEK",
-      "photo": "earthquake damaged road",
-      "card": "earthquake damaged road",
+      "photo": "",
+      "card": "",
       "keywords": [
         "100"
       ]
