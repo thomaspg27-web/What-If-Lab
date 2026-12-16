@@ -241,3 +241,21 @@
 {"t": "2026-12-16T09:40:55Z", "run": "20261216-093125", "from": "mkt", "to": "ceo", "kind": "msg", "text": "Live on youtube, tiktok, instagram."}
 {"t": "2026-12-16T09:40:55Z", "run": "20261216-093125", "from": "ops", "to": "ceo", "kind": "msg", "text": "Run took 568 s of work. Slowest hand-off: edit (432 s)."}
 {"t": "2026-12-16T09:40:55Z", "run": "20261216-093125", "from": "ceo", "to": null, "kind": "msg", "text": "Good work, team. See you next slot."}
+{"t": "2026-12-16T12:41:40Z", "run": "20261216-124140", "from": "ceo", "to": "ops", "kind": "msg", "text": "Opening run 20261216-124140 (live, main lane). Operations, is everyone ready?"}
+{"t": "2026-12-16T12:41:40Z", "run": "20261216-124140", "from": "ops", "to": "ceo", "kind": "msg", "text": "All systems green. 13 scripts in the queue."}
+{"t": "2026-12-16T12:41:40Z", "run": "20261216-124140", "from": "mgmt", "to": "video", "kind": "msg", "text": "Using the next checked script from the queue (13 waiting)."}
+{"t": "2026-12-16T12:41:40Z", "run": "20261216-124140", "from": "trends", "to": "ceo", "kind": "msg", "text": "News desk: 22/22 sources read, 25 stories that could change the planet. Biggest: M5.1 earthquake, 238 km W of Adak, Alaska"}
+{"t": "2026-12-16T12:41:40Z", "run": "20261216-124140", "from": "trends", "to": "ceo", "kind": "msg", "text": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends"}
+{"t": "2026-12-16T12:41:41Z", "run": "20261216-124140", "from": "mgmt", "to": "video", "kind": "msg", "text": "Owner picked this script: 021-ring-of-fire-week.json."}
+{"t": "2026-12-16T12:41:41Z", "run": "20261216-124140", "from": "video", "to": "ceo", "kind": "msg", "text": "Script locked: '100 Earthquakes in One Week Is Normal' (world, 15 scenes)."}
+{"t": "2026-12-16T12:41:41Z", "run": "20261216-124140", "from": "mgmt", "to": "ceo", "kind": "msg", "text": "Budget OK: about $0.19 for this video."}
+{"t": "2026-12-16T12:41:41Z", "run": "20261216-124140", "from": "ceo", "to": "video", "kind": "msg", "text": "Approved. Video Dev, record and build it."}
+{"t": "2026-12-16T12:42:01Z", "run": "20261216-124140", "from": "video", "to": "ops", "kind": "msg", "text": "Voice done (170 words timed)."}
+{"t": "2026-12-16T12:43:40Z", "run": "20261216-124140", "from": "video", "to": "ops", "kind": "msg", "text": "0 picture cards ready, maps next."}
+{"t": "2026-12-16T12:57:20Z", "run": "20261216-124140", "from": "ops", "to": "video", "kind": "warn", "text": "edit took 820 s (expected under 480 s). Watching it."}
+{"t": "2026-12-16T12:57:20Z", "run": "20261216-124140", "from": "video", "to": "mkt", "kind": "msg", "text": "Video cut: 52 seconds. Marketing, it's yours."}
+{"t": "2026-12-16T12:57:20Z", "run": "20261216-124140", "from": "mkt", "to": "ceo", "kind": "msg", "text": "Packaged as '100 Earthquakes in One Week Is Normal' with #shorts #whatif #science #earthquake."}
+{"t": "2026-12-16T12:57:20Z", "run": "20261216-124140", "from": "ceo", "to": "mkt", "kind": "msg", "text": "Signed off. Marketing, publish it."}
+{"t": "2026-12-16T12:57:27Z", "run": "20261216-124140", "from": "mkt", "to": "ceo", "kind": "msg", "text": "Live on youtube, tiktok, instagram."}
+{"t": "2026-12-16T12:57:27Z", "run": "20261216-124140", "from": "ops", "to": "ceo", "kind": "msg", "text": "Run took 946 s of work. Slowest hand-off: edit (820 s)."}
+{"t": "2026-12-16T12:57:27Z", "run": "20261216-124140", "from": "ceo", "to": null, "kind": "msg", "text": "Good work, team. See you next slot."}

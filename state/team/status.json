@@ -1,80 +1,80 @@
 {
-  "updated": "2026-12-16T09:40:55Z",
+  "updated": "2026-12-16T12:57:27Z",
   "run": {
-    "id": "20261216-093125",
+    "id": "20261216-124140",
     "mode": "live",
-    "started": "2026-12-16T09:31:25Z",
+    "started": "2026-12-16T12:41:40Z",
     "state": "posted",
-    "topic": "2026 Arctic Report Card: record greening and the first extensively corrosive ocean basin",
-    "title": "The Arctic Just Turned Green",
+    "topic": "Nearly 100 strong earthquakes in one week along the Ring of Fire, and why that's normal",
+    "title": "100 Earthquakes in One Week Is Normal",
     "steps": [
       {
         "step": "health",
         "bot": "ops",
         "state": "done",
-        "started": "2026-12-16T09:31:25Z",
-        "seconds": 0.4
+        "started": "2026-12-16T12:41:40Z",
+        "seconds": 0.2
       },
       {
         "step": "plan",
         "bot": "mgmt",
         "state": "done",
-        "started": "2026-12-16T09:31:25Z",
+        "started": "2026-12-16T12:41:40Z",
         "seconds": 0.0
       },
       {
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-16T09:31:25Z",
+        "started": "2026-12-16T12:41:40Z",
         "seconds": 0.0
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-16T09:31:26Z",
+        "started": "2026-12-16T12:41:40Z",
         "seconds": 0.0
       },
       {
         "step": "voice",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-16T09:31:27Z",
-        "seconds": 21.8
+        "started": "2026-12-16T12:41:41Z",
+        "seconds": 19.6
       },
       {
         "step": "visuals",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-16T09:31:49Z",
-        "seconds": 91.4
+        "started": "2026-12-16T12:42:01Z",
+        "seconds": 99.6
       },
       {
         "step": "edit",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-16T09:33:21Z",
-        "seconds": 431.6
+        "started": "2026-12-16T12:43:40Z",
+        "seconds": 819.9
       },
       {
         "step": "marketing",
         "bot": "mkt",
         "state": "done",
-        "started": "2026-12-16T09:40:32Z",
+        "started": "2026-12-16T12:57:20Z",
         "seconds": 0.0
       },
       {
         "step": "post",
         "bot": "mkt",
         "state": "done",
-        "started": "2026-12-16T09:40:32Z",
-        "seconds": 22.9
+        "started": "2026-12-16T12:57:20Z",
+        "seconds": 6.6
       }
     ],
-    "ended": "2026-12-16T09:40:55Z",
-    "seconds": 570,
-    "summary": "The Arctic Just Turned Green"
+    "ended": "2026-12-16T12:57:27Z",
+    "seconds": 947,
+    "summary": "100 Earthquakes in One Week Is Normal"
   },
   "bots": {
     "ceo": {
@@ -90,16 +90,16 @@
       "role": "Keeps every bot flowing evenly: health, timing, hand-offs",
       "state": "idle",
       "doing": "",
-      "last": "Run took 568 s of work. Slowest hand-off: edit (432 s).",
-      "done": 14
+      "last": "Run took 946 s of work. Slowest hand-off: edit (820 s).",
+      "done": 15
     },
     "mgmt": {
       "name": "Management",
       "role": "Queue, budget, schedule and owner commands",
       "state": "idle",
       "doing": "",
-      "last": "Budget OK: about $0.21 for this video.",
-      "done": 14
+      "last": "Budget OK: about $0.19 for this video.",
+      "done": 15
     },
     "trends": {
       "name": "Trends",
@@ -107,15 +107,15 @@
       "state": "idle",
       "doing": "",
       "last": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends",
-      "done": 31
+      "done": 33
     },
     "video": {
       "name": "Video Dev",
       "role": "Script, fact check, voice, maps and edit",
       "state": "idle",
       "doing": "",
-      "last": "Video cut: 54 seconds. Marketing, it's yours.",
-      "done": 40
+      "last": "Video cut: 52 seconds. Marketing, it's yours.",
+      "done": 43
     },
     "mkt": {
       "name": "Marketing",
@@ -123,7 +123,7 @@
       "state": "idle",
       "doing": "",
       "last": "Live on youtube, tiktok, instagram.",
-      "done": 20
+      "done": 22
     }
   },
   "runs": [
@@ -302,10 +302,21 @@
       "title": "The Arctic Just Turned Green",
       "seconds": 570,
       "summary": "The Arctic Just Turned Green"
+    },
+    {
+      "id": "20261216-124140",
+      "mode": "live",
+      "started": "2026-12-16T12:41:40Z",
+      "ended": "2026-12-16T12:57:27Z",
+      "state": "posted",
+      "topic": "Nearly 100 strong earthquakes in one week along the Ring of Fire, and why that's normal",
+      "title": "100 Earthquakes in One Week Is Normal",
+      "seconds": 947,
+      "summary": "100 Earthquakes in One Week Is Normal"
     }
   ],
   "health": {
-    "checked": "2026-12-16T09:31:25Z",
+    "checked": "2026-12-16T12:41:40Z",
     "ok": [
       "keys",
       "ffmpeg"
