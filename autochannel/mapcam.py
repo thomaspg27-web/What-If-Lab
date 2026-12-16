@@ -45,6 +45,7 @@ SATELLITE = True   # set from config video.satellite
 CLOUDS = True      # set from config video.satellite_clouds
 CLOSE_Z = 22.0     # from this zoom in, use Sentinel-2 (sharp, no clouds)
 CREDIT = ""        # filled once satellite imagery is used, for the description
+GLOBE3D = False    # 3D CesiumJS globe (Earth-Studio look) instead of the flat map; set from config video.globe3d
 ROUTES = True      # glowing travel lines between consecutive places (owner 2026-12-16, mult.dev look)
 ZMAX = 600.0       # deepest zoom (360/zoom degrees across the frame); ~0.6 km across at 600
 
@@ -131,8 +132,7 @@ def _wms_one(bbox, pw, ph, close=False):
 def grade(img):
     """Light cinematic grade so the satellite picture looks like a real orbital photo, not a flat texture."""
     from PIL import ImageEnhance
-    img = ImageEnhance.Contrast(img).enhance(1.12)
-    img = ImageEnhance.Color(img).enhance(1.12)
+    img = ImageEnhance.Contrast(img).enhance(1.06)
     return img
 
 
@@ -496,6 +496,67 @@ def make_card(path, w=700):
 
 def render(scenes, spans, out_path, card_paths=None, w=1080, h=1920, fps=FPS):
     """Render the map track. Returns the times (s) when something pops in, for whooshes."""
+    global SATELLITE
+    globe = None
+    if GLOBE3D:
+        try:
+            from . import globe3d
+            globe = globe3d.Globe(w, h)
+            print("    3D globe: CesiumJS ready")
+        except Exception as e:  # never lose a video: fall back to the flat satellite map
+            print(f"    3D globe unavailable ({str(e)[:160]}); using the flat map")
+            globe = None
+    sat_was = SATELLITE
+    if globe is not None:
+        SATELLITE = False  # the globe streams its own imagery; skip the flat-map downloads
+    try:
+        return _render(scenes, spans, out_path, card_paths, w, h, fps, globe)
+    finally:
+        SATELLITE = sat_was
+        if globe is not None:
+            globe.close()
+
+
+def _globe_frame(world, globe, cam, hls, alpha, route, label, label_t, wait=None, reuse=False):
+    """One 3D globe frame with the same overlays as the flat map (label, vignette, credit)."""
+    hl = []
+    if hls and alpha > 0:
+        for c, col in hls:
+            rings = [[[round(p[0], 3), round(p[1], 3)] for p in ring[::max(1, len(ring) // 400)]]
+                     for ring, bb in c["rings"] if (bb[2] - bb[0]) * (bb[3] - bb[1]) > 0.02]
+            hl.append({"rings": rings, "rgb": list(col[:3]), "alpha": alpha})
+    rt = None
+    if route:
+        rt = (route[0], route[1], route[2], route[3], (255, 214, 60))
+    if reuse and getattr(globe, "_last", None) is not None:
+        raw = globe._last  # 3D drawn at 15 fps (CPU-only renderer); text and photos still move at 30
+    else:
+        raw = grade(globe.frame(cam[0], cam[1], cam[2], route=rt, highlights=hl, wait=wait))
+        globe._last = raw
+    img = raw.convert("RGBA")
+    img = Image.alpha_composite(img, world._vignette())
+    if label and label_t is not None:
+        img = world._label(img, label, label_t)
+    img = _globe_credit(world, img)
+    return img.convert("RGB")
+
+
+def _globe_credit(world, img):
+    """Small licence line in the bottom corner (CC BY imagery must be credited where it is shown)."""
+    from . import globe3d
+    if getattr(world, "_gcredit", None) is None:
+        f = ImageFont.truetype(FONT, max(14, int(world.w * 0.016)))
+        layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
+        d = ImageDraw.Draw(layer)
+        text = globe3d.CREDIT_LINE
+        tw = d.textlength(text, font=f)
+        x, y = world.w - tw - int(world.w * 0.02), int(world.h * 0.985) - f.size
+        d.text((x, y), text, font=f, fill=(255, 255, 255, 150), stroke_width=1, stroke_fill=(0, 0, 0, 120))
+        world._gcredit = layer
+    return Image.alpha_composite(img.convert("RGBA"), world._gcredit)
+
+
+def _render(scenes, spans, out_path, card_paths, w, h, fps, globe):
     world = World(w, h)
     card_paths = card_paths or [None] * len(scenes)
     cams, hls, cards = [], [], []
@@ -504,7 +565,8 @@ def render(scenes, spans, out_path, card_paths=None, w=1080, h=1920, fps=FPS):
         m = s.get("map") or {}
         cam = world.resolve(m, prev)
         cams.append(cam)
-        world.add_detail(*cam)
+        if globe is None:
+            world.add_detail(*cam)
         prev = cam
         col = COLORS.get(str(m.get("color", "")).lower(), COLORS[PALETTE[i % len(PALETTE)]])
         hl = []
@@ -517,6 +579,14 @@ def render(scenes, spans, out_path, card_paths=None, w=1080, h=1920, fps=FPS):
         # photos are full-screen cutaways revealed from the map (no more pop-in cards)
         cards.append(_hero(p, w, h) if i and p and os.path.exists(p) and not p.endswith(".mp4") else None)
 
+    if globe is not None:  # warm the tile cache at every place the camera will stop
+        t0 = time.time()
+        for c in cams:
+            try:
+                globe.frame(c[0], c[1], c[2], wait=8000)
+            except Exception as e:
+                print(f"    3D globe warm-up skipped a place: {str(e)[:80]}")
+        print(f"    3D globe: warmed {len(cams)} places in {time.time() - t0:.0f} s")
     total = spans[-1][1] if spans else 10
     n = int(total * fps)
     pops = []
@@ -534,6 +604,7 @@ def render(scenes, spans, out_path, card_paths=None, w=1080, h=1920, fps=FPS):
     if card_paths and card_paths[0] and os.path.exists(card_paths[0]) and not card_paths[0].endswith(".mp4"):
         hero = _hero(card_paths[0], w, h)
     si = 0
+    _t0 = time.time()
     for f in range(n):
         t = f / fps
         while si < len(spans) - 1 and t >= spans[si][1]:
@@ -584,10 +655,20 @@ def render(scenes, spans, out_path, card_paths=None, w=1080, h=1920, fps=FPS):
                     prog = _ease(min(1.0, tau / max(0.3, T * 1.25)))
                     fade = min(1.0, (en - t) / 0.35)
                     rt = (tuple(pa), (q[0], q[1]), prog, max(0.0, fade))
-            img = world.frame(cam, hls[si], alpha, label, label_t, fx=fx, fx_t=fx_t, fx_dur=dur - T, route=rt)
+            covered = (photo_at is not None and tau >= photo_at + 0.5 and (en - t) > 0.4)
+            if globe is not None and covered:  # the full-screen photo hides the map: skip the 3D render
+                img = Image.new("RGB", (w, h))
+            elif globe is not None:
+                img = _globe_frame(world, globe, cam, hls[si], alpha, rt, label, label_t,
+                                   wait=2500 if tau < 1.5 / fps else None,
+                                   reuse=(f % 2 == 1 and tau >= 1.5 / fps))
+            else:
+                img = world.frame(cam, hls[si], alpha, label, label_t, fx=fx, fx_t=fx_t, fx_dur=dur - T, route=rt)
             if photo_at is not None and tau >= photo_at:
                 img = _cutaway(img, cards[si], tau - photo_at, en - t, w, h, world, label)
         ff.stdin.write(img.tobytes())
+        if globe is not None and f % 150 == 149:
+            print(f"    3D globe: frame {f + 1}/{n}, {time.time() - _t0:.0f} s so far", flush=True)
     ff.stdin.close()
     if ff.wait() != 0:
         raise RuntimeError("ffmpeg failed while rendering the map track")
