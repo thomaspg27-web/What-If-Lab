@@ -15,6 +15,21 @@
   "headline": "Twin *cyclones*",
   "scenes": [
     {
+      "narration": "I bet you didn't know there's an invisible wall that even hurricanes can't cross.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Indian Ocean",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "BET YOU DIDN'T KNOW",
+      "photo": "tropical cyclone from space",
+      "card": "tropical cyclone from space",
+      "keywords": [
+        "bet"
+      ]
+    },
+    {
       "narration": "Two cyclones just spun in opposite directions, right next to each other.",
       "visual": "satellite map",
       "map": {
@@ -27,6 +42,21 @@
       "card": "tropical cyclone from space",
       "keywords": [
         "opposite"
+      ]
+    },
+    {
+      "narration": "Wait till the end to see where it is.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Indian Ocean",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "WAIT TILL THE END",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "end"
       ]
     },
     {

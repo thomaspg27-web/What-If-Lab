@@ -15,6 +15,25 @@
   "headline": "The *vanishing* lake",
   "scenes": [
     {
+      "narration": "I bet you didn't know a lake in Africa is feeding the Amazon.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Chad",
+        "highlight": [
+          "Chad",
+          "Niger",
+          "Nigeria",
+          "Cameroon"
+        ],
+        "color": "blue"
+      },
+      "label": "BET YOU DIDN'T KNOW",
+      "card": "wide shallow African lake with reeds and fishing boats",
+      "keywords": [
+        "bet"
+      ]
+    },
+    {
       "narration": "In the 1960s, Lake Chad was one of the biggest lakes in Africa.",
       "visual": "satellite map",
       "map": {
@@ -32,6 +51,26 @@
       "keywords": [
         "Lake Chad"
       ]
+    },
+    {
+      "narration": "Wait till the end to see how.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Chad",
+        "highlight": [
+          "Chad",
+          "Niger",
+          "Nigeria",
+          "Cameroon"
+        ],
+        "color": "blue"
+      },
+      "label": "WAIT TILL THE END",
+      "card": "",
+      "keywords": [
+        "end"
+      ],
+      "photo": ""
     },
     {
       "narration": "It touched four countries: Chad, Niger, Nigeria, and Cameroon.",

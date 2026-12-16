@@ -14,6 +14,22 @@
   "headline": "Africa's *hidden* waterfall",
   "scenes": [
     {
+      "narration": "I bet you can't name the giant waterfall hiding in Africa.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Angola",
+        "highlight": [
+          "Angola"
+        ],
+        "color": "blue"
+      },
+      "label": "BET YOU DIDN'T KNOW",
+      "card": "huge wide horseshoe waterfall surrounded by green forest",
+      "keywords": [
+        "bet"
+      ]
+    },
+    {
       "narration": "Deep inside Angola, there's a giant waterfall almost nobody outside Africa has heard of.",
       "visual": "satellite map",
       "map": {
@@ -28,6 +44,23 @@
       "keywords": [
         "waterfall"
       ]
+    },
+    {
+      "narration": "Wait till the end to see why nobody knows about it.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Angola",
+        "highlight": [
+          "Angola"
+        ],
+        "color": "blue"
+      },
+      "label": "WAIT TILL THE END",
+      "card": "",
+      "keywords": [
+        "end"
+      ],
+      "photo": ""
     },
     {
       "narration": "It's called Kalandula, on the Lucala River.",
