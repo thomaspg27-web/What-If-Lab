@@ -2,7 +2,7 @@
   "topic": "What if the viral 'creature on the Moon' were real",
   "topic_type": "conspiracy",
   "title": "What If There Really Was a Creature on the Moon?",
-  "description": "Clips of a creature on the Moon are going viral, so we tested the idea with real science. A hypothetical; no life has ever been found on the Moon. Visuals and voice are AI-generated.",
+  "description": "Clips of a creature on the Moon are taking over TikTok. So what if one were real? We put it to the test with real science: no air, 290-degree temperature swings, and a hidden cave scientists just found under the Sea of Tranquility. But something from Earth did make it up there.",
   "hashtags": [
     "shorts",
     "whatif",
@@ -15,60 +15,63 @@
   "headline": "What if a *creature* lived on the Moon?",
   "scenes": [
     {
-      "narration": "I bet you've seen the creature on the Moon, but nobody tells you this.",
-      "visual": "satellite map",
-      "map": {
-        "focus": "World",
-        "highlight": [],
-        "color": "purple"
-      },
-      "label": "BET YOU DIDN'T KNOW",
-      "card": "full Moon rising over a dark ocean horizon, long lens photo",
-      "keywords": [
-        "bet"
-      ]
-    },
-    {
-      "narration": "Clips of a creature on the Moon are everywhere, so what if one were real?",
-      "visual": "satellite map",
-      "map": {
-        "focus": "World",
-        "highlight": [],
-        "color": "purple"
-      },
-      "label": "MOON CREATURE",
-      "card": "full Moon rising over a dark ocean horizon, long lens photo",
-      "keywords": [
-        "creature"
-      ]
-    },
-    {
-      "narration": "Wait till the end to see what really made it to the Moon.",
-      "visual": "satellite map",
-      "map": {
-        "focus": "World",
-        "highlight": [],
-        "color": "purple"
-      },
-      "label": "WAIT TILL THE END",
-      "card": "",
-      "keywords": [
-        "end"
-      ],
-      "photo": ""
-    },
-    {
-      "narration": "It's a hypothetical, so let's test it with real science.",
+      "narration": "I bet you a million dollars you didn't know what's really hiding on the Moon.",
       "visual": "satellite map",
       "map": {
         "focus": "World",
         "highlight": [],
         "color": "yellow"
       },
-      "label": "HYPOTHETICAL",
+      "label": "BET YOU DIDN'T KNOW",
+      "photo": "full moon",
+      "card": "full moon",
+      "keywords": [
+        "Moon"
+      ]
+    },
+    {
+      "narration": "Clips of a creature on the Moon are all over TikTok right now.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "MOON CREATURE?",
+      "photo": "Moon surface",
+      "card": "Moon surface",
+      "keywords": [
+        "creature"
+      ]
+    },
+    {
+      "narration": "Wait till the end to see what creature actually made it up there.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "yellow"
+      },
+      "label": "WAIT TILL THE END",
+      "photo": "",
       "card": "",
       "keywords": [
-        "hypothetical"
+        "end"
+      ]
+    },
+    {
+      "narration": "So what if one were real?",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "orange"
+      },
+      "label": "WHAT IF IT'S TRUE?",
+      "photo": "lunar surface",
+      "card": "lunar surface",
+      "keywords": [
+        "real"
       ]
     },
     {
@@ -80,13 +83,14 @@
         "color": "blue"
       },
       "label": "NO AIR",
-      "card": "grey cratered lunar surface under a black sky, photo-real",
+      "photo": "Apollo astronaut on the Moon",
+      "card": "Apollo astronaut on the Moon",
       "keywords": [
-        "air"
+        "no air"
       ]
     },
     {
-      "narration": "Ground temperatures swing from over 120 degrees Celsius to below minus 170.",
+      "narration": "The ground swings from over 120 degrees Celsius to below minus 170.",
       "visual": "satellite map",
       "map": {
         "focus": "World",
@@ -94,35 +98,38 @@
         "color": "red"
       },
       "label": "120° TO -170°",
-      "card": "",
+      "photo": "lunar surface crater",
+      "card": "lunar surface crater",
       "keywords": [
         "120"
       ]
     },
     {
-      "narration": "And each lunar day brings about two weeks of sunlight, then two weeks of darkness.",
+      "narration": "Each lunar day brings two weeks of sunlight, then two weeks of darkness.",
       "visual": "satellite map",
       "map": {
         "focus": "World",
         "highlight": [],
-        "color": "orange"
+        "color": "blue"
       },
       "label": "2 WEEKS DARK",
-      "card": "lunar landscape half in harsh sunlight, half in deep shadow",
+      "photo": "Earthrise",
+      "card": "Earthrise",
       "keywords": [
-        "two"
+        "two weeks"
       ]
     },
     {
-      "narration": "With no thick air or global magnetic field, radiation pounds the surface.",
+      "narration": "And with no thick air or magnetic field, radiation pounds the surface.",
       "visual": "satellite map",
       "map": {
         "focus": "World",
         "highlight": [],
-        "color": "red"
+        "color": "purple"
       },
       "label": "RADIATION",
-      "card": "",
+      "photo": "Moon surface",
+      "card": "Moon surface",
       "keywords": [
         "radiation"
       ]
@@ -133,16 +140,17 @@
       "map": {
         "focus": "World",
         "highlight": [],
-        "color": "purple"
+        "color": "yellow"
       },
-      "label": "UNDERGROUND",
-      "card": "dark round pit opening in grey lunar ground, photo-real",
+      "label": "WHERE?",
+      "photo": "lunar crater",
+      "card": "lunar crater",
       "keywords": [
-        "Underground"
+        "hide"
       ]
     },
     {
-      "narration": "In 2024, scientists in Italy confirmed a cave under the Moon's Sea of Tranquility.",
+      "narration": "In 2024, scientists in Italy confirmed a cave under the Sea of Tranquility.",
       "visual": "satellite map",
       "map": {
         "focus": "Italy",
@@ -151,30 +159,32 @@
         ],
         "color": "green"
       },
-      "label": "MOON CAVE",
-      "card": "",
+      "label": "HIDDEN CAVE",
+      "photo": "Mare Tranquillitatis",
+      "card": "Mare Tranquillitatis",
       "keywords": [
         "cave"
       ]
     },
     {
-      "narration": "NASA data suggests some lunar pits stay near 17 degrees Celsius.",
+      "narration": "NASA data suggests some lunar pits stay near 17 degrees Celsius, like a spring day.",
       "visual": "satellite map",
       "map": {
         "focus": "United States of America",
         "highlight": [
           "United States of America"
         ],
-        "color": "teal"
+        "color": "orange"
       },
-      "label": "17 °C",
-      "card": "sunlight falling into a deep lunar pit with a shadowed cave entrance",
+      "label": "17°C INSIDE",
+      "photo": "Lunar Reconnaissance Orbiter",
+      "card": "Lunar Reconnaissance Orbiter",
       "keywords": [
         "17"
       ]
     },
     {
-      "narration": "Water ice hides in shadowed craters near the south pole, where India landed in 2023.",
+      "narration": "And water ice hides in dark craters near the south pole, where India landed in 2023.",
       "visual": "satellite map",
       "map": {
         "focus": "India",
@@ -184,53 +194,57 @@
         "color": "blue"
       },
       "label": "WATER ICE",
-      "card": "",
+      "photo": "Chandrayaan-3",
+      "card": "Chandrayaan-3",
       "keywords": [
         "ice"
       ]
     },
     {
-      "narration": "Shelter, warmth and water, yet nothing alive has ever been found.",
+      "narration": "Shelter, warmth and water, so is anything actually down there?",
       "visual": "satellite map",
       "map": {
         "focus": "World",
         "highlight": [],
-        "color": "yellow"
+        "color": "purple"
       },
-      "label": "NO LIFE FOUND",
-      "card": "astronaut boot print in grey lunar dust, close-up photo",
+      "label": "ANYTHING ALIVE?",
+      "photo": "lunar pit",
+      "card": "lunar pit",
       "keywords": [
-        "alive"
+        "anything"
       ]
     },
     {
-      "narration": "Apollo brought back 382 kilograms of Moon rock, all lifeless.",
+      "narration": "Apollo brought back 382 kilograms of Moon rock, and all of it was lifeless.",
       "visual": "satellite map",
       "map": {
         "focus": "United States of America",
         "highlight": [
           "United States of America"
         ],
-        "color": "orange"
+        "color": "red"
       },
-      "label": "382 KG",
-      "card": "",
+      "label": "382 KG, NO LIFE",
+      "photo": "Apollo moon rock",
+      "card": "Apollo moon rock",
       "keywords": [
         "382"
       ]
     },
     {
-      "narration": "The only life known to reach the Moon came from Earth, like tardigrades on Israel's Beresheet lander, which crashed in 2019. If you want to learn more about the world, hit the follow button.",
+      "narration": "The only creatures known to reach the Moon came from Earth: tiny tardigrades, on Israel's lander that crashed there in 2019. If you want to learn more about the world, hit the follow button.",
       "visual": "satellite map",
       "map": {
         "focus": "Israel",
         "highlight": [
           "Israel"
         ],
-        "color": "green"
+        "color": "yellow"
       },
       "label": "TARDIGRADES",
-      "card": "microscopic tardigrade water bear on moss, electron microscope style",
+      "photo": "tardigrade",
+      "card": "tardigrade",
       "keywords": [
         "tardigrades"
       ]
