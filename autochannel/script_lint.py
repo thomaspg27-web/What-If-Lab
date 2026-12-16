@@ -3,8 +3,12 @@
     python -m autochannel.script_lint queue/016-something.json [more.json ...]
 
 Exits 1 if a script has a hard problem (FAIL). WARN lines are worth fixing but don't block.
-Rules adapted from fahniazz/claude-shorts-skills (MIT): no filler, hook first, a natural ending,
-and never reuse the hook or closing frame of the last 3 videos.
+The core rule is the owner's LOOP CHAIN (2026-12-16, SCRIPT_GUIDE.md): every scene carries a "loop"
+beat, line 1 opens a question, each question closes 3-8 s later and the close opens the next one,
+3-4 loops, one time jump, a reveal that reframes the video, a tag line, then "Follow or ...".
+No 3-second stretch may pass without an open question. 70-80 words in 26-30 s.
+Other rules adapted from fahniazz/claude-shorts-skills (MIT): no filler, and never reuse the hook
+or closing frame of the last 3 videos.
 """
 import glob
 import json
@@ -12,7 +16,20 @@ import os
 import re
 import sys
 
+# The old fixed sign-off. Loop-chain scripts end on their own "Follow or ..." line instead; this is only
+# stripped from older queued scripts when comparing endings.
 SIGN_OFF = "If you want to learn more about the world, hit the follow button."
+
+# Loop chain (owner, 2026-12-16). Each scene's "loop" beat says what it does to the open question.
+BEATS = ("opens", "closes_opens", "keeps_open", "closes", "reveal", "tag", "follow")
+OPENING = ("opens", "closes_opens")
+CLOSING = ("closes_opens", "closes", "reveal")
+WPS = 2.7            # 70-80 words in 26-30 s, after the voice tempo
+WORDS_MIN, WORDS_MAX = 70, 80
+FOLLOW = re.compile(r"(?i)^\s*follow\b.*\bor\b")
+TIME_JUMP = re.compile(r"(?i)\b(later|afterwards|after (that|\d+|a|an|one|two|three|ten)\b|\d[\d,]* times\b|"
+                       r"(once|twice|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|"
+                       r"hundred|thousand|million) times\b|years? on\b|by (sunrise|morning|night|day \d+|year \d+))")
 
 # Size or hype words with no number behind them, and common AI tells.
 FILLER = [
@@ -37,8 +54,84 @@ def _frame(text, n=4):
 
 
 def _ending(script):
-    last = script["scenes"][-1]["narration"].replace(SIGN_OFF, "").strip()
-    return last
+    """The closing line used for anti-repeat checks: the reveal in a loop-chain script, else the last
+    line without the old sign-off."""
+    scenes = script.get("scenes") or [{}]
+    for s in scenes:
+        if s.get("loop") == "reveal":
+            return s.get("narration", "").strip()
+    return scenes[-1].get("narration", "").replace(SIGN_OFF, "").strip()
+
+
+def seconds(text):
+    return len(words(text)) / WPS
+
+
+def loop_chain(scenes):
+    """Check the owner's loop chain. Returns (fails, warns)."""
+    fails, warns = [], []
+    beats = [s.get("loop", "") for s in scenes]
+    missing = [i for i, b in enumerate(beats, 1) if b not in BEATS]
+    if missing:
+        return [f"scenes {missing} have no valid \"loop\" beat (one of {', '.join(BEATS)}); "
+                "write the script as open -> close pairs"], []
+    if beats[0] != "opens":
+        fails.append("loop 1 must open in line 1 (scene 1 loop = \"opens\")")
+    n_loops = sum(b in OPENING for b in beats)
+    if not 3 <= n_loops <= 5:
+        fails.append(f"{n_loops} loops; the chain needs 3 to 4")
+    elif n_loops == 5:
+        warns.append("5 loops; the chain is 3 to 4, each bigger or weirder (re-asking the same question is keeps_open)")
+    if beats.count("reveal") != 1:
+        fails.append(f"needs exactly one reveal (found {beats.count('reveal')})")
+    else:
+        r = beats.index("reveal")
+        if r + 1 >= len(beats) or beats[r + 1] != "tag":
+            fails.append("the tag line must come right after the reveal")
+        if any(b in OPENING for b in beats[r:]):
+            fails.append("no new loop may open after the reveal")
+    if beats[-1] != "follow":
+        fails.append("last scene must be the \"Follow or ...\" line (loop = \"follow\")")
+    if beats.count("tag") > 1 or beats.count("follow") > 1:
+        fails.append("only one tag line and one follow line")
+    if beats[-1] == "follow" and not FOLLOW.match(scenes[-1].get("narration", "")):
+        fails.append(f"last line must read \"Follow or ...\" tied to the joke: \"{scenes[-1].get('narration', '')}\"")
+
+    # Timing: each open closes 3-8 s later, and no 3-second stretch without an open question.
+    t, open_at, closed_since, end_of_chain = 0.0, None, None, False
+    for i, (s, b) in enumerate(zip(scenes, beats), 1):
+        d = seconds(s.get("narration", ""))
+        if b in ("reveal", "tag", "follow"):
+            end_of_chain = True
+        if not end_of_chain and open_at is None and b not in OPENING:
+            closed_since = t if closed_since is None else closed_since
+            gap = t + d - closed_since
+            if gap >= 3:
+                fails.append(f"scene {i}: about {gap:.0f} s with no open question; open the next loop sooner")
+                closed_since = t + d  # report each gap once
+        if b in CLOSING:
+            if open_at is None and b != "reveal":
+                fails.append(f"scene {i} closes a loop but none is open")
+            elif open_at is not None:
+                wait = t + d - open_at
+                if wait > 10:
+                    fails.append(f"scene {i}: the loop opened about {wait:.0f} s earlier; close it within 3-8 s")
+                elif not 2.5 <= wait <= 8.5:
+                    warns.append(f"scene {i}: loop closes about {wait:.0f} s after it opened (aim 3-8 s)")
+            open_at = None
+        t += d
+        if b in OPENING:
+            open_at, closed_since = t, None
+    if open_at is not None:
+        fails.append("a loop is still open at the end; the reveal must close it")
+
+    pre = [s.get("narration", "") for s, b in zip(scenes, beats) if b not in ("tag", "follow")]
+    if not any(TIME_JUMP.search(n) for n in pre):
+        warns.append("no time jump (\"40 minutes later\", \"11 times\"); the chain needs one")
+    for i, (s, b) in enumerate(zip(scenes, beats), 1):
+        if b not in ("reveal", "tag", "follow") and len(words(s.get("narration", ""))) < 4:
+            warns.append(f"scene {i} is a slow fragment; use run-on sentences: \"{s.get('narration', '')}\"")
+    return fails, warns
 
 
 def recent_scripts(skip_path="", n=3):
@@ -66,60 +159,50 @@ def lint(script, recent=()):
     """Return (fails, warns): lists of plain-English problems."""
     fails, warns = [], []
     scenes = script.get("scenes") or []
-    if len(scenes) < 3:
-        return ["fewer than 3 scenes"], []
+    if len(scenes) < 5:
+        return ["fewer than 5 scenes (the loop chain needs 3-4 loops, a reveal, a tag and a follow line)"], []
     total = sum(len(words(s.get("narration", ""))) for s in scenes)
-    if not 130 <= total <= 195:
-        warns.append(f"narration is {total} words (aim 140-185)")
+    if not 60 <= total <= 95:
+        fails.append(f"narration is {total} words; the loop chain is {WORDS_MIN}-{WORDS_MAX} words in 26-30 s")
+    elif not WORDS_MIN <= total <= WORDS_MAX:
+        warns.append(f"narration is {total} words (aim {WORDS_MIN}-{WORDS_MAX})")
+
+    f, w = loop_chain(scenes)
+    fails += f
+    warns += w
 
     hook = scenes[0].get("narration", "")
     if len(words(hook)) > 16:
         fails.append(f"hook is {len(words(hook))} words, max 16: \"{hook}\"")
-    # Owner, 2026-12-16: line 1 is a bait line to the viewer ("I bet you a million dollars you didn't
-    # know this about the world."), and an early "Wait till the end to see ..." line keeps them watching.
-    if not BAIT.search(hook):
-        warns.append("line 1 isn't a bait line to the viewer (e.g. \"I bet you didn't know ...\")")
-    if not any(re.search(r"(?i)wait (till|until) the end", s.get("narration", "")) for s in scenes[1:4]):
-        fails.append("no 'Wait till the end to see ...' line in scenes 2-4 (owner rule)")
+    elif len(words(hook)) > 12:
+        warns.append(f"hook is {len(words(hook))} words; something must be off within 2 s: \"{hook}\"")
     if re.match(r"(?i)\s*(hey|hi|welcome|today|in this video|have you ever)", hook):
         fails.append("hook starts with a greeting or slow setup")
+    # The old bait format (owner, 2026-12-16 morning) is replaced by the loop chain: a "wait till the
+    # end" line is a promise, not a question, and eats 2-3 s of the 26-30.
+    for i, s in enumerate(scenes, 1):
+        if re.search(r"(?i)wait (till|until) the end", s.get("narration", "")):
+            warns.append(f"scene {i} is a 'wait till the end' line; open a real question instead")
     if not scenes[0].get("photo"):
         warns.append("scene 1 has no photo (the hook should open on the most striking picture)")
 
-    last = scenes[-1].get("narration", "")
-    if SIGN_OFF not in last:
-        fails.append("last scene does not end with the follow line")
     ending = _ending(script)
     if not ending:
-        fails.append("last scene has no closing line before the follow line")
-    # Owner, 2026-12-15: an announced "Twist:" sounds artificial. End naturally.
+        fails.append("no reveal line")
+    # Owner, 2026-12-15: an announced "Twist:" sounds artificial. Say the reveal plainly.
     for i, s in enumerate(scenes, 1):
         if re.search(r"(?i)\btwist\b|\bbut wait\b", s.get("narration", "")):
             fails.append(f"scene {i} announces a twist; say the fact plainly: \"{s.get('narration', '')}\"")
 
-    # No filler: every scene should carry a number, a place or a named thing.
     for i, s in enumerate(scenes, 1):
         n = s.get("narration", "")
-        low = n.lower()
-        hits = [f for f in FILLER if f in low]
+        hits = [x for x in FILLER if x in n.lower()]
         if hits:
             warns.append(f"scene {i} filler/hype words {hits}: \"{n}\"")
-        if i not in (1, len(scenes)) and not n.strip().endswith("?"):
-            has_number = bool(re.search(r"\d|\b(one|two|three|four|five|six|seven|eight|nine|ten|hundred|thousand|million|billion|trillion|half|twice|double|triple)\b", low))
-            has_name = bool(re.search(r"(?<!^)(?<![.!?] )\b[A-Z][a-z]+", n.strip()))
-            if not has_number and not has_name and not re.search(r"(?i)wait (till|until) the end|\bbet you\b", n):
-                warns.append(f"scene {i} has no number or named place/thing (filler?): \"{n}\"")
-        if n.count(".") + n.count("?") + n.count("!") > 2 and i != len(scenes):
-            warns.append(f"scene {i} is more than one sentence")
-
-    # Bait hooks (owner, 2026-12-15): a re-hook in the middle, where people swipe.
-    REHOOK = r"\?\s*$|^(but|so why|so what|yet|still,)\b|not even|strangest|real reason|gets (worse|stranger|bigger)|that's not all"
-    if len(scenes) >= 11 and not any(re.search(REHOOK, s.get("narration", "").strip(), re.I) for s in scenes[5:11]):
-        warns.append("no re-hook in scenes 6-11 (a new question or a stakes-raising 'but' keeps people from swiping)")
 
     photos = sum(1 for s in scenes if s.get("photo"))
-    if photos < 10 and len(scenes) >= 13:
-        warns.append(f"only {photos} scenes have a real photo (aim 10+)")
+    if photos < len(scenes) - 3:
+        warns.append(f"only {photos} of {len(scenes)} scenes have a real photo (aim for all but the follow line)")
 
     # Anti-repeat: hook and closing frames must differ from the last 3 videos.
     for r in recent:

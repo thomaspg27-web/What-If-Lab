@@ -14,24 +14,20 @@ from .writer import SCRIPT_SCHEMA
 
 # criterion -> (weight, what a 10 looks like)
 RUBRIC = {
-    "hook": (2.0, "scene 1 is a bait line to the viewer ('I bet you didn't know...'), scene 2 a tease that doesn't give it away, "
-                  "scene 3 a 'wait till the end to see...' line the ending pays off; grabs in under 3 s, "
-                  "no greeting or setup, shows the mystery without answering it"),
-    "substance": (2.0, "every scene teaches one real, checkable fact (a number, a place, a cause); no filler, "
+    "hook": (2.0, "loop 1 opens in line 1 and something is off within 2 s; no greeting, setup, 'I bet you' "
+                  "filler or 'wait till the end' line; shows the mystery without answering it"),
+    "substance": (2.0, "every close is one real, checkable fact (a number, a place, a cause); no filler, "
                        "no repeats, no size word without its number ('huge', 'tons of'), no hype without a fact, "
                        "nothing everybody already knows"),
-    "curiosity": (1.5, "bait hooks: scenes 1-3 tease the main thing without giving it away, the middle builds "
-                       "anticipation, and the reveal lands in the last 1-2 scenes; the hook opens a loop only the ending closes; scene 3 says "
-                       "wait till the end to see ...; one re-hook (new question or a stakes-raising 'but') in "
-                       "scenes 6-11; every promise is paid off; no hype or announced twist; "
-                       "each answer opens the next question ('so why...?', 'but...'); a number is explained a "
-                       "line later; the viewer always has a reason to stay for the next scene"),
-    "ending": (1.5, "ends naturally on the most interesting fact the story was building to, said plainly "
-                    "(never announced as a 'twist' or bolted on), and the payoff ties back to the hook"),
+    "curiosity": (1.5, "THE LOOP CHAIN: 3-4 loops, each bigger or weirder; each loop closes 3-8 s after it opens and "
+                       "the close opens the next one in the same breath; no 3-second stretch without an open question; "
+                       "one time jump ('40 minutes later', '11 times'); 70-80 words, run-on sentences, no slow fragments"),
+    "ending": (1.5, "the reveal reframes the whole video and is said plainly (never announced as a 'twist'); "
+                    "a tag line right after it; the last line is 'Follow or ...' tied to the joke"),
     "picturable": (1.0, "every scene has one clear map move or real photo of exactly what it names"),
-    "voice": (1.0, "sounds spoken: short words, clear and curious, no AI tells ('delve', 'game-changer', "
+    "voice": (1.0, "sounds spoken: fast, clear and curious, short words, no AI tells ('delve', 'game-changer', "
                    "lists of three, 'buckle up')"),
-    "originality": (1.0, "our own angle; hook and closing line are not the same frame as recent videos"),
+    "originality": (1.0, "our own angle; hook and reveal are not the same frame as recent videos"),
 }
 GATE_TOTAL, GATE_SUBSTANCE, GATE_FLOOR = 8.0, 8, 6
 
@@ -69,6 +65,7 @@ def _prompt(cfg, script, lint_notes, recent):
     from . import reels
     if reels.playbook_prompt():
         lessons += "\n" + reels.playbook_prompt()
+    from .writer import LOOP_CHAIN
     return f"""You are the quality and safety checker for a faceless "teach people about the world" Shorts channel.
 Review this script JSON strictly.
 
@@ -76,12 +73,14 @@ Review this script JSON strictly.
 2. Rules: nothing that breaks YouTube, TikTok or Instagram policies, no medical or financial advice,
    no real living people, no gore or fear-mongering, no misleading clickbait the video doesn't pay off.
 3. Visual prompts must not ask for text, logos, or real people.
+{LOOP_CHAIN}
 4. Score the ORIGINAL script 0-10 on each line of this rubric:
 {rubric}
    Pass = weighted total >= {GATE_TOTAL}, substance >= {GATE_SUBSTANCE}, nothing below {GATE_FLOOR}.
-5. Then improve it: apply the 3 most valuable fixes (rewrite lines, cut filler, sharpen the hook,
-   make the ending flow from the story; remove any "Twist:" label). Keep the same topic, scene count and JSON structure, and keep the last line
-   "{cfg['channel'].get('sign_off', '')}" exactly.
+5. Then improve it: apply the 3 most valuable fixes (rewrite lines as open -> close pairs, close any
+   3-second stretch with no open question, cut filler, sharpen the hook, make the reveal reframe the video;
+   remove any "Twist:" label). Keep the same topic and JSON structure, keep each scene's "loop" beat
+   accurate, keep 70-80 words, and keep the reveal -> tag line -> "Follow or ..." ending.
 
 The automatic linter found: {json.dumps(lint_notes) if lint_notes else "nothing"}
 Recent videos (the hook and the ending must NOT open the same way as these):

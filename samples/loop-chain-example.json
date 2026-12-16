@@ -1,0 +1,188 @@
+{
+ "topic": "Why Dubai imports sand",
+ "topic_type": "world",
+ "title": "Why does a desert city buy sand?",
+ "description": "Dubai is surrounded by sand, yet it ships sand in from abroad. Visuals and voice are AI-generated.",
+ "hashtags": [
+  "shorts",
+  "dubai",
+  "geography",
+  "sand",
+  "didyouknow"
+ ],
+ "hook_text": "DESERT. BUYS SAND?",
+ "headline": "Why does Dubai *buy* sand?",
+ "scenes": [
+  {
+   "loop": "opens",
+   "narration": "Dubai sits in a desert, and it still imports sand.",
+   "visual": "satellite map",
+   "map": {
+    "focus": [
+     55.27,
+     25.2,
+     180
+    ],
+    "highlight": [
+     "United Arab Emirates"
+    ],
+    "color": "yellow"
+   },
+   "label": "IMPORTS SAND",
+   "photo": "Dubai skyline desert",
+   "card": "",
+   "keywords": [
+    "imports sand"
+   ]
+  },
+  {
+   "loop": "closes_opens",
+   "narration": "Wind rolls desert grains too smooth for concrete, so who sells sharp sand?",
+   "visual": "satellite map",
+   "map": {
+    "focus": "United Arab Emirates",
+    "highlight": [],
+    "color": "orange",
+    "fx": {
+     "type": "wind",
+     "at": [
+      52.0,
+      23.5
+     ],
+     "to": [
+      55.5,
+      24.5
+     ],
+     "color": "white"
+    }
+   },
+   "label": "TOO SMOOTH",
+   "photo": "desert sand grains macro",
+   "card": "",
+   "keywords": [
+    "smooth"
+   ]
+  },
+  {
+   "loop": "closes_opens",
+   "narration": "Ships haul it from Australia, and one tower ate a mountain.",
+   "visual": "satellite map",
+   "map": {
+    "focus": "Indian Ocean",
+    "highlight": [
+     "Australia",
+     "United Arab Emirates"
+    ],
+    "color": "blue",
+    "fx": {
+     "type": "wave",
+     "at": [
+      115.0,
+      -25.0
+     ],
+     "to": [
+      55.0,
+      25.0
+     ],
+     "color": "cyan"
+    }
+   },
+   "label": "FROM AUSTRALIA",
+   "photo": "bulk carrier ship sea",
+   "card": "",
+   "keywords": [
+    "Australia"
+   ]
+  },
+  {
+   "loop": "closes_opens",
+   "narration": "Six years later, Burj Khalifa held 330,000 cubic metres, and that was small.",
+   "visual": "satellite map",
+   "map": {
+    "focus": [
+     55.274,
+     25.197,
+     400
+    ],
+    "highlight": [],
+    "color": "yellow"
+   },
+   "label": "330,000 M³",
+   "photo": "Burj Khalifa",
+   "card": "",
+   "keywords": [
+    "330,000"
+   ]
+  },
+  {
+   "loop": "closes",
+   "narration": "The Palm island took 94 million cubic metres.",
+   "visual": "satellite map",
+   "map": {
+    "focus": [
+     55.138,
+     25.112,
+     350
+    ],
+    "highlight": [],
+    "color": "green"
+   },
+   "label": "94 MILLION M³",
+   "photo": "Palm Jumeirah aerial",
+   "card": "",
+   "keywords": [
+    "94 million"
+   ]
+  },
+  {
+   "loop": "reveal",
+   "narration": "After water, sand is what humans use most, and it's running out.",
+   "visual": "satellite map",
+   "map": {
+    "focus": "World",
+    "highlight": [],
+    "color": "orange"
+   },
+   "label": "RUNNING OUT",
+   "photo": "sand mining river dredger",
+   "card": "",
+   "keywords": [
+    "running out"
+   ]
+  },
+  {
+   "loop": "tag",
+   "narration": "A desert, shopping for sand.",
+   "visual": "satellite map",
+   "map": {
+    "focus": "United Arab Emirates",
+    "highlight": [
+     "United Arab Emirates"
+    ],
+    "color": "yellow"
+   },
+   "label": "",
+   "photo": "Dubai desert dunes city",
+   "card": "",
+   "keywords": [
+    "shopping"
+   ]
+  },
+  {
+   "loop": "follow",
+   "narration": "Follow, or keep thinking deserts are free sand.",
+   "visual": "satellite map",
+   "map": {
+    "focus": "World",
+    "highlight": [],
+    "color": "yellow"
+   },
+   "label": "",
+   "photo": "",
+   "card": "",
+   "keywords": [
+    "Follow"
+   ]
+  }
+ ]
+}
