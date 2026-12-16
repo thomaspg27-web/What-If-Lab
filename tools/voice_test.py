@@ -11,7 +11,8 @@ print("SEARCH", r.status_code)
 vs = r.json().get("voices", [])
 for v in vs[:20]:
     print("CAND", v["voice_id"], v["public_owner_id"], v["name"], v.get("accent"), v.get("age"), v.get("use_case"), v.get("descriptive"), (v.get("description") or "")[:100].replace("\n", " "))
-picks = [v for v in vs if v.get("age") in ("middle_aged", "young", None)][:3]
+WANT = ["Gerald - VA", "Tyrese Tate", "Drag Jackson", "Lamin"]
+picks = [next(v for v in vs if v["name"].startswith(w)) for w in WANT if any(v["name"].startswith(w) for v in vs)]
 text = ("Officer, I'm a fucking goose. ... Impossible. This thing only does ninety with the jet engine. ... "
         "Same place I got the golf cart. ... Then why's your wife in the back?")
 summary = []
