@@ -203,7 +203,10 @@ def apply_variant(cfg, script, variant):
     a real fact about the topic, so the promise is always paid off."""
     script = json.loads(json.dumps(script))
     has_wait = any("wait till the end" in x.get("narration", "").lower() for x in script.get("scenes", [])[:4])
-    if variant != "surprise" or has_wait or len(script.get("scenes", [])) < 4:
+    # Loop-chain scripts (owner, 2026-12-16) end on reveal -> tag -> "Follow or ...", and a "wait till the
+    # end" line would leave 3 s with no open question, so the surprise variant only touches older scripts.
+    loop_chain = any(x.get("loop") for x in script.get("scenes", []))
+    if variant != "surprise" or has_wait or loop_chain or len(script.get("scenes", [])) < 4:
         script["hook_variant"] = "standard"
         return script
     sc = script["scenes"]

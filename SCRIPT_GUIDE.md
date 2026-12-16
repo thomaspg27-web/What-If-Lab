@@ -15,55 +15,85 @@ Keep each queue at 9 or fewer. Check `history.json`, `state/carousels.json`, eve
 - Look: FAST satellite world-map explainer. The camera flies place to place, countries light
   up, a caps label and a picture card pop in. No characters.
 - Voice: ElevenLabs "Alan", voice only (no sound effects, no music).
-- Narrator: clear and curious, not jokey. Every scene teaches one real fact (a number, place or
-  cause) and pulls the viewer to the next one. Make it feel like nobody has heard this before.
+- Narrator: clear and curious, fast, talking to "you". Every scene closes one question with a real
+  fact (a number, place or cause) and opens the next one (the loop chain below). Only the tag line
+  and the "Follow or ..." line get a dry joke. Make it feel like nobody has heard this before.
   Clean: no swearing, no politics, no real living people.
 - Topics: (1) a surprising fact about a country (use `data/countries/`), (2) what's happening
   to the planet right now (use `state/trends-board.md`), (3) big What If science questions.
-- Length: 130-160 words, 13 scenes of ONE short sentence each, about 40-50 seconds (voice runs at 1.1x).
+- Length: **70-80 words in 26-30 seconds**, 7-10 scenes of one run-on sentence each (owner,
+  2026-12-16, "the loop chain"; replaces the old 130-160 words / 15 scenes).
 
-## Script shape (15 scenes: bait hook + wait line, see "Bait hooks", then the 13 below)
-1. Hook (owner, 2026-12-15: half the viewers left after 4 s on the first reel): the single most
-   shocking fact or question of the whole video, in at most 12 words, said in the first 3 seconds.
-   Never a slow setup ("Almost nine tenths of..."), never a greeting. Scene 1 MUST have a `photo`
-   of the most striking thing in the video: it fills the whole screen from the first frame.
-   `hook_text` (2-4 words) is on screen from frame 1.
-2-12. Real facts on the map, each one opening the next question. Visit real places.
-13. A natural ending (owner, 2026-12-15: a forced "Twist:" sounds artificial and out of place).
-    Close on the most interesting fact the story has been building to, said plainly like the
-    rest of the narration, never announced ("Twist:", "here's the twist", "but wait"). It should
-    feel like the story's last step, not a bolted-on surprise (one video a day is an A/B test that
-    promises a big surprise at the start; this fact pays it off). Then a payoff tied to the hook, then exactly:
-    "If you want to learn more about the world, hit the follow button."
+## THE LOOP CHAIN (owner, 2026-12-16): the core rule of every script
+Every hit is a chain of 3 to 4 small questions. The narrator opens a question, answers it a few
+seconds later, and opens the next one in the same breath. The viewer always has a question open,
+so they never scroll. This rule wins over anything else in this guide.
 
-See `queue/countries/` for 10 finished examples.
+Owner's breakdown of his 1.2M-view washing machine reel:
 
-## Bait hooks (owner, 2026-12-15/16: keep retention high)
-Give the viewer a reason to stay at every point, but only with promises the video really keeps.
-No announced "twist".
-- **Line 1 is a bait hook spoken straight to the viewer** (owner, 2026-12-16), e.g. "I bet you a
-  million dollars you didn't know this about the world.", "I bet you didn't know some hippos live
-  in the ocean.", "I bet you can't name Africa's biggest country." Max 16 words, about this video's
-  topic, then line 2 teases it without giving it away. Vary the wording; don't reuse the last 3 scripts' line 1.
-- **Line 3 is a retention line** (owner, 2026-12-16), e.g. "Wait till the end to see how.",
-  "Wait till the end to see why nobody knows about it." The ending MUST show exactly that thing.
-- So a script is 15 scenes: bait hook, a tease, wait line, then the 12-scene story below.
-- **Hook, then anticipation, then the reveal at the very end** (owner, 2026-12-16). Lines 1-3 tease
-  the main thing but never say it: no answer in the bait line, line 2, `hook_text` or the labels
-  (bad: "I bet you didn't know Dubai has to buy sand."; good: "I bet you a million dollars you can't
-  guess what Dubai has to import." + "It's the one thing it's completely surrounded by."). The middle
-  builds toward it with clues and rising stakes. The last 1-2 scenes show it: what's on screen, the
-  key fact, or today's news.
-- **Open a loop in the hook** that only the ending closes: a question, a number with no reason
-  yet, or a claim that sounds impossible ("This town has 20,000 people and no roads.").
-- Never promise what the video doesn't deliver.
-- **Re-hook in the middle** (one line in scenes 6-11), right where people swipe: a new question
-  or a "but" that raises the stakes ("So why hasn't it happened yet?", "But the numbers get worse
-  further north.").
-- **Hold the best fact for last:** order the facts so they get more surprising, and close the
-  hook's loop in scene 13 (said plainly, see above).
-- **Never answer a question in the same line that asks it.** Ask, then answer one scene later.
-- Max one loop opener every 3 scenes, each worded differently, so it doesn't sound like a formula.
+| Line | Loop |
+|---|---|
+| "You start a load of laundry, then you sit down and watch it." *Why?* | OPENS |
+| "It's better than Netflix. You pick a favorite bubble." *Will it win?* | CLOSES, OPENS NEXT |
+| "Your bubble is winning." *For how long?* | |
+| "40 minutes later... it pops." *Now what?* | CLOSES, OPENS NEXT |
+| "The cycle ends. You open the door." *What's inside?* | OPENS |
+| "There's nothing in there." *Why?* | CLOSES, OPENS NEXT |
+| "Your clothes are still in the basket." | OPENS |
+| "You washed water." | THE REVEAL |
+| Then the tag line. | |
+
+### The script checklist
+1. **Loop 1 opens in line 1.** Something is off within 2 seconds.
+2. **Each loop closes in 3 to 8 s** and the close opens the next one.
+3. **3 to 4 loops**, each bigger or weirder.
+4. **One time jump**: "40 minutes later", "11 times", "six years later".
+5. **The reveal reframes the whole video.**
+6. **Tag line right after the reveal** (short and punchy, a wry one-liner about the reveal).
+7. **"Follow or ..." tied to the joke** is the last line, e.g. "Follow, or keep thinking deserts are
+   free sand." It replaces the old fixed "If you want to learn more about the world..." sign-off.
+8. **70-80 words in 26-30 s.** Run-on sentences, no slow fragments.
+
+**The test:** write the script as open -> close pairs. If any 3-second stretch has no open question,
+rewrite it. Mark every scene with its `"loop"` beat (see JSON format) so the linter can check it.
+
+### How the old rules fit the chain
+- The **bait line** ("I bet you...") and the **"Wait till the end to see..." line** are retired as
+  required lines. Line 1 must itself open loop 1. A bait wording is fine only if line 1 is the
+  question ("I bet you can't guess what Dubai imports."). Never spend a line on "wait till the end":
+  it is a promise, not a question, and it eats 3 of the 30 seconds.
+- The re-hook in the middle is now automatic: every close opens the next loop.
+- Still true: hook, anticipation, then the reveal at the very end; never promise what the video
+  doesn't deliver; never ask and answer in the same line (the close comes in the next line); no
+  announced "twist" (say the reveal plainly); real facts, numbers and places in every line.
+- A question can be spoken ("so who sells the sharp kind?") or implied by a line that is clearly
+  off ("Dubai sits in a desert, and it still imports sand."). Vary the wording; don't make every line
+  end in "?".
+- `hook_text`, labels and the title tease loop 1, never the reveal.
+
+### Example (see `samples/loop-chain-example.json`, 80 words)
+| Scene | Narration | loop |
+|---|---|---|
+| 1 | Dubai sits in a desert, and it still imports sand. *(why?)* | opens |
+| 2 | Wind rolls desert grains too smooth for concrete, so who sells sharp sand? | closes_opens |
+| 3 | Ships haul it from Australia, and one tower ate a mountain. *(how much?)* | closes_opens |
+| 4 | Six years later, Burj Khalifa held 330,000 cubic metres, and that was small. *(time jump; what's big?)* | closes_opens |
+| 5 | The Palm island took 94 million cubic metres. | closes |
+| 6 | After water, sand is what humans use most, and it's running out. | reveal |
+| 7 | A desert, shopping for sand. | tag |
+| 8 | Follow, or keep thinking deserts are free sand. | follow |
+
+## Script shape
+1. Loop 1 opens (scene 1). Scene 1 MUST have a `photo` of the most striking thing in the video: it
+   fills the whole screen from the first frame. `hook_text` (2-4 words) is on screen from frame 1.
+2. Loops 2-4: each scene closes the open question with a real fact (a number, place or cause) shown
+   on the map, and opens the next one in the same sentence. One of them has the time jump.
+3. The reveal: the fact that reframes the whole video, said plainly.
+4. The tag line, right after.
+5. "Follow or ..." tied to the joke.
+
+See `samples/loop-chain-example.json` for a finished example. (`queue/countries/` and older queued
+scripts use the old 15-scene format.)
 
 ## Quality gate (every script, before it goes in a queue)
 Adapted from the claude-shorts-skills writing rules (MIT).
@@ -73,17 +103,18 @@ Adapted from the claude-shorts-skills writing rules (MIT).
    Then read `state/reel-playbook.md` (if it exists): Reel Scout's rules from reels that beat their
    account's median (@pubity, @luxury and reels the owner sends). Use the hook, pacing and ending
    rules that fit our format; never copy anyone's content.
-2. **Idea filter.** Drop an idea unless: the viewer already knows the place or thing; the video
-   removes or reveals ONE hidden condition behind it; two questions fall out of it that the viewer
-   will guess at; and at least one answer surprises most people (said plainly, never labelled a twist).
+2. **Idea filter.** Drop an idea unless: the viewer already knows the place or thing; something about
+   it is off enough to open a question in line 1; 3-4 questions fall out of it, each bigger or
+   weirder; and the last answer reframes the whole thing (said plainly, never labelled a twist).
 3. **No filler.** Every scene gives something new: a number, a place, a cause or a result. Cut lines
    everybody knows, repeats, size words without the number ("huge", "tons of"), hype without a fact,
    and AI tells ("delve", "game-changer", "buckle up", lists of three).
 4. **No repeats.** The hook, the ending and `hook_text` must not open the same way as the last 3
    scripts (queue + done). "What if" alone doesn't count; "What if you..." three times in a row does.
-5. **Lint it:** `python -m autochannel.script_lint queue/NNN-slug.json`. Fix every FAIL; fix WARNs
-   unless there is a good reason.
-6. **Score it** 0-10 on: hook (x2), substance (x2), curiosity chain (x1.5), natural ending (x1.5),
+5. **Lint it:** `python -m autochannel.script_lint queue/NNN-slug.json`. It checks the loop chain
+   (beats, 3-4 loops, closes in 3-8 s, no 3-second gap, reveal -> tag -> "Follow or ...", 70-80 words).
+   Fix every FAIL; fix WARNs unless there is a good reason.
+6. **Score it** 0-10 on: hook (x2), substance (x2), loop chain (x1.5), reveal + tag + follow (x1.5),
    picturable (x1), voice (x1), originality (x1). Queue it only at a weighted 8.0+, substance 8+
    and nothing under 6; otherwise apply the 3 best fixes and score again. (The pipeline's checker
    uses the same rubric, see `autochannel/checker.py`.)
@@ -94,7 +125,8 @@ Adapted from the claude-shorts-skills writing rules (MIT).
  "hashtags": ["shorts", "whatif", ...5-8 total],
  "hook_text": "2-4 punchy words shown huge in yellow for the first seconds, e.g. ALIENS. TOMORROW.",
  "headline": "under 40 chars, 1-2 words in *stars*, e.g. What if *aliens* invaded?",
- "scenes": [13 x {"narration": "one sentence", "visual": "satellite map",
+ "scenes": [7-10 x {"loop": "opens|closes_opens|keeps_open|closes|reveal|tag|follow",
+                  "narration": "one run-on sentence", "visual": "satellite map",
                   "map": {"focus": "real country / continent / ocean / World",
                           "highlight": ["0-4 real country names, e.g. United States of America"],
                           "color": "purple|red|orange|green|blue|yellow",
@@ -102,26 +134,29 @@ Adapted from the claude-shorts-skills writing rules (MIT).
                                  "to": [lon, lat], "color": "red|orange|yellow|blue|cyan|white",
                                  "spin": "ccw|cw", "radius_deg": 20}},
                   "label": "1-3 CAPS words, e.g. 71% WATER",
-                  "photo": "search words for a REAL photo of exactly what the sentence names, in 10+ of 13 scenes, e.g. Burj Al Arab",
+                  "photo": "search words for a REAL photo of exactly what the sentence names, in every scene but the follow line, e.g. Burj Al Arab",
                   "card": "the same as a short picture description (fallback if no real photo is found), else empty",
                   "keywords": ["1-2 exact words from narration to flash yellow"]}]}
 
-See queue/000-aliens-invade.json for a full example.
+`loop` beats: `opens` = opens a question; `closes_opens` = answers the open one and opens the next;
+`keeps_open` = the same question is still open (e.g. "Your bubble is winning. For how long?");
+`closes` = answers it with nothing new open (only right before the reveal, or the next scene must
+open within 3 s); `reveal`, `tag`, `follow` = the last three lines, in that order.
+See samples/loop-chain-example.json for a full example.
 
 ## Rules
 - Move to a new place most scenes so the camera keeps flying. Use real country names.
 - Real satellite map (owner, 2026-12-15): the map is real satellite imagery and can zoom right in.
   For a city, island, volcano or landmark use focus [lon, lat, zoom] with zoom 150-500
   (e.g. Iwo Jima [141.32, 24.78, 320]); countries/oceans by name as before.
-- Animate the idea ON the map with "fx" in 5-8 scenes, anchored to real coordinates: warm water
+- Animate the idea ON the map with "fx" in 3-5 scenes, anchored to real coordinates: warm water
   rolling east = wave at->to, trade winds/jet stream = wind at->to, earthquake = quake at the
   epicentre, cyclone = storm (spin "ccw" north of the equator, "cw" south), eruption = lava,
   heatwave/drought/fire = heat, cold/ice = ice, floods/monsoon = rain. Only where it shows the fact.
 - Photos are shown as full-screen reveals, so pick ones that fill a phone screen well.
-- No "Twist:" label or forced twist line (owner: sounds artificial). End on the most surprising
-  real fact, said plainly.
+- No "Twist:" label or forced twist line (owner: sounds artificial). The reveal is said plainly.
 - Photos (owner, 2026-12-15): lots of REAL photos of the exact place or thing being talked
-  about, in at least 10 of 13 scenes. The pipeline finds them on Wikimedia Commons and Pexels
+  about, in every scene but the follow line. The pipeline finds them on Wikimedia Commons and Pexels
   and checks each one with Grok vision. Name concrete things ("Burj Al Arab", "Lake Como
   villas"), never vague ideas ("wealth", "success"). No random or silly pictures.
 - Facts must be accurate; hedge with "scientists think" when uncertain.

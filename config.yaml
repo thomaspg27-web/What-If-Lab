@@ -19,17 +19,17 @@ channel:
   audience: "curious 13-35 year olds who scroll Shorts and TikTok"
   avoid: "medical or financial advice, real people, gore, fear-mongering, made-up facts, swearing, politics"
   format: >
-    Line 1: a hook that opens a mystery or a surprising claim (no greeting).
-    Then real facts with numbers, places and causes, shown on the map, each one raising the
-    next question so the viewer keeps watching ("So why...?", "But here's what almost nobody knows").
-    Near the end: the most interesting fact of the story, said plainly (never announce it as a
-    "twist"). Last line: a one-sentence payoff that
-    ties back to the hook, then "If you want to learn more about the world, hit the follow button."
-  sign_off: "If you want to learn more about the world, hit the follow button."
+    THE LOOP CHAIN (owner, 2026-12-16; see SCRIPT_GUIDE.md): a chain of 3 to 4 small questions.
+    Line 1 opens loop 1 (something is off within 2 seconds). Each loop closes 3 to 8 seconds later
+    with a real fact (number, place, cause) shown on the map, and the close opens the next question
+    in the same breath, each bigger or weirder, with one time jump. Then the reveal that reframes the
+    whole video (said plainly, never "twist"), a tag line right after it, and a last line
+    "Follow or ..." tied to the joke. 70-80 words in 26-30 seconds, run-on sentences.
+  sign_off: ""                # was "If you want to learn more about the world, hit the follow button."; each script now ends on its own "Follow or ..." line
 
 video:
-  target_seconds: 45          # explainer Shorts land 40-50 s
-  scenes: 15                  # map mode: one sentence per scene, ~3 s each (fast cuts)
+  target_seconds: 28          # loop chain (owner 2026-12-16): 70-80 words in 26-30 s
+  scenes: 8                   # map mode: one run-on sentence per scene, ~3-5 s each (7-10 is fine)
   width: 1080
   height: 1920
   voice_id: "orion"           # Grok TTS voice (GET /v1/tts/voices). Falls back to rex if unavailable.
@@ -37,7 +37,7 @@ video:
   elevenlabs_voice_id: "DODLEQrClDo8wCz460ld"   # owner's pick 2026-12-15 (was Alan MnXpgT0t34GbXS2z7PH2)
   elevenlabs_model: "eleven_v4"     # the model Alan's ElevenLabs preview uses (multilingual_v2 sounded robotic)
   elevenlabs_speed: 1.15      # faster than the site preview (1.0); ElevenLabs allows 0.7-1.2
-  voice_tempo: 1.22           # then sped up without changing pitch (eleven_v4 barely follows speed); aim 40-50 s
+  voice_tempo: 1.0            # was 1.22 for 150+ word scripts; 70-80 words should land at 26-30 s here. Not yet test-rendered: raise toward 1.1 if videos run long
   speech_speed: 1.15
   visual_mode: "map"          # map = flying satellite map + country highlights + pop-in cards | images
   photos: "real"              # real = real photos (Wikimedia Commons, Pexels) checked by Grok vision | ai = Grok pictures
