@@ -15,16 +15,31 @@
   "headline": "The *Ring of Fire*",
   "scenes": [
     {
-      "narration": "Nearly 100 strong earthquakes can hit Earth in a single week.",
+      "narration": "I bet you didn't know the Earth shook almost 100 times this week.",
       "visual": "satellite map",
       "map": {
         "focus": "World",
         "highlight": [],
         "color": "red"
       },
-      "label": "~100 PER WEEK",
-      "photo": "earthquake damaged road",
+      "label": "BET YOU DIDN'T KNOW",
+      "photo": "earthquake damage",
       "card": "earthquake damaged road",
+      "keywords": [
+        "bet"
+      ]
+    },
+    {
+      "narration": "And almost all of them hit the same giant shape on the map.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Pacific Ocean",
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "~100 PER WEEK",
+      "photo": "",
+      "card": "",
       "keywords": [
         "100"
       ]

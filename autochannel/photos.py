@@ -238,7 +238,7 @@ def pexels(query, limit=10):
             for p in r.json().get("photos", []) if max(p.get("width", 0), p.get("height", 0)) >= 3000]
 
 
-def looks_right(cfg, path, subject):
+def looks_right(cfg, path, subject, context=""):
     """Grok vision: True if the photo clearly shows the subject and is a good, clean photo.
     Returns None when the check can't run (no key / model error)."""
     if not os.environ.get("XAI_API_KEY"):
@@ -254,6 +254,9 @@ def looks_right(cfg, path, subject):
                 {"type": "image_url", "image_url": {"url": f"data:image/jpeg;base64,{b64}", "detail": "low"}},
                 {"type": "text", "text":
                     f"Is this a real, high-quality, beautiful photograph whose MAIN subject is: {subject}? "
+                    + (f"It will be shown while a narrator says: \"{context}\". Answer NO unless it shows "
+                       "exactly what that sentence is about (the same place, thing or event), not something "
+                       "merely related. " if context else "") +
                     "Answer NO if it shows something else, if a car, person, crowd or random object is "
                     "the main subject, if it is a map, diagram, drawing, screenshot, collage, satellite or "
                     "space photo, black-and-white, old or "
@@ -304,7 +307,8 @@ def _shrink(path, max_side=2560):
     return path
 
 
-def find(cfg, query, path, subject=None, ai_prompt=None, aspect="3:4", used=None, tries=4, wiki_title=None):
+def find(cfg, query, path, subject=None, ai_prompt=None, aspect="3:4", used=None, tries=4, wiki_title=None,
+         ai_fallback=True, context=""):
     """Best real photo for `query`; falls back to a camera-style Grok picture.
     wiki_title: exact Wikipedia article to take the main photo from (default: the query)."""
     subject = subject or query
@@ -336,13 +340,16 @@ def find(cfg, query, path, subject=None, ai_prompt=None, aspect="3:4", used=None
                 print(f"    download failed ({c['source']}): {str(e)[:80]}")
                 continue
             checked += 1
-            ok = looks_right(cfg, path, subject)
-            if ok is False:
+            ok = looks_right(cfg, path, subject, context)
+            if ok is False or (ok is None and not ai_fallback):
                 print(f"    rejected {c['source']} photo for '{subject}': {c['title'][:70]}")
                 continue
             used.add(c["url"])
             print(f"    photo for '{subject}': {c['source']} {c['page'] or c['url']}")
             return {"path": path, **c}
+    if not ai_fallback:
+        # Owner, 2026-12-16: a photo that doesn't match the line is worse than none. Keep the map.
+        raise RuntimeError(f"no real photo of '{subject}' matched; keeping the map")
     from . import grok
     prompt = f"{ai_prompt or subject}. {CAMERA}"
     grok.image(cfg["models"]["image"], prompt, path, aspect_ratio=aspect)
