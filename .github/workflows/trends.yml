@@ -2,7 +2,7 @@ name: Trends scan (no posting)
 
 on:
   schedule:
-    - cron: "30 */4 * * *"   # every 4 hours: news desk + social desk refresh
+    - cron: "30 */8 * * *"   # every 8 hours (owner 2026-12-16: save Grok credits): news desk + social desk refresh
   workflow_dispatch:
 
 permissions:

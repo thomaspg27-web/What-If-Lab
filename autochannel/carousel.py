@@ -188,8 +188,7 @@ def post(files, caption, tags, idem, first_comment=""):
     data = [("user", os.environ["UPLOADPOST_USER"]), ("platform[]", "instagram"),
             ("instagram_description", (caption + "\n\n" + " ".join("#" + t for t in tags[:5]))[:2200]),  # IG max 5 hashtags
             ("title", caption[:200]), ("is_ai_generated", "true"), ("async_upload", "true")]
-    if first_comment:
-        data.append(("instagram_first_comment", first_comment[:2200]))
+    # Owner, 2026-12-16: the bot never posts a first comment.
     handles = [open(f, "rb") for f in files]
     try:
         r = requests.post("https://api.upload-post.com/api/upload_photos", timeout=900,
@@ -283,9 +282,7 @@ def main():
     tags = [re.sub(r"[^a-z0-9]", "", t.lower()) for t in plan.get("hashtags", [])][:10]
     caption = plan.get("caption", "").strip() or cc.get("cover_text", "").title()
     from .photos import credits_line
-    credit = credits_line(found)
-    if credit:
-        caption += "\n\n" + credit
+    credit = ""  # owner: no credit lines; only attribution-free photos are used
     link = ""
     if not (args.dry_run or args.no_post):
         from . import telegram
@@ -492,9 +489,7 @@ def spotlight_main(cfg, args):
         caption += "\n\nHave you visited here?"
     tags = [re.sub(r"[^a-z0-9]", "", t.lower()) for t in plan.get("hashtags", [])][:12]
     from .photos import credits_line
-    credit = credits_line(chosen)
-    if credit:  # owner: no sources in the comments; licence credit goes at the end of the caption
-        caption += "\n\n" + credit
+    credit = ""  # owner: no credit lines or comments; only attribution-free photos are used
     if args.dry_run or args.no_post:
         return
     from . import telegram

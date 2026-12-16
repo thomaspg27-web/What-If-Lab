@@ -18,13 +18,27 @@
       "narration": "I bet you didn't know storms on Earth follow one rule they can never break.",
       "visual": "satellite map",
       "map": {
-        "focus": "Indian Ocean",
+        "focus": [
+          74.0,
+          -1.5,
+          6
+        ],
         "highlight": [],
-        "color": "blue"
+        "color": "blue",
+        "fx": {
+          "type": "storm",
+          "at": [
+            73.0,
+            4.0
+          ],
+          "spin": "ccw",
+          "radius_deg": 5,
+          "color": "white"
+        }
       },
       "label": "BET YOU DIDN'T KNOW",
-      "photo": "tropical cyclone from space",
-      "card": "tropical cyclone from space",
+      "photo": "",
+      "card": "",
       "keywords": [
         "bet"
       ]
@@ -33,13 +47,27 @@
       "narration": "Two cyclones just spun in opposite directions, right next to each other.",
       "visual": "satellite map",
       "map": {
-        "focus": "Indian Ocean",
+        "focus": [
+          74.0,
+          -1.5,
+          6
+        ],
         "highlight": [],
-        "color": "blue"
+        "color": "blue",
+        "fx": {
+          "type": "storm",
+          "at": [
+            75.0,
+            -7.0
+          ],
+          "spin": "cw",
+          "radius_deg": 5,
+          "color": "white"
+        }
       },
       "label": "OPPOSITE SPIN",
-      "photo": "tropical cyclone from space",
-      "card": "tropical cyclone from space",
+      "photo": "",
+      "card": "",
       "keywords": [
         "opposite"
       ]
@@ -68,8 +96,8 @@
         "color": "blue"
       },
       "label": "DECEMBER 2026",
-      "photo": "Indian Ocean",
-      "card": "Indian Ocean",
+      "photo": "",
+      "card": "",
       "keywords": [
         "Indian Ocean"
       ]
@@ -80,7 +108,17 @@
       "map": {
         "focus": "Equator",
         "highlight": [],
-        "color": "orange"
+        "color": "orange",
+        "fx": {
+          "type": "storm",
+          "at": [
+            73.0,
+            4.0
+          ],
+          "spin": "ccw",
+          "radius_deg": 5,
+          "color": "white"
+        }
       },
       "label": "KAANI",
       "photo": "",
@@ -95,7 +133,17 @@
       "map": {
         "focus": "Equator",
         "highlight": [],
-        "color": "red"
+        "color": "red",
+        "fx": {
+          "type": "storm",
+          "at": [
+            75.0,
+            -7.0
+          ],
+          "spin": "cw",
+          "radius_deg": 5,
+          "color": "white"
+        }
       },
       "label": "BERTRAND",
       "photo": "",
@@ -125,11 +173,21 @@
       "map": {
         "focus": "Equator",
         "highlight": [],
-        "color": "orange"
+        "color": "orange",
+        "fx": {
+          "type": "storm",
+          "at": [
+            73.0,
+            4.0
+          ],
+          "spin": "ccw",
+          "radius_deg": 5,
+          "color": "white"
+        }
       },
       "label": "COUNTERCLOCKWISE",
-      "photo": "hurricane satellite image",
-      "card": "hurricane satellite image",
+      "photo": "",
+      "card": "",
       "keywords": [
         "counterclockwise"
       ]
@@ -140,7 +198,17 @@
       "map": {
         "focus": "Equator",
         "highlight": [],
-        "color": "red"
+        "color": "red",
+        "fx": {
+          "type": "storm",
+          "at": [
+            75.0,
+            -7.0
+          ],
+          "spin": "cw",
+          "radius_deg": 5,
+          "color": "white"
+        }
       },
       "label": "CLOCKWISE",
       "photo": "",

@@ -24,7 +24,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAP_DIR = os.path.join(ROOT, "assets", "map")
-FONT = os.path.join(ROOT, "assets", "fonts", "Poppins-ExtraBold.ttf")
+FONT = os.path.join(ROOT, "assets", "fonts", "Montserrat-SemiBold.ttf")
 FPS = 30
 
 COLORS = {
@@ -45,6 +45,7 @@ SATELLITE = True   # set from config video.satellite
 CLOUDS = True      # set from config video.satellite_clouds
 CLOSE_Z = 22.0     # from this zoom in, use Sentinel-2 (sharp, no clouds)
 CREDIT = ""        # filled once satellite imagery is used, for the description
+ROUTES = True      # glowing travel lines between consecutive places (owner 2026-12-16, mult.dev look)
 ZMAX = 600.0       # deepest zoom (360/zoom degrees across the frame); ~0.6 km across at 600
 
 _DEAD = set()  # sources that failed once this run: don't wait on them again
@@ -108,21 +109,23 @@ def _wms(bbox, pw, ph, close=False):
 
 def _wms_one(bbox, pw, ph, close=False):
     """Satellite picture of bbox (lon0, lat0, lon1, lat1) at pw x ph. Returns (PIL image, credit)."""
+    # Owner, 2026-12-16: no credit lines anywhere, so only imagery that needs no attribution.
+    # EOX Sentinel-2 cloudless is CC BY 4.0 (needs a credit), so it is no longer used. Close-ups
+    # use NASA's public-domain Landsat WELD mosaic, falling back to Blue Marble.
     if close:
-        im = _get(EOX, "s2cloudless", bbox, pw, ph)
+        im = _get(GIBS, "Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual", bbox, pw, ph)
         if im is not None:
-            return im.convert("RGB"), CR_S2
+            return im.convert("RGB"), ""
     im = _get(GIBS, "BlueMarble_NextGeneration", bbox, pw, ph)
     if im is None:
-        im = _get(EOX, "s2cloudless", bbox, pw, ph)
-        return (im.convert("RGB"), CR_S2) if im is not None else (None, "")
+        return None, ""
     im = im.convert("RGB")
     if CLOUDS and not close:
         cl = _clouds(bbox, pw, ph)
         if cl is not None:
             # keep the real-day picture where it has data; Blue Marble fills the gaps between passes
             im = Image.composite(cl.convert("RGB"), im, cl.getchannel("A").filter(ImageFilter.GaussianBlur(3)))
-    return im, CR_NASA
+    return im, ""
 
 
 def grade(img):
@@ -331,11 +334,17 @@ class World:
         return self.font_cache[size]
 
     def frame(self, cam, highlights, alpha, label, label_t, card=None, card_t=None, drop=0.0,
-              fx=None, fx_t=None, fx_dur=3.0):
+              fx=None, fx_t=None, fx_dur=3.0, route=None):
         lon, lat, vw, vh = self.view(*cam, drop=drop)
         img = self.base(lon, lat, vw, vh)
         if highlights and alpha > 0:
             img = self._highlight(img, highlights, alpha, lon, lat, vw, vh, label_t or 0)
+        if route:  # (from, to, progress, alpha): glowing travel line between places
+            from . import mapfx
+            try:
+                img = mapfx.route(self, (lon, lat, vw, vh), route[0], route[1], route[2], img, route[3])
+            except Exception as e:  # never lose a video over a decoration
+                print(f"    route line skipped: {e}")
         if fx and fx_t is not None:
             from . import mapfx
             img = mapfx.draw(self, fx, (lon, lat, vw, vh), fx_t, fx_dur, img)
@@ -534,7 +543,8 @@ def render(scenes, spans, out_path, card_paths=None, w=1080, h=1920, fps=FPS):
         tau = t - st
         q = cams[si]
         p = cams[si - 1] if si else space
-        T = min(1.2 if si == 0 else 0.9, 0.45 * dur)
+        early = st < 6.0  # owner 2026-12-16: 90% must still be watching at 6 s, so the opening moves fast
+        T = min(0.6 if early else (1.2 if si == 0 else 0.9), 0.45 * dur)
         if tau < T:
             e = _ease(tau / T)
             dlon = ((q[0] - p[0] + 180) % 360) - 180
@@ -554,16 +564,27 @@ def render(scenes, spans, out_path, card_paths=None, w=1080, h=1920, fps=FPS):
         label_t = tau - T * 0.5
         fx = (scenes[si].get("map") or {}).get("fx") or scenes[si].get("fx")
         fx_t = tau - T * 0.7 if fx else None
-        photo_at = max(T + 0.7, 0.45 * dur) if cards[si] is not None and dur >= 2.2 else None
+        if early:  # first 6 s: the real photo lands almost at once, a new picture every ~1.5 s
+            photo_at = T + 0.15 if cards[si] is not None and dur >= 1.2 else None
+        else:
+            photo_at = max(T + 0.7, 0.45 * dur) if cards[si] is not None and dur >= 2.2 else None
         if si == 0 and hero is not None:
-            z = 1.0 + 0.10 * (tau / dur)  # slow push-in
+            z = 1.0 + 0.18 * (tau / dur)  # quicker push-in so frame 1 is already moving
             hw, hh = int(w / z), int(h / z)
             x0, y0 = (hero.width - hw) // 2, (hero.height - hh) // 2
             img = hero.crop((x0, y0, x0 + hw, y0 + hh)).resize((w, h), Image.BILINEAR)
             if label:
                 img = world._label(img.convert("RGBA"), label, tau).convert("RGB")
         else:
-            img = world.frame(cam, hls[si], alpha, label, label_t, fx=fx, fx_t=fx_t, fx_dur=dur - T)
+            rt = None
+            if si > 0 and ROUTES and (scenes[si].get("map") or {}).get("route", True) is not False:
+                pa = (scenes[si].get("map") or {}).get("route_from") or p[:2]
+                dl = ((q[0] - pa[0] + 180) % 360) - 180
+                if 1.5 < math.hypot(dl, q[1] - pa[1]) < 200:
+                    prog = _ease(min(1.0, tau / max(0.3, T * 1.25)))
+                    fade = min(1.0, (en - t) / 0.35)
+                    rt = (tuple(pa), (q[0], q[1]), prog, max(0.0, fade))
+            img = world.frame(cam, hls[si], alpha, label, label_t, fx=fx, fx_t=fx_t, fx_dur=dur - T, route=rt)
             if photo_at is not None and tau >= photo_at:
                 img = _cutaway(img, cards[si], tau - photo_at, en - t, w, h, world, label)
         ff.stdin.write(img.tobytes())

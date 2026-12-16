@@ -21,7 +21,7 @@ UA = {"User-Agent": "WhatIfLabBot/1.0 (automated educational video pipeline"
       + (f"; {os.environ['WIKIMEDIA_CONTACT']}" if os.environ.get("WIKIMEDIA_CONTACT") else "") + ")"}
 _last = [0.0]
 COMMONS = "https://commons.wikimedia.org/w/api.php"
-OK_LICENSES = re.compile(r"^(cc0|public domain|pd|cc by(-sa)? ?[1-4]\.0|cc by(-sa)?$|cc-by(-sa)?-[1-4]\.0)", re.I)
+OK_LICENSES = re.compile(r"^(cc0|public domain|pd\b|pd-)", re.I)  # owner 2026-12-16: no credit lines anywhere, so only files that need no attribution
 BAD_TITLE = re.compile(r"\b(map|logo|flag|coat of arms|diagram|chart|plan|svg|drawing|sketch|stamp|coin|"
                        r"poster|seal|icon|graph|locator|emblem|signature|scan|document|text)\b", re.I)
 CAMERA = ("professional photograph shot on a Canon EOS R5 with an 85mm f/1.4 lens, natural light, "
@@ -49,7 +49,7 @@ def _download(url, path, waits=(0, 4, 10)):
     return path
 
 
-def commons(query, min_w=1000, limit=12):
+def commons(query, min_w=2400, limit=12):
     """Real photos from Wikimedia Commons with a free licence, best match first."""
     js = {}
     for wait in (0, 4, 10, 20, 40):  # Wikimedia rate-limits shared IPs; back off and retry
@@ -85,7 +85,7 @@ def commons(query, min_w=1000, limit=12):
     return out
 
 
-def wikipedia_lead(query, min_w=900):
+def wikipedia_lead(query, min_w=2000):
     """The main photo of the Wikipedia article named `query` (e.g. 'Hallstatt', 'Burj Khalifa').
     Only files hosted on Wikimedia Commons are used: Commons holds free-licence files only, while
     files kept on Wikipedia itself are often 'fair use' and not ours to post."""
@@ -122,12 +122,14 @@ def wikipedia_lead(query, min_w=900):
         artist = re.sub(r"<[^>]+>", "", (meta.get("Artist") or {}).get("value", "")).strip()[:60]
         credit = "" if re.match(r"^(cc0|public domain|pd)", lic, re.I) else f"{artist or 'Unknown'} / Wikimedia Commons ({lic})"
     except Exception:
-        pass
+        return []  # licence unknown: skip it (owner: no credit lines, so attribution-free files only)
+    if credit:
+        return []  # CC BY / BY-SA needs a credit line, which the owner doesn't want
     base = "https://upload.wikimedia.org/wikipedia/commons/"
-    if img.get("width", 0) > 1920:  # a standard 1920 px thumbnail instead of the huge original
+    if img.get("width", 0) > 2560:  # a standard 1920 px thumbnail instead of the huge original
         name = path_part.rsplit('/', 1)[-1]
-        src = f"{base}thumb/{path_part}/1920px-{name}"
-        alts = [f"{base}thumb/{path_part}/1280px-{name}"]  # standard size that is almost always cached
+        src = f"{base}thumb/{path_part}/2560px-{name}"
+        alts = [f"{base}thumb/{path_part}/1920px-{name}"]  # standard size that is almost always cached
     else:
         src, alts = base + path_part, []
     return [{"url": src, "alts": alts, "page": page, "title": js.get("title", query), "source": "Wikipedia", "credit": credit}]
@@ -153,9 +155,9 @@ def _thumbs(ii):
     after = url.split("/wikipedia/commons/", 1)[1]
     name = after.rsplit("/", 1)[-1]
     base = "https://upload.wikimedia.org/wikipedia/commons/thumb/" + after
-    if ii.get("width", 0) <= 1920:
+    if ii.get("width", 0) <= 2560:
         return url, []
-    return f"{base}/1920px-{name}", [f"{base}/1280px-{name}"]
+    return f"{base}/2560px-{name}", [f"{base}/1920px-{name}"]
 
 
 def category_files(category, depth=1, min_side=1600, max_cats=8, enough=80):
@@ -230,12 +232,13 @@ def pexels(query, limit=10):
     r = requests.get("https://api.pexels.com/v1/search", headers={"Authorization": key}, timeout=60,
                      params={"query": query, "per_page": limit})
     r.raise_for_status()
-    return [{"url": p["src"].get("large2x") or p["src"]["original"], "page": p.get("url", ""),
-             "title": p.get("alt", ""), "source": "Pexels", "credit": ""}
-            for p in r.json().get("photos", []) if p.get("width", 0) >= 1000]
+    # Owner, 2026-12-16: 4K photos. Pexels originals are mostly 4000-6000 px; take ~4K versions.
+    return [{"url": p["src"]["original"] + "?auto=compress&cs=tinysrgb&w=3840", "alts": [p["src"].get("large2x", "")],
+             "page": p.get("url", ""), "title": p.get("alt", ""), "source": "Pexels", "credit": ""}
+            for p in r.json().get("photos", []) if max(p.get("width", 0), p.get("height", 0)) >= 3000]
 
 
-def looks_right(cfg, path, subject):
+def looks_right(cfg, path, subject, context=""):
     """Grok vision: True if the photo clearly shows the subject and is a good, clean photo.
     Returns None when the check can't run (no key / model error)."""
     if not os.environ.get("XAI_API_KEY"):
@@ -251,6 +254,9 @@ def looks_right(cfg, path, subject):
                 {"type": "image_url", "image_url": {"url": f"data:image/jpeg;base64,{b64}", "detail": "low"}},
                 {"type": "text", "text":
                     f"Is this a real, high-quality, beautiful photograph whose MAIN subject is: {subject}? "
+                    + (f"It will be shown while a narrator says: \"{context}\". Answer NO unless it shows "
+                       "exactly what that sentence is about (the same place, thing or event), not something "
+                       "merely related. " if context else "") +
                     "Answer NO if it shows something else, if a car, person, crowd or random object is "
                     "the main subject, if it is a map, diagram, drawing, screenshot, collage, satellite or "
                     "space photo, black-and-white, old or "
@@ -292,7 +298,7 @@ def beauty_score(cfg, path, subject):
         return None
 
 
-def _shrink(path, max_side=1600):
+def _shrink(path, max_side=2560):
     from PIL import Image
     im = Image.open(path).convert("RGB")
     if max(im.size) > max_side:
@@ -301,7 +307,8 @@ def _shrink(path, max_side=1600):
     return path
 
 
-def find(cfg, query, path, subject=None, ai_prompt=None, aspect="3:4", used=None, tries=4, wiki_title=None):
+def find(cfg, query, path, subject=None, ai_prompt=None, aspect="3:4", used=None, tries=4, wiki_title=None,
+         ai_fallback=True, context=""):
     """Best real photo for `query`; falls back to a camera-style Grok picture.
     wiki_title: exact Wikipedia article to take the main photo from (default: the query)."""
     subject = subject or query
@@ -333,13 +340,16 @@ def find(cfg, query, path, subject=None, ai_prompt=None, aspect="3:4", used=None
                 print(f"    download failed ({c['source']}): {str(e)[:80]}")
                 continue
             checked += 1
-            ok = looks_right(cfg, path, subject)
-            if ok is False:
+            ok = looks_right(cfg, path, subject, context)
+            if ok is False or (ok is None and not ai_fallback):
                 print(f"    rejected {c['source']} photo for '{subject}': {c['title'][:70]}")
                 continue
             used.add(c["url"])
             print(f"    photo for '{subject}': {c['source']} {c['page'] or c['url']}")
             return {"path": path, **c}
+    if not ai_fallback:
+        # Owner, 2026-12-16: a photo that doesn't match the line is worse than none. Keep the map.
+        raise RuntimeError(f"no real photo of '{subject}' matched; keeping the map")
     from . import grok
     prompt = f"{ai_prompt or subject}. {CAMERA}"
     grok.image(cfg["models"]["image"], prompt, path, aspect_ratio=aspect)
