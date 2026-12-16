@@ -15,7 +15,7 @@
   "headline": "The *vanishing* lake",
   "scenes": [
     {
-      "narration": "I bet you didn't know a lake in Africa is feeding the Amazon.",
+      "narration": "I bet you didn't know a lake that vanished in Africa is still feeding something huge.",
       "visual": "satellite map",
       "map": {
         "focus": "Chad",
@@ -53,7 +53,7 @@
       ]
     },
     {
-      "narration": "Wait till the end to see how.",
+      "narration": "Wait till the end to see what.",
       "visual": "satellite map",
       "map": {
         "focus": "Chad",

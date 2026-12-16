@@ -12,11 +12,11 @@
     "geography",
     "science"
   ],
-  "hook_text": "ICE AGE. NOW?",
+  "hook_text": "FOUND UNDER ICE",
   "headline": "What if the *ice age* already started?",
   "scenes": [
     {
-      "narration": "I bet you didn't know we might already be living in the next ice age.",
+      "narration": "I bet you didn't know what scientists just found under a glacier in Canada.",
       "visual": "satellite map",
       "map": {
         "focus": "World",
@@ -30,21 +30,21 @@
       ]
     },
     {
-      "narration": "Scientists think the next ice age may have begun 2,000 years ago.",
+      "narration": "It may mean something giant started 2,000 years ago.",
       "visual": "satellite map",
       "map": {
         "focus": "World",
         "highlight": [],
         "color": "blue"
       },
-      "label": "ICE AGE?",
+      "label": "2,000 YEARS AGO",
       "card": "vast white ice sheet under a pale sky, aerial photo",
       "keywords": [
         "2,000"
       ]
     },
     {
-      "narration": "Wait till the end to see how much the world would change.",
+      "narration": "Wait till the end to see what.",
       "visual": "satellite map",
       "map": {
         "focus": "World",

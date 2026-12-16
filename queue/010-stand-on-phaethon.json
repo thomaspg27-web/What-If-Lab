@@ -16,7 +16,7 @@
   "headline": "What if you stood on a *meteor* maker?",
   "scenes": [
     {
-      "narration": "I bet you didn't know there's a rock out in space that makes shooting stars.",
+      "narration": "I bet you a million dollars you don't know where shooting stars come from.",
       "visual": "satellite map",
       "map": {
         "focus": "World",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "narration": "Wait till the end to see where it's going next.",
+      "narration": "Wait till the end to see who's going to visit it.",
       "visual": "satellite map",
       "map": {
         "focus": "World",
