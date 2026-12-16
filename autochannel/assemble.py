@@ -110,7 +110,7 @@ def fit_size(text, size, max_px, style="breaking"):
         from PIL import ImageFont
     except ImportError:
         return size
-    path = os.path.join("assets", "fonts", "Poppins-ExtraBold.ttf") if style == "breaking" \
+    path = os.path.join("assets", "fonts", "Montserrat-SemiBold.ttf") if style == "breaking" \
         else "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
     if not os.path.exists(path):
         return size
@@ -133,7 +133,7 @@ def write_captions(words, path, w, h, headline="", keywords=(), brand="", per_ch
     jakarta:  fixed two-colour headline on top, brand tag, upper-case captions with orange key words.
     Mark headline highlight words with *stars*."""
     accent = YELLOW if style == "breaking" else ORANGE
-    font = "Poppins ExtraBold" if style == "breaking" else "DejaVu Sans"
+    font = "Montserrat SemiBold" if style == "breaking" else "DejaVu Sans"  # owner 2026-12-16: Poppins looked too blocky
     header = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {w}
@@ -142,9 +142,9 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,{font},{122 if style == "breaking" else 92},&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,{0 if style == "breaking" else -1},0,0,0,100,100,0,0,1,{9 if style == "breaking" else 6},3,5,50,50,0,1
+Style: Cap,{font},{122 if style == "breaking" else 92},&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,{0 if style == "breaking" else -1},0,0,0,100,100,0,0,1,{5 if style == "breaking" else 6},2,5,50,50,0,1
 Style: Head,DejaVu Sans,88,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,-1,0,0,0,100,100,0,0,1,6,5,8,70,70,170,1
-Style: Hook,{font},170,&H0020D8FF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,-2,0,1,12,4,5,30,30,0,1
+Style: Hook,{font},170,&H0020D8FF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,7,3,5,30,30,0,1
 Style: Brand,DejaVu Sans,34,&H00A0D8FF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,6,0,1,2,0,8,60,60,110,1
 
 [Events]
