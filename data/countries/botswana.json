@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Botswana’s Makgadikgadi salt pans are the dried remains of an ancient lake that once covered more than 90,000 square kilometers, larger than today’s Lake Superior.",
+   "source": "https://pubs.geoscienceworld.org/gsa/geology/article-abstract/41/11/1155/131047/Paleo-megalake-and-paleo-megafan-in-southern",
+   "added": "2026-12-16",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "In only 10 square kilometers of the Kalahari, Botswana’s Tsodilo Hills preserve more than 4,500 rock paintings and an archaeological record of human activity spanning at least 100,000 years.",
+   "source": "https://whc.unesco.org/en/list/1021/",
+   "added": "2026-12-16",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

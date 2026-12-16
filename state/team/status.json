@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-16T13:33:02Z",
+  "updated": "2026-12-16T17:15:47Z",
   "run": {
-    "id": "20261216-133112",
+    "id": "20261216-171310",
     "mode": "trends scan (no video)",
-    "started": "2026-12-16T13:31:12Z",
+    "started": "2026-12-16T17:13:10Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-16T13:31:12Z",
-        "seconds": 5.0
+        "started": "2026-12-16T17:13:10Z",
+        "seconds": 2.0
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-16T13:31:17Z",
+        "started": "2026-12-16T17:13:12Z",
         "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-16T13:31:17Z",
-        "seconds": 104.4
+        "started": "2026-12-16T17:13:12Z",
+        "seconds": 154.8
       }
     ],
-    "ended": "2026-12-16T13:33:02Z",
-    "seconds": 110,
+    "ended": "2026-12-16T17:15:47Z",
+    "seconds": 157,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 35
+      "done": 38
     },
     "video": {
       "name": "Video Dev",
@@ -249,6 +249,17 @@
       "title": "",
       "seconds": 110,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261216-171310",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-16T17:13:10Z",
+      "ended": "2026-12-16T17:15:47Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 157,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -336,6 +347,18 @@
       "kind": "monitor"
     },
     {
+      "title": "Hidden Atlantic 'chimney' lifts deep Antarctic water more than 6,600 feet",
+      "score": 18,
+      "region": "Arctic",
+      "sources": [
+        "Phys.org Earth"
+      ],
+      "lat": 80,
+      "lon": 0,
+      "link": "https://phys.org/news/2026-12-hidden-atlantic-chimney-deep-antarctic.html",
+      "kind": "news site"
+    },
+    {
       "title": "Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km.",
       "score": 18,
       "region": "Japan",
@@ -395,18 +418,6 @@
       "lon": -71,
       "link": "https://phys.org/news/2026-12-huge-historic-earthquake-islands-chilean.html",
       "kind": "news site"
-    },
-    {
-      "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
-      "score": 14,
-      "region": "",
-      "sources": [
-        "ScienceDaily Earth"
-      ],
-      "lat": null,
-      "lon": null,
-      "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
-      "kind": "news site"
     }
   ],
   "news_sources": {
@@ -429,8 +440,8 @@
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
-    "USGS": 119,
-    "NASA EONET": 13,
+    "USGS": 116,
+    "NASA EONET": 12,
     "NOAA SWPC": 8
   },
   "social": {
