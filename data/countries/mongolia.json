@@ -1,0 +1,17 @@
+{
+ "country": "Mongolia",
+ "continent": "Asia",
+ "facts": [
+  {
+   "fact": "Has more horses than people.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "What If Horses Outnumbered People?"
+}

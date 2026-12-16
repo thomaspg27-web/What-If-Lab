@@ -1,0 +1,57 @@
+{
+  "topic": "Places that look unreal",
+  "caption": "Five places that look photoshopped but are 100% real.\nWhich one is first on your list?",
+  "hashtags": [
+    "travel",
+    "bucketlist",
+    "wanderlust",
+    "travelgram",
+    "naturelovers",
+    "earth",
+    "placestovisit"
+  ],
+  "cover_photo": "aerial view of a turquoise lagoon with white sand islands and coral reef",
+  "places": [
+    {
+      "name": "Hallstatt",
+      "country": "Austria",
+      "line": "People have mined salt in these mountains for about 7,000 years.",
+      "photo": "lakeside alpine village with church spire and mountains, morning mist",
+      "lat": 47.562,
+      "lon": 13.649
+    },
+    {
+      "name": "Salar de Uyuni",
+      "country": "Bolivia",
+      "line": "The world's largest salt flat turns into a giant mirror after rain.",
+      "photo": "vast salt flat reflecting the sky like a mirror at sunset",
+      "lat": -20.134,
+      "lon": -67.489,
+      "search": "Salar de Uyuni sunset"
+    },
+    {
+      "name": "Zhangjiajie",
+      "country": "China",
+      "line": "Sandstone pillars, many over 200 metres tall, rise out of the forest.",
+      "photo": "misty towering sandstone pillars covered in green trees",
+      "lat": 29.117,
+      "lon": 110.479
+    },
+    {
+      "name": "Moraine Lake",
+      "country": "Canada",
+      "line": "Glacier rock flour floating in the water turns it this bright blue.",
+      "photo": "turquoise mountain lake below jagged peaks, early morning",
+      "lat": 51.322,
+      "lon": -116.186
+    },
+    {
+      "name": "Cappadocia",
+      "country": "Turkey",
+      "line": "Whole underground cities are carved into the soft volcanic rock below.",
+      "photo": "hot air balloons over fairy chimney rock formations at sunrise",
+      "lat": 38.643,
+      "lon": 34.828
+    }
+  ]
+}

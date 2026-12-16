@@ -1,0 +1,253 @@
+{
+  "topic": "The coelacanth, the fish back from extinction, found in the Comoros",
+  "topic_type": "world",
+  "title": "The Fish That Was Extinct for 66 Million Years",
+  "description": "Scientists thought the coelacanth died out with the dinosaurs, until one turned up alive, and its real home was a tiny island nation. Visuals and voice are AI-generated.",
+  "hashtags": [
+    "shorts",
+    "geography",
+    "africa",
+    "comoros",
+    "ocean",
+    "science"
+  ],
+  "hook_text": "BACK FROM EXTINCTION",
+  "headline": "The fish that *came back*",
+  "scenes": [
+    {
+      "narration": "I bet you didn't know scientists got one fish completely wrong for decades.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "BET YOU DIDN'T KNOW",
+      "card": "large blue coelacanth fish with white spots and lobed fins in deep water",
+      "keywords": [
+        "bet"
+      ]
+    },
+    {
+      "narration": "For decades, scientists believed this fish died out with the dinosaurs.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "EXTINCT?",
+      "card": "large blue coelacanth fish with white spots and lobed fins in deep water",
+      "keywords": [
+        "dinosaurs"
+      ]
+    },
+    {
+      "narration": "Wait till the end to see where it was hiding.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "WAIT TILL THE END",
+      "card": "",
+      "keywords": [
+        "end"
+      ],
+      "photo": ""
+    },
+    {
+      "narration": "It's called the coelacanth, and its family goes back about four hundred million years.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "400 MILLION YEARS",
+      "card": "",
+      "keywords": [
+        "coelacanth"
+      ]
+    },
+    {
+      "narration": "The youngest fossils are about sixty-six million years old. After that, nothing.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "66 MILLION",
+      "card": "",
+      "keywords": [
+        "sixty-six"
+      ]
+    },
+    {
+      "narration": "Then, in 1938, a fishing boat off South Africa pulled one up alive.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "South Africa",
+        "highlight": [
+          "South Africa"
+        ],
+        "color": "orange"
+      },
+      "label": "1938",
+      "card": "old fishing trawler at sea",
+      "keywords": [
+        "alive"
+      ]
+    },
+    {
+      "narration": "A local museum curator saw the strange blue fish and knew it was something special.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "South Africa",
+        "highlight": [
+          "South Africa"
+        ],
+        "color": "yellow"
+      },
+      "label": "A LIVING FOSSIL",
+      "card": "",
+      "keywords": [
+        "blue fish"
+      ]
+    },
+    {
+      "narration": "Scientists offered a reward for a second one, and searched for fourteen years.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Africa",
+        "highlight": [
+          "South Africa",
+          "Mozambique",
+          "Madagascar"
+        ],
+        "color": "orange"
+      },
+      "label": "14 YEARS",
+      "card": "",
+      "keywords": [
+        "fourteen"
+      ]
+    },
+    {
+      "narration": "They finally found it in a tiny island nation: the Comoros.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Comoros",
+        "highlight": [
+          "Comoros",
+          "Madagascar",
+          "Mozambique"
+        ],
+        "color": "green"
+      },
+      "label": "COMOROS",
+      "card": "",
+      "keywords": [
+        "Comoros"
+      ]
+    },
+    {
+      "narration": "But local fishermen had been catching them all along.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Comoros",
+        "highlight": [
+          "Comoros"
+        ],
+        "color": "yellow"
+      },
+      "label": "ALL ALONG",
+      "card": "",
+      "keywords": [
+        "all along"
+      ]
+    },
+    {
+      "narration": "They called it gombessa, and some say its rough scales were used like sandpaper.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Comoros",
+        "highlight": [
+          "Comoros"
+        ],
+        "color": "yellow"
+      },
+      "label": "GOMBESSA",
+      "card": "",
+      "keywords": [
+        "gombessa"
+      ]
+    },
+    {
+      "narration": "Coelacanths hide in caves on the islands' volcanic slopes, around two hundred meters down.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Comoros",
+        "highlight": [
+          "Comoros"
+        ],
+        "color": "blue"
+      },
+      "label": "200 M DOWN",
+      "card": "dark underwater volcanic cave",
+      "keywords": [
+        "caves"
+      ]
+    },
+    {
+      "narration": "They can live for about a hundred years.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Comoros",
+        "highlight": [
+          "Comoros"
+        ],
+        "color": "blue"
+      },
+      "label": "100 YEARS",
+      "card": "",
+      "keywords": [
+        "hundred years"
+      ]
+    },
+    {
+      "narration": "And scientists think a mother carries her babies for around five years.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Comoros",
+        "highlight": [
+          "Comoros"
+        ],
+        "color": "orange"
+      },
+      "label": "5-YEAR PREGNANCY",
+      "card": "",
+      "keywords": [
+        "five years"
+      ]
+    },
+    {
+      "narration": "A fish that outlived the dinosaurs, hiding off a tiny island chain the whole time. If you want to learn more about the world, hit the follow button.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Comoros",
+        "highlight": [
+          "Comoros"
+        ],
+        "color": "green"
+      },
+      "label": "STILL HERE",
+      "card": "",
+      "keywords": [
+        "dinosaurs"
+      ]
+    }
+  ]
+}

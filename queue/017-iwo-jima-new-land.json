@@ -1,0 +1,255 @@
+{
+  "topic": "Iwo Jima's 2026 eruption added 125 acres of new land",
+  "topic_type": "world",
+  "title": "A Volcano Just Made Iwo Jima Bigger",
+  "description": "Iwo Jima is a tiny volcanic island about 1,200 km south of Tokyo, famous for one of the most important battles of World War II. Now it's famous for something stranger: it's growing. An underwater eruption just stuck about 125 acres of brand-new black land onto its coast, right beside the 1945 landing beach. Japan got bigger this year, and nobody had to sign anything.",
+  "hashtags": [
+    "shorts",
+    "iwojima",
+    "volcano",
+    "japan",
+    "geography",
+    "newland"
+  ],
+  "hook_text": "NEW LAND",
+  "headline": "Iwo Jima's *new land*",
+  "scenes": [
+    {
+      "narration": "A volcano just added 125 acres of brand-new land to Iwo Jima.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          141.32,
+          24.78,
+          38
+        ],
+        "highlight": [],
+        "color": "orange"
+      },
+      "label": "+125 ACRES",
+      "photo": "Iwo Jima",
+      "card": "Iwo Jima",
+      "keywords": [
+        "125 acres"
+      ]
+    },
+    {
+      "narration": "Iwo Jima sits about 1,200 kilometres south of Tokyo, alone in the Pacific.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Japan",
+        "highlight": [
+          "Japan"
+        ],
+        "color": "red"
+      },
+      "label": "1,200 KM FROM TOKYO",
+      "photo": "Tokyo skyline",
+      "card": "Tokyo skyline",
+      "keywords": [
+        "Tokyo"
+      ]
+    },
+    {
+      "narration": "In late October, an underwater eruption started just off its southeast coast.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          141.32,
+          24.78,
+          38
+        ],
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "UNDERWATER ERUPTION",
+      "photo": "submarine volcanic eruption",
+      "card": "submarine volcanic eruption",
+      "keywords": [
+        "underwater"
+      ]
+    },
+    {
+      "narration": "Ash and rock piled up until new ground rose out of the sea.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          141.32,
+          24.78,
+          38
+        ],
+        "highlight": [],
+        "color": "orange"
+      },
+      "label": "NEW GROUND",
+      "photo": "volcanic ash plume over sea",
+      "card": "volcanic ash plume over sea",
+      "keywords": [
+        "new ground"
+      ]
+    },
+    {
+      "narration": "Japan's Coast Guard confirmed the new land on November 16.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Japan",
+        "highlight": [
+          "Japan"
+        ],
+        "color": "yellow"
+      },
+      "label": "NOV 16",
+      "photo": "Japan Coast Guard ship",
+      "card": "Japan Coast Guard ship",
+      "keywords": [
+        "November"
+      ]
+    },
+    {
+      "narration": "It's about 50 hectares, roughly 90 football fields.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          141.32,
+          24.78,
+          38
+        ],
+        "highlight": [],
+        "color": "green"
+      },
+      "label": "90 FIELDS",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "90"
+      ]
+    },
+    {
+      "narration": "And it's attached to the beach where US troops landed in February 1945.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          141.32,
+          24.78,
+          38
+        ],
+        "highlight": [],
+        "color": "yellow"
+      },
+      "label": "1945 BEACH",
+      "photo": "black sand volcanic beach",
+      "card": "black sand volcanic beach",
+      "keywords": [
+        "1945"
+      ]
+    },
+    {
+      "narration": "The whole island is now about 1.7 percent bigger.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          141.32,
+          24.78,
+          38
+        ],
+        "highlight": [],
+        "color": "green"
+      },
+      "label": "+1.7%",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "1.7"
+      ]
+    },
+    {
+      "narration": "Iwo Jima is restless: magma underneath keeps pushing the island upward.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          141.32,
+          24.78,
+          38
+        ],
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "RISING ISLAND",
+      "photo": "volcanic steam vents",
+      "card": "volcanic steam vents",
+      "keywords": [
+        "upward"
+      ]
+    },
+    {
+      "narration": "In 2023, another eruption just offshore built a brand-new island.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Japan",
+        "highlight": [
+          "Japan"
+        ],
+        "color": "orange"
+      },
+      "label": "NEW ISLAND 2023",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "2023"
+      ]
+    },
+    {
+      "narration": "Waves wore that one away within weeks.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Pacific Ocean",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "GONE IN WEEKS",
+      "photo": "waves crashing on volcanic rock",
+      "card": "waves crashing on volcanic rock",
+      "keywords": [
+        "weeks"
+      ]
+    },
+    {
+      "narration": "NASA scientists think this new land could also wash away within a few months.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          141.32,
+          24.78,
+          38
+        ],
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "MONTHS LEFT?",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "wash away"
+      ]
+    },
+    {
+      "narration": "The sea may erase the new beach, but the island underneath keeps rising. If you want to learn more about the world, hit the follow button.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          141.32,
+          24.78,
+          38
+        ],
+        "highlight": [],
+        "color": "orange"
+      },
+      "label": "STILL RISING",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "rising"
+      ]
+    }
+  ]
+}

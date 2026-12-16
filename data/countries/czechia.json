@@ -1,0 +1,17 @@
+{
+ "country": "Czechia",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "Drinks the most beer per person in the world.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "The Country That Drinks the Most Beer"
+}

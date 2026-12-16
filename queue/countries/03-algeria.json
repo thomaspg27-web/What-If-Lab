@@ -1,0 +1,266 @@
+{
+  "topic": "Algeria, Africa's biggest country and the lost green Sahara",
+  "topic_type": "world",
+  "title": "Africa's Biggest Country Hides a Lost Green World",
+  "description": "Algeria is Africa's biggest country and mostly Sahara, but its rock paintings show hippos and giraffes. Visuals and voice are AI-generated.",
+  "hashtags": [
+    "shorts",
+    "geography",
+    "africa",
+    "algeria",
+    "sahara"
+  ],
+  "hook_text": "NOT EGYPT",
+  "headline": "Africa's *biggest* country",
+  "scenes": [
+    {
+      "narration": "Africa's biggest country isn't the one you think, and it's hiding something.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Africa",
+        "highlight": [
+          "Egypt",
+          "Nigeria",
+          "South Africa"
+        ],
+        "color": "red"
+      },
+      "label": "TRUE STORY",
+      "card": "",
+      "keywords": [
+        "bet"
+      ]
+    },
+    {
+      "narration": "The biggest country in Africa isn't Egypt, Nigeria, or South Africa.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Africa",
+        "highlight": [
+          "Egypt",
+          "Nigeria",
+          "South Africa"
+        ],
+        "color": "red"
+      },
+      "label": "BIGGEST?",
+      "card": "",
+      "keywords": [
+        "biggest"
+      ]
+    },
+    {
+      "narration": "Wait till the end to see what's hiding under the sand.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Africa",
+        "highlight": [
+          "Egypt",
+          "Nigeria",
+          "South Africa"
+        ],
+        "color": "red"
+      },
+      "label": "WAIT TILL THE END",
+      "card": "",
+      "keywords": [
+        "end"
+      ],
+      "photo": ""
+    },
+    {
+      "narration": "It's Algeria.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Algeria",
+        "highlight": [
+          "Algeria"
+        ],
+        "color": "orange"
+      },
+      "label": "ALGERIA",
+      "card": "",
+      "keywords": [
+        "Algeria"
+      ]
+    },
+    {
+      "narration": "It covers about 2.4 million square kilometers, more than three times the size of Texas.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Algeria",
+        "highlight": [
+          "Algeria"
+        ],
+        "color": "orange"
+      },
+      "label": "2.4 MILLION KM²",
+      "card": "",
+      "keywords": [
+        "Texas"
+      ]
+    },
+    {
+      "narration": "It only took the top spot in 2011, when Sudan split in two.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Africa",
+        "highlight": [
+          "Sudan",
+          "Algeria"
+        ],
+        "color": "yellow"
+      },
+      "label": "2011",
+      "card": "",
+      "keywords": [
+        "2011"
+      ]
+    },
+    {
+      "narration": "More than four fifths of Algeria is the Sahara Desert.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Algeria",
+        "highlight": [
+          "Algeria"
+        ],
+        "color": "yellow"
+      },
+      "label": "80% SAHARA",
+      "card": "endless orange sand dunes under a clear sky",
+      "keywords": [
+        "Sahara"
+      ]
+    },
+    {
+      "narration": "So about nine in ten Algerians live in the far north, near the Mediterranean.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Algeria",
+        "highlight": [
+          "Algeria"
+        ],
+        "color": "blue"
+      },
+      "label": "9 IN 10",
+      "card": "",
+      "keywords": [
+        "nine in ten"
+      ]
+    },
+    {
+      "narration": "But head deep into the south, and you reach Tassili n'Ajjer, a plateau of stone forests.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Algeria",
+        "highlight": [
+          "Algeria"
+        ],
+        "color": "orange"
+      },
+      "label": "TASSILI N'AJJER",
+      "card": "giant sandstone rock pillars in the desert at sunset",
+      "keywords": [
+        "Tassili"
+      ]
+    },
+    {
+      "narration": "Its cliffs hold more than fifteen thousand ancient paintings and engravings.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Algeria",
+        "highlight": [
+          "Algeria"
+        ],
+        "color": "yellow"
+      },
+      "label": "15,000 PAINTINGS",
+      "card": "ancient rock painting of cattle and people on a cliff",
+      "keywords": [
+        "fifteen thousand"
+      ]
+    },
+    {
+      "narration": "They show giraffes, hippos, and herds of cattle.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Algeria",
+        "highlight": [
+          "Algeria"
+        ],
+        "color": "green"
+      },
+      "label": "HIPPOS?",
+      "card": "",
+      "keywords": [
+        "hippos"
+      ]
+    },
+    {
+      "narration": "Hippos, in the middle of the Sahara.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Algeria",
+        "highlight": [
+          "Algeria"
+        ],
+        "color": "red"
+      },
+      "label": "IN THE SAHARA",
+      "card": "",
+      "keywords": [
+        "Sahara"
+      ]
+    },
+    {
+      "narration": "Because thousands of years ago, the Sahara was green, full of lakes and grassland.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Africa",
+        "highlight": [
+          "Algeria",
+          "Libya",
+          "Niger",
+          "Mali"
+        ],
+        "color": "green"
+      },
+      "label": "GREEN SAHARA",
+      "card": "green savanna with a lake and giraffes",
+      "keywords": [
+        "green"
+      ]
+    },
+    {
+      "narration": "Scientists think a slow wobble in Earth's orbit dried it into desert.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "orange"
+      },
+      "label": "EARTH'S WOBBLE",
+      "card": "",
+      "keywords": [
+        "orbit"
+      ]
+    },
+    {
+      "narration": "Africa's biggest country is mostly sand, sitting on top of a lost green world. If you want to learn more about the world, hit the follow button.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Algeria",
+        "highlight": [
+          "Algeria"
+        ],
+        "color": "green"
+      },
+      "label": "LOST WORLD",
+      "card": "",
+      "keywords": [
+        "lost"
+      ]
+    }
+  ]
+}

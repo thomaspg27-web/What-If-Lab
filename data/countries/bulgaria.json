@@ -1,0 +1,17 @@
+{
+ "country": "Bulgaria",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "Nodding means no and shaking your head means yes.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "What If Nodding Meant No?"
+}

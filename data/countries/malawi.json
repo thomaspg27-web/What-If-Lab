@@ -1,0 +1,17 @@
+{
+ "country": "Malawi",
+ "continent": "Africa",
+ "facts": [
+  {
+   "fact": "Lake Malawi has more fish species than any other lake, around 1,000.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "What If a Lake Had 1,000 Kinds of Fish?"
+}

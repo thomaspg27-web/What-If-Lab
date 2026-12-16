@@ -1,0 +1,27 @@
+{
+ "country": "Ecuador",
+ "continent": "South America",
+ "facts": [
+  {
+   "fact": "Chimborazo's peak is the farthest point from Earth's center.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [
+  {
+   "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
+   "date": "2026-12-15",
+   "score": 14,
+   "sources": [
+    "ScienceDaily Earth"
+   ],
+   "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm"
+  }
+ ],
+ "videos": [],
+ "idea_title": "The Mountain Taller Than Everest (Sort Of)"
+}

@@ -1,0 +1,17 @@
+{
+ "country": "Tanzania",
+ "continent": "Africa",
+ "facts": [
+  {
+   "fact": "Kilimanjaro is the tallest free-standing mountain on Earth.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "What If You Climbed a Mountain Standing Alone?"
+}
