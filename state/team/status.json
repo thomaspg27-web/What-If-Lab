@@ -1,80 +1,80 @@
 {
-  "updated": "2026-12-16T12:57:27Z",
+  "updated": "2026-12-16T15:59:40Z",
   "run": {
-    "id": "20261216-124140",
+    "id": "20261216-153229",
     "mode": "live",
-    "started": "2026-12-16T12:41:40Z",
+    "started": "2026-12-16T15:32:29Z",
     "state": "posted",
-    "topic": "Nearly 100 strong earthquakes in one week along the Ring of Fire, and why that's normal",
-    "title": "100 Earthquakes in One Week Is Normal",
+    "topic": "What if the viral 'creature on the Moon' were real",
+    "title": "What If the Moon Creature Was Real?",
     "steps": [
       {
         "step": "health",
         "bot": "ops",
         "state": "done",
-        "started": "2026-12-16T12:41:40Z",
+        "started": "2026-12-16T15:32:29Z",
         "seconds": 0.2
       },
       {
         "step": "plan",
         "bot": "mgmt",
         "state": "done",
-        "started": "2026-12-16T12:41:40Z",
+        "started": "2026-12-16T15:32:30Z",
         "seconds": 0.0
       },
       {
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-16T12:41:40Z",
+        "started": "2026-12-16T15:32:30Z",
         "seconds": 0.0
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-16T12:41:40Z",
+        "started": "2026-12-16T15:32:30Z",
         "seconds": 0.0
       },
       {
         "step": "voice",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-16T12:41:41Z",
-        "seconds": 19.6
+        "started": "2026-12-16T15:32:31Z",
+        "seconds": 22.1
       },
       {
         "step": "visuals",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-16T12:42:01Z",
-        "seconds": 99.6
+        "started": "2026-12-16T15:32:53Z",
+        "seconds": 192.9
       },
       {
         "step": "edit",
         "bot": "video",
         "state": "done",
-        "started": "2026-12-16T12:43:40Z",
-        "seconds": 819.9
+        "started": "2026-12-16T15:36:06Z",
+        "seconds": 1396.0
       },
       {
         "step": "marketing",
         "bot": "mkt",
         "state": "done",
-        "started": "2026-12-16T12:57:20Z",
+        "started": "2026-12-16T15:59:22Z",
         "seconds": 0.0
       },
       {
         "step": "post",
         "bot": "mkt",
         "state": "done",
-        "started": "2026-12-16T12:57:20Z",
-        "seconds": 6.6
+        "started": "2026-12-16T15:59:22Z",
+        "seconds": 18.3
       }
     ],
-    "ended": "2026-12-16T12:57:27Z",
-    "seconds": 947,
-    "summary": "100 Earthquakes in One Week Is Normal"
+    "ended": "2026-12-16T15:59:40Z",
+    "seconds": 1631,
+    "summary": "What If the Moon Creature Was Real?"
   },
   "bots": {
     "ceo": {
@@ -90,16 +90,16 @@
       "role": "Keeps every bot flowing evenly: health, timing, hand-offs",
       "state": "idle",
       "doing": "",
-      "last": "Run took 946 s of work. Slowest hand-off: edit (820 s).",
-      "done": 15
+      "last": "Run took 1630 s of work. Slowest hand-off: edit (1396 s).",
+      "done": 16
     },
     "mgmt": {
       "name": "Management",
       "role": "Queue, budget, schedule and owner commands",
       "state": "idle",
       "doing": "",
-      "last": "Budget OK: about $0.19 for this video.",
-      "done": 15
+      "last": "Budget OK: about $0.33 for this video.",
+      "done": 16
     },
     "trends": {
       "name": "Trends",
@@ -107,15 +107,15 @@
       "state": "idle",
       "doing": "",
       "last": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends",
-      "done": 33
+      "done": 35
     },
     "video": {
       "name": "Video Dev",
       "role": "Script, fact check, voice, maps and edit",
       "state": "idle",
       "doing": "",
-      "last": "Video cut: 52 seconds. Marketing, it's yours.",
-      "done": 43
+      "last": "Video cut: 63 seconds. Marketing, it's yours.",
+      "done": 46
     },
     "mkt": {
       "name": "Marketing",
@@ -123,7 +123,7 @@
       "state": "idle",
       "doing": "",
       "last": "Live on youtube, tiktok, instagram.",
-      "done": 22
+      "done": 24
     }
   },
   "runs": [
@@ -313,18 +313,29 @@
       "title": "100 Earthquakes in One Week Is Normal",
       "seconds": 947,
       "summary": "100 Earthquakes in One Week Is Normal"
+    },
+    {
+      "id": "20261216-153229",
+      "mode": "live",
+      "started": "2026-12-16T15:32:29Z",
+      "ended": "2026-12-16T15:59:40Z",
+      "state": "posted",
+      "topic": "What if the viral 'creature on the Moon' were real",
+      "title": "What If the Moon Creature Was Real?",
+      "seconds": 1631,
+      "summary": "What If the Moon Creature Was Real?"
     }
   ],
   "health": {
-    "checked": "2026-12-16T12:41:40Z",
+    "checked": "2026-12-16T15:32:30Z",
     "ok": [
       "keys",
       "ffmpeg"
     ],
     "issues": [],
     "queue": 13,
-    "recent_failures": 1,
-    "score": 90
+    "recent_failures": 0,
+    "score": 100
   },
   "news": [
     {
