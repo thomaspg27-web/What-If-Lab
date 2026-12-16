@@ -11,7 +11,18 @@
    "used_in": []
   }
  ],
- "news": [],
+ "news": [
+  {
+   "title": "Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km.",
+   "date": "2026-12-16",
+   "score": 18,
+   "sources": [
+    "GDACS alerts",
+    "USGS"
+   ],
+   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582816"
+  }
+ ],
  "videos": [],
  "idea_title": "What If the Ground Shook Every 5 Minutes?"
 }

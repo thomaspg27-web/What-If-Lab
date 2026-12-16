@@ -171,3 +171,22 @@
 {"t": "2026-12-15T20:58:36Z", "run": "20261215-203334", "from": "mkt", "to": "ceo", "kind": "msg", "text": "Packaged as 'A Volcano Just Made Iwo Jima Bigger' with #shorts #whatif #science #iwojima."}
 {"t": "2026-12-15T20:58:36Z", "run": "20261215-203334", "from": "ceo", "to": "mkt", "kind": "msg", "text": "Signed off. Marketing, publish it."}
 {"t": "2026-12-15T20:58:38Z", "run": "20261215-203334", "from": "ops", "to": "ceo", "kind": "alert", "text": "Marketing failed at post: Upload-Post failed (429): {'success': False, 'message': 'This upload (2 platforms) would exceed your monthly limit of 10 uploads. You have 0 upload(s) remaining this period. Paid plans have unlimited "}
+{"t": "2026-12-16T02:41:38Z", "run": "20261216-024138", "from": "ceo", "to": "ops", "kind": "msg", "text": "Opening run 20261216-024138 (live, main lane). Operations, is everyone ready?"}
+{"t": "2026-12-16T02:41:38Z", "run": "20261216-024138", "from": "ops", "to": "ceo", "kind": "msg", "text": "All systems green. 13 scripts in the queue."}
+{"t": "2026-12-16T02:41:39Z", "run": "20261216-024138", "from": "mgmt", "to": "video", "kind": "msg", "text": "Using the next checked script from the queue (13 waiting)."}
+{"t": "2026-12-16T02:41:41Z", "run": "20261216-024138", "from": "trends", "to": "ceo", "kind": "msg", "text": "News desk: 22/22 sources read, 25 stories that could change the planet. Biggest: M5.1 earthquake, 238 km W of Adak, Alaska"}
+{"t": "2026-12-16T02:41:42Z", "run": "20261216-024138", "from": "trends", "to": "mgmt", "kind": "msg", "text": "Filed 10 news stories into the country fact database."}
+{"t": "2026-12-16T02:43:36Z", "run": "20261216-024138", "from": "trends", "to": "ceo", "kind": "msg", "text": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends"}
+{"t": "2026-12-16T02:43:38Z", "run": "20261216-024138", "from": "mgmt", "to": "video", "kind": "msg", "text": "Owner picked this script: 017-iwo-jima-new-land.json."}
+{"t": "2026-12-16T02:43:38Z", "run": "20261216-024138", "from": "video", "to": "ceo", "kind": "msg", "text": "Script locked: 'A Volcano Just Made Iwo Jima Bigger' (world, 13 scenes)."}
+{"t": "2026-12-16T02:43:38Z", "run": "20261216-024138", "from": "mgmt", "to": "ceo", "kind": "msg", "text": "Budget OK: about $0.23 for this video."}
+{"t": "2026-12-16T02:43:38Z", "run": "20261216-024138", "from": "ceo", "to": "video", "kind": "msg", "text": "Approved. Video Dev, record and build it."}
+{"t": "2026-12-16T02:43:53Z", "run": "20261216-024138", "from": "video", "to": "ops", "kind": "msg", "text": "Voice done (158 words timed)."}
+{"t": "2026-12-16T03:04:14Z", "run": "20261216-024138", "from": "ops", "to": "video", "kind": "warn", "text": "visuals took 1221 s (expected under 480 s). Watching it."}
+{"t": "2026-12-16T03:04:14Z", "run": "20261216-024138", "from": "video", "to": "ops", "kind": "msg", "text": "8 picture cards ready, maps next."}
+{"t": "2026-12-16T03:07:02Z", "run": "20261216-024138", "from": "video", "to": "mkt", "kind": "msg", "text": "Video cut: 52 seconds. Marketing, it's yours."}
+{"t": "2026-12-16T03:07:02Z", "run": "20261216-024138", "from": "mkt", "to": "ceo", "kind": "msg", "text": "Packaged as 'A Volcano Just Made Iwo Jima Bigger' with #shorts #whatif #science #iwojima."}
+{"t": "2026-12-16T03:07:02Z", "run": "20261216-024138", "from": "ceo", "to": "mkt", "kind": "msg", "text": "Signed off. Marketing, publish it."}
+{"t": "2026-12-16T03:07:05Z", "run": "20261216-024138", "from": "mkt", "to": "ceo", "kind": "msg", "text": "Live on youtube, instagram."}
+{"t": "2026-12-16T03:07:05Z", "run": "20261216-024138", "from": "ops", "to": "ceo", "kind": "msg", "text": "Run took 1525 s of work. Slowest hand-off: visuals (1221 s)."}
+{"t": "2026-12-16T03:07:05Z", "run": "20261216-024138", "from": "ceo", "to": null, "kind": "msg", "text": "Good work, team. See you next slot."}
