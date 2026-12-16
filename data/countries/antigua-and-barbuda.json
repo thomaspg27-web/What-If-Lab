@@ -1,0 +1,33 @@
+{
+ "country": "Antigua and Barbuda",
+ "continent": "North America",
+ "facts": [
+  {
+   "fact": "Claims 365 beaches, one for every day of the year.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  },
+  {
+   "fact": "Although it is a tropical Caribbean country, Antigua and Barbuda has no perennial rivers, only intermittent streams that flow for part of the year after heavy rain.",
+   "source": "https://www.fao.org/3/ca0429en/CA0429EN.pdf",
+   "added": "2026-12-15",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "European fallow deer, thought to have been introduced in the early 1700s, live and breed on Barbuda and Guiana Island and are found on no other Eastern Caribbean island.",
+   "source": "https://ab.gov.ag/detail_template.php?page=aboutAB/our_national_symbols",
+   "added": "2026-12-15",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "A Beach for Every Day"
+}

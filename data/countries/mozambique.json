@@ -1,0 +1,27 @@
+{
+ "country": "Mozambique",
+ "continent": "Africa",
+ "facts": [
+  {
+   "fact": "Its flag has an AK-47 on it.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [
+  {
+   "title": "M5.2 earthquake, 129 km ENE of Mocímboa, Mozambique",
+   "date": "2026-12-15",
+   "score": 12.8,
+   "sources": [
+    "USGS"
+   ],
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u9"
+  }
+ ],
+ "videos": [],
+ "idea_title": "The Only Flag With a Rifle on It"
+}

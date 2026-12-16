@@ -1,0 +1,73 @@
+{
+  "topic": "What if you spent one night on the Moon",
+  "title": "What Happens If You Spend a Night on the Moon?",
+  "description": "Dummy camps on the Moon for one very long, very cold night. Voice and video are AI-assisted.",
+  "hashtags": [
+    "shorts",
+    "whatif",
+    "science",
+    "moon",
+    "space",
+    "dummy"
+  ],
+  "hook_text": "ONE NIGHT. 14 DAYS.",
+  "headline": "What if you slept on the *Moon*?",
+  "scenes": [
+    {
+      "narration": "What happens if you spend one night on the Moon? Dummy volunteered. He packed a sleeping bag.",
+      "visual": "Dummy on the Moon's surface unrolling a sleeping bag next to a tent",
+      "stock_query": "moon surface",
+      "keywords": [
+        "night"
+      ]
+    },
+    {
+      "narration": "Hour one. A night on the Moon lasts about two weeks. He packed for one.",
+      "visual": "Dummy staring at a tiny overnight bag, Earth in the sky",
+      "stock_query": "moon",
+      "keywords": [
+        "two"
+      ]
+    },
+    {
+      "narration": "Hour twelve. The ground drops to around minus 170 degrees Celsius. Colder than anywhere ever recorded on Earth.",
+      "visual": "Dummy frozen stiff in a block of ice in his tent",
+      "stock_query": "ice",
+      "keywords": [
+        "170"
+      ]
+    },
+    {
+      "narration": "Day three. No sunlight, no solar power. His heater dies. Batteries alone struggle to last that long.",
+      "visual": "Dummy tapping a dead space heater with a battery icon",
+      "stock_query": "battery",
+      "keywords": [
+        "solar"
+      ]
+    },
+    {
+      "narration": "Near the poles, some craters never see sunlight and hit about minus 240. Dummy took a wrong turn.",
+      "visual": "Dummy lost inside a pitch-black crater with a tiny flashlight",
+      "stock_query": "dark crater",
+      "keywords": [
+        "240"
+      ]
+    },
+    {
+      "narration": "Scientists found shady spots in lunar pits that stay around 17 degrees Celsius all the time. Sweater weather.",
+      "visual": "Dummy relaxing in a cozy cave on the Moon wearing a sweater",
+      "stock_query": "cave",
+      "keywords": [
+        "17"
+      ]
+    },
+    {
+      "narration": "Dummy finally moves into the pit. Experiment over. Dummy's fine. Probably.",
+      "visual": "Dummy hanging a welcome mat at the entrance of a Moon cave",
+      "stock_query": "cave entrance",
+      "keywords": [
+        "pit"
+      ]
+    }
+  ]
+}

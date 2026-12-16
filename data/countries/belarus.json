@@ -1,0 +1,17 @@
+{
+ "country": "Belarus",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "Belovezhskaya forest has the largest population of European bison.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "Europe's Last Giant Forest"
+}

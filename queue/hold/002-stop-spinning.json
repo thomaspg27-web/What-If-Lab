@@ -1,0 +1,73 @@
+{
+  "topic": "What if Earth stopped spinning",
+  "title": "What Happens If Earth Stops Spinning?",
+  "description": "Dummy rides out the sudden stop of Earth's rotation. Voice and video are AI-assisted.",
+  "hashtags": [
+    "shorts",
+    "whatif",
+    "science",
+    "earth",
+    "physics",
+    "dummy"
+  ],
+  "hook_text": "EARTH STOPS.",
+  "headline": "What if Earth *stopped spinning*?",
+  "scenes": [
+    {
+      "narration": "What happens if Earth suddenly stops spinning? Dummy volunteered.",
+      "visual": "Dummy standing on a hill with a giant red stop button",
+      "stock_query": "earth rotation",
+      "keywords": [
+        "stops"
+      ]
+    },
+    {
+      "narration": "Second one. At the equator, the ground was moving about 1,670 kilometers an hour. Dummy wasn't told to stop.",
+      "visual": "Dummy flying sideways through the air past trees and houses",
+      "stock_query": "wind storm trees",
+      "keywords": [
+        "1,670"
+      ]
+    },
+    {
+      "narration": "Everything not bolted down keeps going. Dummy is bolted. Only at the knees.",
+      "visual": "Dummy's legs still standing on the ground while his upper body flies away",
+      "stock_query": "storm debris",
+      "keywords": [
+        "bolted"
+      ]
+    },
+    {
+      "narration": "Over years, the oceans flow toward the poles. The equator becomes one giant belt of dry land.",
+      "visual": "Dummy walking on a huge dry seabed holding an empty fishbowl",
+      "stock_query": "dry desert",
+      "keywords": [
+        "poles"
+      ]
+    },
+    {
+      "narration": "And one day now lasts a whole year. Six months of daylight. Then six months of night.",
+      "visual": "Dummy in pajamas, wide awake in blazing sunlight, holding a calendar",
+      "stock_query": "sun desert",
+      "keywords": [
+        "year"
+      ]
+    },
+    {
+      "narration": "Scientists think Earth's magnetic field could weaken too, since rotation helps power it.",
+      "visual": "Dummy holding a compass with a spinning, confused needle",
+      "stock_query": "compass",
+      "keywords": [
+        "magnetic"
+      ]
+    },
+    {
+      "narration": "Dummy finally lands. Thousands of kilometers from his legs. Experiment over. Dummy's fine. Probably.",
+      "visual": "Dummy's upper body landed in a haystack, waving at his legs far away",
+      "stock_query": "haystack field",
+      "keywords": [
+        "legs"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "topic": "Lake Chad vanished, and its dust feeds the Amazon",
+  "topic_type": "world",
+  "title": "The Lake That Vanished Now Feeds the Amazon",
+  "description": "Lake Chad lost about 90% of its water, and its ancient lakebed now sends dust that fertilizes the Amazon rainforest. Visuals and voice are AI-generated.",
+  "hashtags": [
+    "shorts",
+    "geography",
+    "africa",
+    "chad",
+    "amazon",
+    "science"
+  ],
+  "hook_text": "IT VANISHED",
+  "headline": "The *vanishing* lake",
+  "scenes": [
+    {
+      "narration": "I bet you didn't know a lake that vanished in Africa is still feeding something huge.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Chad",
+        "highlight": [
+          "Chad",
+          "Niger",
+          "Nigeria",
+          "Cameroon"
+        ],
+        "color": "blue"
+      },
+      "label": "BET YOU DIDN'T KNOW",
+      "card": "wide shallow African lake with reeds and fishing boats",
+      "keywords": [
+        "bet"
+      ]
+    },
+    {
+      "narration": "In the 1960s, Lake Chad was one of the biggest lakes in Africa.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Chad",
+        "highlight": [
+          "Chad",
+          "Niger",
+          "Nigeria",
+          "Cameroon"
+        ],
+        "color": "blue"
+      },
+      "label": "LAKE CHAD",
+      "card": "wide shallow African lake with reeds and fishing boats",
+      "keywords": [
+        "Lake Chad"
+      ]
+    },
+    {
+      "narration": "Wait till the end to see what.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Chad",
+        "highlight": [
+          "Chad",
+          "Niger",
+          "Nigeria",
+          "Cameroon"
+        ],
+        "color": "blue"
+      },
+      "label": "WAIT TILL THE END",
+      "card": "",
+      "keywords": [
+        "end"
+      ],
+      "photo": ""
+    },
+    {
+      "narration": "It touched four countries: Chad, Niger, Nigeria, and Cameroon.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Chad",
+        "highlight": [
+          "Chad",
+          "Niger",
+          "Nigeria",
+          "Cameroon"
+        ],
+        "color": "blue"
+      },
+      "label": "4 COUNTRIES",
+      "card": "",
+      "keywords": [
+        "four"
+      ]
+    },
+    {
+      "narration": "Then, within a few decades, about ninety percent of it disappeared.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Chad",
+        "highlight": [
+          "Chad"
+        ],
+        "color": "red"
+      },
+      "label": "-90%",
+      "card": "",
+      "keywords": [
+        "ninety percent"
+      ]
+    },
+    {
+      "narration": "Droughts hit, and people pumped more and more of its water for farms.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Chad",
+        "highlight": [
+          "Chad"
+        ],
+        "color": "orange"
+      },
+      "label": "DROUGHT",
+      "card": "cracked dry lakebed",
+      "keywords": [
+        "Droughts"
+      ]
+    },
+    {
+      "narration": "But here's what almost nobody knows. Lake Chad used to be enormous.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Chad",
+        "highlight": [
+          "Chad"
+        ],
+        "color": "yellow"
+      },
+      "label": "ENORMOUS",
+      "card": "",
+      "keywords": [
+        "enormous"
+      ]
+    },
+    {
+      "narration": "About seven thousand years ago, scientists call it Mega-Chad.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Africa",
+        "highlight": [
+          "Chad",
+          "Niger",
+          "Nigeria",
+          "Cameroon"
+        ],
+        "color": "blue"
+      },
+      "label": "MEGA-CHAD",
+      "card": "",
+      "keywords": [
+        "Mega-Chad"
+      ]
+    },
+    {
+      "narration": "It may have been bigger than the Caspian Sea, the largest lake on Earth today.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [
+          "Chad",
+          "Kazakhstan"
+        ],
+        "color": "blue"
+      },
+      "label": "BIGGER THAN THE CASPIAN",
+      "card": "",
+      "keywords": [
+        "Caspian"
+      ]
+    },
+    {
+      "narration": "When it dried up, it left a huge dusty basin called the Bodele Depression.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Chad",
+        "highlight": [
+          "Chad"
+        ],
+        "color": "orange"
+      },
+      "label": "BODELE",
+      "card": "",
+      "keywords": [
+        "Bodele"
+      ]
+    },
+    {
+      "narration": "Today, it's one of the dustiest places on Earth.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Chad",
+        "highlight": [
+          "Chad"
+        ],
+        "color": "orange"
+      },
+      "label": "DUSTIEST PLACE",
+      "card": "huge dust storm sweeping over a desert",
+      "keywords": [
+        "dustiest"
+      ]
+    },
+    {
+      "narration": "Winds lift that dust high into the sky and carry it west across the Atlantic.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [
+          "Chad",
+          "Brazil"
+        ],
+        "color": "yellow"
+      },
+      "label": "ACROSS THE ATLANTIC",
+      "card": "",
+      "keywords": [
+        "Atlantic"
+      ]
+    },
+    {
+      "narration": "Some of it settles over the Amazon rainforest, thousands of kilometers away.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Brazil",
+        "highlight": [
+          "Brazil"
+        ],
+        "color": "green"
+      },
+      "label": "AMAZON",
+      "card": "Amazon rainforest seen from above with a winding river",
+      "keywords": [
+        "Amazon"
+      ]
+    },
+    {
+      "narration": "That dust is rich in phosphorus, a nutrient the rainforest's soils are short on.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Brazil",
+        "highlight": [
+          "Brazil"
+        ],
+        "color": "green"
+      },
+      "label": "PHOSPHORUS",
+      "card": "",
+      "keywords": [
+        "phosphorus"
+      ]
+    },
+    {
+      "narration": "A lake that vanished in Africa is helping feed the biggest rainforest on Earth. If you want to learn more about the world, hit the follow button.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [
+          "Chad",
+          "Brazil"
+        ],
+        "color": "green"
+      },
+      "label": "LAKE TO RAINFOREST",
+      "card": "",
+      "keywords": [
+        "rainforest"
+      ]
+    }
+  ]
+}

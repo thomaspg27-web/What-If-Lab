@@ -1,0 +1,27 @@
+{
+ "country": "Peru",
+ "continent": "South America",
+ "facts": [
+  {
+   "fact": "The Nazca Lines are huge desert drawings best seen from the air.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [
+  {
+   "title": "Super El Niño may double the chance of La Niña the following year, raising US Atlantic hurricane risk",
+   "date": "2026-12-15",
+   "score": 24,
+   "sources": [
+    "Phys.org Earth"
+   ],
+   "link": "https://phys.org/news/2026-12-super-el-nio-chance-la.html"
+  }
+ ],
+ "videos": [],
+ "idea_title": "Who Drew Giant Pictures in the Desert?"
+}

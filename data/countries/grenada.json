@@ -1,0 +1,17 @@
+{
+ "country": "Grenada",
+ "continent": "North America",
+ "facts": [
+  {
+   "fact": "Has an underwater sculpture park.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "Statues at the Bottom of the Sea"
+}

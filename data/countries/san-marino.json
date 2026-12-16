@@ -1,0 +1,17 @@
+{
+ "country": "San Marino",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "Claims to be the world's oldest republic, founded in 301.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "A Republic Older Than Most Countries"
+}

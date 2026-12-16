@@ -1,0 +1,17 @@
+{
+ "country": "Monaco",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "Smaller than New York's Central Park.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "A Country Smaller Than a Park"
+}
