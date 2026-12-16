@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "The first Neanderthal fossil ever found was discovered in a Belgian cave in 1829, nearly three decades before the German site that gave the species its name.",
+   "source": "https://humanorigins.si.edu/evidence/human-fossils/fossils/engis-2",
+   "added": "2026-12-16",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "Belgian priest and physicist Georges Lemaître formulated the modern Big Bang theory, proposing that the universe expanded from a primeval atom.",
+   "source": "https://www.britannica.com/biography/Georges-Lemaitre",
+   "added": "2026-12-16",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

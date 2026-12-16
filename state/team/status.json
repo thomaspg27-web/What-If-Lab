@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-16T05:15:55Z",
+  "updated": "2026-12-16T09:28:31Z",
   "run": {
-    "id": "20261216-051335",
+    "id": "20261216-092604",
     "mode": "trends scan (no video)",
-    "started": "2026-12-16T05:13:35Z",
+    "started": "2026-12-16T09:26:04Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-16T05:13:35Z",
-        "seconds": 4.2
+        "started": "2026-12-16T09:26:04Z",
+        "seconds": 1.9
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-16T05:13:39Z",
+        "started": "2026-12-16T09:26:06Z",
         "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-16T05:13:39Z",
-        "seconds": 135.9
+        "started": "2026-12-16T09:26:06Z",
+        "seconds": 145.4
       }
     ],
-    "ended": "2026-12-16T05:15:55Z",
-    "seconds": 140,
+    "ended": "2026-12-16T09:28:31Z",
+    "seconds": 147,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 29
+      "done": 32
     },
     "video": {
       "name": "Video Dev",
@@ -227,6 +227,17 @@
       "title": "",
       "seconds": 140,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261216-092604",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-16T09:26:04Z",
+      "ended": "2026-12-16T09:28:31Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 147,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -278,6 +289,18 @@
       "kind": "news site"
     },
     {
+      "title": "Volcanic eruption is on going for Kanlaon in Philippines",
+      "score": 24,
+      "region": "Philippines",
+      "sources": [
+        "GDACS alerts"
+      ],
+      "lat": 13,
+      "lon": 122,
+      "link": "http://www.gdacs.org/report.aspx?eventtype=VO&eventid=1000154",
+      "kind": "monitor"
+    },
+    {
       "title": "King tides are returning to California for Christmas\u2014how El Ni\u00f1o, storms and sea level rise can worsen flooding",
       "score": 23,
       "region": "California",
@@ -288,18 +311,6 @@
       "lon": -120,
       "link": "https://phys.org/news/2026-12-king-tides-california-christmas-el.html",
       "kind": "news site"
-    },
-    {
-      "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 609 .",
-      "score": 21,
-      "region": "Pacific",
-      "sources": [
-        "GDACS alerts"
-      ],
-      "lat": 0,
-      "lon": -160,
-      "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
-      "kind": "monitor"
     },
     {
       "title": "Space weather alert: Geomagnetic K-index of 4",
@@ -339,6 +350,18 @@
       "kind": "news site"
     },
     {
+      "title": "Paraguay Floods: Nanawa Streets Flooded As Pilcomayo River Level Rises | WION Climate Tracker",
+      "score": 16,
+      "region": "",
+      "sources": [
+        "WION"
+      ],
+      "lat": null,
+      "lon": null,
+      "link": "https://www.youtube.com/watch?v=921rBdz0vU0",
+      "kind": "news channel"
+    },
+    {
       "title": "Antarctica\u2019s ice cliffs are collapsing faster than expected, but there\u2019s a twist",
       "score": 15,
       "region": "Antarctica",
@@ -372,18 +395,6 @@
       "lat": -33,
       "lon": -71,
       "link": "https://phys.org/news/2026-12-huge-historic-earthquake-islands-chilean.html",
-      "kind": "news site"
-    },
-    {
-      "title": "Cyclones Spinning in Opposite Directions",
-      "score": 14,
-      "region": "India",
-      "sources": [
-        "NASA"
-      ],
-      "lat": 21,
-      "lon": 78,
-      "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
       "kind": "news site"
     }
   ],

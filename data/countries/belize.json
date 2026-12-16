@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Belize’s Cockscomb Basin Wildlife Sanctuary is recognized internationally as the world’s first jaguar preserve.",
+   "source": "https://belizeaudubon.org/cbws/",
+   "added": "2026-12-16",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "The Chiquibul Cave System, which runs from western Belize into Guatemala, is the longest known cave network in Central America.",
+   "source": "https://legacy.caves.org/pub/journal/PDF/V58/v58n2-Reddell.htm",
+   "added": "2026-12-16",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

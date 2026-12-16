@@ -48,6 +48,22 @@
    ]
   },
   {
+   "title": "Volcanic eruption is on going for Kanlaon in Philippines",
+   "text": "Volcano Kanlaon is emitting ash clouds according to the regional VAAC. The aviation alert level is Green.",
+   "source": "GDACS alerts",
+   "kind": "monitor",
+   "link": "http://www.gdacs.org/report.aspx?eventtype=VO&eventid=1000154",
+   "when": "Wed, 16 Dec 2026 07:27:18 GMT",
+   "score": 24,
+   "avoid": [],
+   "region": "Philippines",
+   "lat": 13,
+   "lon": 122,
+   "sources": [
+    "GDACS alerts"
+   ]
+  },
+  {
    "title": "King tides are returning to California for Christmas\u2014how El Ni\u00f1o, storms and sea level rise can worsen flooding",
    "text": "The king tides that swamped the California coast in November 2026 broke records at tide gauges as they flooded coastal streets and homes and battered piers and seawalls. Now, another round is on the way Dec. 23\u201325, and a third is coming Jan. 21\u201322, 2027.",
    "source": "Phys.org Earth",
@@ -61,22 +77,6 @@
    "lon": -120,
    "sources": [
     "Phys.org Earth"
-   ]
-  },
-  {
-   "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 609 .",
-   "text": "From 11/12/2026 to 15/12/2026, a Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h) YANI-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 609 .",
-   "source": "GDACS alerts",
-   "kind": "monitor",
-   "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
-   "when": "Fri, 11 Dec 2026 20:21:00 GMT",
-   "score": 21,
-   "avoid": [],
-   "region": "Pacific",
-   "lat": 0,
-   "lon": -160,
-   "sources": [
-    "GDACS alerts"
    ]
   },
   {
@@ -128,6 +128,20 @@
    ]
   },
   {
+   "title": "Paraguay Floods: Nanawa Streets Flooded As Pilcomayo River Level Rises | WION Climate Tracker",
+   "text": "Paraguay Floods: Nanawa Streets Flooded As Pilcomayo River Level Rises | WION Climate Tracker \n    \n    \n    Severe storms have battered Paraguay, bringing heavy rain and powerful winds. The extreme weather has caused damage and disrupted daily life, with authorities monitoring the situation and assessing the impact. Emergency teams are responding as affected communities face difficult conditions.",
+   "source": "WION",
+   "kind": "news channel",
+   "link": "https://www.youtube.com/watch?v=921rBdz0vU0",
+   "when": "2026-12-16T08:39:03+00:00",
+   "score": 16,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "WION"
+   ]
+  },
+  {
    "title": "Antarctica\u2019s ice cliffs are collapsing faster than expected, but there\u2019s a twist",
    "text": "A surprising new study suggests Antarctica's towering ice cliffs may be less vulnerable to catastrophic collapse than scientists once feared. After tracking more than 15,000 ice cliffs, researchers discovered that even the tallest cliffs, which can collapse at alarming speeds, often stabilize rather than triggering an unstoppable chain reaction. Underwater ridges, surrounding water, and broken ice",
    "source": "ScienceDaily Earth",
@@ -174,22 +188,6 @@
    ]
   },
   {
-   "title": "Cyclones Spinning in Opposite Directions",
-   "text": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. Learn more. Text credit: NASA/Kathryn [&#8230;]",
-   "source": "NASA",
-   "kind": "news site",
-   "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
-   "when": "Mon, 14 Dec 2026 19:08:48 +0000",
-   "score": 14,
-   "avoid": [],
-   "region": "India",
-   "lat": 21,
-   "lon": 78,
-   "sources": [
-    "NASA"
-   ]
-  },
-  {
    "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
    "text": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away. Simulations suggest that passing seismic waves can increase fluid pressure inside geological faults, gradually weakening them without directly causing a rupture. This vulnerability can persist long after the waves have passed, potentially explaining mysterious delayed e",
    "source": "ScienceDaily Earth",
@@ -231,6 +229,23 @@
    "lon": 134,
    "sources": [
     "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "M5.4 earthquake, 91 km SW of El Palmarcito, Mexico",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb",
+   "lat": 14.994,
+   "lon": -93.887,
+   "when": "2026-12-16T05:59:49.675000+00:00",
+   "boost": 3.6000000000000014,
+   "score": 13.6,
+   "avoid": [],
+   "region": "Mexico",
+   "sources": [
+    "USGS"
    ]
   },
   {
@@ -301,6 +316,22 @@
    ]
   },
   {
+   "title": "China Quake Survivors Battle Biting Cold: Homes Destroyed, Survivors Exposed To Freezing Weather",
+   "text": "China Quake Survivors Battle Biting Cold: Homes Destroyed, Survivors Exposed To Freezing Weather \n    \n    \n    Survivors of a powerful earthquake in China are facing freezing temperatures after homes were damaged or destroyed, leaving many exposed to the biting cold. With shelter conditions becoming increasingly difficult, affected families are struggling to cope with the harsh winter weather.\n\n#",
+   "source": "WION",
+   "kind": "news channel",
+   "link": "https://www.youtube.com/watch?v=7YH2Hpcj63U",
+   "when": "2026-12-16T08:17:35+00:00",
+   "score": 13,
+   "avoid": [],
+   "region": "China",
+   "lat": 35,
+   "lon": 104,
+   "sources": [
+    "WION"
+   ]
+  },
+  {
    "title": "Tropical Cyclone Yani (Severe Storms)",
    "text": "Severe Storms",
    "source": "NASA EONET",
@@ -364,40 +395,6 @@
    "score": 12.8,
    "avoid": [],
    "region": "Alaska",
-   "sources": [
-    "USGS"
-   ]
-  },
-  {
-   "title": "M5.1 earthquake, 5 km NE of San Andr\u00e9s Paxtl\u00e1n, Mexico",
-   "text": "",
-   "source": "USGS",
-   "kind": "monitor",
-   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z",
-   "lat": 16.248,
-   "lon": -96.469,
-   "when": "2026-12-13T22:09:50.130000+00:00",
-   "boost": 2.3999999999999986,
-   "score": 12.4,
-   "avoid": [],
-   "region": "Mexico",
-   "sources": [
-    "USGS"
-   ]
-  },
-  {
-   "title": "M5.1 earthquake, 144 km ESE of Kimbe, Papua New Guinea",
-   "text": "",
-   "source": "USGS",
-   "kind": "monitor",
-   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u616",
-   "lat": -6.1878,
-   "lon": 151.2795,
-   "when": "2026-12-13T18:15:12.991000+00:00",
-   "boost": 2.3999999999999986,
-   "score": 12.4,
-   "avoid": [],
-   "region": "Papua New Guinea",
    "sources": [
     "USGS"
    ]

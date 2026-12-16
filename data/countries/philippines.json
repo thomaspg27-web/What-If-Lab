@@ -20,6 +20,15 @@
     "USGS"
    ],
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh77"
+  },
+  {
+   "title": "Volcanic eruption is on going for Kanlaon in Philippines",
+   "date": "2026-12-16",
+   "score": 24,
+   "sources": [
+    "GDACS alerts"
+   ],
+   "link": "http://www.gdacs.org/report.aspx?eventtype=VO&eventid=1000154"
   }
  ],
  "videos": [],
