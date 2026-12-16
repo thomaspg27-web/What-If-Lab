@@ -125,14 +125,17 @@ Format (every video follows it, it is our brand):
 
 Rules:
 - Exactly {v['scenes']} scenes, about {words} words of narration in total.
-- Scenes 1-2 are the hook (bait line, then the single most shocking fact of the whole video,
+- Scenes 1-2 are the hook (bait line, then a tease that hints at the payoff without giving it away,
   at most 12 words), no slow setup, no greeting (viewers decide in 3 seconds). Scene 1 MUST have
   a photo of the most striking thing in the video: it fills the screen from the first frame.
 - Bait hooks for retention (owner rule, 2026-12-16), honest:
   scene 1 is a bait line spoken to the viewer, max 16 words, e.g. "I bet you a million dollars you
   didn't know this about the world." or "I bet you didn't know some hippos live in the ocean."
-  (vary it, never the same as the recent videos); scene 2 is the most shocking fact; scene 3 is a
+  (vary it, never the same as the recent videos); scene 2 teases it without giving it away; scene 3 is a
   retention line like "Wait till the end to see how." and the last scene MUST show exactly that;
+  hook, then anticipation, then the reveal at the very end: scenes 1-3, hook_text and labels
+  tease the main thing but never say it, the middle builds toward it with clues, and only the
+  last 1-2 scenes show it (the key fact, what's on screen, or today's news);
   open a loop in the hook that only the last scene closes; one re-hook line in scenes 6-11
   (a new question or a "but" that raises the stakes); facts get more surprising toward the end;
   never ask and answer in the same line; never promise what the video doesn't deliver; no hype

@@ -11,11 +11,11 @@
     "engineering",
     "facts"
   ],
-  "hook_text": "A DESERT BUYING SAND?",
+  "hook_text": "GUESS THE IMPORT",
   "headline": "Dubai's *sand* problem",
   "scenes": [
     {
-      "narration": "I bet you didn't know Dubai has to buy sand.",
+      "narration": "I bet you a million dollars you can't guess what Dubai has to import.",
       "visual": "satellite map",
       "map": {
         "focus": "United Arab Emirates",
@@ -32,7 +32,7 @@
       "photo": "Palm Jumeirah"
     },
     {
-      "narration": "Dubai is surrounded by desert, and it still has to buy sand.",
+      "narration": "It's the one thing it's completely surrounded by.",
       "visual": "satellite map",
       "map": {
         "focus": "United Arab Emirates",
@@ -41,10 +41,10 @@
         ],
         "color": "yellow"
       },
-      "label": "DUBAI",
+      "label": "GUESS WHAT",
       "card": "aerial view of a palm tree shaped artificial island in turquoise sea",
       "keywords": [
-        "buy sand"
+        "surrounded"
       ],
       "photo": "Palm Jumeirah"
     },

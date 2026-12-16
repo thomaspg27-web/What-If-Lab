@@ -15,7 +15,7 @@
   "headline": "The fish that *came back*",
   "scenes": [
     {
-      "narration": "I bet you didn't know a fish from the dinosaur age is still alive.",
+      "narration": "I bet you didn't know scientists got one fish completely wrong for decades.",
       "visual": "satellite map",
       "map": {
         "focus": "World",
@@ -43,7 +43,7 @@
       ]
     },
     {
-      "narration": "Wait till the end to see who knew about it all along.",
+      "narration": "Wait till the end to see where it was hiding.",
       "visual": "satellite map",
       "map": {
         "focus": "World",

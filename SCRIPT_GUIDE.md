@@ -44,10 +44,16 @@ No announced "twist".
 - **Line 1 is a bait hook spoken straight to the viewer** (owner, 2026-12-16), e.g. "I bet you a
   million dollars you didn't know this about the world.", "I bet you didn't know some hippos live
   in the ocean.", "I bet you can't name Africa's biggest country." Max 16 words, about this video's
-  topic, then line 2 is the most shocking fact. Vary the wording; don't reuse the last 3 scripts' line 1.
+  topic, then line 2 teases it without giving it away. Vary the wording; don't reuse the last 3 scripts' line 1.
 - **Line 3 is a retention line** (owner, 2026-12-16), e.g. "Wait till the end to see how.",
   "Wait till the end to see why nobody knows about it." The ending MUST show exactly that thing.
-- So a script is 15 scenes: bait hook, shocking fact, wait line, then the 12-scene story below.
+- So a script is 15 scenes: bait hook, a tease, wait line, then the 12-scene story below.
+- **Hook, then anticipation, then the reveal at the very end** (owner, 2026-12-16). Lines 1-3 tease
+  the main thing but never say it: no answer in the bait line, line 2, `hook_text` or the labels
+  (bad: "I bet you didn't know Dubai has to buy sand."; good: "I bet you a million dollars you can't
+  guess what Dubai has to import." + "It's the one thing it's completely surrounded by."). The middle
+  builds toward it with clues and rising stakes. The last 1-2 scenes show it: what's on screen, the
+  key fact, or today's news.
 - **Open a loop in the hook** that only the ending closes: a question, a number with no reason
   yet, or a claim that sounds impossible ("This town has 20,000 people and no roads.").
 - Never promise what the video doesn't deliver.
