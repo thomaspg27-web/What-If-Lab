@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<script src="cesium/Cesium.js"></script>
+<link href="cesium/Widgets/widgets.css" rel="stylesheet">
+<style>html,body,#c{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#000}
+.cesium-viewer-bottom,.cesium-widget-credits{display:none!important}</style>
+</head><body><div id="c"></div>
+<script>
+// 3D globe for What If Lab videos (owner 2026-12-16: Google-Earth-Studio look, fully automated).
+// Imagery: Sentinel-2 cloudless 2016 by EOX (CC BY 4.0: credited by a small on-screen label added in Python),
+// NASA Blue Marble underneath (public domain). Terrain: AWS open elevation tiles (terrarium PNG).
+const P = new URLSearchParams(location.search);
+const OFFLINE = P.get("offline") === "1";   // local tests without network: Cesium's bundled Natural Earth
+Cesium.Ion.defaultAccessToken = "";
+let imagery;
+if (OFFLINE) {
+  imagery = Cesium.TileMapServiceImageryProvider.fromUrl(Cesium.buildModuleUrl("Assets/Textures/NaturalEarthII"));
+}
+const viewer = new Cesium.Viewer("c", {
+  baseLayer: false, baseLayerPicker: false, geocoder: false, homeButton: false, sceneModePicker: false,
+  navigationHelpButton: false, animation: false, timeline: false, fullscreenButton: false,
+  infoBox: false, selectionIndicator: false, useDefaultRenderLoop: false,
+  contextOptions: { webgl: { preserveDrawingBuffer: true } },
+  terrainProvider: new Cesium.EllipsoidTerrainProvider(),
+});
+const scene = viewer.scene, globe = scene.globe;
+scene.skyBox.show = true;
+scene.backgroundColor = Cesium.Color.BLACK;
+globe.enableLighting = false;
+globe.showGroundAtmosphere = true;
+globe.depthTestAgainstTerrain = false;
+globe.maximumScreenSpaceError = 1.5;      // sharper tiles
+globe.tileCacheSize = 400;
+scene.fog.enabled = true;
+scene.verticalExaggeration = 1.4;
+scene.screenSpaceCameraController.enableInputs = false;
+window.__errors = [];
+window.addEventListener("error", e => window.__errors.push(String(e.message)));
+
+async function addImagery() {
+  if (OFFLINE) { viewer.imageryLayers.addImageryProvider(await imagery); return; }
+  viewer.imageryLayers.addImageryProvider(new Cesium.UrlTemplateImageryProvider({
+    url: "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/BlueMarble_NextGeneration/default/GoogleMapsCompatible_Level8/{z}/{y}/{x}.jpeg",
+    tilingScheme: new Cesium.WebMercatorTilingScheme(), maximumLevel: 8 }));
+  viewer.imageryLayers.addImageryProvider(new Cesium.UrlTemplateImageryProvider({
+    url: "https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg",
+    tilingScheme: new Cesium.WebMercatorTilingScheme(), maximumLevel: 15 }));
+}
+
+function terrarium() {
+  const N = 65;
+  const cv = document.createElement("canvas"); cv.width = cv.height = 256;
+  const cx = cv.getContext("2d", { willReadFrequently: true });
+  return new Cesium.CustomHeightmapTerrainProvider({
+    width: N, height: N, tilingScheme: new Cesium.WebMercatorTilingScheme(),
+    callback: async (x, y, level) => {
+      if (level > 13) return undefined;
+      try {
+        const r = await fetch(`https://s3.amazonaws.com/elevation-tiles-prod/terrarium/${level}/${x}/${y}.png`);
+        if (!r.ok) return new Float32Array(N * N);
+        const bmp = await createImageBitmap(await r.blob());
+        cx.drawImage(bmp, 0, 0);
+        const d = cx.getImageData(0, 0, 256, 256).data;
+        const out = new Float32Array(N * N);
+        for (let j = 0; j < N; j++) for (let i = 0; i < N; i++) {
+          const px = Math.min(255, Math.round(i * 255 / (N - 1))), py = Math.min(255, Math.round(j * 255 / (N - 1)));
+          const k = (py * 256 + px) * 4;
+          out[j * N + i] = Math.max(0, d[k] * 256 + d[k + 1] + d[k + 2] / 256 - 32768);  // sea floor flat
+        }
+        return out;
+      } catch (e) { return new Float32Array(N * N); }
+    },
+  });
+}
+
+let routeEnt = [], hlEnt = [], hlKey = "", hlAlpha = 0;
+window.G = {
+  async init() {
+    await addImagery();
+    if (!OFFLINE) viewer.terrainProvider = terrarium();
+    return true;
+  },
+  // lon, lat of the point to look at; range in metres; pitch in degrees (-90 = straight down)
+  cam(lon, lat, range, pitch, heading) {
+    const target = Cesium.Cartesian3.fromDegrees(lon, lat, 0);
+    viewer.camera.lookAt(target, new Cesium.HeadingPitchRange(Cesium.Math.toRadians(heading || 0),
+      Cesium.Math.toRadians(pitch), range));
+  },
+  // glowing travel line a -> b, drawn to `prog` (0..1), arched up like a flight path
+  route(a, b, prog, alpha, rgb) {
+    routeEnt.forEach(e => viewer.entities.remove(e)); routeEnt = [];
+    if (!a || prog <= 0 || alpha <= 0) return;
+    const col = Cesium.Color.fromBytes(rgb[0], rgb[1], rgb[2], 255);
+    const A = Cesium.Cartographic.fromDegrees(a[0], a[1]), B = Cesium.Cartographic.fromDegrees(b[0], b[1]);
+    const geo = new Cesium.EllipsoidGeodesic(A, B), dist = geo.surfaceDistance;
+    const lift = Math.min(1.5e6, dist * 0.18), n = 120, k = Math.max(2, Math.round(prog * n) + 1), pts = [];
+    for (let i = 0; i < k; i++) {
+      const u = i / n, p = geo.interpolateUsingFraction(u);
+      pts.push(Cesium.Cartesian3.fromRadians(p.longitude, p.latitude, Math.sin(Math.PI * u) * lift + 200));
+    }
+    const w = 9;
+    routeEnt.push(viewer.entities.add({ polyline: { positions: pts, width: w * 2.2, arcType: Cesium.ArcType.NONE,
+      material: new Cesium.PolylineGlowMaterialProperty({ glowPower: 0.25, taperPower: 1, color: col.withAlpha(0.95 * alpha) }) } }));
+    routeEnt.push(viewer.entities.add({ polyline: { positions: pts, width: w * 0.35, arcType: Cesium.ArcType.NONE,
+      material: Cesium.Color.WHITE.withAlpha(0.9 * alpha) } }));
+    const pin = (pos, big) => viewer.entities.add({ position: pos, point: { pixelSize: big ? 22 : 16,
+      color: Cesium.Color.WHITE.withAlpha(alpha), outlineColor: col.withAlpha(alpha), outlineWidth: big ? 7 : 5,
+      disableDepthTestDistance: Number.POSITIVE_INFINITY } });
+    routeEnt.push(pin(pts[0], false));
+    routeEnt.push(pin(pts[pts.length - 1], prog >= 1));
+  },
+  // country highlights: list of {rings: [[[lon,lat],...]], rgb:[r,g,b], alpha}
+  // built once per set of countries (ground geometry is built asynchronously), then only faded
+  highlight(list) {
+    const key = JSON.stringify((list || []).map(h => [h.rgb, h.rings.length, h.rings[0] && h.rings[0][0]]));
+    if (key !== hlKey) {
+      hlEnt.forEach(e => viewer.entities.remove(e)); hlEnt = []; hlKey = key;
+      for (const h of list || []) {
+        const col = Cesium.Color.fromBytes(h.rgb[0], h.rgb[1], h.rgb[2], 255);
+        for (const ring of h.rings) {
+          const pos = Cesium.Cartesian3.fromDegreesArray(ring.flat());
+          hlEnt.push(viewer.entities.add({ polygon: { hierarchy: pos, height: 0,
+            material: new Cesium.ColorMaterialProperty(new Cesium.CallbackProperty(() => col.withAlpha(0.30 * hlAlpha), false)) } }));
+          hlEnt.push(viewer.entities.add({ polyline: { positions: pos.concat([pos[0]]), width: 6, arcType: Cesium.ArcType.GEODESIC,
+            material: new Cesium.PolylineGlowMaterialProperty({ glowPower: 0.35,
+              color: new Cesium.CallbackProperty(() => col.withAlpha(hlAlpha), false) }) } }));
+        }
+      }
+    }
+    hlAlpha = (list && list.length) ? list[0].alpha : 0;
+  },
+  // render until the visible tiles are in (or the time budget runs out)
+  async settle(maxMs) {
+    const t0 = performance.now();
+    viewer.render();
+    while (!globe.tilesLoaded && performance.now() - t0 < maxMs) {
+      await new Promise(r => setTimeout(r, 25));
+      viewer.render();
+    }
+    return globe.tilesLoaded;
+  },
+  grab() { return scene.canvas.toDataURL("image/jpeg", 0.92); },
+};
+</script></body></html>

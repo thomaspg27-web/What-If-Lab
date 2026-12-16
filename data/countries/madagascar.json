@@ -1,0 +1,40 @@
+{
+ "country": "Madagascar",
+ "continent": "Africa",
+ "facts": [
+  {
+   "fact": "About 90% of its wildlife lives nowhere else on Earth.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  },
+  {
+   "fact": "Every wild lemur species lives only on Madagascar.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  },
+  {
+   "fact": "The extinct elephant bird laid eggs with the volume of about 150 chicken eggs.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [
+  {
+   "title": "The Island Where 90% of Life Exists Nowhere Else",
+   "file": "queue/countries/10-madagascar.json",
+   "status": "script",
+   "date": "2026-12-14"
+  }
+ ],
+ "idea_title": "What If 90% of Your Animals Existed Nowhere Else?"
+}

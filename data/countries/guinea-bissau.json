@@ -1,0 +1,40 @@
+{
+ "country": "Guinea-Bissau",
+ "continent": "Africa",
+ "facts": [
+  {
+   "fact": "The Bijagos Archipelago has saltwater hippos that swim between islands.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  },
+  {
+   "fact": "Poilao island in the Bijagos is one of Africa's biggest green sea turtle nesting sites.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  },
+  {
+   "fact": "On Orango island, tradition gives women the choice of husband.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [
+  {
+   "title": "Hippos That Live by the Ocean",
+   "file": "queue/countries/09-guinea-bissau.json",
+   "status": "script",
+   "date": "2026-12-14"
+  }
+ ],
+ "idea_title": "What If Hippos Swam in the Ocean?"
+}

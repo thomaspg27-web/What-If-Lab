@@ -1,0 +1,32 @@
+{
+ "country": "Benin",
+ "continent": "Africa",
+ "facts": [
+  {
+   "fact": "Ganvie is a whole town of about 20,000 people built on stilts in a lake.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  },
+  {
+   "fact": "Ganvie's founders moved onto Lake Nokoue to escape slave raiders; local tradition says the raiders' beliefs forbade fighting on water.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [
+  {
+   "title": "The Town Built on a Lake to Escape Slave Raiders",
+   "file": "queue/countries/01-benin.json",
+   "status": "script",
+   "date": "2026-12-14"
+  }
+ ],
+ "idea_title": "What If Your Whole Town Floated on a Lake?"
+}

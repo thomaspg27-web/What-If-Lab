@@ -1,0 +1,17 @@
+{
+ "country": "Hungary",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "Budapest sits on over 100 natural hot springs.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "The City Built on Hot Water"
+}

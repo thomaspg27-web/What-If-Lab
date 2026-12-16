@@ -1,0 +1,17 @@
+{
+ "country": "Papua New Guinea",
+ "continent": "Oceania",
+ "facts": [
+  {
+   "fact": "Has over 800 languages, the most of any country.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "800 Languages in One Country"
+}

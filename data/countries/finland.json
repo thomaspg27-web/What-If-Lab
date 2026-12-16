@@ -1,0 +1,17 @@
+{
+ "country": "Finland",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "Has about 188,000 lakes and around 3 million saunas.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "3 Million Saunas for 5.6 Million People"
+}

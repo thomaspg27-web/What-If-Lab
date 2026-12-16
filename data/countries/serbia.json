@@ -1,0 +1,17 @@
+{
+ "country": "Serbia",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "Grows a big share of the world's raspberries.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "The Raspberry Country"
+}

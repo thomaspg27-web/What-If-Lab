@@ -1,0 +1,17 @@
+{
+ "country": "Tuvalu",
+ "continent": "Oceania",
+ "facts": [
+  {
+   "fact": "Earns money by renting out its '.tv' internet domain.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "How a Tiny Island Sells the Internet"
+}

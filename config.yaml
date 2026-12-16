@@ -1,0 +1,178 @@
+# Channel settings. Change the niche here and every future video follows it.
+# mode: free  -> $0. Scripts come from queue/ (written weekly by Claude on your
+#                plan), free Edge voice, free Pexels stock video. Grok not used.
+# mode: paid  -> Grok ideas/voice/images + Claude API script (~$0.25-0.65/video).
+mode: paid
+
+free:
+  voice: "en-US-AndrewMultilingualNeural"   # any Edge voice; `edge-tts --list-voices`
+  rate: "+8%"
+
+channel:
+  name: "What If Lab"
+  niche: >
+    A channel that teaches people about the world: surprising true facts about every country,
+    what's happening to the planet right now (earthquakes, volcanoes, storms, ice, oceans),
+    the world's most luxurious and craziest places and things (record hotels, gold vaults,
+    palaces, mega-projects) explained with real numbers, and big "What if...?" science questions. Told like a satellite-map geography documentary
+    by a clear, curious narrator who makes each fact feel like something nobody has heard before.
+  audience: "curious 13-35 year olds who scroll Shorts and TikTok"
+  avoid: "medical or financial advice, real people, gore, fear-mongering, made-up facts, swearing, politics"
+  format: >
+    Line 1: a hook that opens a mystery or a surprising claim (no greeting).
+    Then real facts with numbers, places and causes, shown on the map, each one raising the
+    next question so the viewer keeps watching ("So why...?", "But here's what almost nobody knows").
+    Near the end: the most interesting fact of the story, said plainly (never announce it as a
+    "twist"). Last line: a one-sentence payoff that
+    ties back to the hook, then "If you want to learn more about the world, hit the follow button."
+  sign_off: "If you want to learn more about the world, hit the follow button."
+
+video:
+  target_seconds: 45          # explainer Shorts land 40-50 s
+  scenes: 15                  # map mode: one sentence per scene, ~3 s each (fast cuts)
+  width: 1080
+  height: 1920
+  voice_id: "orion"           # Grok TTS voice (GET /v1/tts/voices). Falls back to rex if unavailable.
+  tts: "elevenlabs"              # grok | elevenlabs (needs ELEVENLABS_API_KEY secret; falls back to Grok)
+  elevenlabs_voice_id: "DODLEQrClDo8wCz460ld"   # owner's pick 2026-12-15 (was Alan MnXpgT0t34GbXS2z7PH2)
+  elevenlabs_model: "eleven_v4"     # the model Alan's ElevenLabs preview uses (multilingual_v2 sounded robotic)
+  elevenlabs_speed: 1.2       # faster than the site preview (1.0); ElevenLabs allows 0.7-1.2
+  voice_tempo: 1.32           # then sped up without changing pitch (eleven_v4 barely follows speed); aim 40-50 s
+  speech_speed: 1.15
+  visual_mode: "map"          # map = flying satellite map + country highlights + pop-in cards | images
+  photos: "real"              # real = real photos (Wikimedia Commons, Pexels) checked by Grok vision | ai = Grok pictures
+  satellite: true             # real satellite imagery on the map (NASA real-day clouds wide, Sentinel-2 close), sharp down to city level
+  globe3d: true               # 3D CesiumJS globe, Earth-Studio look (owner 2026-12-16); falls back to the flat map
+  satellite_clouds: true      # real clouds from a recent day on wide views (looks like an actual photo from orbit)
+  card_style: "photo-real, vivid, centered subject, plain background, no text, no letters"
+  image_style: >
+    clean educational documentary infographic, realistic satellite imagery and maps of Earth
+    combined with flat 2D vector diagrams, cross-sections and simple icons, dark navy and teal
+    palette with bright yellow and orange highlight shapes and arrows, crisp, high detail,
+    vertical 9:16 composition, no text, no letters, no numbers, no people
+  text_style: "breaking"      # breaking = yellow hook + outlined captions (engineering-reel look) | jakarta
+  animated_scenes: 0          # 0 = maps/diagrams with slow zoom (explainer look). 1-8 = AI video clips.
+  clip_seconds: 6             # fallback length; clips are normally sized to their scene
+  clip_resolution: "720p"     # 720p ~$0.03/s, 480p ~$0.02/s (Grok Imagine Video 1.5 Lite)
+
+sound:
+  effects: "off"              # builtin = soft whoosh on camera moves | elevenlabs = whoosh/pop/boom kit | off
+  music: true                 # quiet background music under Alan (owner 2026-12-15), ducks while he talks
+  music_dir: "assets/music/quiet"   # made once with ElevenLabs Music (Creator plan: commercial use OK, no credit needed)
+  music_volume: 0.14          # before ducking; under the voice it sits around -25 dB
+  music_tracks: 3             # how many background tracks to keep (one is picked at random per video)
+  music_seconds: 60
+  music_prompts:
+    - "soft trending lo-fi hip hop instrumental, warm keys, mellow drums, calm and curious, no vocals, loopable"
+    - "dreamy ambient cinematic documentary bed, soft piano and airy pads, gentle pulse, sense of wonder, no vocals"
+    - "chill viral-style melodic beat, soft plucks, light snaps, relaxed and modern, no vocals, loopable"
+
+mascot:
+  enabled: false              # explainer style has no character
+  ab_test: false              # Dummy is the brand, so he is in every video
+  reference: "assets/dummy.png"    # created automatically on the first run, then reused forever
+  description: >
+    Dummy, an original low-poly crash-test dummy: mustard-yellow faceted body,
+    black-and-yellow quarter-circle target markers on the side of his head and on his chest,
+    two simple black dot eyes and no mouth, clear safety goggles pushed up on his forehead,
+    visible bolt joints at elbows and knees, slightly clumsy proud pose
+
+models:
+  scout: "grok-4.7"           # Trend Scout: live X + web search
+  ideas: "grok-4.3"           # fallback brainstorm if live search fails
+  script: "claude-opus-5-5"   # Claude writes and fact-checks the script
+  image: "grok-imagine-image"
+  vision: "grok-4.3"          # checks every real photo really shows the thing the scene talks about
+  video: "grok-imagine-video-1.5-lite"   # cheapest Grok video model, 720p
+
+trends:
+  world_news: true            # Trends desk B: big things happening around the world
+  conspiracies: true          # Trends desk C: "What if <theory> were TRUE?" (always debunked with real science)
+
+news:
+  min_score: 5                # Earth-impact score a story needs to reach the Trends board
+  top: 25
+
+countries:
+  research_per_scan: 2        # each Trends scan (every 4 h) adds 2 sourced facts to the 2 countries with the fewest (~$0.02)
+
+social:
+  regions: ["US", "GB", "CA", "AU", "IN"]          # YouTube trending charts to read
+  youtube_searches: ["what if", "what would happen if", "earth news"]
+  refresh_hours_utc: [12, 0]  # TikTok/Instagram Grok search twice a day (~$0.05 each)
+
+marketing:
+  polish: false               # true = Grok rewrites the title (off: keep the script's own title)
+  max_tags: 8
+  cta: ""                    # owner 2026-12-15: caption ends with the follow line below instead
+  follow_line: "Follow for more."   # always the last line of the caption
+  pinned_comment: "Which country should we explore next? Best answer gets a video."
+  conspiracy_note: "This is a hypothetical. The video ends with what the evidence actually shows."
+
+team:
+  budget_per_video: 0.35      # Management warns the CEO if the estimate goes over
+  min_queue: 3                # Management asks Trends for backup ideas when the queue is lower
+
+# Where each kind of post goes (owner's split, 2026-12-15).
+#   main:      3 videos a day -> YouTube Shorts + TikTok (not Instagram)
+#   instagram: 2 videos a day -> Instagram Reels only (their own videos)
+#   carousel:  1 photo post a day -> Instagram ("Places you have to visit in the world" + 5 places)
+#   spotlight: 1 photo post a day -> Instagram (one place: satellite cover + 19 real photos)
+lanes:
+  main:
+    queue: "queue"
+    platforms: ["youtube", "tiktok"]
+  instagram:
+    queue: "queue/instagram"
+    platforms: ["instagram"]
+    topic_hint: >
+      Luxury and crazy-but-true things around the world: record-breaking hotels, palaces,
+      private islands, gold vaults, supercars, mega-yachts, billion-dollar buildings, and the
+      stories behind them. Informative first: real numbers, where it is,
+      how it works, why it costs that much. No real living people, no brand logos, no money advice.
+
+carousel:
+  queue: "queue/carousels"
+  platforms: ["instagram"]
+  cover_text: "PLACES YOU HAVE TO VISIT IN THE WORLD"
+  places: 5
+  width: 1080
+  height: 1350              # Instagram portrait 4:5
+  photo_style: "breathtaking travel photograph, golden hour, ultra detailed, realistic, no text, no people in focus"   # only for the AI fallback
+
+spotlight:                  # "This might be the most beautiful part of our planet" + 19 photos of one place
+  queue: "queue/spotlights"
+  photos: 19                # Instagram allows 20 slides: 1 satellite cover + 19 photos
+
+publish:
+  service: "uploadpost"       # uploadpost (recommended, posts public right away) | direct
+  youtube: true
+  tiktok: true
+  instagram: true             # Instagram on/off switch; which posts go where is set in lanes: above
+  youtube_privacy: "public"   # public | unlisted | private
+  tiktok_privacy: "PUBLIC_TO_EVERYONE"
+  # AI disclosure: both platforms require labeling realistic AI content.
+  ai_disclosure: true
+
+# 7-day lessons (autochannel/lessons.py): our YouTube channel id (UC...). Optional: when empty, videos
+# are found by their exact title, and the channel id is remembered in state/video-stats.json.
+stats:
+  youtube_channel_id: ""
+
+# Reel Scout (autochannel/reels.py, workflow reels.yml): watches reels the owner sends (Telegram link or
+# /reel <link>) and the accounts below, then writes state/reel-playbook.md for the Writer and Checker.
+# Needs APIFY_TOKEN for Instagram accounts (owner TikTok/YouTube links work without it), XAI_API_KEY,
+# and ELEVENLABS_API_KEY for transcripts. About $3-6 a month at these settings.
+reel_scout:
+  enabled: true
+  accounts: ["pubity", "luxury"]
+  window_days: 30             # only learn from the last 30 days
+  reels_per_account: 24       # reels listed per account per run (Apify charges per reel listed)
+  outlier_ratio: 1.5          # outlier = at least 1.5x that account's median views
+  outliers_per_account: 4
+  flops_per_account: 2        # the weakest reels, so the playbook learns what NOT to do
+  max_new_per_run: 12         # reels watched per run; each is watched only once, ever
+  min_reels: 6                # reels needed before the first playbook
+  min_eval_pairs: 3           # below this, a new playbook is kept without the eval vote
+  apify_actor: "apify~instagram-reel-scraper"
+  apify_post_actor: "apify~instagram-scraper"
