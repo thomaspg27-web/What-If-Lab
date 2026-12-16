@@ -132,8 +132,7 @@ def _wms_one(bbox, pw, ph, close=False):
 def grade(img):
     """Light cinematic grade so the satellite picture looks like a real orbital photo, not a flat texture."""
     from PIL import ImageEnhance
-    img = ImageEnhance.Contrast(img).enhance(1.12)
-    img = ImageEnhance.Color(img).enhance(1.12)
+    img = ImageEnhance.Contrast(img).enhance(1.06)
     return img
 
 

@@ -27,13 +27,13 @@ const scene = viewer.scene, globe = scene.globe;
 scene.skyBox.show = true;
 scene.backgroundColor = Cesium.Color.BLACK;
 globe.enableLighting = false;
-globe.showGroundAtmosphere = true;
+globe.showGroundAtmosphere = (P.get('groundatm') === '1');  // its daytime tint washed deserts out to yellow
 globe.depthTestAgainstTerrain = false;
 globe.maximumScreenSpaceError = 1.5;      // sharper tiles
 globe.tileCacheSize = 400;
 scene.fog.enabled = true;
 scene.fog.density = 0.6e-4;                 // less haze when tilted
-if (scene.atmosphere) { scene.atmosphere.brightnessShift = -0.18; scene.atmosphere.saturationShift = 0.12; }
+if (scene.atmosphere) { scene.atmosphere.brightnessShift = -0.18; scene.atmosphere.saturationShift = 0.0; }
 globe.atmosphereLightIntensity = 6.0;
 scene.verticalExaggeration = 1.4;
 scene.screenSpaceCameraController.enableInputs = false;
@@ -45,9 +45,11 @@ async function addImagery() {
   viewer.imageryLayers.addImageryProvider(new Cesium.UrlTemplateImageryProvider({
     url: "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/BlueMarble_NextGeneration/default/GoogleMapsCompatible_Level8/{z}/{y}/{x}.jpeg",
     tilingScheme: new Cesium.WebMercatorTilingScheme(), maximumLevel: 8 }));
-  viewer.imageryLayers.addImageryProvider(new Cesium.UrlTemplateImageryProvider({
+  const s2 = viewer.imageryLayers.addImageryProvider(new Cesium.UrlTemplateImageryProvider({
     url: "https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg",
     tilingScheme: new Cesium.WebMercatorTilingScheme(), maximumLevel: 15 }));
+  // Sentinel-2 deserts come in near-white; tone them down so the Sahara reads as sand, not glare
+  s2.brightness = 0.86; s2.contrast = 1.08; s2.gamma = 0.9; s2.saturation = 0.95;
 }
 
 function terrarium() {
