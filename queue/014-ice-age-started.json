@@ -1,0 +1,268 @@
+{
+  "topic": "What if the next ice age already started 2,000 years ago (Barnes Ice Cap study)",
+  "topic_type": "science",
+  "title": "What If the Next Ice Age Already Started?",
+  "description": "Plants buried under a Canadian ice cap suggest the next ice age may have quietly begun 2,000 years ago. Visuals and voice are AI-generated.",
+  "hashtags": [
+    "shorts",
+    "whatif",
+    "iceage",
+    "climate",
+    "canada",
+    "geography",
+    "science"
+  ],
+  "hook_text": "FOUND UNDER ICE",
+  "headline": "What if the *ice age* already started?",
+  "scenes": [
+    {
+      "narration": "I bet you didn't know what scientists just found under a glacier in Canada.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "BET YOU DIDN'T KNOW",
+      "card": "vast white ice sheet under a pale sky, aerial photo",
+      "keywords": [
+        "bet"
+      ]
+    },
+    {
+      "narration": "It may mean something giant started 2,000 years ago.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "2,000 YEARS AGO",
+      "card": "vast white ice sheet under a pale sky, aerial photo",
+      "keywords": [
+        "2,000"
+      ]
+    },
+    {
+      "narration": "Wait till the end to see what.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "WAIT TILL THE END",
+      "card": "",
+      "keywords": [
+        "end"
+      ],
+      "photo": ""
+    },
+    {
+      "narration": "The clue is under the Barnes Ice Cap, on Canada's Baffin Island.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -72,
+          70,
+          10
+        ],
+        "highlight": [],
+        "color": "teal"
+      },
+      "label": "BAFFIN ISLAND",
+      "card": "",
+      "keywords": [
+        "Barnes"
+      ]
+    },
+    {
+      "narration": "It's the size of Delaware, the last piece of a giant.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -72,
+          70,
+          10
+        ],
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "LAST PIECE",
+      "card": "flat ice cap edge meeting brown tundra, aerial photo",
+      "keywords": [
+        "Delaware"
+      ]
+    },
+    {
+      "narration": "The Laurentide Ice Sheet, over three kilometers thick, once reached Illinois.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "North America",
+        "highlight": [
+          "Canada",
+          "United States of America"
+        ],
+        "color": "purple"
+      },
+      "label": "3 KM THICK",
+      "card": "",
+      "keywords": [
+        "Laurentide"
+      ]
+    },
+    {
+      "narration": "It melted after the last ice age ended, 11,700 years ago.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Canada",
+        "highlight": [
+          "Canada"
+        ],
+        "color": "orange"
+      },
+      "label": "11,700 YEARS",
+      "card": "meltwater river carving through an ancient glacier, photo-real",
+      "keywords": [
+        "11,700"
+      ]
+    },
+    {
+      "narration": "Under Barnes, researchers found ancient plants still sitting where they grew.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -72,
+          70,
+          10
+        ],
+        "highlight": [],
+        "color": "green"
+      },
+      "label": "BURIED PLANTS",
+      "card": "",
+      "keywords": [
+        "plants"
+      ]
+    },
+    {
+      "narration": "Radiocarbon dating showed the ice was smallest 3,000 years ago.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -72,
+          70,
+          10
+        ],
+        "highlight": [],
+        "color": "yellow"
+      },
+      "label": "3,000 YEARS",
+      "card": "tiny moss and plant remains on bare rock at the edge of ice, macro photo",
+      "keywords": [
+        "3,000"
+      ]
+    },
+    {
+      "narration": "But about 2,000 years ago, the ice crept forward and buried them.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -72,
+          70,
+          10
+        ],
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "ICE GROWS",
+      "card": "",
+      "keywords": [
+        "crept"
+      ]
+    },
+    {
+      "narration": "Writing in the journal Science, the team calls that the start of the next glacial period.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "United States of America",
+        "highlight": [
+          "United States of America"
+        ],
+        "color": "purple"
+      },
+      "label": "NEXT GLACIAL",
+      "card": "",
+      "keywords": [
+        "glacial"
+      ]
+    },
+    {
+      "narration": "Not everyone agrees, since many models put the next ice age thousands of years away.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "DEBATED",
+      "card": "",
+      "keywords": [
+        "agrees"
+      ]
+    },
+    {
+      "narration": "Covering a continent in ice would take roughly 30,000 years.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "North America",
+        "highlight": [],
+        "color": "teal"
+      },
+      "label": "30,000 YEARS",
+      "card": "glacier slowly advancing over a forested valley, cinematic",
+      "keywords": [
+        "30,000"
+      ]
+    },
+    {
+      "narration": "But since the 1960s, warmer summers have shrunk Barnes, and it could vanish within centuries.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -72,
+          70,
+          10
+        ],
+        "highlight": [],
+        "color": "orange"
+      },
+      "label": "SHRINKING",
+      "card": "",
+      "keywords": [
+        "1960s"
+      ]
+    },
+    {
+      "narration": "In the last ice age, seas sat about 120 meters lower, so you could walk from Siberia to Alaska. If you want to learn more about the world, hit the follow button.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -170,
+          65,
+          8
+        ],
+        "highlight": [
+          "Russia",
+          "United States of America"
+        ],
+        "color": "green"
+      },
+      "label": "WALK TO ALASKA",
+      "card": "frozen land bridge between two continents with mammoths walking, photo-real",
+      "keywords": [
+        "Alaska"
+      ]
+    }
+  ]
+}

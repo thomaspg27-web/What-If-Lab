@@ -1,0 +1,27 @@
+{
+ "country": "Fiji",
+ "continent": "Oceania",
+ "facts": [
+  {
+   "fact": "The 180th meridian runs through it.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [
+  {
+   "title": "Fiji town records no November rain for first time in 100 years",
+   "date": "2026-12-15",
+   "score": 13,
+   "sources": [
+    "Phys.org Earth"
+   ],
+   "link": "https://phys.org/news/2026-12-fiji-town-november-years.html"
+  }
+ ],
+ "videos": [],
+ "idea_title": "Where Today Turns Into Tomorrow"
+}

@@ -1,0 +1,17 @@
+{
+ "country": "Panama",
+ "continent": "North America",
+ "facts": [
+  {
+   "fact": "You can watch the sun rise over the Pacific and set over the Atlantic.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "Sunrise on the Pacific?"
+}

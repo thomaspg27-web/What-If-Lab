@@ -1,0 +1,27 @@
+{
+ "country": "Philippines",
+ "continent": "Asia",
+ "facts": [
+  {
+   "fact": "Has a lake on an island in a lake on an island in a lake on an island.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [
+  {
+   "title": "M5.3 earthquake, 268 km SSE of Tabiauan, Philippines",
+   "date": "2026-12-15",
+   "score": 13.2,
+   "sources": [
+    "USGS"
+   ],
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh77"
+  }
+ ],
+ "videos": [],
+ "idea_title": "The Island Inside a Lake Inside an Island"
+}

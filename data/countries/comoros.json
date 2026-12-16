@@ -1,0 +1,40 @@
+{
+ "country": "Comoros",
+ "continent": "Africa",
+ "facts": [
+  {
+   "fact": "Home to the coelacanth, a fish thought extinct for 66 million years until 1938.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  },
+  {
+   "fact": "Comorian fishermen had long caught coelacanths, which they called gombessa, before scientists found them there in 1952.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  },
+  {
+   "fact": "Coelacanths can live about 100 years and are thought to be pregnant for about five years.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [
+  {
+   "title": "The Fish That Was Extinct for 66 Million Years",
+   "file": "queue/countries/05-comoros.json",
+   "status": "script",
+   "date": "2026-12-14"
+  }
+ ],
+ "idea_title": "What If a Fish Came Back From Extinction?"
+}

@@ -1,0 +1,17 @@
+{
+ "country": "Malta",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "Has temples older than Stonehenge and the pyramids.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "Older Than the Pyramids"
+}

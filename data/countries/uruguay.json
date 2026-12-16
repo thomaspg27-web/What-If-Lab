@@ -1,0 +1,17 @@
+{
+ "country": "Uruguay",
+ "continent": "South America",
+ "facts": [
+  {
+   "fact": "Has over 3 times more cows than people.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "What If Cows Outnumbered You 3 to 1?"
+}

@@ -1,0 +1,27 @@
+{
+ "country": "South Korea",
+ "continent": "Asia",
+ "facts": [
+  {
+   "fact": "Everyone used to turn a year older on New Year's Day; it switched in 2023.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [
+  {
+   "title": "Marine heat waves that threaten some coral reefs can be forecast years in advance",
+   "date": "2026-12-14",
+   "score": 18,
+   "sources": [
+    "Phys.org Earth"
+   ],
+   "link": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html"
+  }
+ ],
+ "videos": [],
+ "idea_title": "What If Everyone Had the Same Birthday?"
+}

@@ -1,0 +1,17 @@
+{
+ "country": "Norway",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "Svalbard has a doomsday seed vault storing over a million seed samples.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "What If We Had to Use the Doomsday Vault?"
+}

@@ -1,0 +1,275 @@
+{
+  "topic": "Dubai's Palm Jumeirah, Burj Al Arab gold and the sand paradox",
+  "topic_type": "luxury",
+  "title": "Dubai Is Surrounded by Sand and Still Buys It",
+  "description": "Dubai built islands, a gold-leaf hotel and the tallest tower on Earth, then hit a strange problem with sand. Visuals and voice are AI-generated.",
+  "hashtags": [
+    "shorts",
+    "dubai",
+    "luxury",
+    "geography",
+    "engineering",
+    "facts"
+  ],
+  "hook_text": "GUESS THE IMPORT",
+  "headline": "Dubai's *sand* problem",
+  "scenes": [
+    {
+      "narration": "I bet you a million dollars you can't guess what Dubai has to import.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "United Arab Emirates",
+        "highlight": [
+          "United Arab Emirates"
+        ],
+        "color": "yellow"
+      },
+      "label": "BET YOU DIDN'T KNOW",
+      "card": "aerial view of a palm tree shaped artificial island in turquoise sea",
+      "keywords": [
+        "bet"
+      ],
+      "photo": "Palm Jumeirah"
+    },
+    {
+      "narration": "It's the one thing it's completely surrounded by.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "United Arab Emirates",
+        "highlight": [
+          "United Arab Emirates"
+        ],
+        "color": "yellow"
+      },
+      "label": "GUESS WHAT",
+      "card": "aerial view of a palm tree shaped artificial island in turquoise sea",
+      "keywords": [
+        "surrounded"
+      ],
+      "photo": "Palm Jumeirah"
+    },
+    {
+      "narration": "Wait till the end to see why.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "United Arab Emirates",
+        "highlight": [
+          "United Arab Emirates"
+        ],
+        "color": "yellow"
+      },
+      "label": "WAIT TILL THE END",
+      "card": "",
+      "keywords": [
+        "end"
+      ],
+      "photo": ""
+    },
+    {
+      "narration": "It started with a palm-shaped island, sprayed up from 94 million cubic metres of seabed sand.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "United Arab Emirates",
+        "highlight": [
+          "United Arab Emirates"
+        ],
+        "color": "orange"
+      },
+      "label": "PALM JUMEIRAH",
+      "card": "dredging ship spraying a high arc of sand into the sea",
+      "keywords": [
+        "94 million"
+      ],
+      "photo": "dredger rainbowing sand"
+    },
+    {
+      "narration": "Then 7 million tonnes of rock formed an 11 kilometre wall around it.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "United Arab Emirates",
+        "highlight": [
+          "United Arab Emirates",
+          "Oman"
+        ],
+        "color": "red"
+      },
+      "label": "11 KM WALL",
+      "card": "Palm Jumeirah breakwater",
+      "keywords": [
+        "7 million"
+      ],
+      "photo": "Palm Jumeirah breakwater"
+    },
+    {
+      "narration": "That wall shields the fronds from Persian Gulf waves.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Middle East",
+        "highlight": [
+          "United Arab Emirates"
+        ],
+        "color": "blue"
+      },
+      "label": "PERSIAN GULF",
+      "card": "Palm Jumeirah",
+      "keywords": [
+        "waves"
+      ],
+      "photo": "Palm Jumeirah"
+    },
+    {
+      "narration": "Down the coast, the Burj Al Arab stands on its own man-made island.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "United Arab Emirates",
+        "highlight": [
+          "United Arab Emirates"
+        ],
+        "color": "yellow"
+      },
+      "label": "BURJ AL ARAB",
+      "card": "sail-shaped luxury hotel tower on a small island at dusk",
+      "keywords": [
+        "man-made"
+      ],
+      "photo": "Burj Al Arab"
+    },
+    {
+      "narration": "It rises 321 metres, and every room is a suite.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "United Arab Emirates",
+        "highlight": [
+          "United Arab Emirates"
+        ],
+        "color": "yellow"
+      },
+      "label": "321 METRES",
+      "card": "Burj Al Arab",
+      "keywords": [
+        "321"
+      ],
+      "photo": "Burj Al Arab"
+    },
+    {
+      "narration": "Inside, about 1,790 square metres of 24-carat gold leaf cover the details.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "United Arab Emirates",
+        "highlight": [
+          "United Arab Emirates"
+        ],
+        "color": "yellow"
+      },
+      "label": "24-CARAT GOLD",
+      "card": "grand hotel atrium with gold leaf covered columns",
+      "keywords": [
+        "gold leaf"
+      ],
+      "photo": "Burj Al Arab atrium"
+    },
+    {
+      "narration": "Nearby, the Burj Khalifa reaches 828 metres, the tallest building on Earth.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "United Arab Emirates",
+        "highlight": [
+          "United Arab Emirates"
+        ],
+        "color": "orange"
+      },
+      "label": "828 METRES",
+      "card": "extremely tall needle-like skyscraper above a desert city",
+      "keywords": [
+        "828"
+      ],
+      "photo": "Burj Khalifa"
+    },
+    {
+      "narration": "So why would a desert city buy sand?",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Middle East",
+        "highlight": [
+          "United Arab Emirates"
+        ],
+        "color": "orange"
+      },
+      "label": "THE STRANGE PART",
+      "card": "Dubai skyline",
+      "keywords": [
+        "strange"
+      ],
+      "photo": "Dubai skyline"
+    },
+    {
+      "narration": "Yet Dubai sits beside one of the biggest sand deserts on Earth.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Middle East",
+        "highlight": [
+          "Saudi Arabia",
+          "Oman",
+          "United Arab Emirates"
+        ],
+        "color": "orange"
+      },
+      "label": "ENDLESS SAND",
+      "card": "endless red sand dunes under a clear sky",
+      "keywords": [
+        "deserts"
+      ],
+      "photo": "sand dunes desert"
+    },
+    {
+      "narration": "But wind rounds desert sand into smooth grains that don't grip in concrete.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Sahara",
+        "highlight": [],
+        "color": "yellow"
+      },
+      "label": "TOO SMOOTH",
+      "card": "macro photo of smooth round sand grains",
+      "keywords": [
+        "smooth grains"
+      ],
+      "photo": "sand grains macro"
+    },
+    {
+      "narration": "Builders need rough sand, so some has been shipped in from as far as Australia.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [
+          "Australia",
+          "United Arab Emirates"
+        ],
+        "color": "green"
+      },
+      "label": "IMPORTED SAND",
+      "card": "sand dredging ship",
+      "keywords": [
+        "Australia"
+      ],
+      "photo": "bulk carrier ship"
+    },
+    {
+      "narration": "A city built on sand still has to buy sand. If you want to learn more about the world, hit the follow button.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "United Arab Emirates",
+        "highlight": [
+          "United Arab Emirates"
+        ],
+        "color": "yellow"
+      },
+      "label": "BUYING SAND",
+      "card": "Dubai skyline",
+      "keywords": [
+        "buy sand"
+      ],
+      "photo": "Dubai skyline"
+    }
+  ]
+}

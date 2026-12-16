@@ -1,0 +1,135 @@
+name: Make and post a video (bot team)
+
+on:
+  schedule:
+    # Times are UTC (US Eastern = UTC-5). The lane for each time is picked in the "Pick lane" step.
+    # YouTube + TikTok videos: 9 AM, 1 PM, 7 PM ET
+    - cron: "0 14 * * *"
+    - cron: "0 18 * * *"
+    - cron: "0 0 * * *"
+    # Instagram-only videos: 11 AM, 6 PM ET
+    - cron: "0 16 * * *"
+    - cron: "0 23 * * *"
+    # Instagram carousel ("Places you have to visit in the world"): 3 PM ET
+    - cron: "0 20 * * *"
+    # Instagram spotlight carousel ("This might be the most beautiful part of our planet"): 8 PM ET
+    - cron: "0 1 * * *"
+  workflow_dispatch:      # "Run workflow" button for a manual post
+    inputs:
+      post:
+        description: "Post it? Untick to only make a test video (download it from the run page)"
+        type: boolean
+        default: true
+      script:
+        description: "Optional: make this exact script file, e.g. queue/countries/07-gabon.json"
+        type: string
+        default: ""
+      platforms:
+        description: "Optional one-off override, e.g. youtube,instagram (default: the lane's platforms)"
+        type: string
+        default: ""
+      variant:
+        description: "A/B test version of the video"
+        type: choice
+        options: [standard, surprise]
+        default: standard
+      lane:
+        description: "main = YouTube+TikTok video, instagram = Instagram-only video, carousel = 5-places carousel, spotlight = one-place 20-photo carousel"
+        type: choice
+        options: [main, instagram, carousel, spotlight, upload]
+        default: main
+
+permissions:
+  contents: write
+
+concurrency: { group: "${{ github.event.inputs.post == 'false' && format('test-{0}', github.run_id) || format('autochannel-{0}', github.event.inputs.lane || github.event.schedule) }}", cancel-in-progress: false }
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - run: pip install -r requirements.txt
+      - name: Browser for the 3D globe
+        run: python -m playwright install --with-deps chromium
+      - name: Pick lane
+        id: lane
+        run: |
+          case "${{ github.event.schedule }}" in
+            "0 16 * * *"|"0 23 * * *") echo "lane=instagram" >> "$GITHUB_OUTPUT" ;;
+            "0 20 * * *") echo "lane=carousel" >> "$GITHUB_OUTPUT" ;;
+            "0 1 * * *") echo "lane=spotlight" >> "$GITHUB_OUTPUT" ;;
+            "") echo "lane=${{ github.event.inputs.lane || 'main' }}" >> "$GITHUB_OUTPUT" ;;
+            *) echo "lane=main" >> "$GITHUB_OUTPUT" ;;
+          esac
+          # A/B test: the 1 PM ET YouTube/TikTok video is the "wait till the end for the big surprise" version
+          if [ "${{ github.event.schedule }}" = "0 18 * * *" ]; then echo "variant=surprise" >> "$GITHUB_OUTPUT";
+          else echo "variant=${{ github.event.inputs.variant || 'standard' }}" >> "$GITHUB_OUTPUT"; fi
+      - name: Make and post
+        env:
+          UPLOADPOST_API_KEY: ${{ secrets.UPLOADPOST_API_KEY }}
+          UPLOADPOST_USER: ${{ secrets.UPLOADPOST_USER }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          SCRIPT_FILE: ${{ github.event.inputs.script }}
+          LANE: ${{ steps.lane.outputs.lane }}
+          PYTHONUNBUFFERED: "1"
+          VARIANT: ${{ steps.lane.outputs.variant }}
+          PLATFORMS: ${{ github.event.inputs.platforms }}
+          WIKIMEDIA_CONTACT: ${{ secrets.WIKIMEDIA_CONTACT }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+        run: |
+          if [ "$LANE" = "upload" ]; then
+            python -m autochannel.upload_file ${{ github.event.inputs.post == 'false' && '--no-post' || '' }}
+          elif [ "$LANE" = "carousel" ] || [ "$LANE" = "spotlight" ]; then
+            python -m autochannel.carousel ${{ github.event.inputs.post == 'false' && '--no-post' || '' }}
+          else
+            python -m autochannel.run ${{ github.event.inputs.post == 'false' && '--no-post' || '' }}
+          fi
+      - name: Save topic history and team board
+        if: always() && github.event.inputs.post != 'false'   # test renders don't change the repo
+        run: |
+          git config user.name "autochannel-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add history.json queue state assets data
+          git commit -m "Log video and team board" || echo "nothing to commit"
+          git pull --rebase --autostash -q && git push
+      - name: Save preview slides to a branch (test carousels only)
+        if: always() && github.event.inputs.post == 'false' && (steps.lane.outputs.lane == 'carousel' || steps.lane.outputs.lane == 'spotlight')
+        run: |
+          mkdir -p /tmp/preview && cp out/*/slide*.jpg /tmp/preview/ 2>/dev/null || exit 0
+          git config user.name "autochannel-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout --orphan "preview/${{ github.run_id }}"
+          git rm -rq --cached . && rm -rf queue autochannel assets data state
+          cp /tmp/preview/*.jpg . && git add *.jpg && git commit -qm "Preview slides" && git push -q origin "preview/${{ github.run_id }}"
+      - name: Save preview video to a branch (test videos only)
+        if: always() && github.event.inputs.post == 'false' && steps.lane.outputs.lane == 'main'
+        run: |
+          f=$(ls -t out/*/final.mp4 2>/dev/null | head -1); [ -n "$f" ] || exit 0
+          cp "$f" /tmp/preview.mp4
+          git config user.name "autochannel-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout --orphan "preview/${{ github.run_id }}"
+          git rm -rq --cached . && rm -rf queue autochannel assets data state
+          cp /tmp/preview.mp4 preview.mp4 && git add preview.mp4 && git commit -qm "Preview video" && git push -q origin "preview/${{ github.run_id }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: video-${{ github.run_id }}
+          path: out/
+          retention-days: 3

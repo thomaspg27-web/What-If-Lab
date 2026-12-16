@@ -1,0 +1,17 @@
+{
+ "country": "Turkey",
+ "continent": "Asia",
+ "facts": [
+  {
+   "fact": "Istanbul sits on two continents, Europe and Asia.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "What If Your City Sat on Two Continents?"
+}
