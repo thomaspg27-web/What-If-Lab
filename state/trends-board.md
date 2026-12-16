@@ -1,4 +1,4 @@
-# Trends board 2026-12-15 21:44 UTC
+# Trends board 2026-12-16 01:44 UTC
 
 Read by the daily script task and the Trend Scout. Higher score = bigger effect on the planet.
 
@@ -6,43 +6,43 @@ NEWS DESK (scored for Earth impact):
 1. (28.4) M5.1 earthquake, 238 km W of Adak, Alaska [Alaska] - USGS
 2. (24) Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench - ScienceDaily Earth
 3. (24) Earth's core may be leaking a 4.5-billion-year-old secret [Hawaii] - ScienceDaily Earth
-4. (24) Hotter Australia faces fire, floods and drought [Australia] - Phys.org Earth
-5. (24) Researchers find evidence of explosive volcanic eruptions deep in the Pacific [Pacific] - Phys.org Earth
-6. (21) Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 609 . [Pacific] - GDACS alerts
-7. (20) Space weather alert: Geomagnetic K-index of 4 - NOAA SWPC
-8. (18) Tropical cyclone in Indian Ocean makes meteorological history [India] - Guardian World
+4. (23) King tides are returning to California for Christmas—how El Niño, storms and sea level rise can worsen flooding [California] - Phys.org Earth
+5. (21) Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 609 . [Pacific] - GDACS alerts
+6. (20) Space weather alert: Geomagnetic K-index of 4 - NOAA SWPC
+7. (18) Tropical cyclone in Indian Ocean makes meteorological history [India] - Guardian World
+8. (18) Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km. [Japan] - GDACS alerts, USGS
 9. (17) Earth's next ice age may have already begun. Global warming stopped it [Arctic] - ScienceDaily Earth
 10. (15) Antarctica’s ice cliffs are collapsing faster than expected, but there’s a twist [Antarctica] - ScienceDaily Earth
 11. (15) NASA warns this year's Monster El Niño could be even bigger than legendary 1997 event - ScienceDaily Earth
-12. (14) Cyclones Spinning in Opposite Directions [India] - NASA
-13. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
-14. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
-15. (13.6) M5.4 earthquake, 73 km ENE of Dingxi, China [China] - USGS
-16. (13.2) M5.3 earthquake, 24 km NW of Norsup, Vanuatu - USGS
-17. (13.2) M5.3 earthquake, 268 km SSE of Tabiauan, Philippines [Philippines] - USGS
-18. (13) Raoni: Tireless defender of the Amazon dies aged 94 • FRANCE 24 English [Amazon] - France 24 English
-19. (13) Fiji town records no November rain for first time in 100 years - Phys.org Earth
-20. (13) Tropical Cyclone Yani (Severe Storms) - NASA EONET
-21. (12.8) M5.2 earthquake, 77 km ENE of Hihifo, Tonga [Tonga] - USGS
-22. (12.8) M5.2 earthquake, 129 km ENE of Mocímboa, Mozambique - USGS
-23. (12.8) M5.2 earthquake, 8 km NNW of Minto, Alaska [Alaska] - USGS
-24. (12.4) M5.1 earthquake, 108 km WNW of Gizo, Solomon Islands - USGS
-25. (12.4) M5.1 earthquake, 5 km NE of San Andrés Paxtlán, Mexico [Mexico] - USGS
+12. (15) Signs of a huge historic earthquake are disappearing on islands off the Chilean coast [Chile] - Phys.org Earth
+13. (14) Cyclones Spinning in Opposite Directions [India] - NASA
+14. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
+15. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
+16. (14) Heat with reach: How, exactly, can an El Niño in the Pacific Ocean drive drought in Australia? [Australia] - Phys.org Earth
+17. (13.6) M5.4 earthquake, 73 km ENE of Dingxi, China [China] - USGS
+18. (13.2) M5.3 earthquake, 24 km NW of Norsup, Vanuatu - USGS
+19. (13.2) M5.3 earthquake, 268 km SSE of Tabiauan, Philippines [Philippines] - USGS
+20. (13) Raoni: Tireless defender of the Amazon dies aged 94 • FRANCE 24 English [Amazon] - France 24 English
+21. (13) Tropical Cyclone Yani (Severe Storms) - NASA EONET
+22. (12.8) M5.2 earthquake, 77 km ENE of Hihifo, Tonga [Tonga] - USGS
+23. (12.8) M5.2 earthquake, 129 km ENE of Mocímboa, Mozambique - USGS
+24. (12.8) M5.2 earthquake, 8 km NNW of Minto, Alaska [Alaska] - USGS
+25. (12.4) M5.1 earthquake, 108 km WNW of Gizo, Solomon Islands - USGS
 
 SOCIAL DESK (trending on YouTube, TikTok, Instagram):
-- [TikTok, topic] Kilauea Episode 58 lava fountains: USGS said on Dec 14, 2026 that Episode 58 fountained about 500 feet for nearly six hours overnight Dec 13–14, and Euronews and the New York Post ran the footage the same day. Idea: What if Kilauea’s fountains never paused and rebuilt the Hawaiian chain in fast-forward—which island appears next?
-- [TikTok, topic] Geminid meteor shower peak: TikTok’s Meteor Dec 2026 page, updated Dec 14, 2026, ranked peak-night clips including Dirty TV at 163.4K views and another at 127.2K. Idea: What if every Geminid was a piece of asteroid 3200 Phaethon big enough to hit the ground—which countries are in the firing line?
-- [TikTok, topic] spaceflight disaster aftermath searches: TokConnect’s Dec 9, 2026 TikTok search pull listed “spaceflight disaster aftermath and archival photographs” at 4.3 million searches in seven days, up 109%. Idea: What if the next crewed Moon flight failed the way those archival photos imply—which Earth landing sites could still save the crew?
-- [TikTok, topic] the creature on the moon: The same Dec 9 TokConnect table logged “the creature on the moon” at 6.3 million searches, up more than 1,000%, while a related ZEENCHU TikTok on the discover page sat at 3.4 million views. Idea: What if something city-sized really crawled across the Moon—what real lunar physics would expose the clip in one night?
-- [TikTok, topic] apocalypse and world-ending fiction: TokConnect’s Dec 9 science search chart put “apocalypse and world ending fiction” at 4.0 million searches, up more than 1,000% versus the prior six-day average. Idea: What if the world ended the way those videos imagine—by ice, fire, or ocean—and which country would still be on the map?
-- [TikTok, topic] Ring of Fire earthquake cluster: FOX Weather reported around Dec 13, 2026 that nearly 100 quakes of magnitude 4.5 or greater struck in seven days, clustered along the Pacific Ring of Fire. Idea: What if those Ring of Fire quakes were one connected rupture—which coastlines does the tsunami reach first?
-- [TikTok, format] 2011 Jupiter Incident analog horror: TikTok’s Space Horror Meme page, updated Dec 14, 2026, still ranked the fictional 2011 Jupiter Incident, including a TheFartSquirrel archive clip at 154K views. Idea: What if a crewed Jupiter flyby really lost contact—what would the black-box audio actually sound like inside Europa’s radiation belts?
-- [TikTok, hashtag] #avengersdoomsday: Virlo’s week to Dec 13, 2026 counted #avengersdoomsday on 1,486 TikToks with 456.8 million views, up 41% from the week before. Idea: What if a Doomsday-scale object was on a real collision course—how many hours would each continent actually have?
-- [Instagram, topic] Kilauea Episode 58: Euronews published eruption video on Dec 14, 2026, and USGS posted Episode 58 stills the same day of 500-foot fountains inside Halemaʻumaʻu. Idea: What if Episode 58 never stopped and lava built a new Hawaiian island before next Christmas?
-- [Instagram, hashtag] #Geminids2026: On Dec 14, 2026, Zee 24 Taas posted phone-camera tips for Instagram photos and videos of the Geminid peak under #Geminids2026 and #meteorshower. Idea: What if you could see the Geminids’ parent asteroid from your city—which sky puts Phaethon closest?
-- [Instagram, sound] The End Of The World (From Avengers: Doomsday) — SIENNA SPIRO: Virlo’s Instagram audio chart for the seven days to Dec 15, 2026 listed that track on 31 new Reels. Idea: What if that doomsday cue scored a real extinction impact—where on the satellite map do you stand?
-- [Instagram, sound] Meet you at the Graveyard — Cleffy: Ignix’s Dec 15, 2026 weekly Instagram chart placed “Meet you at the Graveyard” at 94K Reels and still marked it fresh. Idea: What if every graveyard on Earth was a real mass-extinction rock layer—which country’s cliffs hold the worst one?
-- [Instagram, sound] Hot Cocoa Swing — Peaceful Reveries: SocialPilot’s Dec 14, 2026 Reels roundup counted 61K uses, with 56 of the 60 most-viewed Reels on that audio posted after Dec 7. Idea: What if this winter’s cozy map flipped and a polar-vortex storm buried every country under that holiday audio?
-- [Instagram, topic] Iwo Jima’s new volcanic land: A Dec 14, 2026 report said an underwater eruption had added about 125 acres to Iwo Jima, seen in Landsat 9 and Japanese radar imagery. Idea: What if that new land kept growing until Iwo Jima merged with the next island in the chain?
-- [Instagram, topic] mountains taller than Everest around Earth’s core: indy100 recirculated on Dec 14, 2026 the finding that core-mantle structures may rise up to five times taller than Everest. Idea: What if those buried mountains punched through the crust—which country gets a new volcano first?
-- [Instagram, topic] explosive eruptions in the Challenger Deep: Phys.org reported on Dec 14, 2026 that rocks recovered near the Challenger Deep show explosive volcanism happened about 6.5 km down. Idea: What if the deepest trench on Earth erupted the way those rocks say it once did—what does the Pacific tsunami map look like?
+- [TikTok, format] Earth zoom-out (Higgsfield + CapCut): Discover pages refreshed Dec 14, 2026 still show Earth-to-multiverse zooms at 6.3M views and a no-cut light-speed departure from Earth at 10.1M views, with CapCut template tutorials in the same cluster. Idea: What if the camera kept zooming from your street to the edge of the observable universe — how many kilometers, and how many empty voids, sit between each real stop?
+- [TikTok, topic] Kīlauea episode 58 lava fountains: On Dec 13–14, 2026 the summit fountained to about 500 feet for nearly six hours with a plume to 10,000 feet; #volcaniceruption and Hawaii clips of episode 58 were filling TikTok the same days. Idea: What if all 58 fountain episodes since late 2024 had been one continuous eruption — how many cubic yards of new island, and when does the south flank slide into a Pacific tsunami?
+- [TikTok, topic] Roman Space Telescope first images: A TikTok discover page updated Dec 14 shows ASTRO ALEXANDRA’s breakdown of NASA’s first Roman images, including the Carina Nebula and a 300-million-star Milky Way core, at 1.6M views. Idea: What if Roman’s hundred-times-wider eye had been pointed at Earth-like planets instead of Carina for those nine hours — how many candidate worlds would one night of data actually hold?
+- [TikTok, topic] Geminids peak (Dec 13–14): Space accounts posted “tonight is the Geminids” for the Dec 13–14 peak; the same Dec 14 discover surfaces show a Geminids clip near 54.6M views and a Puerto Rico fireball was reported Dec 15 at a predicted peak rate of about 150 meteors an hour. Idea: What if one Geminid-sized rock did not burn up — how wide is the crater, and which city on the night side is actually under the radiant?
+- [TikTok, topic] Semeru eruption vs AI fake volcano: Fact-checkers on Dec 15 flagged a viral “massive Indonesian eruption” clip as AI, while real Semeru blasts on Dec 14–15 only lifted ash about 1–1.3 km and other Indonesian peaks (Marapi, Ibu) were also active. Idea: What if every Indonesian volcano on alert erupted in the same hour — how many kilometers of ash, and which flight corridors actually close?
+- [TikTok, topic] Huining quake and recycled disaster edits: A shallow M5.4–5.8 quake in Gansu’s Huining County on Dec 14 killed at least 62 people in snow; by Dec 15–16 viral edits were pasting 2008 Wenchuan casualty figures onto the new footage. Idea: What if that same 10 km-deep shock hit under a glass megacity instead of loess villages — which floors fail first, in real building numbers?
+- [TikTok, sound] The End Of The World (Avengers: Doomsday): TrendRole’s Dec 15 chart listed Sienna Spiro’s “The End Of The World,” from Avengers: Doomsday, at 21.9K videos, up 50% in seven days. Idea: What if the world ended in the length of that chorus via a gamma-ray burst — what dies in the first eight seconds, and what is left a year later?
+- [TikTok, topic] Telescope search spike and black-hole clickbait: TikTok’s own science search data pulled Dec 15 shows “astronomical telescopes and observatories” at 6.4M searches, up more than 1,000% in seven days, beside “is a black hole heading for the solar system?” explainers. Idea: What if a stellar-mass black hole were actually on an intercept — at what distance, in kilometers, does Earth’s orbit break?
+- [Instagram, hashtag] #physics: Virlo’s week ending Dec 14 counted #physics on 411 Reels with 82.4M views, up 160% from the week before — one of the fastest-rising non-entertainment tags. Idea: What if surface gravity doubled for 24 hours — which bridges, planes, and coastlines fail first, using real load numbers?
+- [Instagram, hashtag] #simulation: The same Virlo snapshot to Dec 14 put #simulation on 441 Reels and 49.6M views, up 172% week over week, the fastest riser in that set. Idea: What if Earth dropped one simulation frame — which real glitches (a missing GPS constellation, a quake, an aurora) would we actually be able to see?
+- [Instagram, topic] Kīlauea lava-river Reels: News18 Tamil Nadu posted a Dec 15 Reel of Kīlauea’s flowing lava under #kilaueavolcano as episode 58’s overnight fountains circulated across regional news accounts. Idea: What if you stood on the rim for all six hours of episode 58 — how many cubic yards of lava pass the crater floor, and how far does the ash really travel?
+- [Instagram, topic] Kanlaon double eruption, Philippines: @ean.quakes posted a Dec 13 Reel on Kanlaon’s two blasts in 17 minutes with plumes near 3 km; by the Dec 15 bulletin volcanic earthquakes had nearly doubled and SO2 had hit 7,211 tonnes in a day. Idea: What if Kanlaon and the other alert-level Philippine volcanoes erupted together — how many people live inside the ash footprint?
+- [Instagram, topic] Gansu earthquake footage in the snow: By Dec 15, CCTV and social clips of snow-covered collapsed adobe homes in Huining were circulating after a quake that killed at least 62, injured about 150, and displaced thousands in sub-zero cold. Idea: What if the only clock was the drop to −15°C — how many of the 7,000 displaced does a perfect one-hour warning actually save?
+- [Instagram, topic] Snow day / first snow: Instagram’s own US trending list on Dec 15 included snowday (81.1M posts) and firstsnow (5.8M posts) as forecasters watched a holiday-week storm risk for the central and eastern US. Idea: What if this week’s storm stalled over one city for 72 hours — how many tonnes of snow, and which power lines fail first?
+- [Instagram, hashtag] #opticalillusion: Virlo logged #opticalillusion up 93% in the week to Dec 14 (89 Reels versus 46), rising beside the #physics surge as a weird-science hook. Idea: What if the horizon really were an illusion and Earth were 1% flatter — which satellite orbits and ship routes break, in kilometers?
+- [Instagram, hashtag] #oddlysatisfying: Virlo’s week to Dec 14 counted #oddlysatisfying on 469 Reels, up 121% from the week before, the natural tag for lava, ice, and satellite-texture clips. Idea: What if a satellite watched one lava flow, one melting glacier, and one gold vault from the same altitude — which one moves more mass in a single day?

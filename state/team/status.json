@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-15T21:45:55Z",
+  "updated": "2026-12-16T01:45:48Z",
   "run": {
-    "id": "20261215-214407",
+    "id": "20261216-014213",
     "mode": "trends scan (no video)",
-    "started": "2026-12-15T21:44:07Z",
+    "started": "2026-12-16T01:42:13Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T21:44:07Z",
-        "seconds": 5.4
+        "started": "2026-12-16T01:42:13Z",
+        "seconds": 4.0
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T21:44:12Z",
-        "seconds": 0.0
+        "started": "2026-12-16T01:42:17Z",
+        "seconds": 110.8
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-15T21:44:12Z",
-        "seconds": 102.9
+        "started": "2026-12-16T01:44:08Z",
+        "seconds": 100.5
       }
     ],
-    "ended": "2026-12-15T21:45:55Z",
-    "seconds": 109,
+    "ended": "2026-12-16T01:45:48Z",
+    "seconds": 216,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 23
+      "done": 26
     },
     "video": {
       "name": "Video Dev",
@@ -205,6 +205,17 @@
       "title": "",
       "seconds": 109,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261216-014213",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-16T01:42:13Z",
+      "ended": "2026-12-16T01:45:48Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 216,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -256,27 +267,15 @@
       "kind": "news site"
     },
     {
-      "title": "Hotter Australia faces fire, floods and drought",
-      "score": 24,
-      "region": "Australia",
+      "title": "King tides are returning to California for Christmas\u2014how El Ni\u00f1o, storms and sea level rise can worsen flooding",
+      "score": 23,
+      "region": "California",
       "sources": [
         "Phys.org Earth"
       ],
-      "lat": -25,
-      "lon": 134,
-      "link": "https://phys.org/news/2026-12-hotter-australia-drought.html",
-      "kind": "news site"
-    },
-    {
-      "title": "Researchers find evidence of explosive volcanic eruptions deep in the Pacific",
-      "score": 24,
-      "region": "Pacific",
-      "sources": [
-        "Phys.org Earth"
-      ],
-      "lat": 0,
-      "lon": -160,
-      "link": "https://phys.org/news/2026-12-evidence-explosive-volcanic-eruptions-deep.html",
+      "lat": 37,
+      "lon": -120,
+      "link": "https://phys.org/news/2026-12-king-tides-california-christmas-el.html",
       "kind": "news site"
     },
     {
@@ -316,6 +315,19 @@
       "kind": "news site"
     },
     {
+      "title": "Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km.",
+      "score": 18,
+      "region": "Japan",
+      "sources": [
+        "GDACS alerts",
+        "USGS"
+      ],
+      "lat": 36,
+      "lon": 138,
+      "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582816",
+      "kind": "monitor"
+    },
+    {
       "title": "Earth's next ice age may have already begun. Global warming stopped it",
       "score": 17,
       "region": "Arctic",
@@ -352,15 +364,15 @@
       "kind": "news site"
     },
     {
-      "title": "Cyclones Spinning in Opposite Directions",
-      "score": 14,
-      "region": "India",
+      "title": "Signs of a huge historic earthquake are disappearing on islands off the Chilean coast",
+      "score": 15,
+      "region": "Chile",
       "sources": [
-        "NASA"
+        "Phys.org Earth"
       ],
-      "lat": 21,
-      "lon": 78,
-      "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+      "lat": -33,
+      "lon": -71,
+      "link": "https://phys.org/news/2026-12-huge-historic-earthquake-islands-chilean.html",
       "kind": "news site"
     }
   ],
@@ -393,87 +405,87 @@
     "tiktok_instagram": [
       {
         "platform": "TikTok",
-        "type": "topic",
-        "name": "Kilauea Episode 58 lava fountains",
-        "why": "USGS said on Dec 14, 2026 that Episode 58 fountained about 500 feet for nearly six hours overnight Dec 13\u201314, and Euronews and the New York Post ran the footage the same day.",
-        "whatif": "What if Kilauea\u2019s fountains never paused and rebuilt the Hawaiian chain in fast-forward\u2014which island appears next?"
-      },
-      {
-        "platform": "TikTok",
-        "type": "topic",
-        "name": "Geminid meteor shower peak",
-        "why": "TikTok\u2019s Meteor Dec 2026 page, updated Dec 14, 2026, ranked peak-night clips including Dirty TV at 163.4K views and another at 127.2K.",
-        "whatif": "What if every Geminid was a piece of asteroid 3200 Phaethon big enough to hit the ground\u2014which countries are in the firing line?"
-      },
-      {
-        "platform": "TikTok",
-        "type": "topic",
-        "name": "spaceflight disaster aftermath searches",
-        "why": "TokConnect\u2019s Dec 9, 2026 TikTok search pull listed \u201cspaceflight disaster aftermath and archival photographs\u201d at 4.3 million searches in seven days, up 109%.",
-        "whatif": "What if the next crewed Moon flight failed the way those archival photos imply\u2014which Earth landing sites could still save the crew?"
-      },
-      {
-        "platform": "TikTok",
-        "type": "topic",
-        "name": "the creature on the moon",
-        "why": "The same Dec 9 TokConnect table logged \u201cthe creature on the moon\u201d at 6.3 million searches, up more than 1,000%, while a related ZEENCHU TikTok on the discover page sat at 3.4 million views.",
-        "whatif": "What if something city-sized really crawled across the Moon\u2014what real lunar physics would expose the clip in one night?"
-      },
-      {
-        "platform": "TikTok",
-        "type": "topic",
-        "name": "apocalypse and world-ending fiction",
-        "why": "TokConnect\u2019s Dec 9 science search chart put \u201capocalypse and world ending fiction\u201d at 4.0 million searches, up more than 1,000% versus the prior six-day average.",
-        "whatif": "What if the world ended the way those videos imagine\u2014by ice, fire, or ocean\u2014and which country would still be on the map?"
-      },
-      {
-        "platform": "TikTok",
-        "type": "topic",
-        "name": "Ring of Fire earthquake cluster",
-        "why": "FOX Weather reported around Dec 13, 2026 that nearly 100 quakes of magnitude 4.5 or greater struck in seven days, clustered along the Pacific Ring of Fire.",
-        "whatif": "What if those Ring of Fire quakes were one connected rupture\u2014which coastlines does the tsunami reach first?"
-      },
-      {
-        "platform": "TikTok",
         "type": "format",
-        "name": "2011 Jupiter Incident analog horror",
-        "why": "TikTok\u2019s Space Horror Meme page, updated Dec 14, 2026, still ranked the fictional 2011 Jupiter Incident, including a TheFartSquirrel archive clip at 154K views.",
-        "whatif": "What if a crewed Jupiter flyby really lost contact\u2014what would the black-box audio actually sound like inside Europa\u2019s radiation belts?"
+        "name": "Earth zoom-out (Higgsfield + CapCut)",
+        "why": "Discover pages refreshed Dec 14, 2026 still show Earth-to-multiverse zooms at 6.3M views and a no-cut light-speed departure from Earth at 10.1M views, with CapCut template tutorials in the same cluster.",
+        "whatif": "What if the camera kept zooming from your street to the edge of the observable universe \u2014 how many kilometers, and how many empty voids, sit between each real stop?"
       },
       {
         "platform": "TikTok",
+        "type": "topic",
+        "name": "K\u012blauea episode 58 lava fountains",
+        "why": "On Dec 13\u201314, 2026 the summit fountained to about 500 feet for nearly six hours with a plume to 10,000 feet; #volcaniceruption and Hawaii clips of episode 58 were filling TikTok the same days.",
+        "whatif": "What if all 58 fountain episodes since late 2024 had been one continuous eruption \u2014 how many cubic yards of new island, and when does the south flank slide into a Pacific tsunami?"
+      },
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "Roman Space Telescope first images",
+        "why": "A TikTok discover page updated Dec 14 shows ASTRO ALEXANDRA\u2019s breakdown of NASA\u2019s first Roman images, including the Carina Nebula and a 300-million-star Milky Way core, at 1.6M views.",
+        "whatif": "What if Roman\u2019s hundred-times-wider eye had been pointed at Earth-like planets instead of Carina for those nine hours \u2014 how many candidate worlds would one night of data actually hold?"
+      },
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "Geminids peak (Dec 13\u201314)",
+        "why": "Space accounts posted \u201ctonight is the Geminids\u201d for the Dec 13\u201314 peak; the same Dec 14 discover surfaces show a Geminids clip near 54.6M views and a Puerto Rico fireball was reported Dec 15 at a predicted peak rate of about 150 meteors an hour.",
+        "whatif": "What if one Geminid-sized rock did not burn up \u2014 how wide is the crater, and which city on the night side is actually under the radiant?"
+      },
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "Semeru eruption vs AI fake volcano",
+        "why": "Fact-checkers on Dec 15 flagged a viral \u201cmassive Indonesian eruption\u201d clip as AI, while real Semeru blasts on Dec 14\u201315 only lifted ash about 1\u20131.3 km and other Indonesian peaks (Marapi, Ibu) were also active.",
+        "whatif": "What if every Indonesian volcano on alert erupted in the same hour \u2014 how many kilometers of ash, and which flight corridors actually close?"
+      },
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "Huining quake and recycled disaster edits",
+        "why": "A shallow M5.4\u20135.8 quake in Gansu\u2019s Huining County on Dec 14 killed at least 62 people in snow; by Dec 15\u201316 viral edits were pasting 2008 Wenchuan casualty figures onto the new footage.",
+        "whatif": "What if that same 10 km-deep shock hit under a glass megacity instead of loess villages \u2014 which floors fail first, in real building numbers?"
+      },
+      {
+        "platform": "TikTok",
+        "type": "sound",
+        "name": "The End Of The World (Avengers: Doomsday)",
+        "why": "TrendRole\u2019s Dec 15 chart listed Sienna Spiro\u2019s \u201cThe End Of The World,\u201d from Avengers: Doomsday, at 21.9K videos, up 50% in seven days.",
+        "whatif": "What if the world ended in the length of that chorus via a gamma-ray burst \u2014 what dies in the first eight seconds, and what is left a year later?"
+      },
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "Telescope search spike and black-hole clickbait",
+        "why": "TikTok\u2019s own science search data pulled Dec 15 shows \u201castronomical telescopes and observatories\u201d at 6.4M searches, up more than 1,000% in seven days, beside \u201cis a black hole heading for the solar system?\u201d explainers.",
+        "whatif": "What if a stellar-mass black hole were actually on an intercept \u2014 at what distance, in kilometers, does Earth\u2019s orbit break?"
+      },
+      {
+        "platform": "Instagram",
         "type": "hashtag",
-        "name": "#avengersdoomsday",
-        "why": "Virlo\u2019s week to Dec 13, 2026 counted #avengersdoomsday on 1,486 TikToks with 456.8 million views, up 41% from the week before.",
-        "whatif": "What if a Doomsday-scale object was on a real collision course\u2014how many hours would each continent actually have?"
+        "name": "#physics",
+        "why": "Virlo\u2019s week ending Dec 14 counted #physics on 411 Reels with 82.4M views, up 160% from the week before \u2014 one of the fastest-rising non-entertainment tags.",
+        "whatif": "What if surface gravity doubled for 24 hours \u2014 which bridges, planes, and coastlines fail first, using real load numbers?"
+      },
+      {
+        "platform": "Instagram",
+        "type": "hashtag",
+        "name": "#simulation",
+        "why": "The same Virlo snapshot to Dec 14 put #simulation on 441 Reels and 49.6M views, up 172% week over week, the fastest riser in that set.",
+        "whatif": "What if Earth dropped one simulation frame \u2014 which real glitches (a missing GPS constellation, a quake, an aurora) would we actually be able to see?"
       },
       {
         "platform": "Instagram",
         "type": "topic",
-        "name": "Kilauea Episode 58",
-        "why": "Euronews published eruption video on Dec 14, 2026, and USGS posted Episode 58 stills the same day of 500-foot fountains inside Halema\u02bbuma\u02bbu.",
-        "whatif": "What if Episode 58 never stopped and lava built a new Hawaiian island before next Christmas?"
+        "name": "K\u012blauea lava-river Reels",
+        "why": "News18 Tamil Nadu posted a Dec 15 Reel of K\u012blauea\u2019s flowing lava under #kilaueavolcano as episode 58\u2019s overnight fountains circulated across regional news accounts.",
+        "whatif": "What if you stood on the rim for all six hours of episode 58 \u2014 how many cubic yards of lava pass the crater floor, and how far does the ash really travel?"
       },
       {
         "platform": "Instagram",
-        "type": "hashtag",
-        "name": "#Geminids2026",
-        "why": "On Dec 14, 2026, Zee 24 Taas posted phone-camera tips for Instagram photos and videos of the Geminid peak under #Geminids2026 and #meteorshower.",
-        "whatif": "What if you could see the Geminids\u2019 parent asteroid from your city\u2014which sky puts Phaethon closest?"
-      },
-      {
-        "platform": "Instagram",
-        "type": "sound",
-        "name": "The End Of The World (From Avengers: Doomsday) \u2014 SIENNA SPIRO",
-        "why": "Virlo\u2019s Instagram audio chart for the seven days to Dec 15, 2026 listed that track on 31 new Reels.",
-        "whatif": "What if that doomsday cue scored a real extinction impact\u2014where on the satellite map do you stand?"
-      },
-      {
-        "platform": "Instagram",
-        "type": "sound",
-        "name": "Meet you at the Graveyard \u2014 Cleffy",
-        "why": "Ignix\u2019s Dec 15, 2026 weekly Instagram chart placed \u201cMeet you at the Graveyard\u201d at 94K Reels and still marked it fresh.",
-        "whatif": "What if every graveyard on Earth was a real mass-extinction rock layer\u2014which country\u2019s cliffs hold the worst one?"
+        "type": "topic",
+        "name": "Kanlaon double eruption, Philippines",
+        "why": "@ean.quakes posted a Dec 13 Reel on Kanlaon\u2019s two blasts in 17 minutes with plumes near 3 km; by the Dec 15 bulletin volcanic earthquakes had nearly doubled and SO2 had hit 7,211 tonnes in a day.",
+        "whatif": "What if Kanlaon and the other alert-level Philippine volcanoes erupted together \u2014 how many people live inside the ash footprint?"
       }
     ],
     "notes": {
