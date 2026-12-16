@@ -132,13 +132,11 @@ window.G = {
   // render until the visible tiles are in (or the time budget runs out)
   async settle(maxMs) {
     const t0 = performance.now();
-    let n = 0;
-    do {
-      viewer.render(); n++;
-      if (globe.tilesLoaded && n > 2) break;
-      await new Promise(r => setTimeout(r, 15));
-    } while (performance.now() - t0 < maxMs);
     viewer.render();
+    while (!globe.tilesLoaded && performance.now() - t0 < maxMs) {
+      await new Promise(r => setTimeout(r, 25));
+      viewer.render();
+    }
     return globe.tilesLoaded;
   },
   grab() { return scene.canvas.toDataURL("image/jpeg", 0.92); },

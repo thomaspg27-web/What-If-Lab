@@ -52,7 +52,7 @@ def _serve(directory):
 
 
 class Globe:
-    def __init__(self, w=1080, h=1920, scale=0.75, offline=False, settle_ms=350):
+    def __init__(self, w=1080, h=1920, scale=0.75, offline=False, settle_ms=150):
         from playwright.sync_api import sync_playwright
         ensure_cesium()
         self.w, self.h, self.settle_ms = w, h, settle_ms
