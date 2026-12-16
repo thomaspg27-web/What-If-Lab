@@ -15,7 +15,7 @@
   "headline": "The *Ring of Fire*",
   "scenes": [
     {
-      "narration": "I bet you didn't feel the ground move this week, but it did, again and again.",
+      "narration": "I bet you didn't know the ground under you is moving almost every hour.",
       "visual": "satellite map",
       "map": {
         "focus": "World",
