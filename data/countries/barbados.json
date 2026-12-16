@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Barbados is the only home of the Barbados threadsnake, the world’s smallest known snake, whose adults are only about 10 centimeters long and as thin as a strand of spaghetti.",
+   "source": "https://www.smithsonianmag.com/smart-news/scientists-feared-the-worlds-smallest-snake-had-gone-extinct-they-just-found-it-again-180987044/",
+   "added": "2026-12-16",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "Uplifted coral-reef terraces on Barbados preserve a staircase of ancient sea levels whose 1960s uranium-series dates matched Earth’s orbital cycles, giving key evidence for the astronomical theory of the ice ages.",
+   "source": "https://europepmc.org/article/MED/17799557",
+   "added": "2026-12-16",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],
