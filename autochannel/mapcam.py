@@ -536,7 +536,8 @@ def render(scenes, spans, out_path, card_paths=None, w=1080, h=1920, fps=FPS):
         tau = t - st
         q = cams[si]
         p = cams[si - 1] if si else space
-        T = min(1.2 if si == 0 else 0.9, 0.45 * dur)
+        early = st < 6.0  # owner 2026-12-16: 90% must still be watching at 6 s, so the opening moves fast
+        T = min(0.6 if early else (1.2 if si == 0 else 0.9), 0.45 * dur)
         if tau < T:
             e = _ease(tau / T)
             dlon = ((q[0] - p[0] + 180) % 360) - 180
@@ -556,9 +557,12 @@ def render(scenes, spans, out_path, card_paths=None, w=1080, h=1920, fps=FPS):
         label_t = tau - T * 0.5
         fx = (scenes[si].get("map") or {}).get("fx") or scenes[si].get("fx")
         fx_t = tau - T * 0.7 if fx else None
-        photo_at = max(T + 0.7, 0.45 * dur) if cards[si] is not None and dur >= 2.2 else None
+        if early:  # first 6 s: the real photo lands almost at once, a new picture every ~1.5 s
+            photo_at = T + 0.15 if cards[si] is not None and dur >= 1.2 else None
+        else:
+            photo_at = max(T + 0.7, 0.45 * dur) if cards[si] is not None and dur >= 2.2 else None
         if si == 0 and hero is not None:
-            z = 1.0 + 0.10 * (tau / dur)  # slow push-in
+            z = 1.0 + 0.18 * (tau / dur)  # quicker push-in so frame 1 is already moving
             hw, hh = int(w / z), int(h / z)
             x0, y0 = (hero.width - hw) // 2, (hero.height - hh) // 2
             img = hero.crop((x0, y0, x0 + hw, y0 + hh)).resize((w, h), Image.BILINEAR)
