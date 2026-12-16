@@ -1,4 +1,4 @@
-# Trends board 2026-12-16 17:13 UTC
+# Trends board 2026-12-16 21:14 UTC
 
 Read by the daily script task and the Trend Scout. Higher score = bigger effect on the planet.
 
@@ -7,7 +7,7 @@ NEWS DESK (scored for Earth impact):
 2. (24) Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench - ScienceDaily Earth
 3. (24) Earth's core may be leaking a 4.5-billion-year-old secret [Hawaii] - ScienceDaily Earth
 4. (24) Volcanic eruption is on going for Kanlaon in Philippines [Philippines] - GDACS alerts
-5. (23) King tides are returning to California for Christmas—how El Niño, storms and sea level rise can worsen flooding [California] - Phys.org Earth
+5. (21) Wildfires drove a record rise in atmospheric carbon dioxide in 2024 - Phys.org Earth
 6. (20) Space weather alert: Geomagnetic K-index of 4 - NOAA SWPC
 7. (18) Hidden Atlantic 'chimney' lifts deep Antarctic water more than 6,600 feet [Arctic] - Phys.org Earth
 8. (18) Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km. [Japan] - GDACS alerts, USGS

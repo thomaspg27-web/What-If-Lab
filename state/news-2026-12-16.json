@@ -64,17 +64,15 @@
    ]
   },
   {
-   "title": "King tides are returning to California for Christmas\u2014how El Ni\u00f1o, storms and sea level rise can worsen flooding",
-   "text": "The king tides that swamped the California coast in November 2026 broke records at tide gauges as they flooded coastal streets and homes and battered piers and seawalls. Now, another round is on the way Dec. 23\u201325, and a third is coming Jan. 21\u201322, 2027.",
+   "title": "Wildfires drove a record rise in atmospheric carbon dioxide in 2024",
+   "text": "A surge in wildfire emissions drove a record jump in atmospheric carbon dioxide in 2024, the hottest year on record, even as fossil fuel emissions stayed relatively flat, a new study in Science Advances said.",
    "source": "Phys.org Earth",
    "kind": "news site",
-   "link": "https://phys.org/news/2026-12-king-tides-california-christmas-el.html",
-   "when": "Tue, 15 Dec 2026 16:50:04 EST",
-   "score": 23,
+   "link": "https://phys.org/news/2026-12-wildfires-drove-atmospheric-carbon-dioxide.html",
+   "when": "Wed, 16 Dec 2026 14:22:19 EST",
+   "score": 21,
    "avoid": [],
-   "region": "California",
-   "lat": 37,
-   "lon": -120,
+   "region": "",
    "sources": [
     "Phys.org Earth"
    ]
@@ -420,7 +418,7 @@
   "ScienceDaily Earth": 25,
   "Phys.org Earth": 25,
   "GDACS alerts": 25,
-  "USGS": 116,
+  "USGS": 114,
   "NASA EONET": 12,
   "NOAA SWPC": 8
  }
