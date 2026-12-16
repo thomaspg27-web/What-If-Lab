@@ -1,0 +1,17 @@
+{
+ "country": "United Kingdom",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "No point in Britain is more than about 113 km from the sea.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "You Can't Get Far From the Sea Here"
+}

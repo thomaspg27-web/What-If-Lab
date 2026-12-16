@@ -1,0 +1,17 @@
+{
+ "country": "Taiwan",
+ "continent": "Asia",
+ "facts": [
+  {
+   "fact": "Taipei 101 has a 660-tonne steel ball that stops it from swaying.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "What If a Giant Ball Held Up a Skyscraper?"
+}

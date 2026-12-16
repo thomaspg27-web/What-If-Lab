@@ -1,0 +1,17 @@
+{
+ "country": "Palau",
+ "continent": "Oceania",
+ "facts": [
+  {
+   "fact": "Jellyfish Lake is full of millions of jellyfish with a very mild sting.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "Swim With Millions of Jellyfish"
+}

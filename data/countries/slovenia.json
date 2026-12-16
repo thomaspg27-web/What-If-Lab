@@ -1,0 +1,17 @@
+{
+ "country": "Slovenia",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "About 60% of it is forest.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "The Forest Country of Europe"
+}

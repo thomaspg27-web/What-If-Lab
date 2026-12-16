@@ -1,0 +1,72 @@
+{
+ "country": "United States",
+ "continent": "North America",
+ "facts": [
+  {
+   "fact": "Alaska is so big it would stretch from coast to coast across the lower 48 if laid on top.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [
+  {
+   "title": "M5.1 earthquake, 238 km W of Adak, Alaska",
+   "date": "2026-12-14",
+   "score": 28.4,
+   "sources": [
+    "USGS"
+   ],
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg"
+  },
+  {
+   "title": "Record Heat in California’s Coastal Waters",
+   "date": "2026-12-14",
+   "score": 21,
+   "sources": [
+    "NASA"
+   ],
+   "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/"
+  },
+  {
+   "title": "Super El Niño may double the chance of La Niña the following year, raising US Atlantic hurricane risk",
+   "date": "2026-12-15",
+   "score": 24,
+   "sources": [
+    "Phys.org Earth"
+   ],
+   "link": "https://phys.org/news/2026-12-super-el-nio-chance-la.html"
+  },
+  {
+   "title": "Hawaii’s Kilauea volcano erupts",
+   "date": "2026-12-15",
+   "score": 22,
+   "sources": [
+    "Sky News"
+   ],
+   "link": "https://www.youtube.com/watch?v=adTGOxrpwGM"
+  },
+  {
+   "title": "M5.2 earthquake, 8 km NNW of Minto, Alaska",
+   "date": "2026-12-15",
+   "score": 12.8,
+   "sources": [
+    "USGS"
+   ],
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv"
+  },
+  {
+   "title": "King tides are returning to California for Christmas—how El Niño, storms and sea level rise can worsen flooding",
+   "date": "2026-12-16",
+   "score": 23,
+   "sources": [
+    "Phys.org Earth"
+   ],
+   "link": "https://phys.org/news/2026-12-king-tides-california-christmas-el.html"
+  }
+ ],
+ "videos": [],
+ "idea_title": "What If Alaska Was Dropped on Texas?"
+}

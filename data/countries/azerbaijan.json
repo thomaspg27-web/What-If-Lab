@@ -1,0 +1,33 @@
+{
+ "country": "Azerbaijan",
+ "continent": "Asia",
+ "facts": [
+  {
+   "fact": "Has a hillside, Yanar Dag, that has been on fire for decades from natural gas.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  },
+  {
+   "fact": "Azerbaijan has one of the highest concentrations of mud volcanoes on Earth—at least 220 and possibly about 350—which erupt cold mud, water, and methane instead of lava, and underwater eruptions have built whole islands in the Caspian Sea in minutes.",
+   "source": "https://science.nasa.gov/earth/earth-observatory/a-school-of-mud-volcano-islands-in-azerbaijan/",
+   "added": "2026-12-15",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "In northern Azerbaijan, the Candy Cane Mountains are shale hills striped red and white because groundwater oxidized iron in some layers while iron-free layers stayed pale, and the slopes still hold fossils of Cretaceous squid-like belemnites.",
+   "source": "https://www.atlasobscura.com/places/candy-cane-mountains",
+   "added": "2026-12-15",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "What If a Mountain Never Stopped Burning?"
+}

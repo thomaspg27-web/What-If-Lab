@@ -1,0 +1,40 @@
+{
+ "country": "Egypt",
+ "continent": "Africa",
+ "facts": [
+  {
+   "fact": "The Great Pyramid was the tallest human-made structure for about 3,800 years.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  },
+  {
+   "fact": "The Great Pyramid was once covered in polished white limestone, mostly stripped later and reused in Cairo.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  },
+  {
+   "fact": "Its sides are aligned to the cardinal directions within a small fraction of a degree.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [
+  {
+   "title": "The Record That Lasted 3,800 Years",
+   "file": "queue/countries/06-egypt.json",
+   "status": "script",
+   "date": "2026-12-14"
+  }
+ ],
+ "idea_title": "What If You Held a World Record for 3,800 Years?"
+}

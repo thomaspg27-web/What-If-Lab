@@ -1,0 +1,17 @@
+{
+ "country": "Colombia",
+ "continent": "South America",
+ "facts": [
+  {
+   "fact": "Has the most bird species of any country, about 1,900.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "The Country With the Most Birds"
+}

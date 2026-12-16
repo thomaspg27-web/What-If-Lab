@@ -1,0 +1,17 @@
+{
+ "country": "Nicaragua",
+ "continent": "North America",
+ "facts": [
+  {
+   "fact": "Lake Nicaragua has bull sharks that swim up from the ocean.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "Sharks in a Freshwater Lake"
+}

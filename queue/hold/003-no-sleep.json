@@ -1,0 +1,73 @@
+{
+  "topic": "What if you never slept again",
+  "title": "What Happens If You Never Sleep Again?",
+  "description": "Dummy skips sleep to show what really happens to the brain, according to research. Not medical advice. Voice and video are AI-assisted.",
+  "hashtags": [
+    "shorts",
+    "whatif",
+    "science",
+    "brain",
+    "sleep",
+    "dummy"
+  ],
+  "hook_text": "NO SLEEP. EVER.",
+  "headline": "What if you *never slept*?",
+  "scenes": [
+    {
+      "narration": "What happens if you never sleep again? Dummy volunteered.",
+      "visual": "Dummy sitting up in bed at night, eyes wide open, giving a thumbs up",
+      "stock_query": "bed night",
+      "keywords": [
+        "never"
+      ]
+    },
+    {
+      "narration": "Night one. His reaction time drops like he's had a couple of drinks. He pours cereal into his shoe.",
+      "visual": "Dummy pouring cereal into a sneaker at a kitchen table",
+      "stock_query": "kitchen breakfast",
+      "keywords": [
+        "drinks"
+      ]
+    },
+    {
+      "narration": "Day two. His brain starts micro-sleeping. Blackouts lasting seconds that he doesn't even notice.",
+      "visual": "Dummy frozen mid-step on a sidewalk, eyes closed, holding a coffee",
+      "stock_query": "tired person",
+      "keywords": [
+        "micro-sleeping"
+      ]
+    },
+    {
+      "narration": "Day three. Many people start seeing things that aren't there. Dummy is arguing with a lamp.",
+      "visual": "Dummy pointing angrily at a floor lamp in a living room",
+      "stock_query": "living room lamp",
+      "keywords": [
+        "seeing"
+      ]
+    },
+    {
+      "narration": "The official record, set in 1964, is eleven days awake. By the end: slurred words and memory gaps.",
+      "visual": "Dummy surrounded by a wall of crossed-off calendar pages, wobbling",
+      "stock_query": "calendar",
+      "keywords": [
+        "eleven"
+      ]
+    },
+    {
+      "narration": "Scientists think sleep is when your brain washes out its waste. Skip it, and the trash piles up.",
+      "visual": "Dummy's head open like a hatch with tiny trash bags piling out",
+      "stock_query": "trash bags",
+      "keywords": [
+        "waste"
+      ]
+    },
+    {
+      "narration": "Dummy finally sleeps fourteen hours. In the cereal. Experiment over. Dummy's fine. Probably.",
+      "visual": "Dummy asleep face down in a giant bowl of cereal, snoring",
+      "stock_query": "sleeping",
+      "keywords": [
+        "fourteen"
+      ]
+    }
+  ]
+}

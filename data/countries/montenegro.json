@@ -1,0 +1,17 @@
+{
+ "country": "Montenegro",
+ "continent": "Europe",
+ "facts": [
+  {
+   "fact": "The Tara River Canyon is Europe's deepest, about 1,300 m.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [],
+ "videos": [],
+ "idea_title": "Europe's Deepest Canyon"
+}

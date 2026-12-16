@@ -1,0 +1,233 @@
+{
+  "topic": "The record 2026 Super El Nino and what it does to the planet",
+  "topic_type": "world",
+  "title": "The Pacific Just Broke Its All-Time Heat Record",
+  "description": "Picture a stretch of the Pacific Ocean, between Peru and the islands of Indonesia, wider than the entire United States, and it just ran the hottest fever ever recorded. That's this El Niño. When this patch of water heats up, Peru's fishermen watch their anchovies vanish, Australia braces for fire season, and California checks its umbrellas. One warm ocean, weather headlines on four continents.",
+  "hashtags": [
+    "shorts",
+    "elnino",
+    "weather",
+    "climate",
+    "geography",
+    "pacificocean"
+  ],
+  "hook_text": "RECORD EL NIÑO",
+  "headline": "The record *El Niño*",
+  "scenes": [
+    {
+      "narration": "The Pacific Ocean just hit its hottest El Niño reading ever recorded.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Pacific Ocean",
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "RECORD EL NIÑO",
+      "photo": "huge ocean waves Pacific storm",
+      "card": "huge ocean waves Pacific storm",
+      "keywords": [
+        "hottest"
+      ]
+    },
+    {
+      "narration": "In September, the central Pacific ran 3.11 degrees above normal, a new record.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Pacific Ocean",
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "+3.11°C",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "3.11"
+      ]
+    },
+    {
+      "narration": "Normally, trade winds push warm water west toward Indonesia and Australia.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Indian Ocean",
+        "highlight": [
+          "Indonesia",
+          "Australia"
+        ],
+        "color": "orange"
+      },
+      "label": "TRADE WINDS",
+      "photo": "Indonesia tropical islands sea",
+      "card": "Indonesia tropical islands sea",
+      "keywords": [
+        "Indonesia"
+      ]
+    },
+    {
+      "narration": "During El Niño, those winds weaken, and the warm water sloshes back east.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Pacific Ocean",
+        "highlight": [],
+        "color": "orange"
+      },
+      "label": "WARM WATER EAST",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "sloshes"
+      ]
+    },
+    {
+      "narration": "Peruvian fishermen named it after the Christ child, since it arrives near Christmas.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "South America",
+        "highlight": [
+          "Peru"
+        ],
+        "color": "yellow"
+      },
+      "label": "EL NIÑO",
+      "photo": "Peru fishing boats harbor",
+      "card": "Peru fishing boats harbor",
+      "keywords": [
+        "Christmas"
+      ]
+    },
+    {
+      "narration": "Warm water off Peru drives fish away and can flood the desert coast with rain.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "South America",
+        "highlight": [
+          "Peru",
+          "Ecuador"
+        ],
+        "color": "blue"
+      },
+      "label": "FLOODS",
+      "photo": "Peru desert coast",
+      "card": "Peru desert coast",
+      "keywords": [
+        "flood"
+      ]
+    },
+    {
+      "narration": "Across the ocean, Indonesia and Australia dry out.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Oceania",
+        "highlight": [
+          "Indonesia",
+          "Australia"
+        ],
+        "color": "orange"
+      },
+      "label": "DROUGHT",
+      "photo": "drought cracked earth Australia",
+      "card": "drought cracked earth Australia",
+      "keywords": [
+        "dry out"
+      ]
+    },
+    {
+      "narration": "That raises the risk of huge bushfires and failed harvests.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Australia",
+        "highlight": [
+          "Australia"
+        ],
+        "color": "red"
+      },
+      "label": "FIRE RISK",
+      "photo": "Australian bushfire",
+      "card": "Australian bushfire",
+      "keywords": [
+        "bushfires"
+      ]
+    },
+    {
+      "narration": "It can weaken India's monsoon and bring drought to southern Africa.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Indian Ocean",
+        "highlight": [
+          "India",
+          "South Africa",
+          "Zimbabwe",
+          "Mozambique"
+        ],
+        "color": "orange"
+      },
+      "label": "MONSOON",
+      "photo": "monsoon clouds India",
+      "card": "monsoon clouds India",
+      "keywords": [
+        "monsoon"
+      ]
+    },
+    {
+      "narration": "In the US, the south often gets a wetter, stormier winter.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "North America",
+        "highlight": [
+          "United States of America"
+        ],
+        "color": "blue"
+      },
+      "label": "STORMY WINTER",
+      "photo": "storm clouds over California coast",
+      "card": "storm clouds over California coast",
+      "keywords": [
+        "stormier"
+      ]
+    },
+    {
+      "narration": "Forecasters expect it to peak this winter, and it could grow stronger.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Pacific Ocean",
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "PEAK: THIS WINTER",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "peak"
+      ]
+    },
+    {
+      "narration": "The air heats up months after the ocean, so the biggest effect lands in 2027.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "orange"
+      },
+      "label": "2027",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "2027"
+      ]
+    },
+    {
+      "narration": "Scientists think 2027 could be among the hottest years humans have ever measured. If you want to learn more about the world, hit the follow button.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "HOTTEST YEAR?",
+      "photo": "",
+      "card": "",
+      "keywords": [
+        "hottest"
+      ]
+    }
+  ]
+}

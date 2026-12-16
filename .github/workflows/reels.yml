@@ -1,0 +1,47 @@
+name: Reel Scout (no posting)
+
+on:
+  schedule:
+    - cron: "15 11 * * *"   # daily, 6:15 AM ET, before the first video of the day
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Optional: a reel or YouTube video link to watch now (Instagram, TikTok, YouTube)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency: { group: autochannel, cancel-in-progress: false }
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - uses: denoland/setup-deno@v2   # yt-dlp needs a JavaScript runtime for YouTube
+        with: { deno-version: v2.x }
+      - run: pip install requests pyyaml "yt-dlp[default]"
+      - name: Watch reels and update the playbook
+        env:
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          REEL_URL: ${{ github.event.inputs.url }}
+        run: |
+          if [ -n "$REEL_URL" ]; then python -m autochannel.reels --url "$REEL_URL"; else python -m autochannel.reels; fi
+      - name: Save the playbook
+        if: always()
+        run: |
+          git config user.name "autochannel-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add state
+          git commit -m "Reel Scout: breakdowns and playbook" || echo "nothing to commit"
+          git pull --rebase --autostash -q && git push

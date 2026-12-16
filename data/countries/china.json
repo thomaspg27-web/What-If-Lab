@@ -1,0 +1,51 @@
+{
+ "country": "China",
+ "continent": "Asia",
+ "facts": [
+  {
+   "fact": "Uses one time zone even though it is wide enough for five.",
+   "source": "",
+   "added": "2026-12-14",
+   "by": "claude",
+   "verified": true,
+   "used_in": []
+  }
+ ],
+ "news": [
+  {
+   "title": "Death tolls rises after earthquake hits northwest China | AJ #shorts",
+   "date": "2026-12-14",
+   "score": 16,
+   "sources": [
+    "Al Jazeera",
+    "Al Jazeera English",
+    "DW",
+    "Guardian World"
+   ],
+   "link": "https://www.youtube.com/shorts/LfFZWdytErE"
+  },
+  {
+   "title": "Deadly earthquake strikes northwest China, leaving widespread destruction | DW News",
+   "date": "2026-12-15",
+   "score": 16,
+   "sources": [
+    "DW",
+    "DW News",
+    "Guardian World",
+    "NPR World"
+   ],
+   "link": "https://www.youtube.com/watch?v=F6TUkzOyS8Y"
+  },
+  {
+   "title": "M5.4 earthquake, 73 km ENE of Dingxi, China",
+   "date": "2026-12-15",
+   "score": 13.6,
+   "sources": [
+    "USGS"
+   ],
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+  }
+ ],
+ "videos": [],
+ "idea_title": "What If the Whole Country Used One Clock?"
+}
