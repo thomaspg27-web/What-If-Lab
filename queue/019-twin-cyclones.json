@@ -150,7 +150,7 @@
       ]
     },
     {
-      "narration": "Why? Earth's spin twists moving air in opposite ways on each side of the equator.",
+      "narration": "So why? Earth's spin twists moving air in opposite ways on each side of the equator.",
       "visual": "satellite map",
       "map": {
         "focus": "World",
@@ -165,7 +165,7 @@
       ]
     },
     {
-      "narration": "Right at the equator, that twist drops to zero, so cyclones almost never form there.",
+      "narration": "Right at the equator, that effect drops to zero, so cyclones almost never form there.",
       "visual": "satellite map",
       "map": {
         "focus": "Equator",
