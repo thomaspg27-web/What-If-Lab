@@ -254,3 +254,75 @@ def _rain(layer, xy, fx, at, col, t, dur, W, H, vw):
         y0 = cy - span / 2 + ((rnd.random() * span + t * 520) % span)
         d.line([(x, y0), (x - 4, y0 + 18)], fill=col + (int(120 + 100 * rnd.random()),), width=1)
     return None
+
+
+def route(world, view, a, b, prog, base, alpha=1.0, color=(255, 214, 60)):
+    """A glowing travel line from a to b (lon, lat) that draws itself like an animated travel map:
+    pins at both ends, a bright comet head while it moves and an arrowhead when it lands.
+    prog 0..1 = how much of the line is drawn. Owner, 2026-12-16: mult.dev-style moving routes."""
+    if alpha <= 0 or prog <= 0:
+        return base
+    lon, lat, vw, vh = view
+    W, H = world.w, world.h
+
+    def xy(p):
+        dl = ((p[0] - lon + 180) % 360) - 180
+        return dl / vw * W + W / 2, (lat - p[1]) / vh * H + H / 2
+
+    dlon = ((b[0] - a[0] + 180) % 360) - 180
+    bb = (a[0] + dlon, b[1])
+    mx, my = (a[0] + bb[0]) / 2, (a[1] + bb[1]) / 2
+    dist = math.hypot(dlon, bb[1] - a[1])
+    # bulge the arc "upward" (towards the pole of the side it's on) like a flight path
+    nx, ny = -(bb[1] - a[1]) / (dist or 1), dlon / (dist or 1)
+    if ny < 0:
+        nx, ny = -nx, -ny
+    ctrl = (mx + nx * dist * 0.28, my + ny * dist * 0.28)
+    N = 90
+    pts = []
+    for i in range(N + 1):
+        u = i / N
+        x = (1 - u) ** 2 * a[0] + 2 * (1 - u) * u * ctrl[0] + u * u * bb[0]
+        y = (1 - u) ** 2 * a[1] + 2 * (1 - u) * u * ctrl[1] + u * u * bb[1]
+        pts.append(xy((x, y)))
+    k = max(2, int(round(prog * N)) + 1)
+    drawn = pts[:k]
+    s = max(2.0, W / 1080 * 2)  # line scale
+    glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    gd = ImageDraw.Draw(glow)
+    gd.line(drawn, fill=color + (220,), width=int(12 * s), joint="curve")
+    glow = glow.filter(ImageFilter.GaussianBlur(9 * s / 2))
+    core = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    cd = ImageDraw.Draw(core)
+    cd.line(drawn, fill=color + (255,), width=int(2.6 * s), joint="curve")
+    cd.line(drawn, fill=(255, 255, 240, 230), width=max(1, int(1.0 * s)), joint="curve")
+
+    def pin(p, r, pulse):
+        x, y = p
+        rr = r * (1 + 0.6 * pulse)
+        cd.ellipse((x - rr, y - rr, x + rr, y + rr), outline=color + (int(200 * (1 - pulse)),), width=int(1.5 * s))
+        cd.ellipse((x - r * 0.55, y - r * 0.55, x + r * 0.55, y + r * 0.55), fill=(255, 255, 255, 255))
+        gd2 = ImageDraw.Draw(glow)
+        gd2.ellipse((x - r * 1.6, y - r * 1.6, x + r * 1.6, y + r * 1.6), fill=color + (120,))
+
+    r = 7 * s
+    pin(pts[0], r, (prog * 2) % 1)
+    hx, hy = drawn[-1]
+    if prog < 1:  # comet head
+        gd3 = ImageDraw.Draw(glow)
+        gd3.ellipse((hx - 2.2 * r, hy - 2.2 * r, hx + 2.2 * r, hy + 2.2 * r), fill=color + (230,))
+        cd.ellipse((hx - r * 0.7, hy - r * 0.7, hx + r * 0.7, hy + r * 0.7), fill=(255, 255, 255, 255))
+    else:
+        pin(pts[-1], r, 0.0)
+        (x1, y1), (x2, y2) = pts[-6], pts[-1]
+        ang = math.atan2(y2 - y1, x2 - x1)
+        L = 16 * s
+        back = (x2 - math.cos(ang) * r * 1.2, y2 - math.sin(ang) * r * 1.2)
+        tri = [back,
+               (back[0] - L * math.cos(ang - 0.45), back[1] - L * math.sin(ang - 0.45)),
+               (back[0] - L * math.cos(ang + 0.45), back[1] - L * math.sin(ang + 0.45))]
+        cd.polygon(tri, fill=color + (255,))
+    layer = Image.alpha_composite(glow, core)
+    if alpha < 1:
+        layer.putalpha(layer.getchannel("A").point(lambda v: int(v * alpha)))
+    return Image.alpha_composite(base.convert("RGBA"), layer)
