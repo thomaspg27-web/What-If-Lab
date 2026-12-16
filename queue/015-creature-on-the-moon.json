@@ -1,8 +1,8 @@
 {
   "topic": "What if the viral 'creature on the Moon' were real",
   "topic_type": "conspiracy",
-  "title": "What If There Really Was a Creature on the Moon?",
-  "description": "Clips of a creature on the Moon are taking over TikTok. So what if one were real? We put it to the test with real science: no air, 290-degree temperature swings, and a hidden cave scientists just found under the Sea of Tranquility. But something from Earth did make it up there.",
+  "title": "What If the Moon Creature Was Real?",
+  "description": "Clips of a creature on the Moon are taking over TikTok. So what if it were real, and it came for Earth? Day by day, country by country, here's how a fictional Moon creature could take over the planet. And one part of this story actually happened.",
   "hashtags": [
     "shorts",
     "whatif",
@@ -15,7 +15,7 @@
   "headline": "What if a *creature* lived on the Moon?",
   "scenes": [
     {
-      "narration": "I bet you a million dollars you didn't know what's really hiding on the Moon.",
+      "narration": "I bet you a million dollars you've never imagined what this Moon creature could do.",
       "visual": "satellite map",
       "map": {
         "focus": "World",
@@ -30,22 +30,22 @@
       ]
     },
     {
-      "narration": "Clips of a creature on the Moon are all over TikTok right now.",
+      "narration": "Clips of a creature on the Moon are all over TikTok, so what if it were real?",
       "visual": "satellite map",
       "map": {
         "focus": "World",
         "highlight": [],
         "color": "red"
       },
-      "label": "MOON CREATURE?",
+      "label": "WHAT IF IT'S REAL?",
       "photo": "Moon surface",
       "card": "Moon surface",
       "keywords": [
-        "creature"
+        "real"
       ]
     },
     {
-      "narration": "Wait till the end to see what creature actually made it up there.",
+      "narration": "Wait till the end to see where it really came from.",
       "visual": "satellite map",
       "map": {
         "focus": "World",
@@ -60,180 +60,193 @@
       ]
     },
     {
-      "narration": "So what if one were real?",
-      "visual": "satellite map",
-      "map": {
-        "focus": "World",
-        "highlight": [],
-        "color": "orange"
-      },
-      "label": "WHAT IF IT'S TRUE?",
-      "photo": "lunar surface",
-      "card": "lunar surface",
-      "keywords": [
-        "real"
-      ]
-    },
-    {
-      "narration": "First problem: there's almost no air to breathe.",
-      "visual": "satellite map",
-      "map": {
-        "focus": "World",
-        "highlight": [],
-        "color": "blue"
-      },
-      "label": "NO AIR",
-      "photo": "Apollo astronaut on the Moon",
-      "card": "Apollo astronaut on the Moon",
-      "keywords": [
-        "no air"
-      ]
-    },
-    {
-      "narration": "The ground swings from over 120 degrees Celsius to below minus 170.",
-      "visual": "satellite map",
-      "map": {
-        "focus": "World",
-        "highlight": [],
-        "color": "red"
-      },
-      "label": "120° TO -170°",
-      "photo": "lunar surface crater",
-      "card": "lunar surface crater",
-      "keywords": [
-        "120"
-      ]
-    },
-    {
-      "narration": "Each lunar day brings two weeks of sunlight, then two weeks of darkness.",
-      "visual": "satellite map",
-      "map": {
-        "focus": "World",
-        "highlight": [],
-        "color": "blue"
-      },
-      "label": "2 WEEKS DARK",
-      "photo": "Earthrise",
-      "card": "Earthrise",
-      "keywords": [
-        "two weeks"
-      ]
-    },
-    {
-      "narration": "And with no thick air or magnetic field, radiation pounds the surface.",
+      "narration": "Day 1: it wakes up deep inside a cave under the Sea of Tranquility.",
       "visual": "satellite map",
       "map": {
         "focus": "World",
         "highlight": [],
         "color": "purple"
       },
-      "label": "RADIATION",
-      "photo": "Moon surface",
-      "card": "Moon surface",
+      "label": "DAY 1",
+      "photo": "lunar crater",
+      "card": "lunar crater",
       "keywords": [
-        "radiation"
+        "Day 1"
       ]
     },
     {
-      "narration": "So where could a creature even hide?",
+      "narration": "Day 3: it hides in a returning spacecraft and rides it to Earth.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "orange"
+      },
+      "label": "DAY 3",
+      "photo": "space capsule reentry",
+      "card": "space capsule reentry",
+      "keywords": [
+        "Day 3"
+      ]
+    },
+    {
+      "narration": "Day 4: it splashes down in the Pacific, right off the coast of Hawaii.",
+      "visual": "satellite map",
+      "map": {
+        "focus": [
+          -157.5,
+          20.8,
+          40
+        ],
+        "highlight": [],
+        "color": "blue"
+      },
+      "label": "DAY 4",
+      "photo": "Hawaii coast",
+      "card": "Hawaii coast",
+      "keywords": [
+        "Hawaii"
+      ]
+    },
+    {
+      "narration": "Day 10: fishing boats carry it to Japan, and Tokyo goes dark.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Japan",
+        "highlight": [
+          "Japan"
+        ],
+        "color": "red"
+      },
+      "label": "DAY 10",
+      "photo": "Tokyo night skyline",
+      "card": "Tokyo night skyline",
+      "keywords": [
+        "Tokyo"
+      ]
+    },
+    {
+      "narration": "Day 20: it spreads through China and India, home to nearly three billion people.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Asia",
+        "highlight": [
+          "China",
+          "India"
+        ],
+        "color": "red"
+      },
+      "label": "3 BILLION PEOPLE",
+      "photo": "Shanghai skyline",
+      "card": "Shanghai skyline",
+      "keywords": [
+        "three billion"
+      ]
+    },
+    {
+      "narration": "Day 30: Europe shuts its borders, but it's already in the water.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Europe",
+        "highlight": [
+          "France",
+          "Germany",
+          "Italy",
+          "Spain"
+        ],
+        "color": "orange"
+      },
+      "label": "DAY 30",
+      "photo": "Paris",
+      "card": "Paris",
+      "keywords": [
+        "Europe"
+      ]
+    },
+    {
+      "narration": "So why can't anyone stop it?",
       "visual": "satellite map",
       "map": {
         "focus": "World",
         "highlight": [],
         "color": "yellow"
       },
-      "label": "WHERE?",
-      "photo": "lunar crater",
-      "card": "lunar crater",
+      "label": "WHY?",
+      "photo": "",
+      "card": "",
       "keywords": [
-        "hide"
+        "stop"
       ]
     },
     {
-      "narration": "In 2024, scientists in Italy confirmed a cave under the Sea of Tranquility.",
-      "visual": "satellite map",
-      "map": {
-        "focus": "Italy",
-        "highlight": [
-          "Italy"
-        ],
-        "color": "green"
-      },
-      "label": "HIDDEN CAVE",
-      "photo": "Mare Tranquillitatis",
-      "card": "Mare Tranquillitatis",
-      "keywords": [
-        "cave"
-      ]
-    },
-    {
-      "narration": "NASA data suggests some lunar pits stay near 17 degrees Celsius, like a spring day.",
-      "visual": "satellite map",
-      "map": {
-        "focus": "United States of America",
-        "highlight": [
-          "United States of America"
-        ],
-        "color": "orange"
-      },
-      "label": "17°C INSIDE",
-      "photo": "Lunar Reconnaissance Orbiter",
-      "card": "Lunar Reconnaissance Orbiter",
-      "keywords": [
-        "17"
-      ]
-    },
-    {
-      "narration": "And water ice hides in dark craters near the south pole, where India landed in 2023.",
-      "visual": "satellite map",
-      "map": {
-        "focus": "India",
-        "highlight": [
-          "India"
-        ],
-        "color": "blue"
-      },
-      "label": "WATER ICE",
-      "photo": "Chandrayaan-3",
-      "card": "Chandrayaan-3",
-      "keywords": [
-        "ice"
-      ]
-    },
-    {
-      "narration": "Shelter, warmth and water, so is anything actually down there?",
+      "narration": "It doesn't need air, and it survives from minus 170 to 120 degrees.",
       "visual": "satellite map",
       "map": {
         "focus": "World",
         "highlight": [],
         "color": "purple"
       },
-      "label": "ANYTHING ALIVE?",
-      "photo": "lunar pit",
-      "card": "lunar pit",
+      "label": "UNSTOPPABLE",
+      "photo": "Moon surface",
+      "card": "Moon surface",
       "keywords": [
-        "anything"
+        "170"
       ]
     },
     {
-      "narration": "Apollo brought back 382 kilograms of Moon rock, and all of it was lifeless.",
+      "narration": "Day 40: it reaches the Americas, and half of humanity is under its control.",
       "visual": "satellite map",
       "map": {
-        "focus": "United States of America",
+        "focus": "North America",
         "highlight": [
-          "United States of America"
+          "United States of America",
+          "Brazil",
+          "Mexico",
+          "Canada"
         ],
         "color": "red"
       },
-      "label": "382 KG, NO LIFE",
-      "photo": "Apollo moon rock",
-      "card": "Apollo moon rock",
+      "label": "HALF OF HUMANITY",
+      "photo": "New York City skyline",
+      "card": "New York City skyline",
       "keywords": [
-        "382"
+        "half"
       ]
     },
     {
-      "narration": "The only creatures known to reach the Moon came from Earth: tiny tardigrades, on Israel's lander that crashed there in 2019. If you want to learn more about the world, hit the follow button.",
+      "narration": "Day 50: the last cities go silent, and the planet belongs to it.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "World",
+        "highlight": [],
+        "color": "red"
+      },
+      "label": "DAY 50",
+      "photo": "Earth from space at night",
+      "card": "Earth from space at night",
+      "keywords": [
+        "planet"
+      ]
+    },
+    {
+      "narration": "But part of this story is real: life from Earth really did crash on the Moon.",
+      "visual": "satellite map",
+      "map": {
+        "focus": "Israel",
+        "highlight": [
+          "Israel"
+        ],
+        "color": "yellow"
+      },
+      "label": "PART OF IT IS REAL",
+      "photo": "Moon surface",
+      "card": "Moon surface",
+      "keywords": [
+        "real"
+      ]
+    },
+    {
+      "narration": "In 2019, Israel's Beresheet lander crashed there carrying tardigrades, tiny animals that can survive almost anything. If you want to learn more about the world, hit the follow button.",
       "visual": "satellite map",
       "map": {
         "focus": "Israel",
