@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Charles Darwin’s voyage on HMS Beagle made its first landfall on Santiago Island in Cabo Verde in January 1832.",
+   "source": "https://www.nationalgeographic.com/history/history-magazine/article/darwin-voyage-beagle-first-only-trip-around-world-scientific-revolution",
+   "added": "2026-12-17",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "The Pedra de Lume salt pans on Sal Island lie inside the crater of an extinct volcano, where seawater seeped in and evaporated to form a deposit of more than 50 million tonnes of salt.",
+   "source": "https://whc.unesco.org/en/tentativelists/6106/",
+   "added": "2026-12-17",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-17T01:37:52Z",
+  "updated": "2026-12-17T05:17:26Z",
   "run": {
-    "id": "20261217-013236",
+    "id": "20261217-051548",
     "mode": "trends scan (no video)",
-    "started": "2026-12-17T01:32:36Z",
+    "started": "2026-12-17T05:15:48Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-17T01:32:36Z",
-        "seconds": 3.2
+        "started": "2026-12-17T05:15:48Z",
+        "seconds": 2.3
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-17T01:32:39Z",
-        "seconds": 173.0
+        "started": "2026-12-17T05:15:51Z",
+        "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-17T01:35:32Z",
-        "seconds": 140.1
+        "started": "2026-12-17T05:15:51Z",
+        "seconds": 95.5
       }
     ],
-    "ended": "2026-12-17T01:37:52Z",
-    "seconds": 316,
+    "ended": "2026-12-17T05:17:26Z",
+    "seconds": 98,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 44
+      "done": 47
     },
     "video": {
       "name": "Video Dev",
@@ -282,6 +282,17 @@
       "title": "",
       "seconds": 316,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261217-051548",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-17T05:15:48Z",
+      "ended": "2026-12-17T05:17:26Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 98,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -381,7 +392,7 @@
       "kind": "news site"
     },
     {
-      "title": "Green earthquake (Magnitude 5.7M, Depth:146km) in Rat Islands, Aleutian Islands 16/12/2026 21:13 UTC, No people affected in 100km.",
+      "title": "Green earthquake (Magnitude 5.7M, Depth:146km) in Rat Islands, Aleutian Islands 16/12/2026 21:13 UTC, [unknown].",
       "score": 18,
       "region": "",
       "sources": [
@@ -462,7 +473,7 @@
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
-    "USGS": 113,
+    "USGS": 110,
     "NASA EONET": 12,
     "NOAA SWPC": 8
   },

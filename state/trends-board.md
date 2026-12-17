@@ -1,4 +1,4 @@
-# Trends board 2026-12-17 01:35 UTC
+# Trends board 2026-12-17 05:15 UTC
 
 Read by the daily script task and the Trend Scout. Higher score = bigger effect on the planet.
 
@@ -10,7 +10,7 @@ NEWS DESK (scored for Earth impact):
 5. (21) Wildfires drove a record rise in atmospheric carbon dioxide in 2024 - Phys.org Earth
 6. (20) Space weather alert: Geomagnetic K-index of 4 - NOAA SWPC
 7. (18) Hidden Atlantic 'chimney' lifts deep Antarctic water more than 6,600 feet [Arctic] - Phys.org Earth
-8. (18) Green earthquake (Magnitude 5.7M, Depth:146km) in Rat Islands, Aleutian Islands 16/12/2026 21:13 UTC, No people affected in 100km. - GDACS alerts, USGS
+8. (18) Green earthquake (Magnitude 5.7M, Depth:146km) in Rat Islands, Aleutian Islands 16/12/2026 21:13 UTC, [unknown]. - GDACS alerts, USGS
 9. (17) Earth's next ice age may have already begun. Global warming stopped it [Arctic] - ScienceDaily Earth
 10. (15) Antarctica’s ice cliffs are collapsing faster than expected, but there’s a twist [Antarctica] - ScienceDaily Earth
 11. (15) NASA warns this year's Monster El Niño could be even bigger than legendary 1997 event - ScienceDaily Earth
