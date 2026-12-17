@@ -126,6 +126,22 @@
    ]
   },
   {
+   "title": "Study links a La Ni\u00f1a-like Pacific Ocean trend to western wildfire growth",
+   "text": "Since the early 1980s, the western tropical Pacific Ocean has warmed while the eastern tropical Pacific has cooled. In that same period, the area burned annually by wildfire in the western United States has increased by more than 300%\u2014and this is not a coincidence. Much of that wildfire expansion appears to be driven by hot, dry conditions associated with weather patterns that have probable links ",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-links-la-nia-pacific-ocean.html",
+   "when": "Thu, 17 Dec 2026 13:20:02 EST",
+   "score": 15,
+   "avoid": [],
+   "region": "Pacific",
+   "lat": 0,
+   "lon": -160,
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
    "title": "Weather systems increase heat release from the ocean to the atmosphere worldwide",
    "text": "Heat exchange between the ocean and atmosphere is a key process that regulates the Earth's climate. Areas where warm and cold currents converge are known for particularly strong heat exchange owing to large amounts of heat released from the ocean surface into the atmosphere. High- and low-pressure systems, such as cyclones and anticyclones, frequently pass through these regions and drive daily wea",
    "source": "Phys.org Earth",
@@ -353,6 +369,22 @@
    ]
   },
   {
+   "title": "An El Ni\u00f1o summer can bring extreme heat, fires and energy outages. Are you prepared?",
+   "text": "With a strong El Ni\u00f1o already underway, Australia is expecting a hotter-than-usual summer. The Bureau of Meteorology puts the chance of above-average daytime and overnight temperatures at more than 80% across almost the entire country.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-el-nio-summer-extreme-energy.html",
+   "when": "Thu, 17 Dec 2026 14:00:06 EST",
+   "score": 12,
+   "avoid": [],
+   "region": "Australia",
+   "lat": -25,
+   "lon": 134,
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
    "title": "Ready to move, but to where? Flood-weary coastal residents face few options",
    "text": "As sea levels rise and coastal flooding worsens, residents in flood-prone areas on the East Coast say they would consider moving. But a study in Risk Analysis, \"Understanding Coastal Relocation: Linking Survey-Based Preferences and Place-Based Conditions,\" finds that affordable housing options and buyout programs that would make relocating possible are often limited in their communities. The study",
    "source": "Phys.org Earth",
@@ -364,40 +396,6 @@
    "region": "",
    "sources": [
     "Phys.org Earth"
-   ]
-  },
-  {
-   "title": "M5.0 earthquake, south of Africa",
-   "text": "",
-   "source": "USGS",
-   "kind": "monitor",
-   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rk",
-   "lat": -52.726,
-   "lon": 25.7779,
-   "when": "2026-12-17T08:18:47.039000+00:00",
-   "boost": 2.0,
-   "score": 12.0,
-   "avoid": [],
-   "region": "Africa",
-   "sources": [
-    "USGS"
-   ]
-  },
-  {
-   "title": "M5.0 earthquake, 150 km ENE of Santa Cruz das Flores, Portugal",
-   "text": "",
-   "source": "USGS",
-   "kind": "monitor",
-   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6h6",
-   "lat": 40.0722,
-   "lon": -29.559,
-   "when": "2026-12-16T04:53:17.389000+00:00",
-   "boost": 2.0,
-   "score": 12.0,
-   "avoid": [],
-   "region": "",
-   "sources": [
-    "USGS"
    ]
   }
  ],
@@ -422,7 +420,7 @@
   "Phys.org Earth": 25,
   "GDACS alerts": 25,
   "USGS": 111,
-  "NASA EONET": 12,
+  "NASA EONET": 11,
   "NOAA SWPC": 9
  }
 }

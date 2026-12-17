@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-17T17:14:56Z",
+  "updated": "2026-12-17T21:12:09Z",
   "run": {
-    "id": "20261217-171330",
+    "id": "20261217-211021",
     "mode": "trends scan (no video)",
-    "started": "2026-12-17T17:13:30Z",
+    "started": "2026-12-17T21:10:21Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-17T17:13:30Z",
-        "seconds": 6.1
+        "started": "2026-12-17T21:10:21Z",
+        "seconds": 3.9
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-17T17:13:36Z",
+        "started": "2026-12-17T21:10:25Z",
         "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-17T17:13:36Z",
-        "seconds": 79.7
+        "started": "2026-12-17T21:10:25Z",
+        "seconds": 104.3
       }
     ],
-    "ended": "2026-12-17T17:14:56Z",
-    "seconds": 86,
+    "ended": "2026-12-17T21:12:09Z",
+    "seconds": 108,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 56
+      "done": 59
     },
     "video": {
       "name": "Video Dev",
@@ -326,6 +326,17 @@
       "title": "",
       "seconds": 86,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261217-211021",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-17T21:10:21Z",
+      "ended": "2026-12-17T21:12:09Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 108,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -438,6 +449,18 @@
       "kind": "news site"
     },
     {
+      "title": "Study links a La Ni\u00f1a-like Pacific Ocean trend to western wildfire growth",
+      "score": 15,
+      "region": "Pacific",
+      "sources": [
+        "Phys.org Earth"
+      ],
+      "lat": 0,
+      "lon": -160,
+      "link": "https://phys.org/news/2026-12-links-la-nia-pacific-ocean.html",
+      "kind": "news site"
+    },
+    {
       "title": "Weather systems increase heat release from the ocean to the atmosphere worldwide",
       "score": 15,
       "region": "",
@@ -472,18 +495,6 @@
       "lon": null,
       "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
       "kind": "news site"
-    },
-    {
-      "title": "Facing extinction, the world\u2019s largest sea turtle is making a surprising move",
-      "score": 14,
-      "region": "",
-      "sources": [
-        "ScienceDaily Earth"
-      ],
-      "lat": null,
-      "lon": null,
-      "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
-      "kind": "news site"
     }
   ],
   "news_sources": {
@@ -507,7 +518,7 @@
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
     "USGS": 111,
-    "NASA EONET": 12,
+    "NASA EONET": 11,
     "NOAA SWPC": 9
   },
   "social": {
