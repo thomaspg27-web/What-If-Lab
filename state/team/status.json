@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-16T21:15:52Z",
+  "updated": "2026-12-17T01:37:52Z",
   "run": {
-    "id": "20261216-211417",
+    "id": "20261217-013236",
     "mode": "trends scan (no video)",
-    "started": "2026-12-16T21:14:17Z",
+    "started": "2026-12-17T01:32:36Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-16T21:14:18Z",
-        "seconds": 4.2
+        "started": "2026-12-17T01:32:36Z",
+        "seconds": 3.2
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-16T21:14:22Z",
-        "seconds": 0.0
+        "started": "2026-12-17T01:32:39Z",
+        "seconds": 173.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-16T21:14:22Z",
-        "seconds": 90.7
+        "started": "2026-12-17T01:35:32Z",
+        "seconds": 140.1
       }
     ],
-    "ended": "2026-12-16T21:15:52Z",
-    "seconds": 95,
+    "ended": "2026-12-17T01:37:52Z",
+    "seconds": 316,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 41
+      "done": 44
     },
     "video": {
       "name": "Video Dev",
@@ -271,6 +271,17 @@
       "title": "",
       "seconds": 95,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261217-013236",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-17T01:32:36Z",
+      "ended": "2026-12-17T01:37:52Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 316,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -370,16 +381,16 @@
       "kind": "news site"
     },
     {
-      "title": "Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km.",
+      "title": "Green earthquake (Magnitude 5.7M, Depth:146km) in Rat Islands, Aleutian Islands 16/12/2026 21:13 UTC, No people affected in 100km.",
       "score": 18,
-      "region": "Japan",
+      "region": "",
       "sources": [
         "GDACS alerts",
         "USGS"
       ],
-      "lat": 36,
-      "lon": 138,
-      "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582816",
+      "lat": null,
+      "lon": null,
+      "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582943",
       "kind": "monitor"
     },
     {
@@ -419,15 +430,15 @@
       "kind": "news site"
     },
     {
-      "title": "Signs of a huge historic earthquake are disappearing on islands off the Chilean coast",
-      "score": 15,
-      "region": "Chile",
+      "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
+      "score": 14,
+      "region": "",
       "sources": [
-        "Phys.org Earth"
+        "ScienceDaily Earth"
       ],
-      "lat": -33,
-      "lon": -71,
-      "link": "https://phys.org/news/2026-12-huge-historic-earthquake-islands-chilean.html",
+      "lat": null,
+      "lon": null,
+      "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
       "kind": "news site"
     }
   ],
@@ -451,7 +462,7 @@
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
-    "USGS": 114,
+    "USGS": 113,
     "NASA EONET": 12,
     "NOAA SWPC": 8
   },
@@ -460,87 +471,87 @@
     "tiktok_instagram": [
       {
         "platform": "TikTok",
+        "type": "sound",
+        "name": "Doomsday. You like that?",
+        "why": "Trend Rundown on Dec 16, 2026 called this Robert Downey Jr. and Gwyneth Paltrow lip-sync the fastest riser of the week, with Virlo counting 231 creators and a top video past 6 million views.",
+        "whatif": "What if Earth lip-synced back to a movie doomsday: rank Chicxulub, Toba, and a Carrington-scale solar storm by real energy, and let the planet answer 'not really' to the one Hollywood is screaming about."
+      },
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "Avengers: Doomsday Rotten Tomatoes fight",
+        "why": "Virlo's Dec 16, 2026 TikTok and Instagram scan put the Doomsday score debate at 512K views an hour, with a Kai Cenat crossover clip at 6.5 million views.",
+        "whatif": "What if the film's sky-ending blast were scored like that Rotten Tomatoes fight, but with joules: one satellite map comparing the movie's implied yield to a real magnitude-9 and to the Bari\u010d blast's reported 0.9\u20131.5 kilotonnes."
+      },
+      {
+        "platform": "TikTok",
         "type": "format",
-        "name": "Earth zoom-out (Higgsfield + CapCut)",
-        "why": "Discover pages refreshed Dec 14, 2026 still show Earth-to-multiverse zooms at 6.3M views and a no-cut light-speed departure from Earth at 10.1M views, with CapCut template tutorials in the same cluster.",
-        "whatif": "What if the camera kept zooming from your street to the edge of the observable universe \u2014 how many kilometers, and how many empty voids, sit between each real stop?"
+        "name": "Zoom out from Earth to the universe",
+        "why": "TikTok's zoom-out discovery page, updated Dec 14, 2026, was still stacking huge clips, including She Gleam's multiverse zoom at 6.3 million views and another Earth-to-edge zoom at 3.6 million.",
+        "whatif": "What if the zoom never stopped at the cosmic horizon: start on a rooftop in Miami, pass the Moon and the Milky Way, and freeze on GJ 725A, 11.5 light-years away, where LOFAR just caught an unexplained radio signal."
       },
       {
         "platform": "TikTok",
         "type": "topic",
-        "name": "K\u012blauea episode 58 lava fountains",
-        "why": "On Dec 13\u201314, 2026 the summit fountained to about 500 feet for nearly six hours with a plume to 10,000 feet; #volcaniceruption and Hawaii clips of episode 58 were filling TikTok the same days.",
-        "whatif": "What if all 58 fountain episodes since late 2024 had been one continuous eruption \u2014 how many cubic yards of new island, and when does the south flank slide into a Pacific tsunami?"
+        "name": "K\u012blauea episode 58",
+        "why": "USGS's Dec 16, 2026 update said episode 58's fountaining ended Dec 14 after roughly 500-foot fountains, and The Watchers reported about 5 million cubic meters of lava.",
+        "whatif": "What if episode 58 never paused: run that 150-meter fountain and 5 million cubic meters every cycle for a year and show, in Statue-of-Liberty heights, how fast Hawaii would build a new summit shield."
       },
       {
         "platform": "TikTok",
         "type": "topic",
-        "name": "Roman Space Telescope first images",
-        "why": "A TikTok discover page updated Dec 14 shows ASTRO ALEXANDRA\u2019s breakdown of NASA\u2019s first Roman images, including the Carina Nebula and a 300-million-star Milky Way core, at 1.6M views.",
-        "whatif": "What if Roman\u2019s hundred-times-wider eye had been pointed at Earth-like planets instead of Carina for those nine hours \u2014 how many candidate worlds would one night of data actually hold?"
+        "name": "Bari\u010d explosives-plant blasts",
+        "why": "Virlo logged the Belgrade-area blasts at 144K views an hour across Dec 10\u201316, 2026, while The Guardian on Dec 16 reported the Dec 12 series killed 14 people, was felt about 300 km away, and was estimated at 0.9\u20131.5 kilotonnes.",
+        "whatif": "What if that recorded blast sat under a record-hotel strip instead of Bari\u010d: draw the same 1 km, 10 km, and 300 km rings over Dubai, Monaco, and the Miami G20 site, with no recipe, only the public yield and the map."
       },
       {
         "platform": "TikTok",
-        "type": "topic",
-        "name": "Geminids peak (Dec 13\u201314)",
-        "why": "Space accounts posted \u201ctonight is the Geminids\u201d for the Dec 13\u201314 peak; the same Dec 14 discover surfaces show a Geminids clip near 54.6M views and a Puerto Rico fireball was reported Dec 15 at a predicted peak rate of about 150 meteors an hour.",
-        "whatif": "What if one Geminid-sized rock did not burn up \u2014 how wide is the crater, and which city on the night side is actually under the radiant?"
+        "type": "format",
+        "name": "Earthquake magnitude comparison",
+        "why": "TikTok's earthquake-comparison page, updated Dec 14, 2026, included an EarthquakeSim city-scale clip at 1.9 million views, the same week NERV's Dec 16 final alert put a quake near the Ogasawara Islands at about M6.8 and 580 km deep.",
+        "whatif": "What if that Dec 16 deep M6.8 had been shallow under Tokyo or the Cascadia coast: same magnitude, wildly different shaking, shown as a satellite split-screen of depth versus ground acceleration."
       },
       {
         "platform": "TikTok",
-        "type": "topic",
-        "name": "Semeru eruption vs AI fake volcano",
-        "why": "Fact-checkers on Dec 15 flagged a viral \u201cmassive Indonesian eruption\u201d clip as AI, while real Semeru blasts on Dec 14\u201315 only lifted ash about 1\u20131.3 km and other Indonesian peaks (Marapi, Ibu) were also active.",
-        "whatif": "What if every Indonesian volcano on alert erupted in the same hour \u2014 how many kilometers of ash, and which flight corridors actually close?"
-      },
-      {
-        "platform": "TikTok",
-        "type": "topic",
-        "name": "Huining quake and recycled disaster edits",
-        "why": "A shallow M5.4\u20135.8 quake in Gansu\u2019s Huining County on Dec 14 killed at least 62 people in snow; by Dec 15\u201316 viral edits were pasting 2008 Wenchuan casualty figures onto the new footage.",
-        "whatif": "What if that same 10 km-deep shock hit under a glass megacity instead of loess villages \u2014 which floors fail first, in real building numbers?"
+        "type": "format",
+        "name": "Driver, take me to Chanel",
+        "why": "Trend Rundown on Dec 16, 2026 said the mock-chauffeur lip-sync jumped from 3 creators to 50 in a week, with top videos in the millions of views.",
+        "whatif": "What if the driver skipped Chanel for the real extremes: a record hotel suite, a national gold vault, and a palace, each stop labeled with nightly rate, tonnes of gold, and floor area on a satellite map."
       },
       {
         "platform": "TikTok",
         "type": "sound",
-        "name": "The End Of The World (Avengers: Doomsday)",
-        "why": "TrendRole\u2019s Dec 15 chart listed Sienna Spiro\u2019s \u201cThe End Of The World,\u201d from Avengers: Doomsday, at 21.9K videos, up 50% in seven days.",
-        "whatif": "What if the world ended in the length of that chorus via a gamma-ray burst \u2014 what dies in the first eight seconds, and what is left a year later?"
-      },
-      {
-        "platform": "TikTok",
-        "type": "topic",
-        "name": "Telescope search spike and black-hole clickbait",
-        "why": "TikTok\u2019s own science search data pulled Dec 15 shows \u201castronomical telescopes and observatories\u201d at 6.4M searches, up more than 1,000% in seven days, beside \u201cis a black hole heading for the solar system?\u201d explainers.",
-        "whatif": "What if a stellar-mass black hole were actually on an intercept \u2014 at what distance, in kilometers, does Earth\u2019s orbit break?"
+        "name": "Panem today, Panem tomorrow, Panem forever",
+        "why": "Trend Rundown on Dec 16, 2026 said Virlo counted 264 creators lip-syncing the Hunger Games motto in the week to that date.",
+        "whatif": "What if one capital ran Earth like the Capitol: map a palace district against a mine country using real GDP per square kilometer, and show who would actually be in the districts."
       },
       {
         "platform": "Instagram",
         "type": "hashtag",
         "name": "#physics",
-        "why": "Virlo\u2019s week ending Dec 14 counted #physics on 411 Reels with 82.4M views, up 160% from the week before \u2014 one of the fastest-rising non-entertainment tags.",
-        "whatif": "What if surface gravity doubled for 24 hours \u2014 which bridges, planes, and coastlines fail first, using real load numbers?"
+        "why": "Virlo's Instagram count for the 7 days to Dec 15, 2026 put #physics on 351 Reels and 73.1 million views, up 71% from the week before.",
+        "whatif": "What if Earth stopped spinning for one second: open on the equator at about 1,670 km/h, then show what the oceans and a passenger jet would do before the planet started again."
       },
       {
         "platform": "Instagram",
         "type": "hashtag",
         "name": "#simulation",
-        "why": "The same Virlo snapshot to Dec 14 put #simulation on 441 Reels and 49.6M views, up 172% week over week, the fastest riser in that set.",
-        "whatif": "What if Earth dropped one simulation frame \u2014 which real glitches (a missing GPS constellation, a quake, an aurora) would we actually be able to see?"
+        "why": "In that same Virlo week to Dec 15, 2026, #simulation was on 386 Reels and 45 million views, up 89%, one of the fastest-rising topic tags.",
+        "whatif": "What if one continuous sim dropped from a single K\u012blauea fountain to the entire Ring of Fire, with each plate boundary labeled by its real slip rate."
+      },
+      {
+        "platform": "Instagram",
+        "type": "hashtag",
+        "name": "#oddlysatisfying",
+        "why": "Virlo counted #oddlysatisfying on 395 Reels and 76.7 million views in the 7 days to Dec 15, 2026, up 43%, beside #satisfying at 630 Reels and 117.1 million views.",
+        "whatif": "What if three satisfying cuts were the Dec 14 K\u012blauea fountain, a collapsing ice cliff, and a gold pour, each frozen on its real volume in cubic meters."
       },
       {
         "platform": "Instagram",
         "type": "topic",
-        "name": "K\u012blauea lava-river Reels",
-        "why": "News18 Tamil Nadu posted a Dec 15 Reel of K\u012blauea\u2019s flowing lava under #kilaueavolcano as episode 58\u2019s overnight fountains circulated across regional news accounts.",
-        "whatif": "What if you stood on the rim for all six hours of episode 58 \u2014 how many cubic yards of lava pass the crater floor, and how far does the ash really travel?"
-      },
-      {
-        "platform": "Instagram",
-        "type": "topic",
-        "name": "Kanlaon double eruption, Philippines",
-        "why": "@ean.quakes posted a Dec 13 Reel on Kanlaon\u2019s two blasts in 17 minutes with plumes near 3 km; by the Dec 15 bulletin volcanic earthquakes had nearly doubled and SO2 had hit 7,211 tonnes in a day.",
-        "whatif": "What if Kanlaon and the other alert-level Philippine volcanoes erupted together \u2014 how many people live inside the ash footprint?"
+        "name": "G20 Miami viral moments",
+        "why": "Virlo had G20 Miami group-photo memes at 62K views an hour on Dec 16, 2026, a Modi-Trump Reel in its most-viewed set had 13.5 million views when rechecked that day, and India Today Global was still posting G20 viral moments on Dec 17.",
+        "whatif": "What if the Miami group photo was taken from orbit: who was actually at Doral, what the site looks like from a satellite, and why a viral Putin confrontation clip does not match the summit that happened."
       }
     ],
     "notes": {

@@ -1,0 +1,425 @@
+{
+ "board": [
+  {
+   "title": "M5.1 earthquake, 238 km W of Adak, Alaska",
+   "text": "tsunami alert",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg",
+   "lat": 51.6345,
+   "lon": 179.9356,
+   "when": "2026-12-11T13:20:00.264000+00:00",
+   "boost": 8.399999999999999,
+   "score": 28.4,
+   "avoid": [],
+   "region": "Alaska",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
+   "text": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are generally considered unfavorable for magma formation.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+   "when": "Wed, 09 Dec 2026 22:10:07 EST",
+   "score": 24,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Earth's core may be leaking a 4.5-billion-year-old secret",
+   "text": "Scientists have discovered an unusual carbon signature in Hawaiian volcanic rocks that suggests some of Earth's carbon originated in ancient meteorites and later escaped from deep within the planet's core. The discovery raises an astonishing possibility: Carbon essential to life may have traveled from space to Earth's depths before emerging through volcanoes billions of years later.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261123005336.htm",
+   "when": "Mon, 23 Nov 2026 00:53:36 EST",
+   "score": 24,
+   "avoid": [],
+   "region": "Hawaii",
+   "lat": 20,
+   "lon": -156,
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Volcanic eruption is on going for Kanlaon in Philippines",
+   "text": "Volcano Kanlaon is emitting ash clouds according to the regional VAAC. The aviation alert level is Green.",
+   "source": "GDACS alerts",
+   "kind": "monitor",
+   "link": "http://www.gdacs.org/report.aspx?eventtype=VO&eventid=1000154",
+   "when": "Wed, 16 Dec 2026 07:27:18 GMT",
+   "score": 24,
+   "avoid": [],
+   "region": "Philippines",
+   "lat": 13,
+   "lon": 122,
+   "sources": [
+    "GDACS alerts"
+   ]
+  },
+  {
+   "title": "Wildfires drove a record rise in atmospheric carbon dioxide in 2024",
+   "text": "A surge in wildfire emissions drove a record jump in atmospheric carbon dioxide in 2024, the hottest year on record, even as fossil fuel emissions stayed relatively flat, a new study in Science Advances said.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-wildfires-drove-atmospheric-carbon-dioxide.html",
+   "when": "Wed, 16 Dec 2026 14:22:19 EST",
+   "score": 21,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "Space weather alert: Geomagnetic K-index of 4",
+   "text": "solar storm geomagnetic",
+   "source": "NOAA SWPC",
+   "kind": "monitor",
+   "link": "https://www.swpc.noaa.gov/",
+   "when": "2026-12-15 12:00:09.857",
+   "boost": 0,
+   "score": 20,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "NOAA SWPC"
+   ]
+  },
+  {
+   "title": "Hidden Atlantic 'chimney' lifts deep Antarctic water more than 6,600 feet",
+   "text": "Scientists have discovered a \"chimney\" of Antarctic water that rises in the Atlantic Ocean, releasing cold, nutrient-rich water.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-hidden-atlantic-chimney-deep-antarctic.html",
+   "when": "Wed, 16 Dec 2026 11:00:43 EST",
+   "score": 18,
+   "avoid": [],
+   "region": "Arctic",
+   "lat": 80,
+   "lon": 0,
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "Green earthquake (Magnitude 5.7M, Depth:146km) in Rat Islands, Aleutian Islands 16/12/2026 21:13 UTC, No people affected in 100km.",
+   "text": "On 12/16/2026 9:13:03 PM, an earthquake occurred in Rat Islands, Aleutian Islands potentially affecting No people affected in 100km. The earthquake had Magnitude 5.7M, Depth:146km.",
+   "source": "GDACS alerts",
+   "kind": "monitor",
+   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582943",
+   "when": "Wed, 16 Dec 2026 21:19:55 GMT",
+   "score": 18,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "GDACS alerts",
+    "USGS"
+   ]
+  },
+  {
+   "title": "Earth's next ice age may have already begun. Global warming stopped it",
+   "text": "Scientists have uncovered surprising evidence that Earth\u2019s next ice age may have already begun, only to be stopped by global warming. By studying ancient plants preserved beneath the Barnes Ice Cap in the Canadian Arctic, researchers discovered that the remnants of a massive ice sheet began expanding again about 2,000 years ago, signaling the possible start of a new glacial period. But by the 1960",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261123005350.htm",
+   "when": "Tue, 24 Nov 2026 04:29:15 EST",
+   "score": 17,
+   "avoid": [],
+   "region": "Arctic",
+   "lat": 80,
+   "lon": 0,
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Antarctica\u2019s ice cliffs are collapsing faster than expected, but there\u2019s a twist",
+   "text": "A surprising new study suggests Antarctica's towering ice cliffs may be less vulnerable to catastrophic collapse than scientists once feared. After tracking more than 15,000 ice cliffs, researchers discovered that even the tallest cliffs, which can collapse at alarming speeds, often stabilize rather than triggering an unstoppable chain reaction. Underwater ridges, surrounding water, and broken ice",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261117033925.htm",
+   "when": "Thu, 19 Nov 2026 04:51:15 EST",
+   "score": 15,
+   "avoid": [],
+   "region": "Antarctica",
+   "lat": -80,
+   "lon": 0,
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "NASA warns this year's Monster El Ni\u00f1o could be even bigger than legendary 1997 event",
+   "text": "NASA scientists warn that the rapidly intensifying 2026 El Ni\u00f1o could surpass the historic 1997-98 event, which triggered devastating weather extremes around the world. Satellite data reveal striking similarities between the two, raising the possibility of major rainfall and flooding this winter, although the exact impacts remain uncertain.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261114202227.htm",
+   "when": "Sun, 15 Nov 2026 08:53:25 EST",
+   "score": 15,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
+   "text": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away. Simulations suggest that passing seismic waves can increase fluid pressure inside geological faults, gradually weakening them without directly causing a rupture. This vulnerability can persist long after the waves have passed, potentially explaining mysterious delayed e",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
+   "when": "Wed, 09 Dec 2026 07:31:22 EST",
+   "score": 14,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Facing extinction, the world\u2019s largest sea turtle is making a surprising move",
+   "text": "The world\u2019s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador\u2019s cooler coastline, where researchers have recorded unprecedented nesting activity and promising hatching rates. The discovery offers a rare glimmer of hope for a critically endangered population that has declined by more than 90% since the 1980s.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+   "when": "Fri, 27 Nov 2026 23:03:17 EST",
+   "score": 14,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Unintended numerical mixing in climate models can amplify projected Atlantic current slowdown",
+   "text": "The Atlantic meridional overturning circulation (AMOC) plays a central role in the global climate system. A substantial weakening could have major consequences for the climate of Europe and other regions. Predicting its future evolution as reliably as possible is therefore of great societal importance.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-unintended-numerical-climate-amplify-atlantic.html",
+   "when": "Wed, 16 Dec 2026 11:00:01 EST",
+   "score": 14,
+   "avoid": [],
+   "region": "Atlantic",
+   "lat": 20,
+   "lon": -40,
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "Economic losses from natural disasters fall again in 2026: Swiss Re",
+   "text": "Economic losses from natural catastrophes worldwide fell again this year, reinsurance giant Swiss Re said Wednesday, warning, however, that it still expects more people to be exposed to such disasters over the long term. The estimated losses from storms, wildfires and drought reached $210 billion, compared with $228 billion in 2025, when losses also declined, the company said.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-economic-losses-natural-disasters-fall.html",
+   "when": "Wed, 16 Dec 2026 10:26:50 EST",
+   "score": 14,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "M5.4 earthquake, 91 km SW of El Palmarcito, Mexico",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb",
+   "lat": 14.994,
+   "lon": -93.887,
+   "when": "2026-12-16T05:59:49.675000+00:00",
+   "boost": 3.6000000000000014,
+   "score": 13.6,
+   "avoid": [],
+   "region": "Mexico",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.4 earthquake, 73 km ENE of Dingxi, China",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
+   "lat": 35.8443,
+   "lon": 105.3684,
+   "when": "2026-12-13T21:13:20.947000+00:00",
+   "boost": 3.6000000000000014,
+   "score": 13.6,
+   "avoid": [],
+   "region": "China",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.3 earthquake, 24 km NW of Norsup, Vanuatu",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1",
+   "lat": -15.9244,
+   "lon": 167.218,
+   "when": "2026-12-15T19:12:27.705000+00:00",
+   "boost": 3.1999999999999993,
+   "score": 13.2,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "Tropical Cyclone Yani (Severe Storms)",
+   "text": "Severe Storms",
+   "source": "NASA EONET",
+   "kind": "monitor",
+   "link": "https://www.metoc.navy.mil/jtwc/products/sh0727.tcw",
+   "lon": -165.7,
+   "lat": -10.5,
+   "when": "2026-12-16T18:00:00Z",
+   "boost": 3,
+   "score": 13,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "NASA EONET"
+   ]
+  },
+  {
+   "title": "M5.2 earthquake, southeast of Easter Island",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ik",
+   "lat": -35.9789,
+   "lon": -100.7414,
+   "when": "2026-12-16T10:53:59.428000+00:00",
+   "boost": 2.8000000000000007,
+   "score": 12.8,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.2 earthquake, 77 km ENE of Hihifo, Tonga",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m",
+   "lat": -15.6923,
+   "lon": -173.1255,
+   "when": "2026-12-14T02:09:23.581000+00:00",
+   "boost": 2.8000000000000007,
+   "score": 12.8,
+   "avoid": [],
+   "region": "Tonga",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.2 earthquake, 129 km ENE of Moc\u00edmboa, Mozambique",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u9",
+   "lat": -10.8544,
+   "lon": 41.4425,
+   "when": "2026-12-12T11:17:20.823000+00:00",
+   "boost": 2.8000000000000007,
+   "score": 12.8,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.2 earthquake, 8 km NNW of Minto, Alaska",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
+   "lat": 65.228,
+   "lon": -149.4,
+   "when": "2026-12-11T05:00:44.616000+00:00",
+   "boost": 2.8000000000000007,
+   "score": 12.8,
+   "avoid": [],
+   "region": "Alaska",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.1 earthquake, 5 km NE of San Andr\u00e9s Paxtl\u00e1n, Mexico",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z",
+   "lat": 16.248,
+   "lon": -96.469,
+   "when": "2026-12-13T22:09:50.130000+00:00",
+   "boost": 2.3999999999999986,
+   "score": 12.4,
+   "avoid": [],
+   "region": "Mexico",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.1 earthquake, Pulau Pulau Tanimbar, Indonesia",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhj",
+   "lat": -7.9559,
+   "lon": 130.2902,
+   "when": "2026-12-10T16:22:13.584000+00:00",
+   "boost": 2.3999999999999986,
+   "score": 12.4,
+   "avoid": [],
+   "region": "Indonesia",
+   "sources": [
+    "USGS"
+   ]
+  }
+ ],
+ "counts": {
+  "Al Jazeera English": 15,
+  "DW News": 15,
+  "France 24 English": 15,
+  "Sky News": 15,
+  "WION": 15,
+  "ABC News Australia": 15,
+  "NBC News": 15,
+  "CBS News": 15,
+  "BBC World": 25,
+  "BBC Science": 25,
+  "Al Jazeera": 25,
+  "NPR World": 10,
+  "DW": 25,
+  "Guardian World": 25,
+  "Guardian Environment": 25,
+  "NASA": 10,
+  "ScienceDaily Earth": 25,
+  "Phys.org Earth": 25,
+  "GDACS alerts": 25,
+  "USGS": 113,
+  "NASA EONET": 12,
+  "NOAA SWPC": 8
+ }
+}
