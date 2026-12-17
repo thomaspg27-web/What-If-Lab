@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-17T13:36:04Z",
+  "updated": "2026-12-17T17:14:56Z",
   "run": {
-    "id": "20261217-133511",
+    "id": "20261217-171330",
     "mode": "trends scan (no video)",
-    "started": "2026-12-17T13:35:11Z",
+    "started": "2026-12-17T17:13:30Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-17T13:35:11Z",
-        "seconds": 2.3
+        "started": "2026-12-17T17:13:30Z",
+        "seconds": 6.1
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-17T13:35:13Z",
+        "started": "2026-12-17T17:13:36Z",
         "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-17T13:35:13Z",
-        "seconds": 50.8
+        "started": "2026-12-17T17:13:36Z",
+        "seconds": 79.7
       }
     ],
-    "ended": "2026-12-17T13:36:04Z",
-    "seconds": 53,
+    "ended": "2026-12-17T17:14:56Z",
+    "seconds": 86,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 53
+      "done": 56
     },
     "video": {
       "name": "Video Dev",
@@ -315,6 +315,17 @@
       "title": "",
       "seconds": 53,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261217-171330",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-17T17:13:30Z",
+      "ended": "2026-12-17T17:14:56Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 86,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -378,18 +389,6 @@
       "kind": "monitor"
     },
     {
-      "title": "Wildfires drove a record rise in atmospheric carbon dioxide in 2024",
-      "score": 21,
-      "region": "",
-      "sources": [
-        "Phys.org Earth"
-      ],
-      "lat": null,
-      "lon": null,
-      "link": "https://phys.org/news/2026-12-wildfires-drove-atmospheric-carbon-dioxide.html",
-      "kind": "news site"
-    },
-    {
       "title": "Space weather watch: Geomagnetic Storm Category G1 Predicted",
       "score": 20,
       "region": "",
@@ -400,18 +399,6 @@
       "lon": null,
       "link": "https://www.swpc.noaa.gov/",
       "kind": "monitor"
-    },
-    {
-      "title": "Hidden Atlantic 'chimney' lifts deep Antarctic water more than 6,600 feet",
-      "score": 18,
-      "region": "Arctic",
-      "sources": [
-        "Phys.org Earth"
-      ],
-      "lat": 80,
-      "lon": 0,
-      "link": "https://phys.org/news/2026-12-hidden-atlantic-chimney-deep-antarctic.html",
-      "kind": "news site"
     },
     {
       "title": "Green earthquake (Magnitude 5.7M, Depth:146km) in Rat Islands, Aleutian Islands 16/12/2026 21:13 UTC, [unknown].",
@@ -451,6 +438,18 @@
       "kind": "news site"
     },
     {
+      "title": "Weather systems increase heat release from the ocean to the atmosphere worldwide",
+      "score": 15,
+      "region": "",
+      "sources": [
+        "Phys.org Earth"
+      ],
+      "lat": null,
+      "lon": null,
+      "link": "https://phys.org/news/2026-12-weather-ocean-atmosphere-worldwide.html",
+      "kind": "news site"
+    },
+    {
       "title": "2026 will be UK's hottest year on record",
       "score": 14,
       "region": "UK",
@@ -472,6 +471,18 @@
       "lat": null,
       "lon": null,
       "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
+      "kind": "news site"
+    },
+    {
+      "title": "Facing extinction, the world\u2019s largest sea turtle is making a surprising move",
+      "score": 14,
+      "region": "",
+      "sources": [
+        "ScienceDaily Earth"
+      ],
+      "lat": null,
+      "lon": null,
+      "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
       "kind": "news site"
     }
   ],
@@ -495,7 +506,7 @@
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
-    "USGS": 110,
+    "USGS": 111,
     "NASA EONET": 12,
     "NOAA SWPC": 9
   },

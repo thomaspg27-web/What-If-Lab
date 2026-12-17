@@ -11,7 +11,17 @@
    "used_in": []
   }
  ],
- "news": [],
+ "news": [
+  {
+   "title": "M5.0 earthquake, 150 km ENE of Santa Cruz das Flores, Portugal",
+   "date": "2026-12-17",
+   "score": 12.0,
+   "sources": [
+    "USGS"
+   ],
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6h6"
+  }
+ ],
  "videos": [],
  "idea_title": "What If You Surfed a 26-Meter Wave?"
 }

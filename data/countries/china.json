@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "China’s Yarlung Tsangpo Grand Canyon is the deepest canyon in the world, reaching a maximum depth of 6,009 meters between Himalayan peaks and running longer than the Grand Canyon.",
+   "source": "https://www.jpl.nasa.gov/images/pia15775-yarlung-zangpo-grand-canyon-tibet/",
+   "added": "2026-12-17",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "In 132 CE, Chinese polymath Zhang Heng invented the earliest known seismoscope, a bronze urn with eight dragon heads that dropped a ball into a toad’s mouth to show the direction of an earthquake.",
+   "source": "https://www.usgs.gov/faqs/what-was-first-instrument-actually-recorded-earthquake",
+   "added": "2026-12-17",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [
