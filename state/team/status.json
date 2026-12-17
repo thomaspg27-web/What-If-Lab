@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-17T05:17:26Z",
+  "updated": "2026-12-17T09:23:26Z",
   "run": {
-    "id": "20261217-051548",
+    "id": "20261217-092053",
     "mode": "trends scan (no video)",
-    "started": "2026-12-17T05:15:48Z",
+    "started": "2026-12-17T09:20:53Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-17T05:15:48Z",
-        "seconds": 2.3
+        "started": "2026-12-17T09:20:53Z",
+        "seconds": 2.1
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-17T05:15:51Z",
+        "started": "2026-12-17T09:20:55Z",
         "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-17T05:15:51Z",
-        "seconds": 95.5
+        "started": "2026-12-17T09:20:55Z",
+        "seconds": 150.4
       }
     ],
-    "ended": "2026-12-17T05:17:26Z",
-    "seconds": 98,
+    "ended": "2026-12-17T09:23:26Z",
+    "seconds": 153,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 47
+      "done": 50
     },
     "video": {
       "name": "Video Dev",
@@ -293,6 +293,17 @@
       "title": "",
       "seconds": 98,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261217-092053",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-17T09:20:53Z",
+      "ended": "2026-12-17T09:23:26Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 153,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -368,7 +379,7 @@
       "kind": "news site"
     },
     {
-      "title": "Space weather alert: Geomagnetic K-index of 4",
+      "title": "Space weather watch: Geomagnetic Storm Category G1 Predicted",
       "score": 20,
       "region": "",
       "sources": [
@@ -441,15 +452,15 @@
       "kind": "news site"
     },
     {
-      "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
+      "title": "2026 will be UK's hottest year on record",
       "score": 14,
-      "region": "",
+      "region": "UK",
       "sources": [
-        "ScienceDaily Earth"
+        "BBC Science"
       ],
-      "lat": null,
-      "lon": null,
-      "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
+      "lat": 54,
+      "lon": -2,
+      "link": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
       "kind": "news site"
     }
   ],
@@ -475,7 +486,7 @@
     "GDACS alerts": 25,
     "USGS": 110,
     "NASA EONET": 12,
-    "NOAA SWPC": 8
+    "NOAA SWPC": 9
   },
   "social": {
     "youtube": [],

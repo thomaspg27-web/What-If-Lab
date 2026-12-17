@@ -1,4 +1,4 @@
-# Trends board 2026-12-17 05:15 UTC
+# Trends board 2026-12-17 09:20 UTC
 
 Read by the daily script task and the Trend Scout. Higher score = bigger effect on the planet.
 
@@ -8,26 +8,26 @@ NEWS DESK (scored for Earth impact):
 3. (24) Earth's core may be leaking a 4.5-billion-year-old secret [Hawaii] - ScienceDaily Earth
 4. (24) Volcanic eruption is on going for Kanlaon in Philippines [Philippines] - GDACS alerts
 5. (21) Wildfires drove a record rise in atmospheric carbon dioxide in 2024 - Phys.org Earth
-6. (20) Space weather alert: Geomagnetic K-index of 4 - NOAA SWPC
+6. (20) Space weather watch: Geomagnetic Storm Category G1 Predicted - NOAA SWPC
 7. (18) Hidden Atlantic 'chimney' lifts deep Antarctic water more than 6,600 feet [Arctic] - Phys.org Earth
 8. (18) Green earthquake (Magnitude 5.7M, Depth:146km) in Rat Islands, Aleutian Islands 16/12/2026 21:13 UTC, [unknown]. - GDACS alerts, USGS
 9. (17) Earth's next ice age may have already begun. Global warming stopped it [Arctic] - ScienceDaily Earth
 10. (15) Antarctica’s ice cliffs are collapsing faster than expected, but there’s a twist [Antarctica] - ScienceDaily Earth
 11. (15) NASA warns this year's Monster El Niño could be even bigger than legendary 1997 event - ScienceDaily Earth
-12. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
-13. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
-14. (14) Unintended numerical mixing in climate models can amplify projected Atlantic current slowdown [Atlantic] - Phys.org Earth
-15. (14) Economic losses from natural disasters fall again in 2026: Swiss Re - Phys.org Earth
-16. (13.6) M5.4 earthquake, 91 km SW of El Palmarcito, Mexico [Mexico] - USGS
-17. (13.6) M5.4 earthquake, 73 km ENE of Dingxi, China [China] - USGS
-18. (13.2) M5.3 earthquake, 24 km NW of Norsup, Vanuatu - USGS
-19. (13) Tropical Cyclone Yani (Severe Storms) - NASA EONET
-20. (12.8) M5.2 earthquake, southeast of Easter Island - USGS
-21. (12.8) M5.2 earthquake, 77 km ENE of Hihifo, Tonga [Tonga] - USGS
-22. (12.8) M5.2 earthquake, 129 km ENE of Mocímboa, Mozambique - USGS
-23. (12.8) M5.2 earthquake, 8 km NNW of Minto, Alaska [Alaska] - USGS
-24. (12.4) M5.1 earthquake, 5 km NE of San Andrés Paxtlán, Mexico [Mexico] - USGS
-25. (12.4) M5.1 earthquake, Pulau Pulau Tanimbar, Indonesia [Indonesia] - USGS
+12. (14) 2026 will be UK's hottest year on record [UK] - BBC Science
+13. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
+14. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
+15. (14) Unintended numerical mixing in climate models can amplify projected Atlantic current slowdown [Atlantic] - Phys.org Earth
+16. (14) Economic losses from natural disasters fall again in 2026: Swiss Re - Phys.org Earth
+17. (13.6) M5.4 earthquake, 91 km SW of El Palmarcito, Mexico [Mexico] - USGS
+18. (13.6) M5.4 earthquake, 73 km ENE of Dingxi, China [China] - USGS
+19. (13.2) M5.3 earthquake, 24 km NW of Norsup, Vanuatu - USGS
+20. (13) Tropical Cyclone Yani (Severe Storms) - NASA EONET
+21. (12.8) M5.2 earthquake, southeast of Easter Island - USGS
+22. (12.8) M5.2 earthquake, 77 km ENE of Hihifo, Tonga [Tonga] - USGS
+23. (12.8) M5.2 earthquake, 129 km ENE of Mocímboa, Mozambique - USGS
+24. (12.8) M5.2 earthquake, 8 km NNW of Minto, Alaska [Alaska] - USGS
+25. (12.4) M5.1 earthquake, 5 km NE of San Andrés Paxtlán, Mexico [Mexico] - USGS
 
 SOCIAL DESK (trending on YouTube, TikTok, Instagram):
 - [TikTok, sound] Doomsday. You like that?: Trend Rundown on Dec 16, 2026 called this Robert Downey Jr. and Gwyneth Paltrow lip-sync the fastest riser of the week, with Virlo counting 231 creators and a top video past 6 million views. Idea: What if Earth lip-synced back to a movie doomsday: rank Chicxulub, Toba, and a Carrington-scale solar storm by real energy, and let the planet answer 'not really' to the one Hollywood is screaming about.

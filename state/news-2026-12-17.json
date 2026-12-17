@@ -78,12 +78,12 @@
    ]
   },
   {
-   "title": "Space weather alert: Geomagnetic K-index of 4",
+   "title": "Space weather watch: Geomagnetic Storm Category G1 Predicted",
    "text": "solar storm geomagnetic",
    "source": "NOAA SWPC",
    "kind": "monitor",
    "link": "https://www.swpc.noaa.gov/",
-   "when": "2026-12-15 12:00:09.857",
+   "when": "2026-12-17 08:37:23.853",
    "boost": 0,
    "score": 20,
    "avoid": [],
@@ -167,6 +167,22 @@
    "region": "",
    "sources": [
     "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "2026 will be UK's hottest year on record",
+   "text": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
+   "source": "BBC Science",
+   "kind": "news site",
+   "link": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
+   "when": "Thu, 17 Dec 2026 07:12:25 GMT",
+   "score": 14,
+   "avoid": [],
+   "region": "UK",
+   "lat": 54,
+   "lon": -2,
+   "sources": [
+    "BBC Science"
    ]
   },
   {
@@ -379,23 +395,6 @@
    "sources": [
     "USGS"
    ]
-  },
-  {
-   "title": "M5.1 earthquake, Pulau Pulau Tanimbar, Indonesia",
-   "text": "",
-   "source": "USGS",
-   "kind": "monitor",
-   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhj",
-   "lat": -7.9559,
-   "lon": 130.2902,
-   "when": "2026-12-10T16:22:13.584000+00:00",
-   "boost": 2.3999999999999986,
-   "score": 12.4,
-   "avoid": [],
-   "region": "Indonesia",
-   "sources": [
-    "USGS"
-   ]
   }
  ],
  "counts": {
@@ -420,6 +419,6 @@
   "GDACS alerts": 25,
   "USGS": 110,
   "NASA EONET": 12,
-  "NOAA SWPC": 8
+  "NOAA SWPC": 9
  }
 }

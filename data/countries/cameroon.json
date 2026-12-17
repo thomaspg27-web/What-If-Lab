@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "The world’s largest frog, found in Cameroon, moves rocks weighing up to 2 kilograms to build nursery ponds for its tadpoles.",
+   "source": "https://www.newscientist.com/article/2213002-worlds-largest-frog-builds-its-own-ponds-using-heavy-rocks/",
+   "added": "2026-12-17",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "A frog that lives only in Cameroon’s Lake Oku has 12 complete sets of chromosomes — 108 in every cell.",
+   "source": "https://www.sciencedirect.com/science/article/pii/S0960982223001616",
+   "added": "2026-12-17",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],
