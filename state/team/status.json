@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-17T09:23:26Z",
+  "updated": "2026-12-17T13:36:04Z",
   "run": {
-    "id": "20261217-092053",
+    "id": "20261217-133511",
     "mode": "trends scan (no video)",
-    "started": "2026-12-17T09:20:53Z",
+    "started": "2026-12-17T13:35:11Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-17T09:20:53Z",
-        "seconds": 2.1
+        "started": "2026-12-17T13:35:11Z",
+        "seconds": 2.3
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-17T09:20:55Z",
+        "started": "2026-12-17T13:35:13Z",
         "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-17T09:20:55Z",
-        "seconds": 150.4
+        "started": "2026-12-17T13:35:13Z",
+        "seconds": 50.8
       }
     ],
-    "ended": "2026-12-17T09:23:26Z",
-    "seconds": 153,
+    "ended": "2026-12-17T13:36:04Z",
+    "seconds": 53,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 50
+      "done": 53
     },
     "video": {
       "name": "Video Dev",
@@ -304,6 +304,17 @@
       "title": "",
       "seconds": 153,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261217-133511",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-17T13:35:11Z",
+      "ended": "2026-12-17T13:36:04Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 53,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -440,18 +451,6 @@
       "kind": "news site"
     },
     {
-      "title": "NASA warns this year's Monster El Ni\u00f1o could be even bigger than legendary 1997 event",
-      "score": 15,
-      "region": "",
-      "sources": [
-        "ScienceDaily Earth"
-      ],
-      "lat": null,
-      "lon": null,
-      "link": "https://www.sciencedaily.com/releases/2026/11/261114202227.htm",
-      "kind": "news site"
-    },
-    {
       "title": "2026 will be UK's hottest year on record",
       "score": 14,
       "region": "UK",
@@ -461,6 +460,18 @@
       "lat": 54,
       "lon": -2,
       "link": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
+      "kind": "news site"
+    },
+    {
+      "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
+      "score": 14,
+      "region": "",
+      "sources": [
+        "ScienceDaily Earth"
+      ],
+      "lat": null,
+      "lon": null,
+      "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
       "kind": "news site"
     }
   ],

@@ -156,20 +156,6 @@
    ]
   },
   {
-   "title": "NASA warns this year's Monster El Ni\u00f1o could be even bigger than legendary 1997 event",
-   "text": "NASA scientists warn that the rapidly intensifying 2026 El Ni\u00f1o could surpass the historic 1997-98 event, which triggered devastating weather extremes around the world. Satellite data reveal striking similarities between the two, raising the possibility of major rainfall and flooding this winter, although the exact impacts remain uncertain.",
-   "source": "ScienceDaily Earth",
-   "kind": "news site",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261114202227.htm",
-   "when": "Sun, 15 Nov 2026 08:53:25 EST",
-   "score": 15,
-   "avoid": [],
-   "region": "",
-   "sources": [
-    "ScienceDaily Earth"
-   ]
-  },
-  {
    "title": "2026 will be UK's hottest year on record",
    "text": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
    "source": "BBC Science",
@@ -392,6 +378,23 @@
    "score": 12.4,
    "avoid": [],
    "region": "Mexico",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.1 earthquake, Pulau Pulau Tanimbar, Indonesia",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhj",
+   "lat": -7.9559,
+   "lon": 130.2902,
+   "when": "2026-12-10T16:22:13.584000+00:00",
+   "boost": 2.3999999999999986,
+   "score": 12.4,
+   "avoid": [],
+   "region": "Indonesia",
    "sources": [
     "USGS"
    ]
