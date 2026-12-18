@@ -1,0 +1,119 @@
+{
+ "format": "gerald",
+ "topic": "Gerald says an earthquake makes everything free",
+ "set": "store",
+ "title": "Goose Says Earthquakes Make It Free 🌍🪿",
+ "title_youtube": "Goose Says Earthquakes Make Everything Free 🌍🪿",
+ "description": "The Ring of Fire had a hundred quakes this week. Gerald had a plan.\n\nFollow or Gerald robs your store next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "earthquake"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "brenda",
+   "line": "Gerald, put the beer back.",
+   "shot": "store register, Gerald holding a 30-rack",
+   "sfx": "fahh",
+   "keywords": [
+    "beer"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Can't. Earthquake's coming.",
+   "shot": "Gerald, dead serious",
+   "keywords": [
+    "Earthquake's"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "There's no earthquake.",
+   "shot": "Brenda, flat",
+   "keywords": [
+    "no"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "The Ring of Fire had a hundred quakes this week. Look it up.",
+   "shot": "Gerald waves a phone",
+   "sfx": "whoosh",
+   "keywords": [
+    "hundred",
+    "quakes"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "We're in Ohio.",
+   "shot": "Brenda",
+   "sfx": "vineboom",
+   "keywords": [
+    "Ohio."
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 0.7,
+   "shot": "Gerald jumps up and down, the shelves rattle"
+  },
+  {
+   "who": "gerald",
+   "line": "Feel that? Natural disaster. Everything's free.",
+   "shot": "Gerald points at the shaking shelves",
+   "keywords": [
+    "free."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "That's not how it fucking works, Gerald.",
+   "shot": "cop in the doorway",
+   "keywords": [
+    "works,"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Ask your wife how it works.",
+   "shot": "Gerald, smug",
+   "sfx": "amongus",
+   "keywords": [
+    "wife"
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 1.0,
+   "shot": "REAL quake: everything shakes, shelves topple onto the cop",
+   "sfx": "riser"
+  },
+  {
+   "who": "cop",
+   "line": "Brenda! Help me!",
+   "shot": "cop buried under beer cans",
+   "keywords": [
+    "Help"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "Sorry, babe. It's free.",
+   "shot": "Brenda leaves with Gerald, both carrying beer",
+   "sfx": "core",
+   "keywords": [
+    "free."
+   ]
+  }
+ ]
+}
