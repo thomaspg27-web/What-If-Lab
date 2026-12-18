@@ -1,0 +1,122 @@
+{
+ "format": "gerald",
+ "topic": "Gerald takes the golf cart to Kilauea for s'mores",
+ "set": "volcano",
+ "title": "Goose Makes S'mores on a Volcano 🌋🪿",
+ "title_youtube": "Goose Makes S'mores on a Volcano 🌋🪿",
+ "description": "Kilauea has been going since 1983. Gerald brought marshmallows.\n\nFollow or Gerald borrows your car next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "volcano"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald. Why is my golf cart in Hawaii?",
+   "shot": "lava field, cop in a Hawaiian shirt, furious",
+   "sfx": "fahh",
+   "keywords": [
+    "Hawaii?"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Brenda wanted s'mores.",
+   "shot": "Gerald holding a marshmallow on a stick over lava",
+   "keywords": [
+    "s'mores."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "On an active fucking volcano?",
+   "shot": "cop close",
+   "keywords": [
+    "volcano?"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Kilauea's been erupting since 1983. It's basically a stove.",
+   "shot": "lava bubbling",
+   "sfx": "whoosh",
+   "keywords": [
+    "1983."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Where is my golf cart?",
+   "shot": "cop looks around",
+   "keywords": [
+    "golf",
+    "cart?"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Define where.",
+   "shot": "Gerald, slow chew",
+   "sfx": "vineboom",
+   "keywords": [
+    "Define"
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 1.0,
+   "shot": "pan: golf cart slowly sinking into the lava, horn honking",
+   "sfx": "riser"
+  },
+  {
+   "who": "cop",
+   "line": "Is that my cart?!",
+   "shot": "cop screams",
+   "keywords": [
+    "my",
+    "cart?!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Was.",
+   "shot": "Gerald",
+   "keywords": [
+    "Was."
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "Babe, the marshmallows are perfect though.",
+   "shot": "Brenda holding a golden s'more",
+   "keywords": [
+    "perfect"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "What did you roast them on?",
+   "shot": "cop, suspicious",
+   "keywords": [
+    "roast"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "Your badge.",
+   "shot": "close: the badge on the stick, glowing red",
+   "sfx": "core",
+   "keywords": [
+    "badge."
+   ]
+  }
+ ]
+}

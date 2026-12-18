@@ -1,0 +1,131 @@
+{
+ "format": "gerald",
+ "topic": "Gerald hid the cop's wedding ring in the Mariana Trench",
+ "set": "dock",
+ "title": "Goose Hides Cop's Wedding Ring 🌊🪿",
+ "title_youtube": "Goose Hides the Cop's Wedding Ring 🌊🪿",
+ "description": "Eleven kilometers down. The cop went anyway.\n\nFollow or Gerald hides your ring next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "ocean"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald, where's my wedding ring?",
+   "shot": "dock, cop grabbing Gerald by the neck",
+   "sfx": "fahh",
+   "keywords": [
+    "ring?"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Bottom of the ocean.",
+   "shot": "Gerald, unbothered",
+   "keywords": [
+    "ocean."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Which part of the ocean?",
+   "shot": "cop close",
+   "keywords": [
+    "Which"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "The deepest part. Eleven kilometers. I checked.",
+   "shot": "Gerald holds up a map of the Mariana Trench",
+   "sfx": "whoosh",
+   "keywords": [
+    "Eleven",
+    "kilometers."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Why the fuck would you throw it there?",
+   "shot": "cop furious",
+   "keywords": [
+    "throw"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Brenda said put it somewhere you'd never find it.",
+   "shot": "Gerald points at Brenda",
+   "keywords": [
+    "never"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Brenda?",
+   "shot": "cop turns",
+   "sfx": "amongus",
+   "keywords": [
+    "Brenda?"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "Babe, it was giving you hope.",
+   "shot": "Brenda on a beach chair, sunglasses",
+   "keywords": [
+    "hope."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "I'm going down there.",
+   "shot": "cop puts on a scuba mask",
+   "sfx": "riser",
+   "keywords": [
+    "down"
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 1.2,
+   "shot": "cop jumps in, bubbles, long wait, Gerald and Brenda staring at the water"
+  },
+  {
+   "who": "cop",
+   "line": "Found it!",
+   "shot": "cop bursts out of the water holding a ring",
+   "sfx": "core",
+   "keywords": [
+    "Found"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "That's not my ring.",
+   "shot": "Brenda squints",
+   "keywords": [
+    "not"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "No, that's from my first marriage.",
+   "shot": "Gerald, nostalgic",
+   "sfx": "vineboom",
+   "keywords": [
+    "first",
+    "marriage."
+   ]
+  }
+ ]
+}

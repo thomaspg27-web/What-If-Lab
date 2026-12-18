@@ -1,0 +1,123 @@
+{
+ "format": "gerald",
+ "topic": "Gerald says he's the creature on the Moon",
+ "set": "court",
+ "title": "Goose Says He's the Moon Creature 🌕🪿",
+ "title_youtube": "Goose Says He's the Creature on the Moon 🌕🪿",
+ "description": "The whole internet saw something on the Moon. Gerald has an alibi. Sort of.\n\nFollow or Gerald sees you in court.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "moon"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald",
+  "judge"
+ ],
+ "lines": [
+  {
+   "who": "judge",
+   "line": "Gerald, where were you on the night of the robbery?",
+   "shot": "court, judge leaning over the bench",
+   "sfx": "fahh",
+   "keywords": [
+    "robbery?"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "The Moon.",
+   "shot": "Gerald at the defense table, totally serious",
+   "sfx": "vineboom",
+   "keywords": [
+    "Moon."
+   ]
+  },
+  {
+   "who": "judge",
+   "line": "The Moon.",
+   "shot": "judge, flat",
+   "keywords": [
+    "Moon."
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Check TikTok. Everybody saw a creature on the Moon. That's me.",
+   "shot": "screen: blurry moon photo with a goose shape",
+   "sfx": "whoosh",
+   "keywords": [
+    "creature"
+   ]
+  },
+  {
+   "who": "judge",
+   "line": "That's a crater.",
+   "shot": "judge squints",
+   "keywords": [
+    "crater."
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "That's my ass. I was mooning Earth.",
+   "shot": "Gerald points at the photo",
+   "keywords": [
+    "mooning"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Your honor, he was in my house.",
+   "shot": "cop jumps up",
+   "keywords": [
+    "my",
+    "house."
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Prove it.",
+   "shot": "Gerald",
+   "keywords": [
+    "Prove"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "There's goose shit on my pillow!",
+   "shot": "cop holding a pillow in an evidence bag",
+   "keywords": [
+    "pillow!"
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "everyone slowly turns to look at Brenda",
+   "sfx": "riser"
+  },
+  {
+   "who": "brenda",
+   "line": "...It's the Moon's pillow now, babe.",
+   "shot": "Brenda in the gallery, sheepish",
+   "sfx": "core",
+   "keywords": [
+    "Moon's"
+   ]
+  },
+  {
+   "who": "judge",
+   "line": "Case dismissed. I need a drink.",
+   "shot": "judge bangs the gavel",
+   "sfx": "vineboom",
+   "keywords": [
+    "dismissed."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "format": "gerald",
+ "topic": "Gerald throws a hurricane party during twin cyclones",
+ "set": "town in a storm",
+ "title": "Goose Throws a Hurricane Party 🌀🪿",
+ "title_youtube": "Goose Throws a Hurricane Party 🌀🪿",
+ "description": "Two cyclones at once. One goose with a speaker.\n\nFollow or Gerald parties at your house.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "storm"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald, there are two cyclones coming. Evacuate!",
+   "shot": "storm, rain, cop with a megaphone",
+   "sfx": "fahh",
+   "keywords": [
+    "two",
+    "cyclones"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Two cyclones? That's a party.",
+   "shot": "Gerald on a roof with a speaker and string lights",
+   "keywords": [
+    "party."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "It's a fucking emergency!",
+   "shot": "cop",
+   "keywords": [
+    "emergency!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Every party's an emergency if you do it right.",
+   "shot": "Gerald, dancing",
+   "sfx": "whoosh",
+   "keywords": [
+    "emergency"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Whose roof is that?",
+   "shot": "cop squints",
+   "keywords": [
+    "roof"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Yours.",
+   "shot": "Gerald",
+   "sfx": "vineboom",
+   "keywords": [
+    "Yours."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Who invited all these people?",
+   "shot": "pan: ducks, geese, a raccoon on the roof",
+   "keywords": [
+    "invited"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "I did, babe.",
+   "shot": "Brenda with a margarita",
+   "sfx": "amongus",
+   "keywords": [
+    "I",
+    "did,"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "We're in a hurricane, Brenda!",
+   "shot": "cop",
+   "keywords": [
+    "hurricane,"
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 1.0,
+   "shot": "wind rips the roof off with everyone on it, it spins up into the sky",
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "Officer! Best party ever!",
+   "shot": "Gerald flying past on the roof",
+   "keywords": [
+    "Best"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "Don't wait up, babe!",
+   "shot": "Brenda waves from the spinning roof",
+   "sfx": "core",
+   "keywords": [
+    "wait",
+    "up,"
+   ]
+  }
+ ]
+}

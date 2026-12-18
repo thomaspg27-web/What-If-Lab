@@ -1,0 +1,130 @@
+{
+ "format": "gerald",
+ "topic": "Gerald claims the new island off Iwo Jima as his own country",
+ "set": "beach",
+ "title": "Goose Starts His Own Country 🏝️🪿",
+ "title_youtube": "Goose Starts His Own Country 🏝️🪿",
+ "description": "A volcano made a brand new island. Gerald got there first.\n\nFollow or Gerald annexes your house.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "island"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald, you can't plant a flag on an island and call it a country.",
+   "shot": "tiny volcanic island, Gerald planting a flag with a goose on it",
+   "sfx": "fahh",
+   "keywords": [
+    "country."
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "A volcano made it last week. Nobody owns it. Now I do.",
+   "shot": "Gerald, proud",
+   "sfx": "whoosh",
+   "keywords": [
+    "volcano",
+    "Now"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "What's it called?",
+   "shot": "cop on a rowboat",
+   "keywords": [
+    "called?"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "The Republic of Fuck You, Officer.",
+   "shot": "flag unfurls",
+   "sfx": "vineboom",
+   "keywords": [
+    "Republic"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "You're under arrest.",
+   "shot": "cop pulls cuffs",
+   "keywords": [
+    "arrest."
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Can't. No extradition. I checked with my lawyer.",
+   "shot": "Gerald, arms crossed",
+   "keywords": [
+    "extradition."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Who's your lawyer?",
+   "shot": "cop",
+   "keywords": [
+    "lawyer?"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "Hi, babe.",
+   "shot": "Brenda pops up in a suit with a briefcase",
+   "sfx": "amongus",
+   "keywords": [
+    "babe."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Brenda?! You're a cashier!",
+   "shot": "cop, shocked",
+   "keywords": [
+    "cashier!"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "And Minister of Foreign Affairs.",
+   "shot": "Brenda flashes a badge",
+   "keywords": [
+    "Foreign"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "First foreign affair: you.",
+   "shot": "Gerald, pointing at the cop",
+   "sfx": "core",
+   "keywords": [
+    "you."
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 0.7,
+   "shot": "Gerald's rowboat tows the cop's rowboat away from the island"
+  },
+  {
+   "who": "brenda",
+   "line": "Deported, babe.",
+   "shot": "Brenda waves",
+   "sfx": "vineboom",
+   "keywords": [
+    "Deported,"
+   ]
+  }
+ ]
+}

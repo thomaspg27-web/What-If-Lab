@@ -1,0 +1,130 @@
+{
+ "format": "gerald",
+ "topic": "Gerald sells Brenda land on an asteroid",
+ "set": "town",
+ "title": "Goose Sells Land on an Asteroid ☄️🪿",
+ "title_youtube": "Goose Sells Land on an Asteroid ☄️🪿",
+ "description": "Brenda bought property. Read the contract, officer.\n\nFollow or Gerald sells your house next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "space"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "brenda",
+   "line": "Gerald, I paid you forty grand. Where's my land?",
+   "shot": "Brenda holding a deed, Gerald in a tiny realtor blazer",
+   "sfx": "fahh",
+   "keywords": [
+    "forty",
+    "grand."
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Look up.",
+   "shot": "Gerald points at the sky",
+   "keywords": [
+    "up."
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "That's an asteroid.",
+   "shot": "sky: a glowing rock with a SOLD sign on it",
+   "sfx": "whoosh",
+   "keywords": [
+    "asteroid."
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Waterfront. Well, ice-front. Five kilometers of it.",
+   "shot": "Gerald, salesman smile",
+   "keywords": [
+    "ice-front."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "You sold my wife a fucking rock in space?",
+   "shot": "cop storms in",
+   "keywords": [
+    "rock",
+    "space?"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Relax. It's coming to her.",
+   "shot": "Gerald, calm",
+   "keywords": [
+    "coming"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "What do you mean it's coming to her?",
+   "shot": "cop close",
+   "keywords": [
+    "coming"
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 1.0,
+   "shot": "the asteroid gets bigger in the sky, ground shakes",
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "Closing day.",
+   "shot": "Gerald puts on sunglasses",
+   "sfx": "vineboom",
+   "keywords": [
+    "Closing"
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 0.8,
+   "shot": "BOOM: asteroid flattens the cop's house, dust",
+   "sfx": "bang"
+  },
+  {
+   "who": "cop",
+   "line": "It landed on my house!",
+   "shot": "cop in the dust, hat smoking",
+   "keywords": [
+    "my",
+    "house!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Read the contract. Land plus surrounding property.",
+   "shot": "Gerald holds up the deed",
+   "keywords": [
+    "surrounding",
+    "property."
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "Babe... you're surrounding property.",
+   "shot": "Brenda, sheepish, patting the cop's head",
+   "sfx": "core",
+   "keywords": [
+    "you're"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "format": "gerald",
+ "topic": "Gerald refuses to migrate south for winter",
+ "set": "town in snow",
+ "title": "Goose Refuses to Fly South 🥶🪿",
+ "title_youtube": "Goose Refuses to Fly South for Winter 🥶🪿",
+ "description": "Every goose flies south. Gerald found a warmer option.\n\nFollow or Gerald moves in with you.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "winter"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald, it's minus twenty. Why aren't you down south?",
+   "shot": "snowy street, cop shoveling",
+   "sfx": "fahh",
+   "keywords": [
+    "minus",
+    "twenty."
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "I don't fly south. Flying is for broke geese.",
+   "shot": "Gerald in a tiny fur coat",
+   "keywords": [
+    "broke"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Then where the hell do you sleep?",
+   "shot": "cop close",
+   "keywords": [
+    "sleep?"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Somewhere warm.",
+   "shot": "Gerald, vague",
+   "keywords": [
+    "warm."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Where?",
+   "shot": "cop, suspicious",
+   "keywords": [
+    "Where?"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Heated seats. King size. Brenda keeps it at seventy-five.",
+   "shot": "Gerald, cozy face",
+   "sfx": "whoosh",
+   "keywords": [
+    "seventy-five."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "That's my fucking bed!",
+   "shot": "cop drops the shovel",
+   "keywords": [
+    "my",
+    "bed!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Is it though?",
+   "shot": "Gerald",
+   "sfx": "vineboom",
+   "keywords": [
+    "though?"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "Babe, you sleep on the couch now. You know that.",
+   "shot": "Brenda at the window in a robe",
+   "sfx": "amongus",
+   "keywords": [
+    "couch"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Since when?!",
+   "shot": "cop",
+   "keywords": [
+    "when?!"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "Since you said he'd fly south.",
+   "shot": "Brenda",
+   "sfx": "core",
+   "keywords": [
+    "south."
+   ]
+  }
+ ]
+}

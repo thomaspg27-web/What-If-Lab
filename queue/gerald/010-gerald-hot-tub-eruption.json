@@ -1,0 +1,132 @@
+{
+ "format": "gerald",
+ "topic": "Gerald turns an underwater volcano into a hot tub",
+ "set": "ocean",
+ "title": "Goose Found a Free Hot Tub 🌋🪿",
+ "title_youtube": "Goose Found a Free Hot Tub 🌋🪿",
+ "description": "The deepest eruption ever recorded. Gerald calls it a jacuzzi.\n\nFollow or Gerald borrows your bathtub.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "volcano"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald, why is the ocean boiling?",
+   "shot": "boat, steam rising from the water",
+   "sfx": "fahh",
+   "keywords": [
+    "boiling?"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Underwater volcano. Free hot tub.",
+   "shot": "Gerald floating in bubbling water with a drink",
+   "keywords": [
+    "hot",
+    "tub."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "That's a fucking eruption!",
+   "shot": "cop leaning over the boat",
+   "keywords": [
+    "eruption!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "That's a jacuzzi with ambition.",
+   "shot": "Gerald sips",
+   "sfx": "vineboom",
+   "keywords": [
+    "ambition."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Get out before you cook!",
+   "shot": "cop",
+   "keywords": [
+    "cook!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "I'm a goose, not a chicken.",
+   "shot": "Gerald",
+   "keywords": [
+    "chicken."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Who's that next to you?",
+   "shot": "cop squints into the steam",
+   "sfx": "riser",
+   "keywords": [
+    "next"
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "steam clears: Brenda in the water with Gerald, face mask on",
+   "sfx": "amongus"
+  },
+  {
+   "who": "brenda",
+   "line": "Babe, it opens the pores.",
+   "shot": "Brenda, relaxed",
+   "keywords": [
+    "pores."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "You said you were at book club!",
+   "shot": "cop",
+   "keywords": [
+    "book",
+    "club!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "This is book club.",
+   "shot": "Gerald holds up a soggy book",
+   "keywords": [
+    "book",
+    "club."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "What book?",
+   "shot": "cop",
+   "keywords": [
+    "What"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "How to Steal a Cop's Wife. Chapter twelve: the hot tub.",
+   "shot": "close: book cover with Gerald's face",
+   "sfx": "core",
+   "keywords": [
+    "Chapter",
+    "twelve:"
+   ]
+  }
+ ]
+}

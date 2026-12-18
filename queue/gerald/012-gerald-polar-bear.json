@@ -1,0 +1,130 @@
+{
+ "format": "gerald",
+ "topic": "Gerald hides from the cop in the Arctic",
+ "set": "arctic",
+ "title": "Goose Hides in the Arctic 🐻‍❄️🪿",
+ "title_youtube": "Goose Hides From the Cop in the Arctic 🐻‍❄️🪿",
+ "description": "Record heat in the Arctic. Not hot enough for the cop.\n\nFollow or Gerald hides at your place next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "arctic"
+ ],
+ "cast": [
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald! I followed you to the fucking North Pole!",
+   "shot": "ice field, cop in a parka, out of breath",
+   "sfx": "fahh",
+   "keywords": [
+    "North",
+    "Pole!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Officer. How's the wife?",
+   "shot": "Gerald sitting on an iceberg, chill",
+   "keywords": [
+    "wife?"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "You stole my snowmobile!",
+   "shot": "cop points at a snowmobile",
+   "keywords": [
+    "snowmobile!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Borrowed. The Arctic had a record heat wave. I'm here for the tan.",
+   "shot": "Gerald in sunglasses on ice",
+   "sfx": "whoosh",
+   "keywords": [
+    "record",
+    "tan."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "It's minus thirty!",
+   "shot": "cop shivering",
+   "keywords": [
+    "minus",
+    "thirty!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Not to me.",
+   "shot": "Gerald",
+   "keywords": [
+    "me."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Then who's that hugging you?",
+   "shot": "cop squints at a big white shape next to Gerald",
+   "sfx": "riser",
+   "keywords": [
+    "hugging"
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "the white shape turns around: a polar bear in Brenda's wig",
+   "sfx": "amongus"
+  },
+  {
+   "who": "gerald",
+   "line": "That's Brenda's cousin, Linda.",
+   "shot": "Gerald, smiling",
+   "keywords": [
+    "Linda."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "That's a polar bear!",
+   "shot": "cop",
+   "keywords": [
+    "polar",
+    "bear!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Don't be rude. She's single.",
+   "shot": "Gerald",
+   "sfx": "vineboom",
+   "keywords": [
+    "single."
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 0.8,
+   "shot": "the polar bear roars and chases the cop across the ice",
+   "sfx": "whoosh"
+  },
+  {
+   "who": "gerald",
+   "line": "She likes you!",
+   "shot": "Gerald waves",
+   "sfx": "core",
+   "keywords": [
+    "likes"
+   ]
+  }
+ ]
+}

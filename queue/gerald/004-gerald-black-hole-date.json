@@ -1,0 +1,136 @@
+{
+ "format": "gerald",
+ "topic": "Gerald takes Brenda stargazing at the galaxy's black hole",
+ "set": "field at night",
+ "title": "Goose Takes Cop's Wife Stargazing 🔭🪿",
+ "title_youtube": "Goose Takes the Cop's Wife Stargazing 🔭🪿",
+ "description": "Gerald was doing science. The cop was doing something else.\n\nFollow or the cop's telescope finds you.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "space"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "brenda",
+   "line": "Gerald, why did you bring me to a field at 3 AM?",
+   "shot": "dark field, Gerald at a telescope, Brenda in a blanket",
+   "sfx": "fahh",
+   "keywords": [
+    "3",
+    "AM?"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "To show you the center of the galaxy.",
+   "shot": "Gerald, romantic",
+   "keywords": [
+    "galaxy."
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "Aww. What's there?",
+   "shot": "Brenda leans in",
+   "keywords": [
+    "What's"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "A black hole. Four million times heavier than the sun.",
+   "shot": "telescope view: swirling black hole",
+   "sfx": "whoosh",
+   "keywords": [
+    "Four",
+    "million"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "What does it do?",
+   "shot": "Brenda close",
+   "keywords": [
+    "do?"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Eats everything and never calls you back.",
+   "shot": "Gerald, knowing look",
+   "keywords": [
+    "never"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "So, my husband.",
+   "shot": "Brenda deadpan",
+   "sfx": "vineboom",
+   "keywords": [
+    "husband."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Brenda?! It's three in the morning!",
+   "shot": "flashlight blinds them, cop arrives",
+   "sfx": "amongus",
+   "keywords": [
+    "Brenda?!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Relax, officer. Science.",
+   "shot": "Gerald waves a wing",
+   "keywords": [
+    "Science."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "That's my fucking telescope!",
+   "shot": "cop points at it",
+   "keywords": [
+    "my",
+    "telescope!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "And you never once pointed it at the sky.",
+   "shot": "Gerald, smug",
+   "sfx": "riser",
+   "keywords": [
+    "never",
+    "sky."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "...What was I pointing it at?",
+   "shot": "cop, confused",
+   "keywords": [
+    "What"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "The neighbor's bathroom, babe.",
+   "shot": "Brenda, flat",
+   "sfx": "core",
+   "keywords": [
+    "bathroom,"
+   ]
+  }
+ ]
+}

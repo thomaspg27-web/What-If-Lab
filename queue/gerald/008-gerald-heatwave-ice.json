@@ -1,0 +1,127 @@
+{
+ "format": "gerald",
+ "topic": "Gerald buys all the ice before the record heatwave",
+ "set": "store",
+ "title": "Goose Buys All the Ice 🧊🪿",
+ "title_youtube": "Goose Buys All the Ice Before a Heatwave 🧊🪿",
+ "description": "Record El Nino, record heat, one goose with a plan.\n\nFollow or Gerald sells you ice next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "heatwave"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "brenda",
+   "line": "Gerald, why are there three hundred bags of ice on my counter?",
+   "shot": "store register, ice bags piled to the ceiling",
+   "sfx": "fahh",
+   "keywords": [
+    "three",
+    "hundred"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "El Nino, Brenda. Record heat's coming.",
+   "shot": "Gerald peeks over the ice",
+   "keywords": [
+    "record",
+    "heat"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "It's December.",
+   "shot": "Brenda, flat",
+   "keywords": [
+    "December."
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "The ocean doesn't care what month it is.",
+   "shot": "Gerald, wise",
+   "sfx": "whoosh",
+   "keywords": [
+    "ocean"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "That's four hundred dollars.",
+   "shot": "Brenda at the register",
+   "keywords": [
+    "four",
+    "hundred"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Put it on the cop's card.",
+   "shot": "Gerald slides over a credit card",
+   "sfx": "vineboom",
+   "keywords": [
+    "cop's"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "You have my husband's card?",
+   "shot": "Brenda",
+   "keywords": [
+    "husband's"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "I have his PIN, his Netflix, and his side of the bed.",
+   "shot": "Gerald counting on his wings",
+   "keywords": [
+    "bed."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Gerald! Why'd my card just buy four hundred bucks of ice?",
+   "shot": "cop bursts in, phone buzzing",
+   "sfx": "amongus",
+   "keywords": [
+    "ice?"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Business. I'm selling it back to you tomorrow.",
+   "shot": "Gerald, entrepreneur face",
+   "keywords": [
+    "back"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "For how much?",
+   "shot": "cop",
+   "keywords": [
+    "much?"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Eight hundred. Heatwave pricing.",
+   "shot": "Gerald in sunglasses",
+   "sfx": "core",
+   "keywords": [
+    "Eight",
+    "hundred."
+   ]
+  }
+ ]
+}

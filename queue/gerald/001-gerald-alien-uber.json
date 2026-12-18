@@ -1,0 +1,135 @@
+{
+ "format": "gerald",
+ "topic": "Gerald's ride home is a UFO",
+ "set": "town at night",
+ "title": "Goose Calls an Uber 🛸🪿",
+ "title_youtube": "Goose Calls an Uber and It's a UFO 🛸🪿",
+ "description": "Gerald's ride showed up. The cop was not ready.\n\nFollow or Gerald's dad comes for you next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "aliens"
+ ],
+ "cast": [
+  "alien_dad",
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald. Why the fuck is there a spaceship in my driveway?",
+   "shot": "wide: flying saucer hovering over the cop's house, cop in his robe",
+   "sfx": "fahh",
+   "keywords": [
+    "spaceship"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Relax. That's my Uber.",
+   "shot": "close: Gerald scrolling a tiny phone",
+   "keywords": [
+    "Uber."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Your Uber is a UFO?",
+   "shot": "cop close, flashlight shaking",
+   "keywords": [
+    "UFO?"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Surge pricing. You take what you get.",
+   "shot": "Gerald shrugs",
+   "keywords": [
+    "Surge"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Then why is it beaming up my golf cart?",
+   "shot": "green beam lifting the golf cart",
+   "sfx": "whoosh",
+   "keywords": [
+    "golf",
+    "cart?"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Luggage.",
+   "shot": "Gerald, deadpan",
+   "sfx": "vineboom",
+   "keywords": [
+    "Luggage."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Luggage for what?",
+   "shot": "cop close",
+   "keywords": [
+    "what?"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "For Mars, babe. Gerald's taking me to Mars.",
+   "shot": "Brenda floating up in the beam with a suitcase",
+   "sfx": "amongus",
+   "keywords": [
+    "Mars,"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Brenda?!",
+   "shot": "cop shocked, flashlight drops",
+   "keywords": [
+    "Brenda?!"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "They don't have extradition.",
+   "shot": "Brenda waves from the beam",
+   "keywords": [
+    "extradition."
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 1.1,
+   "shot": "the saucer door slides open, smoke, a GIANT goose silhouette",
+   "sfx": "riser"
+  },
+  {
+   "who": "alien_dad",
+   "line": "Gerald. You said you'd be home by Christmas.",
+   "shot": "giant alien goose in the doorway, glowing eyes",
+   "sfx": "core",
+   "keywords": [
+    "Christmas."
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "...Hi, Dad.",
+   "shot": "Gerald close, busted",
+   "sfx": "vineboom",
+   "keywords": [
+    "Dad."
+   ]
+  }
+ ],
+ "extra_voices": {
+  "alien_dad": "deep, slow, booming older man (judge voice pitched down works)"
+ }
+}
