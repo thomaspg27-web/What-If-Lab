@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-18T09:20:21Z",
+  "updated": "2026-12-18T13:31:43Z",
   "run": {
-    "id": "20261218-091829",
+    "id": "20261218-132943",
     "mode": "trends scan (no video)",
-    "started": "2026-12-18T09:18:29Z",
+    "started": "2026-12-18T13:29:43Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-18T09:18:29Z",
-        "seconds": 10.2
+        "started": "2026-12-18T13:29:43Z",
+        "seconds": 2.2
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-18T09:18:39Z",
+        "started": "2026-12-18T13:29:45Z",
         "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-18T09:18:39Z",
-        "seconds": 102.0
+        "started": "2026-12-18T13:29:45Z",
+        "seconds": 118.0
       }
     ],
-    "ended": "2026-12-18T09:20:21Z",
-    "seconds": 112,
+    "ended": "2026-12-18T13:31:43Z",
+    "seconds": 120,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 68
+      "done": 71
     },
     "video": {
       "name": "Video Dev",
@@ -370,6 +370,17 @@
       "title": "",
       "seconds": 112,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261218-132943",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-18T13:29:43Z",
+      "ended": "2026-12-18T13:31:43Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 120,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -384,18 +395,6 @@
     "score": 100
   },
   "news": [
-    {
-      "title": "M5.1 earthquake, 238 km W of Adak, Alaska",
-      "score": 28.4,
-      "region": "Alaska",
-      "sources": [
-        "USGS"
-      ],
-      "lat": 51.6345,
-      "lon": 179.9356,
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg",
-      "kind": "monitor"
-    },
     {
       "title": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
       "score": 24,
@@ -418,6 +417,19 @@
       "lat": 20,
       "lon": -156,
       "link": "https://www.sciencedaily.com/releases/2026/11/261123005336.htm",
+      "kind": "news site"
+    },
+    {
+      "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+      "score": 22,
+      "region": "China",
+      "sources": [
+        "Guardian Environment",
+        "Guardian World"
+      ],
+      "lat": 35,
+      "lon": 104,
+      "link": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
       "kind": "news site"
     },
     {
@@ -518,16 +530,16 @@
       "kind": "news site"
     },
     {
-      "title": "Chile Tornado: Dozens of Homes Damaged as Severe Tornado Injures 3 in Puerto Montt | WION Originals",
+      "title": "2026 will be UK's hottest year on record",
       "score": 14,
-      "region": "Chile",
+      "region": "UK",
       "sources": [
-        "WION"
+        "BBC Science"
       ],
-      "lat": -33,
-      "lon": -71,
-      "link": "https://www.youtube.com/watch?v=2g_LI4GFuEQ",
-      "kind": "news channel"
+      "lat": 54,
+      "lon": -2,
+      "link": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
+      "kind": "news site"
     }
   ],
   "news_sources": {
@@ -550,7 +562,7 @@
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
-    "USGS": 112,
+    "USGS": 113,
     "NASA EONET": 10,
     "NOAA SWPC": 9
   },

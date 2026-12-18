@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "In November 1978, geodetic surveys of Djibouti’s Asal-Ghoubbet Rift measured the crust stretching by as much as 2.4 meters in a single week as the African and Arabian plates pulled apart on dry land.",
+   "source": "https://www.sciencedirect.com/science/chapter/bookseries/abs/pii/B978044441953850013X",
+   "added": "2026-12-18",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "Nearly three kilometers of prehistoric rock engravings at Abourma in northern Djibouti depict giraffes, ostriches, and antelopes that no longer live in the desert, carved as long as 7,000 years ago.",
+   "source": "https://www.franceinfo.fr/culture/patrimoine/archeologie/girafes-autruches-oryx-a-djibouti-le-desert-cache-des-gravures-prehistoriques-insoupconnees_4729263.html",
+   "added": "2026-12-18",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

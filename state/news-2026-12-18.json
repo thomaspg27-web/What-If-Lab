@@ -1,23 +1,6 @@
 {
  "board": [
   {
-   "title": "M5.1 earthquake, 238 km W of Adak, Alaska",
-   "text": "tsunami alert",
-   "source": "USGS",
-   "kind": "monitor",
-   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg",
-   "lat": 51.6345,
-   "lon": 179.9356,
-   "when": "2026-12-11T13:20:00.264000+00:00",
-   "boost": 8.399999999999999,
-   "score": 28.4,
-   "avoid": [],
-   "region": "Alaska",
-   "sources": [
-    "USGS"
-   ]
-  },
-  {
    "title": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
    "text": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are generally considered unfavorable for magma formation.",
    "source": "ScienceDaily Earth",
@@ -45,6 +28,23 @@
    "lon": -156,
    "sources": [
     "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+   "text": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people  A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit.  The National Weather Service issued 10 severe thunderstorm warnings and 11 tornado warnings across Florida on Monday, mainly",
+   "source": "Guardian World",
+   "kind": "news site",
+   "link": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+   "when": "Fri, 18 Dec 2026 11:17:06 GMT",
+   "score": 22,
+   "avoid": [],
+   "region": "China",
+   "lat": 35,
+   "lon": 104,
+   "sources": [
+    "Guardian Environment",
+    "Guardian World"
    ]
   },
   {
@@ -172,22 +172,6 @@
    "region": "",
    "sources": [
     "Phys.org Earth"
-   ]
-  },
-  {
-   "title": "Chile Tornado: Dozens of Homes Damaged as Severe Tornado Injures 3 in Puerto Montt | WION Originals",
-   "text": "Chile Tornado: Dozens of Homes Damaged as Severe Tornado Injures 3 in Puerto Montt | WION Originals \n    \n    \n    A tornado struck southern Puerto Montt in Chile, damaging dozens of homes and injuring three people, prompting authorities to declare a red alert. The EF-0 tornado, preliminarily classified by Chile's meteorological agency, brought winds of 105\u2013137 km/h (65\u201385 mph). Two homes were des",
-   "source": "WION",
-   "kind": "news channel",
-   "link": "https://www.youtube.com/watch?v=2g_LI4GFuEQ",
-   "when": "2026-12-18T08:17:31+00:00",
-   "score": 14,
-   "avoid": [],
-   "region": "Chile",
-   "lat": -33,
-   "lon": -71,
-   "sources": [
-    "WION"
    ]
   },
   {
@@ -401,6 +385,23 @@
    "sources": [
     "Phys.org Earth"
    ]
+  },
+  {
+   "title": "M5.0 earthquake, south of Africa",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rk",
+   "lat": -52.726,
+   "lon": 25.7779,
+   "when": "2026-12-17T08:18:47.039000+00:00",
+   "boost": 2.0,
+   "score": 12.0,
+   "avoid": [],
+   "region": "Africa",
+   "sources": [
+    "USGS"
+   ]
   }
  ],
  "counts": {
@@ -423,7 +424,7 @@
   "ScienceDaily Earth": 25,
   "Phys.org Earth": 25,
   "GDACS alerts": 25,
-  "USGS": 112,
+  "USGS": 113,
   "NASA EONET": 10,
   "NOAA SWPC": 9
  }

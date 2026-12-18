@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Denmark is home to Bakken, which opened in 1583 and is recognized by Guinness World Records as the world's oldest operating amusement park.",
+   "source": "https://www.guinnessworldrecords.com/world-records/oldest-amusement-park-in-operation",
+   "added": "2026-12-18",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "The cliffs of Stevns Klint in Denmark preserve exceptional evidence of the Chicxulub meteorite impact about 65 million years ago that scientists widely believe ended the age of the dinosaurs.",
+   "source": "https://whc.unesco.org/en/list/1416/",
+   "added": "2026-12-18",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [
