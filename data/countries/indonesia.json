@@ -38,6 +38,25 @@
     "USGS"
    ],
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhj"
+  },
+  {
+   "title": "Green earthquake (Magnitude 5.9M, Depth:104.467km) in Indonesia 18/12/2026 07:06 UTC, 510 thousand in MMI IV.",
+   "date": "2026-12-18",
+   "score": 18,
+   "sources": [
+    "GDACS alerts",
+    "USGS"
+   ],
+   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583169"
+  },
+  {
+   "title": "M5.9 earthquake, 76 km SSW of Ende, Indonesia",
+   "date": "2026-12-18",
+   "score": 15.6,
+   "sources": [
+    "USGS"
+   ],
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx"
   }
  ],
  "videos": [],

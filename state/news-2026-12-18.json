@@ -79,15 +79,17 @@
    ]
   },
   {
-   "title": "Green earthquake (Magnitude 5.7M, Depth:146km) in Rat Islands, Aleutian Islands 16/12/2026 21:13 UTC, [unknown].",
-   "text": "On 12/16/2026 9:13:03 PM, an earthquake occurred in Rat Islands, Aleutian Islands potentially affecting [unknown]. The earthquake had Magnitude 5.7M, Depth:146km.",
+   "title": "Green earthquake (Magnitude 5.9M, Depth:104.467km) in Indonesia 18/12/2026 07:06 UTC, 510 thousand in MMI IV.",
+   "text": "On 12/18/2026 7:06:48 AM, an earthquake occurred in Indonesia potentially affecting 510 thousand in MMI IV. The earthquake had Magnitude 5.9M, Depth:104.467km.",
    "source": "GDACS alerts",
    "kind": "monitor",
-   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582943",
-   "when": "Wed, 16 Dec 2026 21:19:55 GMT",
+   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583169",
+   "when": "Fri, 18 Dec 2026 07:26:33 GMT",
    "score": 18,
    "avoid": [],
-   "region": "",
+   "region": "Indonesia",
+   "lat": -2,
+   "lon": 118,
    "sources": [
     "GDACS alerts",
     "USGS"
@@ -107,6 +109,23 @@
    "lon": 0,
    "sources": [
     "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "M5.9 earthquake, 76 km SSW of Ende, Indonesia",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
+   "lat": -9.4871,
+   "lon": 121.3981,
+   "when": "2026-12-18T07:06:48.168000+00:00",
+   "boost": 5.600000000000001,
+   "score": 15.6,
+   "avoid": [],
+   "region": "Indonesia",
+   "sources": [
+    "USGS"
    ]
   },
   {
@@ -153,6 +172,22 @@
    "region": "",
    "sources": [
     "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "Chile Tornado: Dozens of Homes Damaged as Severe Tornado Injures 3 in Puerto Montt | WION Originals",
+   "text": "Chile Tornado: Dozens of Homes Damaged as Severe Tornado Injures 3 in Puerto Montt | WION Originals \n    \n    \n    A tornado struck southern Puerto Montt in Chile, damaging dozens of homes and injuring three people, prompting authorities to declare a red alert. The EF-0 tornado, preliminarily classified by Chile's meteorological agency, brought winds of 105\u2013137 km/h (65\u201385 mph). Two homes were des",
+   "source": "WION",
+   "kind": "news channel",
+   "link": "https://www.youtube.com/watch?v=2g_LI4GFuEQ",
+   "when": "2026-12-18T08:17:31+00:00",
+   "score": 14,
+   "avoid": [],
+   "region": "Chile",
+   "lat": -33,
+   "lon": -71,
+   "sources": [
+    "WION"
    ]
   },
   {
@@ -248,6 +283,23 @@
    "region": "",
    "sources": [
     "USGS"
+   ]
+  },
+  {
+   "title": "Tropical Cyclone Yani (Severe Storms)",
+   "text": "Severe Storms",
+   "source": "NASA EONET",
+   "kind": "monitor",
+   "link": "https://www.metoc.navy.mil/jtwc/products/sh0727.tcw",
+   "lon": -165.7,
+   "lat": -10.5,
+   "when": "2026-12-16T18:00:00Z",
+   "boost": 3,
+   "score": 13,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "NASA EONET"
    ]
   },
   {
@@ -349,54 +401,6 @@
    "sources": [
     "Phys.org Earth"
    ]
-  },
-  {
-   "title": "Ready to move, but to where? Flood-weary coastal residents face few options",
-   "text": "As sea levels rise and coastal flooding worsens, residents in flood-prone areas on the East Coast say they would consider moving. But a study in Risk Analysis, \"Understanding Coastal Relocation: Linking Survey-Based Preferences and Place-Based Conditions,\" finds that affordable housing options and buyout programs that would make relocating possible are often limited in their communities. The study",
-   "source": "Phys.org Earth",
-   "kind": "news site",
-   "link": "https://phys.org/news/2026-12-ready-weary-coastal-residents-options.html",
-   "when": "Thu, 17 Dec 2026 09:00:01 EST",
-   "score": 12,
-   "avoid": [],
-   "region": "",
-   "sources": [
-    "Phys.org Earth"
-   ]
-  },
-  {
-   "title": "M5.0 earthquake, south of Africa",
-   "text": "",
-   "source": "USGS",
-   "kind": "monitor",
-   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rk",
-   "lat": -52.726,
-   "lon": 25.7779,
-   "when": "2026-12-17T08:18:47.039000+00:00",
-   "boost": 2.0,
-   "score": 12.0,
-   "avoid": [],
-   "region": "Africa",
-   "sources": [
-    "USGS"
-   ]
-  },
-  {
-   "title": "M5.0 earthquake, 150 km ENE of Santa Cruz das Flores, Portugal",
-   "text": "",
-   "source": "USGS",
-   "kind": "monitor",
-   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6h6",
-   "lat": 40.0722,
-   "lon": -29.559,
-   "when": "2026-12-16T04:53:17.389000+00:00",
-   "boost": 2.0,
-   "score": 12.0,
-   "avoid": [],
-   "region": "",
-   "sources": [
-    "USGS"
-   ]
   }
  ],
  "counts": {
@@ -408,7 +412,7 @@
   "ABC News Australia": 15,
   "NBC News": 15,
   "CBS News": 15,
-  "BBC World": 25,
+  "BBC World": 22,
   "BBC Science": 25,
   "Al Jazeera": 25,
   "NPR World": 10,
@@ -419,8 +423,8 @@
   "ScienceDaily Earth": 25,
   "Phys.org Earth": 25,
   "GDACS alerts": 25,
-  "USGS": 111,
-  "NASA EONET": "failed: HTTPSConnectionPool(host='eonet.gsfc.nasa.gov', port=443): R",
+  "USGS": 112,
+  "NASA EONET": 10,
   "NOAA SWPC": 9
  }
 }

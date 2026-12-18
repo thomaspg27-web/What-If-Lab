@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-18T05:16:44Z",
+  "updated": "2026-12-18T09:20:21Z",
   "run": {
-    "id": "20261218-051516",
+    "id": "20261218-091829",
     "mode": "trends scan (no video)",
-    "started": "2026-12-18T05:15:16Z",
+    "started": "2026-12-18T09:18:29Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-18T05:15:16Z",
-        "seconds": 20.4
+        "started": "2026-12-18T09:18:29Z",
+        "seconds": 10.2
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-18T05:15:37Z",
+        "started": "2026-12-18T09:18:39Z",
         "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-18T05:15:37Z",
-        "seconds": 66.9
+        "started": "2026-12-18T09:18:39Z",
+        "seconds": 102.0
       }
     ],
-    "ended": "2026-12-18T05:16:44Z",
-    "seconds": 87,
+    "ended": "2026-12-18T09:20:21Z",
+    "seconds": 112,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 65
+      "done": 68
     },
     "video": {
       "name": "Video Dev",
@@ -359,6 +359,17 @@
       "title": "",
       "seconds": 87,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261218-091829",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-18T09:18:29Z",
+      "ended": "2026-12-18T09:20:21Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 112,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -434,16 +445,16 @@
       "kind": "monitor"
     },
     {
-      "title": "Green earthquake (Magnitude 5.7M, Depth:146km) in Rat Islands, Aleutian Islands 16/12/2026 21:13 UTC, [unknown].",
+      "title": "Green earthquake (Magnitude 5.9M, Depth:104.467km) in Indonesia 18/12/2026 07:06 UTC, 510 thousand in MMI IV.",
       "score": 18,
-      "region": "",
+      "region": "Indonesia",
       "sources": [
         "GDACS alerts",
         "USGS"
       ],
-      "lat": null,
-      "lon": null,
-      "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582943",
+      "lat": -2,
+      "lon": 118,
+      "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583169",
       "kind": "monitor"
     },
     {
@@ -457,6 +468,18 @@
       "lon": 0,
       "link": "https://www.sciencedaily.com/releases/2026/11/261123005350.htm",
       "kind": "news site"
+    },
+    {
+      "title": "M5.9 earthquake, 76 km SSW of Ende, Indonesia",
+      "score": 15.6,
+      "region": "Indonesia",
+      "sources": [
+        "USGS"
+      ],
+      "lat": -9.4871,
+      "lon": 121.3981,
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
+      "kind": "monitor"
     },
     {
       "title": "Antarctica\u2019s ice cliffs are collapsing faster than expected, but there\u2019s a twist",
@@ -495,28 +518,16 @@
       "kind": "news site"
     },
     {
-      "title": "2026 will be UK's hottest year on record",
+      "title": "Chile Tornado: Dozens of Homes Damaged as Severe Tornado Injures 3 in Puerto Montt | WION Originals",
       "score": 14,
-      "region": "UK",
+      "region": "Chile",
       "sources": [
-        "BBC Science"
+        "WION"
       ],
-      "lat": 54,
-      "lon": -2,
-      "link": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
-      "kind": "news site"
-    },
-    {
-      "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
-      "score": 14,
-      "region": "",
-      "sources": [
-        "ScienceDaily Earth"
-      ],
-      "lat": null,
-      "lon": null,
-      "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
-      "kind": "news site"
+      "lat": -33,
+      "lon": -71,
+      "link": "https://www.youtube.com/watch?v=2g_LI4GFuEQ",
+      "kind": "news channel"
     }
   ],
   "news_sources": {
@@ -528,7 +539,7 @@
     "ABC News Australia": 15,
     "NBC News": 15,
     "CBS News": 15,
-    "BBC World": 25,
+    "BBC World": 22,
     "BBC Science": 25,
     "Al Jazeera": 25,
     "NPR World": 10,
@@ -539,8 +550,8 @@
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
-    "USGS": 111,
-    "NASA EONET": "failed: HTTPSConnectionPool(host='eonet.gsfc.nasa.gov', port=443): R",
+    "USGS": 112,
+    "NASA EONET": 10,
     "NOAA SWPC": 9
   },
   "social": {
