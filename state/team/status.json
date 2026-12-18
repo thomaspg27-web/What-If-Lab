@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-18T17:09:20Z",
+  "updated": "2026-12-18T21:08:21Z",
   "run": {
-    "id": "20261218-170741",
+    "id": "20261218-210652",
     "mode": "trends scan (no video)",
-    "started": "2026-12-18T17:07:41Z",
+    "started": "2026-12-18T21:06:52Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-18T17:07:41Z",
-        "seconds": 7.1
+        "started": "2026-12-18T21:06:52Z",
+        "seconds": 5.2
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-18T17:07:48Z",
+        "started": "2026-12-18T21:06:58Z",
         "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-18T17:07:48Z",
-        "seconds": 92.2
+        "started": "2026-12-18T21:06:58Z",
+        "seconds": 83.7
       }
     ],
-    "ended": "2026-12-18T17:09:20Z",
-    "seconds": 100,
+    "ended": "2026-12-18T21:08:21Z",
+    "seconds": 89,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 74
+      "done": 77
     },
     "video": {
       "name": "Video Dev",
@@ -392,6 +392,17 @@
       "title": "",
       "seconds": 100,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261218-210652",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-18T21:06:52Z",
+      "ended": "2026-12-18T21:08:21Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 89,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -440,6 +451,18 @@
       "lat": 20,
       "lon": -156,
       "link": "https://www.sciencedaily.com/releases/2026/11/261123005336.htm",
+      "kind": "news site"
+    },
+    {
+      "title": "Report assesses wind damage from Hurricane Ian's landfall in Florida",
+      "score": 23,
+      "region": "Florida",
+      "sources": [
+        "Phys.org Earth"
+      ],
+      "lat": 28,
+      "lon": -82,
+      "link": "https://phys.org/news/2026-12-hurricane-ian-landfall-florida.html",
       "kind": "news site"
     },
     {
@@ -492,16 +515,16 @@
       "kind": "monitor"
     },
     {
-      "title": "Green earthquake (Magnitude 5.9M, Depth:104.467km) in Indonesia 18/12/2026 07:06 UTC, 510 thousand in MMI IV.",
+      "title": "Green earthquake (Magnitude 5.5M, Depth:10km) in Central Mid-Atlantic Ridge 18/12/2026 19:42 UTC, [unknown].",
       "score": 18,
-      "region": "Indonesia",
+      "region": "Atlantic",
       "sources": [
         "GDACS alerts",
         "USGS"
       ],
-      "lat": -2,
-      "lon": 118,
-      "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583169",
+      "lat": 20,
+      "lon": -40,
+      "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583247",
       "kind": "monitor"
     },
     {
@@ -517,6 +540,18 @@
       "kind": "news site"
     },
     {
+      "title": "Security camera footage offers a new way to measure earthquakes and improve models",
+      "score": 16,
+      "region": "Japan",
+      "sources": [
+        "Phys.org Earth"
+      ],
+      "lat": 36,
+      "lon": 138,
+      "link": "https://phys.org/news/2026-12-camera-footage-earthquakes.html",
+      "kind": "news site"
+    },
+    {
       "title": "M5.9 earthquake, 76 km SSW of Ende, Indonesia",
       "score": 15.6,
       "region": "Indonesia",
@@ -527,30 +562,6 @@
       "lon": 121.3981,
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
       "kind": "monitor"
-    },
-    {
-      "title": "Antarctica\u2019s ice cliffs are collapsing faster than expected, but there\u2019s a twist",
-      "score": 15,
-      "region": "Antarctica",
-      "sources": [
-        "ScienceDaily Earth"
-      ],
-      "lat": -80,
-      "lon": 0,
-      "link": "https://www.sciencedaily.com/releases/2026/11/261117033925.htm",
-      "kind": "news site"
-    },
-    {
-      "title": "Study links a La Ni\u00f1a-like Pacific Ocean trend to western wildfire growth",
-      "score": 15,
-      "region": "Pacific",
-      "sources": [
-        "Phys.org Earth"
-      ],
-      "lat": 0,
-      "lon": -160,
-      "link": "https://phys.org/news/2026-12-links-la-nia-pacific-ocean.html",
-      "kind": "news site"
     }
   ],
   "news_sources": {
@@ -573,8 +584,8 @@
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
-    "USGS": 110,
-    "NASA EONET": 10,
+    "USGS": 113,
+    "NASA EONET": 12,
     "NOAA SWPC": 11
   },
   "social": {

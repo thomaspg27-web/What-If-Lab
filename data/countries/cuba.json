@@ -27,7 +27,17 @@
    "used_in": []
   }
  ],
- "news": [],
+ "news": [
+  {
+   "title": "Report assesses wind damage from Hurricane Ian's landfall in Florida",
+   "date": "2026-12-18",
+   "score": 23,
+   "sources": [
+    "Phys.org Earth"
+   ],
+   "link": "https://phys.org/news/2026-12-hurricane-ian-landfall-florida.html"
+  }
+ ],
  "videos": [],
  "idea_title": "A Bird Smaller Than Your Thumb"
 }

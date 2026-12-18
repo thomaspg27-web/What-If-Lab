@@ -48,6 +48,22 @@
    ]
   },
   {
+   "title": "Report assesses wind damage from Hurricane Ian's landfall in Florida",
+   "text": "When Hurricane Ian tore through southwest Florida on Sept. 28, 2022, it flooded homes, pulverized roadways and toppled trees in the coastal cities of Naples, Fort Myers and Cape Coral, along with inland towns near Orlando. The deadliest storm to strike the state since 1935, Ian had already flooded western Cuba, Jamaica and the Cayman Islands, and would extend its reach to eastern North Carolina, k",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-hurricane-ian-landfall-florida.html",
+   "when": "Fri, 18 Dec 2026 14:20:04 EST",
+   "score": 23,
+   "avoid": [],
+   "region": "Florida",
+   "lat": 28,
+   "lon": -82,
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
    "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
    "text": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people  A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit.  The National Weather Service issued 10 severe thunderstorm warnings and 11 tornado warnings across Florida on Monday, mainly",
    "source": "Guardian World",
@@ -110,17 +126,17 @@
    ]
   },
   {
-   "title": "Green earthquake (Magnitude 5.9M, Depth:104.467km) in Indonesia 18/12/2026 07:06 UTC, 510 thousand in MMI IV.",
-   "text": "On 12/18/2026 7:06:48 AM, an earthquake occurred in Indonesia potentially affecting 510 thousand in MMI IV. The earthquake had Magnitude 5.9M, Depth:104.467km.",
+   "title": "Green earthquake (Magnitude 5.5M, Depth:10km) in Central Mid-Atlantic Ridge 18/12/2026 19:42 UTC, [unknown].",
+   "text": "On 12/18/2026 7:42:55 PM, an earthquake occurred in Central Mid-Atlantic Ridge potentially affecting [unknown]. The earthquake had Magnitude 5.5M, Depth:10km.",
    "source": "GDACS alerts",
    "kind": "monitor",
-   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583169",
-   "when": "Fri, 18 Dec 2026 07:26:33 GMT",
+   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583247",
+   "when": "Fri, 18 Dec 2026 20:04:55 GMT",
    "score": 18,
    "avoid": [],
-   "region": "Indonesia",
-   "lat": -2,
-   "lon": 118,
+   "region": "Atlantic",
+   "lat": 20,
+   "lon": -40,
    "sources": [
     "GDACS alerts",
     "USGS"
@@ -140,6 +156,22 @@
    "lon": 0,
    "sources": [
     "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Security camera footage offers a new way to measure earthquakes and improve models",
+   "text": "A devastating earthquake earlier this year in southwestern Japan provided a rare opportunity to study these natural disasters in a new way. Closed-circuit television (CCTV) cameras happened to capture faults in the ground rupturing in real time, only the second time this is known to have been recorded.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-camera-footage-earthquakes.html",
+   "when": "Fri, 18 Dec 2026 13:00:02 EST",
+   "score": 16,
+   "avoid": [],
+   "region": "Japan",
+   "lat": 36,
+   "lon": 138,
+   "sources": [
+    "Phys.org Earth"
    ]
   },
   {
@@ -173,36 +205,6 @@
    "lon": 0,
    "sources": [
     "ScienceDaily Earth"
-   ]
-  },
-  {
-   "title": "Study links a La Ni\u00f1a-like Pacific Ocean trend to western wildfire growth",
-   "text": "Since the early 1980s, the western tropical Pacific Ocean has warmed while the eastern tropical Pacific has cooled. In that same period, the area burned annually by wildfire in the western United States has increased by more than 300%\u2014and this is not a coincidence. Much of that wildfire expansion appears to be driven by hot, dry conditions associated with weather patterns that have probable links ",
-   "source": "Phys.org Earth",
-   "kind": "news site",
-   "link": "https://phys.org/news/2026-12-links-la-nia-pacific-ocean.html",
-   "when": "Thu, 17 Dec 2026 13:20:02 EST",
-   "score": 15,
-   "avoid": [],
-   "region": "Pacific",
-   "lat": 0,
-   "lon": -160,
-   "sources": [
-    "Phys.org Earth"
-   ]
-  },
-  {
-   "title": "Weather systems increase heat release from the ocean to the atmosphere worldwide",
-   "text": "Heat exchange between the ocean and atmosphere is a key process that regulates the Earth's climate. Areas where warm and cold currents converge are known for particularly strong heat exchange owing to large amounts of heat released from the ocean surface into the atmosphere. High- and low-pressure systems, such as cyclones and anticyclones, frequently pass through these regions and drive daily wea",
-   "source": "Phys.org Earth",
-   "kind": "news site",
-   "link": "https://phys.org/news/2026-12-weather-ocean-atmosphere-worldwide.html",
-   "when": "Thu, 17 Dec 2026 11:20:06 EST",
-   "score": 15,
-   "avoid": [],
-   "region": "",
-   "sources": [
-    "Phys.org Earth"
    ]
   },
   {
@@ -422,8 +424,8 @@
   "ScienceDaily Earth": 25,
   "Phys.org Earth": 25,
   "GDACS alerts": 25,
-  "USGS": 110,
-  "NASA EONET": 10,
+  "USGS": 113,
+  "NASA EONET": 12,
   "NOAA SWPC": 11
  }
 }

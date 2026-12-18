@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "El Salvador’s Izalco volcano began growing in 1770 and erupted so often for nearly two centuries that ships used its nighttime glow as a beacon, earning it the name Lighthouse of the Pacific.",
+   "source": "https://volcano.si.edu/volcano.cfm?vn=343030",
+   "added": "2026-12-18",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "On El Salvador’s Pacific coast, the Los Cóbanos wetland complex contains the only coral-reef formation between Mexico and Costa Rica.",
+   "source": "https://rsis.ramsar.org/ris/2419",
+   "added": "2026-12-18",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

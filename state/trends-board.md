@@ -1,4 +1,4 @@
-# Trends board 2026-12-18 17:07 UTC
+# Trends board 2026-12-18 21:06 UTC
 
 Read by the daily script task and the Trend Scout. Higher score = bigger effect on the planet.
 
@@ -6,16 +6,16 @@ NEWS DESK (scored for Earth impact):
 1. (36.4) M7.1 earthquake, East of Hokkaido, Japan [Japan] - USGS
 2. (24) Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench - ScienceDaily Earth
 3. (24) Earth's core may be leaking a 4.5-billion-year-old secret [Hawaii] - ScienceDaily Earth
-4. (22) Record rainfall in Florida and snowfall in China after earthquake cause chaos [China] - Guardian Environment, Guardian World
-5. (20) Water crisis in Namibia: Dwindling dams and El Nino push toward stricter rationing • FRANCE 24 - France 24 English
-6. (20) Strong hurricanes are decaying faster after landfall while weaker storms linger longer [Texas] - Phys.org Earth
-7. (20) Space weather watch: Geomagnetic Storm Category G1 Predicted - NOAA SWPC
-8. (18) Green earthquake (Magnitude 5.9M, Depth:104.467km) in Indonesia 18/12/2026 07:06 UTC, 510 thousand in MMI IV. [Indonesia] - GDACS alerts, USGS
-9. (17) Earth's next ice age may have already begun. Global warming stopped it [Arctic] - ScienceDaily Earth
-10. (15.6) M5.9 earthquake, 76 km SSW of Ende, Indonesia [Indonesia] - USGS
-11. (15) Antarctica’s ice cliffs are collapsing faster than expected, but there’s a twist [Antarctica] - ScienceDaily Earth
-12. (15) Study links a La Niña-like Pacific Ocean trend to western wildfire growth [Pacific] - Phys.org Earth
-13. (15) Weather systems increase heat release from the ocean to the atmosphere worldwide - Phys.org Earth
+4. (23) Report assesses wind damage from Hurricane Ian's landfall in Florida [Florida] - Phys.org Earth
+5. (22) Record rainfall in Florida and snowfall in China after earthquake cause chaos [China] - Guardian Environment, Guardian World
+6. (20) Water crisis in Namibia: Dwindling dams and El Nino push toward stricter rationing • FRANCE 24 - France 24 English
+7. (20) Strong hurricanes are decaying faster after landfall while weaker storms linger longer [Texas] - Phys.org Earth
+8. (20) Space weather watch: Geomagnetic Storm Category G1 Predicted - NOAA SWPC
+9. (18) Green earthquake (Magnitude 5.5M, Depth:10km) in Central Mid-Atlantic Ridge 18/12/2026 19:42 UTC, [unknown]. [Atlantic] - GDACS alerts, USGS
+10. (17) Earth's next ice age may have already begun. Global warming stopped it [Arctic] - ScienceDaily Earth
+11. (16) Security camera footage offers a new way to measure earthquakes and improve models [Japan] - Phys.org Earth
+12. (15.6) M5.9 earthquake, 76 km SSW of Ende, Indonesia [Indonesia] - USGS
+13. (15) Antarctica’s ice cliffs are collapsing faster than expected, but there’s a twist [Antarctica] - ScienceDaily Earth
 14. (14) 2026 will be UK's hottest year on record [UK] - BBC Science
 15. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
 16. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth

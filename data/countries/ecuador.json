@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Ecuador’s Galápagos penguin is the only penguin species on Earth that lives in the Northern Hemisphere.",
+   "source": "https://www.galapagos.org/about_galapagos/biodiversity/",
+   "added": "2026-12-18",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "The first two properties ever inscribed on the UNESCO World Heritage List are both in Ecuador: the City of Quito and the Galápagos Islands, designated in 1978.",
+   "source": "https://whc.unesco.org/en/events/1468/",
+   "added": "2026-12-18",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [
