@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "The boundary between Earth’s crust and mantle, called the Mohorovičić discontinuity, was discovered by Croatian geophysicist Andrija Mohorovičić from seismograms of a 1909 earthquake near Zagreb.",
+   "source": "https://www.britannica.com/biography/Andrija-Mohorovicic",
+   "added": "2026-12-18",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "In 1377, Dubrovnik enacted the world’s first quarantine law, requiring people arriving from plague-stricken places to wait in isolation before entering the city.",
+   "source": "https://www.britannica.com/today-in-history/July-27-When-and-Where-the-Worlds-First-Quarantine-Began",
+   "added": "2026-12-18",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

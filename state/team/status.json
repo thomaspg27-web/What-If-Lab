@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-17T21:12:09Z",
+  "updated": "2026-12-18T01:37:33Z",
   "run": {
-    "id": "20261217-211021",
+    "id": "20261218-013335",
     "mode": "trends scan (no video)",
-    "started": "2026-12-17T21:10:21Z",
+    "started": "2026-12-18T01:33:35Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-17T21:10:21Z",
-        "seconds": 3.9
+        "started": "2026-12-18T01:33:35Z",
+        "seconds": 6.0
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-17T21:10:25Z",
-        "seconds": 0.0
+        "started": "2026-12-18T01:33:41Z",
+        "seconds": 108.8
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-17T21:10:25Z",
-        "seconds": 104.3
+        "started": "2026-12-18T01:35:30Z",
+        "seconds": 122.6
       }
     ],
-    "ended": "2026-12-17T21:12:09Z",
-    "seconds": 108,
+    "ended": "2026-12-18T01:37:33Z",
+    "seconds": 238,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 59
+      "done": 62
     },
     "video": {
       "name": "Video Dev",
@@ -337,6 +337,17 @@
       "title": "",
       "seconds": 108,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261218-013335",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-18T01:33:35Z",
+      "ended": "2026-12-18T01:37:33Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 238,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -388,16 +399,16 @@
       "kind": "news site"
     },
     {
-      "title": "Volcanic eruption is on going for Kanlaon in Philippines",
-      "score": 24,
-      "region": "Philippines",
+      "title": "Strong hurricanes are decaying faster after landfall while weaker storms linger longer",
+      "score": 20,
+      "region": "Texas",
       "sources": [
-        "GDACS alerts"
+        "Phys.org Earth"
       ],
-      "lat": 13,
-      "lon": 122,
-      "link": "http://www.gdacs.org/report.aspx?eventtype=VO&eventid=1000154",
-      "kind": "monitor"
+      "lat": 31,
+      "lon": -99,
+      "link": "https://phys.org/news/2026-12-strong-hurricanes-decaying-faster-landfall.html",
+      "kind": "news site"
     },
     {
       "title": "Space weather watch: Geomagnetic Storm Category G1 Predicted",
@@ -526,87 +537,87 @@
     "tiktok_instagram": [
       {
         "platform": "TikTok",
-        "type": "sound",
-        "name": "Doomsday. You like that?",
-        "why": "Trend Rundown on Dec 16, 2026 called this Robert Downey Jr. and Gwyneth Paltrow lip-sync the fastest riser of the week, with Virlo counting 231 creators and a top video past 6 million views.",
-        "whatif": "What if Earth lip-synced back to a movie doomsday: rank Chicxulub, Toba, and a Carrington-scale solar storm by real energy, and let the planet answer 'not really' to the one Hollywood is screaming about."
+        "type": "format",
+        "name": "Doomsday. You like that? / Not really.",
+        "why": "Virlo counted 561 creators and 94.8M views on this Robert Downey Jr.\u2013Gwyneth Paltrow lip-sync in the 7 days to 17 Dec 2026, with a top clip at 7.7M, timed to Avengers: Doomsday opening 18 Dec.",
+        "whatif": "What if the thing you are obsessed with is a real Carrington-scale solar storm \u2014 narrate the enthusiasm, then the deadpan 'not really' over a satellite map of what actually fails."
       },
       {
         "platform": "TikTok",
         "type": "topic",
-        "name": "Avengers: Doomsday Rotten Tomatoes fight",
-        "why": "Virlo's Dec 16, 2026 TikTok and Instagram scan put the Doomsday score debate at 512K views an hour, with a Kai Cenat crossover clip at 6.5 million views.",
-        "whatif": "What if the film's sky-ending blast were scored like that Rotten Tomatoes fight, but with joules: one satellite map comparing the movie's implied yield to a real magnitude-9 and to the Bari\u010d blast's reported 0.9\u20131.5 kilotonnes."
-      },
-      {
-        "platform": "TikTok",
-        "type": "format",
-        "name": "Zoom out from Earth to the universe",
-        "why": "TikTok's zoom-out discovery page, updated Dec 14, 2026, was still stacking huge clips, including She Gleam's multiverse zoom at 6.3 million views and another Earth-to-edge zoom at 3.6 million.",
-        "whatif": "What if the zoom never stopped at the cosmic horizon: start on a rooftop in Miami, pass the Moon and the Milky Way, and freeze on GJ 725A, 11.5 light-years away, where LOFAR just caught an unexplained radio signal."
+        "name": "K\u012blauea episode 58 pause",
+        "why": "On 17 Dec 2026 TikTok listed K\u012blauea summit fountaining as a rising search, with a 11 Dec clip from @808hiker among recent results, after USGS said episode 58 fountains reached about 500 feet and ended 14 Dec.",
+        "whatif": "What if the next fountain starts while you are standing on the rim \u2014 use the webcam pause, the 5 million cubic meters already erupted, and a map of how far lava would have to travel to reach a town."
       },
       {
         "platform": "TikTok",
         "type": "topic",
-        "name": "K\u012blauea episode 58",
-        "why": "USGS's Dec 16, 2026 update said episode 58's fountaining ended Dec 14 after roughly 500-foot fountains, and The Watchers reported about 5 million cubic meters of lava.",
-        "whatif": "What if episode 58 never paused: run that 150-meter fountain and 5 million cubic meters every cycle for a year and show, in Statue-of-Liberty heights, how fast Hawaii would build a new summit shield."
+        "name": "Geminids still on camera",
+        "why": "A \u22125.1 Geminid fireball was photographed over Abu Dhabi before dawn on 15 Dec 2026, a Chicago lakefront meteor clip circulated 17 Dec while NASA still had the shower active through 17 Dec, and ISS photos of a Geminid plus a red sprite were posted the same day.",
+        "whatif": "What if every December fireball is a chip off asteroid 3200 Phaethon, not a comet \u2014 trace one streak from a doorbell camera back to a rock that grazes the Sun."
       },
       {
         "platform": "TikTok",
         "type": "topic",
-        "name": "Bari\u010d explosives-plant blasts",
-        "why": "Virlo logged the Belgrade-area blasts at 144K views an hour across Dec 10\u201316, 2026, while The Guardian on Dec 16 reported the Dec 12 series killed 14 people, was felt about 300 km away, and was estimated at 0.9\u20131.5 kilotonnes.",
-        "whatif": "What if that recorded blast sat under a record-hotel strip instead of Bari\u010d: draw the same 1 km, 10 km, and 300 km rings over Dubai, Monaco, and the Miami G20 site, with no recipe, only the public yield and the map."
+        "name": "NOAA G1 watch for 20 Dec",
+        "why": "NOAA issued WATA20 at 08:37 UTC on 17 Dec 2026, a G1 watch for 20 Dec from a CME riding a high-speed stream, with aurora possible in the northern tier of the U.S.",
+        "whatif": "What if that minor storm were a Carrington repeat \u2014 same satellite view, real arrival speed, then the grid and GPS losses the G1 will not cause."
       },
       {
         "platform": "TikTok",
-        "type": "format",
-        "name": "Earthquake magnitude comparison",
-        "why": "TikTok's earthquake-comparison page, updated Dec 14, 2026, included an EarthquakeSim city-scale clip at 1.9 million views, the same week NERV's Dec 16 final alert put a quake near the Ogasawara Islands at about M6.8 and 580 km deep.",
-        "whatif": "What if that Dec 16 deep M6.8 had been shallow under Tokyo or the Cascadia coast: same magnitude, wildly different shaking, shown as a satellite split-screen of depth versus ground acceleration."
+        "type": "topic",
+        "name": "Huancavelica huaico and a record El Ni\u00f1o",
+        "why": "BBC reported on 17 Dec 2026 that a mudslide the night of 16 Dec killed at least 13 in Ascensi\u00f3n, Huancavelica, burying three-storey homes while Peru was already under emergency for its strongest El Ni\u00f1o.",
+        "whatif": "What if this El Ni\u00f1o keeps the Andes this wet all season \u2014 map the channel that failed, the 23 homes destroyed, and which other Pacific coasts sit on the same rain pattern."
       },
       {
         "platform": "TikTok",
-        "type": "format",
-        "name": "Driver, take me to Chanel",
-        "why": "Trend Rundown on Dec 16, 2026 said the mock-chauffeur lip-sync jumped from 3 creators to 50 in a week, with top videos in the millions of views.",
-        "whatif": "What if the driver skipped Chanel for the real extremes: a record hotel suite, a national gold vault, and a palace, each stop labeled with nightly rate, tonnes of gold, and floor area on a satellite map."
+        "type": "topic",
+        "name": "Astronomical telescopes search spike",
+        "why": "TokConnect\u2019s 15 Dec 2026 pull of TikTok science search showed 'astronomical telescopes and observatories' at a pooled 6.4M, up more than 1,000% in seven days.",
+        "whatif": "What if you could stand inside every major observatory for one night \u2014 a satellite hop from Mauna Kea to the Atacama to Antarctica with one number nobody quotes for each mirror."
       },
       {
         "platform": "TikTok",
-        "type": "sound",
-        "name": "Panem today, Panem tomorrow, Panem forever",
-        "why": "Trend Rundown on Dec 16, 2026 said Virlo counted 264 creators lip-syncing the Hunger Games motto in the week to that date.",
-        "whatif": "What if one capital ran Earth like the Capitol: map a palace district against a mine country using real GDP per square kilometer, and show who would actually be in the districts."
+        "type": "hashtag",
+        "name": "#kilauea #volcano #hawaii",
+        "why": "The 17 Dec 2026 TikTok search card for K\u012blauea summit fountaining was tagged #kilauea #hawaii #volcano #bigisland, led by webcam clips such as @808hiker\u2019s 11 Dec overflow video.",
+        "whatif": "What if episode 59 starts tonight \u2014 a 15-second map from the north vent to the nearest road, with fountain height, SO2 tonnes per day, and how long the last pause lasted."
+      },
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "SOHO 'alien ship' flash",
+        "why": "On 17 Dec 2026 Stefan Burns\u2019 YouTube breakdown of a 15 Dec object in NASA\u2019s SOHO LASCO C3 view had about 14.3K views and was already framed as debris, a micrometeor, or a spacecraft.",
+        "whatif": "What if that coronagraph streak were a ship \u2014 then show the Geminids still hitting Earth that week and the speed a real rock needs to cross the same frame."
+      },
+      {
+        "platform": "Instagram",
+        "type": "hashtag",
+        "name": "#avengersdoomsday",
+        "why": "Virlo\u2019s week to 16 Dec 2026 put #avengersdoomsday on 372 Reels and 114.9M views, up 79% from the week before, with #doomsday itself up 91%.",
+        "whatif": "What if Doomsday were a rock, not a villain \u2014 open on the hashtag, then the real asteroid that would end a city, with diameter, speed, and the ocean it would have to miss."
       },
       {
         "platform": "Instagram",
         "type": "hashtag",
         "name": "#physics",
-        "why": "Virlo's Instagram count for the 7 days to Dec 15, 2026 put #physics on 351 Reels and 73.1 million views, up 71% from the week before.",
-        "whatif": "What if Earth stopped spinning for one second: open on the equator at about 1,670 km/h, then show what the oceans and a passenger jet would do before the planet started again."
+        "why": "In the same Virlo week ending 16 Dec 2026, #physics sat on 351 Reels and 69.2M views, up 39%.",
+        "whatif": "What if gravity switched off for ten seconds \u2014 one equation, a satellite view of oceans lifting, and the number of seconds before the atmosphere follows."
       },
       {
         "platform": "Instagram",
         "type": "hashtag",
         "name": "#simulation",
-        "why": "In that same Virlo week to Dec 15, 2026, #simulation was on 386 Reels and 45 million views, up 89%, one of the fastest-rising topic tags.",
-        "whatif": "What if one continuous sim dropped from a single K\u012blauea fountain to the entire Ring of Fire, with each plate boundary labeled by its real slip rate."
+        "why": "Virlo logged #simulation on 391 Reels and 50.9M views in the seven days to 16 Dec 2026, up 66%, the fastest non-sports riser in that science-adjacent set.",
+        "whatif": "What if Earth is a simulation and the winter solstice is a rounding error \u2014 show the 23.4\u00b0 tilt, the 21 Dec 20:50 UTC instant, and the one measurement that would break the sim."
       },
       {
         "platform": "Instagram",
-        "type": "hashtag",
-        "name": "#oddlysatisfying",
-        "why": "Virlo counted #oddlysatisfying on 395 Reels and 76.7 million views in the 7 days to Dec 15, 2026, up 43%, beside #satisfying at 630 Reels and 117.1 million views.",
-        "whatif": "What if three satisfying cuts were the Dec 14 K\u012blauea fountain, a collapsing ice cliff, and a gold pour, each frozen on its real volume in cubic meters."
-      },
-      {
-        "platform": "Instagram",
-        "type": "topic",
-        "name": "G20 Miami viral moments",
-        "why": "Virlo had G20 Miami group-photo memes at 62K views an hour on Dec 16, 2026, a Modi-Trump Reel in its most-viewed set had 13.5 million views when rechecked that day, and India Today Global was still posting G20 viral moments on Dec 17.",
-        "whatif": "What if the Miami group photo was taken from orbit: who was actually at Doral, what the site looks like from a satellite, and why a viral Putin confrontation clip does not match the summit that happened."
+        "type": "sound",
+        "name": "Avengers: Doomsday Theme (Vagda Music)",
+        "why": "Virlo\u2019s Instagram audio chart updated 17 Dec 2026 listed Avengers: Doomsday Theme as a breakout, 21 new Reels in seven days against 26 in thirty.",
+        "whatif": "What if the theme scored a real extinction \u2014 silent satellite frames of Chicxulub\u2019s crater, the 10 km impactor, and the year of darkness, cut to the drop."
       }
     ],
     "notes": {

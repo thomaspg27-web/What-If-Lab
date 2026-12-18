@@ -1,0 +1,426 @@
+{
+ "board": [
+  {
+   "title": "M5.1 earthquake, 238 km W of Adak, Alaska",
+   "text": "tsunami alert",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg",
+   "lat": 51.6345,
+   "lon": 179.9356,
+   "when": "2026-12-11T13:20:00.264000+00:00",
+   "boost": 8.399999999999999,
+   "score": 28.4,
+   "avoid": [],
+   "region": "Alaska",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
+   "text": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are generally considered unfavorable for magma formation.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+   "when": "Wed, 09 Dec 2026 22:10:07 EST",
+   "score": 24,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Earth's core may be leaking a 4.5-billion-year-old secret",
+   "text": "Scientists have discovered an unusual carbon signature in Hawaiian volcanic rocks that suggests some of Earth's carbon originated in ancient meteorites and later escaped from deep within the planet's core. The discovery raises an astonishing possibility: Carbon essential to life may have traveled from space to Earth's depths before emerging through volcanoes billions of years later.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261123005336.htm",
+   "when": "Mon, 23 Nov 2026 00:53:36 EST",
+   "score": 24,
+   "avoid": [],
+   "region": "Hawaii",
+   "lat": 20,
+   "lon": -156,
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Strong hurricanes are decaying faster after landfall while weaker storms linger longer",
+   "text": "Strong tropical cyclones are weakening faster after landfall than they did in past decades, while weaker storms are persisting longer, according to a study led by The University of Texas at Austin. The researchers link these opposing trends to changes in wind patterns, moisture and other conditions associated with a warming climate. They say that this diverging behavior is creating different threa",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-strong-hurricanes-decaying-faster-landfall.html",
+   "when": "Thu, 17 Dec 2026 19:00:04 EST",
+   "score": 20,
+   "avoid": [],
+   "region": "Texas",
+   "lat": 31,
+   "lon": -99,
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "Space weather watch: Geomagnetic Storm Category G1 Predicted",
+   "text": "solar storm geomagnetic",
+   "source": "NOAA SWPC",
+   "kind": "monitor",
+   "link": "https://www.swpc.noaa.gov/",
+   "when": "2026-12-17 08:37:23.853",
+   "boost": 0,
+   "score": 20,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "NOAA SWPC"
+   ]
+  },
+  {
+   "title": "Green earthquake (Magnitude 5.7M, Depth:146km) in Rat Islands, Aleutian Islands 16/12/2026 21:13 UTC, [unknown].",
+   "text": "On 12/16/2026 9:13:03 PM, an earthquake occurred in Rat Islands, Aleutian Islands potentially affecting [unknown]. The earthquake had Magnitude 5.7M, Depth:146km.",
+   "source": "GDACS alerts",
+   "kind": "monitor",
+   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582943",
+   "when": "Wed, 16 Dec 2026 21:19:55 GMT",
+   "score": 18,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "GDACS alerts",
+    "USGS"
+   ]
+  },
+  {
+   "title": "Earth's next ice age may have already begun. Global warming stopped it",
+   "text": "Scientists have uncovered surprising evidence that Earth\u2019s next ice age may have already begun, only to be stopped by global warming. By studying ancient plants preserved beneath the Barnes Ice Cap in the Canadian Arctic, researchers discovered that the remnants of a massive ice sheet began expanding again about 2,000 years ago, signaling the possible start of a new glacial period. But by the 1960",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261123005350.htm",
+   "when": "Tue, 24 Nov 2026 04:29:15 EST",
+   "score": 17,
+   "avoid": [],
+   "region": "Arctic",
+   "lat": 80,
+   "lon": 0,
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Antarctica\u2019s ice cliffs are collapsing faster than expected, but there\u2019s a twist",
+   "text": "A surprising new study suggests Antarctica's towering ice cliffs may be less vulnerable to catastrophic collapse than scientists once feared. After tracking more than 15,000 ice cliffs, researchers discovered that even the tallest cliffs, which can collapse at alarming speeds, often stabilize rather than triggering an unstoppable chain reaction. Underwater ridges, surrounding water, and broken ice",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261117033925.htm",
+   "when": "Thu, 19 Nov 2026 04:51:15 EST",
+   "score": 15,
+   "avoid": [],
+   "region": "Antarctica",
+   "lat": -80,
+   "lon": 0,
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Study links a La Ni\u00f1a-like Pacific Ocean trend to western wildfire growth",
+   "text": "Since the early 1980s, the western tropical Pacific Ocean has warmed while the eastern tropical Pacific has cooled. In that same period, the area burned annually by wildfire in the western United States has increased by more than 300%\u2014and this is not a coincidence. Much of that wildfire expansion appears to be driven by hot, dry conditions associated with weather patterns that have probable links ",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-links-la-nia-pacific-ocean.html",
+   "when": "Thu, 17 Dec 2026 13:20:02 EST",
+   "score": 15,
+   "avoid": [],
+   "region": "Pacific",
+   "lat": 0,
+   "lon": -160,
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "Weather systems increase heat release from the ocean to the atmosphere worldwide",
+   "text": "Heat exchange between the ocean and atmosphere is a key process that regulates the Earth's climate. Areas where warm and cold currents converge are known for particularly strong heat exchange owing to large amounts of heat released from the ocean surface into the atmosphere. High- and low-pressure systems, such as cyclones and anticyclones, frequently pass through these regions and drive daily wea",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-weather-ocean-atmosphere-worldwide.html",
+   "when": "Thu, 17 Dec 2026 11:20:06 EST",
+   "score": 15,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "2026 will be UK's hottest year on record",
+   "text": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
+   "source": "BBC Science",
+   "kind": "news site",
+   "link": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
+   "when": "Thu, 17 Dec 2026 07:12:25 GMT",
+   "score": 14,
+   "avoid": [],
+   "region": "UK",
+   "lat": 54,
+   "lon": -2,
+   "sources": [
+    "BBC Science"
+   ]
+  },
+  {
+   "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
+   "text": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away. Simulations suggest that passing seismic waves can increase fluid pressure inside geological faults, gradually weakening them without directly causing a rupture. This vulnerability can persist long after the waves have passed, potentially explaining mysterious delayed e",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
+   "when": "Wed, 09 Dec 2026 07:31:22 EST",
+   "score": 14,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Facing extinction, the world\u2019s largest sea turtle is making a surprising move",
+   "text": "The world\u2019s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador\u2019s cooler coastline, where researchers have recorded unprecedented nesting activity and promising hatching rates. The discovery offers a rare glimmer of hope for a critically endangered population that has declined by more than 90% since the 1980s.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+   "when": "Fri, 27 Nov 2026 23:03:17 EST",
+   "score": 14,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "M5.4 earthquake, 91 km SW of El Palmarcito, Mexico",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb",
+   "lat": 14.994,
+   "lon": -93.887,
+   "when": "2026-12-16T05:59:49.675000+00:00",
+   "boost": 3.6000000000000014,
+   "score": 13.6,
+   "avoid": [],
+   "region": "Mexico",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.4 earthquake, 74 km ENE of Dingxi, China",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
+   "lat": 35.844,
+   "lon": 105.37,
+   "when": "2026-12-13T21:13:20.947000+00:00",
+   "boost": 3.6000000000000014,
+   "score": 13.6,
+   "avoid": [],
+   "region": "China",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.3 earthquake, 24 km NW of Norsup, Vanuatu",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1",
+   "lat": -15.9244,
+   "lon": 167.218,
+   "when": "2026-12-15T19:12:27.705000+00:00",
+   "boost": 3.1999999999999993,
+   "score": 13.2,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "Tropical Cyclone Yani (Severe Storms)",
+   "text": "Severe Storms",
+   "source": "NASA EONET",
+   "kind": "monitor",
+   "link": "https://www.metoc.navy.mil/jtwc/products/sh0727.tcw",
+   "lon": -165.7,
+   "lat": -10.5,
+   "when": "2026-12-16T18:00:00Z",
+   "boost": 3,
+   "score": 13,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "NASA EONET"
+   ]
+  },
+  {
+   "title": "M5.2 earthquake, southeast of Easter Island",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ik",
+   "lat": -35.9789,
+   "lon": -100.7414,
+   "when": "2026-12-16T10:53:59.428000+00:00",
+   "boost": 2.8000000000000007,
+   "score": 12.8,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.2 earthquake, 77 km ENE of Hihifo, Tonga",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m",
+   "lat": -15.6923,
+   "lon": -173.1255,
+   "when": "2026-12-14T02:09:23.581000+00:00",
+   "boost": 2.8000000000000007,
+   "score": 12.8,
+   "avoid": [],
+   "region": "Tonga",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.2 earthquake, 129 km ENE of Moc\u00edmboa, Mozambique",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u9",
+   "lat": -10.8544,
+   "lon": 41.4425,
+   "when": "2026-12-12T11:17:20.823000+00:00",
+   "boost": 2.8000000000000007,
+   "score": 12.8,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.2 earthquake, 8 km NNW of Minto, Alaska",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
+   "lat": 65.228,
+   "lon": -149.4,
+   "when": "2026-12-11T05:00:44.616000+00:00",
+   "boost": 2.8000000000000007,
+   "score": 12.8,
+   "avoid": [],
+   "region": "Alaska",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.1 earthquake, 5 km NE of San Andr\u00e9s Paxtl\u00e1n, Mexico",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z",
+   "lat": 16.248,
+   "lon": -96.469,
+   "when": "2026-12-13T22:09:50.130000+00:00",
+   "boost": 2.3999999999999986,
+   "score": 12.4,
+   "avoid": [],
+   "region": "Mexico",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+   "text": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual combination may help it thrive in nutrient-poor Arctic waters.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+   "when": "Thu, 17 Dec 2026 07:15:25 EST",
+   "score": 12,
+   "avoid": [],
+   "region": "Arctic",
+   "lat": 80,
+   "lon": 0,
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "An El Ni\u00f1o summer can bring extreme heat, fires and energy outages. Are you prepared?",
+   "text": "With a strong El Ni\u00f1o already underway, Australia is expecting a hotter-than-usual summer. The Bureau of Meteorology puts the chance of above-average daytime and overnight temperatures at more than 80% across almost the entire country.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-el-nio-summer-extreme-energy.html",
+   "when": "Thu, 17 Dec 2026 14:00:06 EST",
+   "score": 12,
+   "avoid": [],
+   "region": "Australia",
+   "lat": -25,
+   "lon": 134,
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "Ready to move, but to where? Flood-weary coastal residents face few options",
+   "text": "As sea levels rise and coastal flooding worsens, residents in flood-prone areas on the East Coast say they would consider moving. But a study in Risk Analysis, \"Understanding Coastal Relocation: Linking Survey-Based Preferences and Place-Based Conditions,\" finds that affordable housing options and buyout programs that would make relocating possible are often limited in their communities. The study",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-ready-weary-coastal-residents-options.html",
+   "when": "Thu, 17 Dec 2026 09:00:01 EST",
+   "score": 12,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "Phys.org Earth"
+   ]
+  }
+ ],
+ "counts": {
+  "Al Jazeera English": 15,
+  "DW News": 15,
+  "France 24 English": 15,
+  "Sky News": 15,
+  "WION": 15,
+  "ABC News Australia": 15,
+  "NBC News": 15,
+  "CBS News": 15,
+  "BBC World": 25,
+  "BBC Science": 25,
+  "Al Jazeera": 25,
+  "NPR World": 10,
+  "DW": 25,
+  "Guardian World": 25,
+  "Guardian Environment": 25,
+  "NASA": 10,
+  "ScienceDaily Earth": 25,
+  "Phys.org Earth": 25,
+  "GDACS alerts": 25,
+  "USGS": 111,
+  "NASA EONET": 11,
+  "NOAA SWPC": 9
+ }
+}
