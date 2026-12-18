@@ -99,7 +99,9 @@ def uploadpost(path, script, platforms, ai_disclosure=True, youtube_privacy="pub
                tiktok_privacy="PUBLIC_TO_EVERYONE"):
     """One call posts to YouTube Shorts, TikTok and Instagram Reels. Returns the JSON response."""
     tags = [t.lstrip("#") for t in script["hashtags"]]
-    caption = f"{script['title']} " + " ".join(f"#{t}" for t in tags)
+    # Instagram/TikTok show "title" as the caption: use the full caption (owner wants the fun,
+    # location caption ending "Follow for more." there too), YouTube gets its own short title.
+    caption = (script.get("description") or script["title"]).strip() + "\n\n" + " ".join(f"#{t}" for t in tags)
     data = [("user", os.environ["UPLOADPOST_USER"]), ("title", caption[:2200]),
             ("youtube_title", script["title"][:100]),
             ("description", script["description"] + "\n\n" + " ".join(f"#{t}" for t in tags)),
@@ -112,9 +114,17 @@ def uploadpost(path, script, platforms, ai_disclosure=True, youtube_privacy="pub
     with open(path, "rb") as f:
         r = requests.post("https://api.upload-post.com/api/upload", timeout=900,
                           headers={"Authorization": f"Apikey {os.environ['UPLOADPOST_API_KEY']}",
-                                   "Idempotency-Key": os.path.basename(os.path.dirname(path))},
+                                   "Idempotency-Key": os.path.basename(os.path.dirname(path)) + "-" + os.path.basename(path)},
                           data=data, files={"video": ("video.mp4", f, "video/mp4")})
     js = r.json() if r.headers.get("content-type", "").startswith("application/json") else {"text": r.text}
     if not r.ok or js.get("success") is False:
         raise RuntimeError(f"Upload-Post failed ({r.status_code}): {js}")
     return js
+
+
+def print_status(request_id):
+    """Print Upload-Post's per-platform result for an earlier async upload."""
+    r = requests.get("https://api.upload-post.com/api/uploadposts/status",
+                     params={"request_id": request_id}, timeout=60,
+                     headers={"Authorization": f"Apikey {os.environ['UPLOADPOST_API_KEY']}"})
+    print(f"STATUS {request_id}: {r.status_code} {r.text[:3000]}")
