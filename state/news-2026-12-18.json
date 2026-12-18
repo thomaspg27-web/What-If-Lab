@@ -251,23 +251,6 @@
    ]
   },
   {
-   "title": "Tropical Cyclone Yani (Severe Storms)",
-   "text": "Severe Storms",
-   "source": "NASA EONET",
-   "kind": "monitor",
-   "link": "https://www.metoc.navy.mil/jtwc/products/sh0727.tcw",
-   "lon": -165.7,
-   "lat": -10.5,
-   "when": "2026-12-16T18:00:00Z",
-   "boost": 3,
-   "score": 13,
-   "avoid": [],
-   "region": "",
-   "sources": [
-    "NASA EONET"
-   ]
-  },
-  {
    "title": "M5.2 earthquake, southeast of Easter Island",
    "text": "",
    "source": "USGS",
@@ -314,23 +297,6 @@
    "score": 12.8,
    "avoid": [],
    "region": "",
-   "sources": [
-    "USGS"
-   ]
-  },
-  {
-   "title": "M5.2 earthquake, 8 km NNW of Minto, Alaska",
-   "text": "",
-   "source": "USGS",
-   "kind": "monitor",
-   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
-   "lat": 65.228,
-   "lon": -149.4,
-   "when": "2026-12-11T05:00:44.616000+00:00",
-   "boost": 2.8000000000000007,
-   "score": 12.8,
-   "avoid": [],
-   "region": "Alaska",
    "sources": [
     "USGS"
    ]
@@ -397,6 +363,40 @@
    "sources": [
     "Phys.org Earth"
    ]
+  },
+  {
+   "title": "M5.0 earthquake, south of Africa",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rk",
+   "lat": -52.726,
+   "lon": 25.7779,
+   "when": "2026-12-17T08:18:47.039000+00:00",
+   "boost": 2.0,
+   "score": 12.0,
+   "avoid": [],
+   "region": "Africa",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.0 earthquake, 150 km ENE of Santa Cruz das Flores, Portugal",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6h6",
+   "lat": 40.0722,
+   "lon": -29.559,
+   "when": "2026-12-16T04:53:17.389000+00:00",
+   "boost": 2.0,
+   "score": 12.0,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "USGS"
+   ]
   }
  ],
  "counts": {
@@ -420,7 +420,7 @@
   "Phys.org Earth": 25,
   "GDACS alerts": 25,
   "USGS": 111,
-  "NASA EONET": 11,
+  "NASA EONET": "failed: HTTPSConnectionPool(host='eonet.gsfc.nasa.gov', port=443): R",
   "NOAA SWPC": 9
  }
 }

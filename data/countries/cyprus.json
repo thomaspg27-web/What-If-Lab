@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "The oldest known evidence of a pet cat is a 9,500-year-old burial on Cyprus, where a cat was interred beside a human thousands of years before cats appear in ancient Egyptian records.",
+   "source": "https://www.nationalgeographic.com/animals/article/oldest-known-pet-cat-9500-year-old-burial-found-on-cyprus",
+   "added": "2026-12-18",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "Cyprus’s Troodos Mountains expose one of the world’s most complete and best-preserved slices of ancient oceanic crust and upper mantle, so rocks at the summit once lay kilometers beneath the seafloor.",
+   "source": "https://www.geolsoc.org.uk/science-and-policy/plate-tectonic-stories/troodos-ophiolite/",
+   "added": "2026-12-18",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

@@ -1,4 +1,4 @@
-# Trends board 2026-12-18 01:35 UTC
+# Trends board 2026-12-18 05:15 UTC
 
 Read by the daily script task and the Trend Scout. Higher score = bigger effect on the planet.
 
@@ -19,15 +19,15 @@ NEWS DESK (scored for Earth impact):
 14. (13.6) M5.4 earthquake, 91 km SW of El Palmarcito, Mexico [Mexico] - USGS
 15. (13.6) M5.4 earthquake, 74 km ENE of Dingxi, China [China] - USGS
 16. (13.2) M5.3 earthquake, 24 km NW of Norsup, Vanuatu - USGS
-17. (13) Tropical Cyclone Yani (Severe Storms) - NASA EONET
-18. (12.8) M5.2 earthquake, southeast of Easter Island - USGS
-19. (12.8) M5.2 earthquake, 77 km ENE of Hihifo, Tonga [Tonga] - USGS
-20. (12.8) M5.2 earthquake, 129 km ENE of Mocímboa, Mozambique - USGS
-21. (12.8) M5.2 earthquake, 8 km NNW of Minto, Alaska [Alaska] - USGS
-22. (12.4) M5.1 earthquake, 5 km NE of San Andrés Paxtlán, Mexico [Mexico] - USGS
-23. (12) Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant [Arctic] - ScienceDaily Earth
-24. (12) An El Niño summer can bring extreme heat, fires and energy outages. Are you prepared? [Australia] - Phys.org Earth
-25. (12) Ready to move, but to where? Flood-weary coastal residents face few options - Phys.org Earth
+17. (12.8) M5.2 earthquake, southeast of Easter Island - USGS
+18. (12.8) M5.2 earthquake, 77 km ENE of Hihifo, Tonga [Tonga] - USGS
+19. (12.8) M5.2 earthquake, 129 km ENE of Mocímboa, Mozambique - USGS
+20. (12.4) M5.1 earthquake, 5 km NE of San Andrés Paxtlán, Mexico [Mexico] - USGS
+21. (12) Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant [Arctic] - ScienceDaily Earth
+22. (12) An El Niño summer can bring extreme heat, fires and energy outages. Are you prepared? [Australia] - Phys.org Earth
+23. (12) Ready to move, but to where? Flood-weary coastal residents face few options - Phys.org Earth
+24. (12.0) M5.0 earthquake, south of Africa [Africa] - USGS
+25. (12.0) M5.0 earthquake, 150 km ENE of Santa Cruz das Flores, Portugal - USGS
 
 SOCIAL DESK (trending on YouTube, TikTok, Instagram):
 - [TikTok, format] Doomsday. You like that? / Not really.: Virlo counted 561 creators and 94.8M views on this Robert Downey Jr.–Gwyneth Paltrow lip-sync in the 7 days to 17 Dec 2026, with a top clip at 7.7M, timed to Avengers: Doomsday opening 18 Dec. Idea: What if the thing you are obsessed with is a real Carrington-scale solar storm — narrate the enthusiasm, then the deadpan 'not really' over a satellite map of what actually fails.

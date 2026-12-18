@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-18T01:37:33Z",
+  "updated": "2026-12-18T05:16:44Z",
   "run": {
-    "id": "20261218-013335",
+    "id": "20261218-051516",
     "mode": "trends scan (no video)",
-    "started": "2026-12-18T01:33:35Z",
+    "started": "2026-12-18T05:15:16Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-18T01:33:35Z",
-        "seconds": 6.0
+        "started": "2026-12-18T05:15:16Z",
+        "seconds": 20.4
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-18T01:33:41Z",
-        "seconds": 108.8
+        "started": "2026-12-18T05:15:37Z",
+        "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-18T01:35:30Z",
-        "seconds": 122.6
+        "started": "2026-12-18T05:15:37Z",
+        "seconds": 66.9
       }
     ],
-    "ended": "2026-12-18T01:37:33Z",
-    "seconds": 238,
+    "ended": "2026-12-18T05:16:44Z",
+    "seconds": 87,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 62
+      "done": 65
     },
     "video": {
       "name": "Video Dev",
@@ -348,6 +348,17 @@
       "title": "",
       "seconds": 238,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261218-051516",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-18T05:15:16Z",
+      "ended": "2026-12-18T05:16:44Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 87,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -529,7 +540,7 @@
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
     "USGS": 111,
-    "NASA EONET": 11,
+    "NASA EONET": "failed: HTTPSConnectionPool(host='eonet.gsfc.nasa.gov', port=443): R",
     "NOAA SWPC": 9
   },
   "social": {
