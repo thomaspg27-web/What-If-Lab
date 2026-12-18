@@ -22,4 +22,4 @@ jobs:
         with:
           name: voice-samples
           path: out/voice-test/
-          retention-days: 3
+          retention-days: 14

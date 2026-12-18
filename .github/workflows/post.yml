@@ -36,7 +36,7 @@ on:
       lane:
         description: "main = YouTube+TikTok video, instagram = Instagram-only video, carousel = 5-places carousel, spotlight = one-place 20-photo carousel"
         type: choice
-        options: [main, instagram, carousel, spotlight, upload]
+        options: [main, instagram, carousel, spotlight]
         default: main
 
 permissions:
@@ -47,7 +47,7 @@ concurrency: { group: "${{ github.event.inputs.post == 'false' && format('test-{
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -91,9 +91,7 @@ jobs:
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
         run: |
-          if [ "$LANE" = "upload" ]; then
-            python -m autochannel.upload_file ${{ github.event.inputs.post == 'false' && '--no-post' || '' }}
-          elif [ "$LANE" = "carousel" ] || [ "$LANE" = "spotlight" ]; then
+          if [ "$LANE" = "carousel" ] || [ "$LANE" = "spotlight" ]; then
             python -m autochannel.carousel ${{ github.event.inputs.post == 'false' && '--no-post' || '' }}
           else
             python -m autochannel.run ${{ github.event.inputs.post == 'false' && '--no-post' || '' }}
@@ -115,19 +113,9 @@ jobs:
           git checkout --orphan "preview/${{ github.run_id }}"
           git rm -rq --cached . && rm -rf queue autochannel assets data state
           cp /tmp/preview/*.jpg . && git add *.jpg && git commit -qm "Preview slides" && git push -q origin "preview/${{ github.run_id }}"
-      - name: Save preview video to a branch (test videos only)
-        if: always() && github.event.inputs.post == 'false' && steps.lane.outputs.lane == 'main'
-        run: |
-          f=$(ls -t out/*/final.mp4 2>/dev/null | head -1); [ -n "$f" ] || exit 0
-          cp "$f" /tmp/preview.mp4
-          git config user.name "autochannel-bot"
-          git config user.email "actions@users.noreply.github.com"
-          git checkout --orphan "preview/${{ github.run_id }}"
-          git rm -rq --cached . && rm -rf queue autochannel assets data state
-          cp /tmp/preview.mp4 preview.mp4 && git add preview.mp4 && git commit -qm "Preview video" && git push -q origin "preview/${{ github.run_id }}"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: video-${{ github.run_id }}
           path: out/
-          retention-days: 3
+          retention-days: 14
