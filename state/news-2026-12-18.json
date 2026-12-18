@@ -1,6 +1,23 @@
 {
  "board": [
   {
+   "title": "M7.1 earthquake, East of Hokkaido, Japan",
+   "text": "tsunami alert",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+   "lat": 44.0264,
+   "lon": 147.6085,
+   "when": "2026-12-18T12:54:45.853000+00:00",
+   "boost": 16.4,
+   "score": 36.4,
+   "avoid": [],
+   "region": "Japan",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
    "title": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
    "text": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are generally considered unfavorable for magma formation.",
    "source": "ScienceDaily Earth",
@@ -48,6 +65,20 @@
    ]
   },
   {
+   "title": "Water crisis in Namibia: Dwindling dams and El Nino push toward stricter rationing \u2022 FRANCE 24",
+   "text": "Water crisis in Namibia: Dwindling dams and El Nino push toward stricter rationing \u2022 FRANCE 24 \n    \n    \n    In Namibia's capital, Windhoek, the region's three main dams are reportedly holding just 40% of their combined capacity. The El Ni\u00f1o phenomenon could make matters even worse. Authorities are preparing to tighten water restrictions. Regularly hit by drought, Namibia has developed several st",
+   "source": "France 24 English",
+   "kind": "news channel",
+   "link": "https://www.youtube.com/watch?v=mTyclEQ79uk",
+   "when": "2026-12-18T15:50:57+00:00",
+   "score": 20,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "France 24 English"
+   ]
+  },
+  {
    "title": "Strong hurricanes are decaying faster after landfall while weaker storms linger longer",
    "text": "Strong tropical cyclones are weakening faster after landfall than they did in past decades, while weaker storms are persisting longer, according to a study led by The University of Texas at Austin. The researchers link these opposing trends to changes in wind patterns, moisture and other conditions associated with a warming climate. They say that this diverging behavior is creating different threa",
    "source": "Phys.org Earth",
@@ -69,7 +100,7 @@
    "source": "NOAA SWPC",
    "kind": "monitor",
    "link": "https://www.swpc.noaa.gov/",
-   "when": "2026-12-17 08:37:23.853",
+   "when": "2026-12-18 14:57:31.720",
    "boost": 0,
    "score": 20,
    "avoid": [],
@@ -369,39 +400,6 @@
    "sources": [
     "ScienceDaily Earth"
    ]
-  },
-  {
-   "title": "An El Ni\u00f1o summer can bring extreme heat, fires and energy outages. Are you prepared?",
-   "text": "With a strong El Ni\u00f1o already underway, Australia is expecting a hotter-than-usual summer. The Bureau of Meteorology puts the chance of above-average daytime and overnight temperatures at more than 80% across almost the entire country.",
-   "source": "Phys.org Earth",
-   "kind": "news site",
-   "link": "https://phys.org/news/2026-12-el-nio-summer-extreme-energy.html",
-   "when": "Thu, 17 Dec 2026 14:00:06 EST",
-   "score": 12,
-   "avoid": [],
-   "region": "Australia",
-   "lat": -25,
-   "lon": 134,
-   "sources": [
-    "Phys.org Earth"
-   ]
-  },
-  {
-   "title": "M5.0 earthquake, south of Africa",
-   "text": "",
-   "source": "USGS",
-   "kind": "monitor",
-   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rk",
-   "lat": -52.726,
-   "lon": 25.7779,
-   "when": "2026-12-17T08:18:47.039000+00:00",
-   "boost": 2.0,
-   "score": 12.0,
-   "avoid": [],
-   "region": "Africa",
-   "sources": [
-    "USGS"
-   ]
   }
  ],
  "counts": {
@@ -413,7 +411,7 @@
   "ABC News Australia": 15,
   "NBC News": 15,
   "CBS News": 15,
-  "BBC World": 22,
+  "BBC World": 21,
   "BBC Science": 25,
   "Al Jazeera": 25,
   "NPR World": 10,
@@ -424,8 +422,8 @@
   "ScienceDaily Earth": 25,
   "Phys.org Earth": 25,
   "GDACS alerts": 25,
-  "USGS": 113,
+  "USGS": 110,
   "NASA EONET": 10,
-  "NOAA SWPC": 9
+  "NOAA SWPC": 11
  }
 }

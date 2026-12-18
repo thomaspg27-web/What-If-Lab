@@ -1,33 +1,33 @@
-# Trends board 2026-12-18 13:29 UTC
+# Trends board 2026-12-18 17:07 UTC
 
 Read by the daily script task and the Trend Scout. Higher score = bigger effect on the planet.
 
 NEWS DESK (scored for Earth impact):
-1. (24) Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench - ScienceDaily Earth
-2. (24) Earth's core may be leaking a 4.5-billion-year-old secret [Hawaii] - ScienceDaily Earth
-3. (22) Record rainfall in Florida and snowfall in China after earthquake cause chaos [China] - Guardian Environment, Guardian World
-4. (20) Strong hurricanes are decaying faster after landfall while weaker storms linger longer [Texas] - Phys.org Earth
-5. (20) Space weather watch: Geomagnetic Storm Category G1 Predicted - NOAA SWPC
-6. (18) Green earthquake (Magnitude 5.9M, Depth:104.467km) in Indonesia 18/12/2026 07:06 UTC, 510 thousand in MMI IV. [Indonesia] - GDACS alerts, USGS
-7. (17) Earth's next ice age may have already begun. Global warming stopped it [Arctic] - ScienceDaily Earth
-8. (15.6) M5.9 earthquake, 76 km SSW of Ende, Indonesia [Indonesia] - USGS
-9. (15) Antarctica’s ice cliffs are collapsing faster than expected, but there’s a twist [Antarctica] - ScienceDaily Earth
-10. (15) Study links a La Niña-like Pacific Ocean trend to western wildfire growth [Pacific] - Phys.org Earth
-11. (15) Weather systems increase heat release from the ocean to the atmosphere worldwide - Phys.org Earth
-12. (14) 2026 will be UK's hottest year on record [UK] - BBC Science
-13. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
-14. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
-15. (13.6) M5.4 earthquake, 91 km SW of El Palmarcito, Mexico [Mexico] - USGS
-16. (13.6) M5.4 earthquake, 74 km ENE of Dingxi, China [China] - USGS
-17. (13.2) M5.3 earthquake, 24 km NW of Norsup, Vanuatu - USGS
-18. (13) Tropical Cyclone Yani (Severe Storms) - NASA EONET
-19. (12.8) M5.2 earthquake, southeast of Easter Island - USGS
-20. (12.8) M5.2 earthquake, 77 km ENE of Hihifo, Tonga [Tonga] - USGS
-21. (12.8) M5.2 earthquake, 129 km ENE of Mocímboa, Mozambique - USGS
-22. (12.4) M5.1 earthquake, 5 km NE of San Andrés Paxtlán, Mexico [Mexico] - USGS
-23. (12) Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant [Arctic] - ScienceDaily Earth
-24. (12) An El Niño summer can bring extreme heat, fires and energy outages. Are you prepared? [Australia] - Phys.org Earth
-25. (12.0) M5.0 earthquake, south of Africa [Africa] - USGS
+1. (36.4) M7.1 earthquake, East of Hokkaido, Japan [Japan] - USGS
+2. (24) Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench - ScienceDaily Earth
+3. (24) Earth's core may be leaking a 4.5-billion-year-old secret [Hawaii] - ScienceDaily Earth
+4. (22) Record rainfall in Florida and snowfall in China after earthquake cause chaos [China] - Guardian Environment, Guardian World
+5. (20) Water crisis in Namibia: Dwindling dams and El Nino push toward stricter rationing • FRANCE 24 - France 24 English
+6. (20) Strong hurricanes are decaying faster after landfall while weaker storms linger longer [Texas] - Phys.org Earth
+7. (20) Space weather watch: Geomagnetic Storm Category G1 Predicted - NOAA SWPC
+8. (18) Green earthquake (Magnitude 5.9M, Depth:104.467km) in Indonesia 18/12/2026 07:06 UTC, 510 thousand in MMI IV. [Indonesia] - GDACS alerts, USGS
+9. (17) Earth's next ice age may have already begun. Global warming stopped it [Arctic] - ScienceDaily Earth
+10. (15.6) M5.9 earthquake, 76 km SSW of Ende, Indonesia [Indonesia] - USGS
+11. (15) Antarctica’s ice cliffs are collapsing faster than expected, but there’s a twist [Antarctica] - ScienceDaily Earth
+12. (15) Study links a La Niña-like Pacific Ocean trend to western wildfire growth [Pacific] - Phys.org Earth
+13. (15) Weather systems increase heat release from the ocean to the atmosphere worldwide - Phys.org Earth
+14. (14) 2026 will be UK's hottest year on record [UK] - BBC Science
+15. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
+16. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
+17. (13.6) M5.4 earthquake, 91 km SW of El Palmarcito, Mexico [Mexico] - USGS
+18. (13.6) M5.4 earthquake, 74 km ENE of Dingxi, China [China] - USGS
+19. (13.2) M5.3 earthquake, 24 km NW of Norsup, Vanuatu - USGS
+20. (13) Tropical Cyclone Yani (Severe Storms) - NASA EONET
+21. (12.8) M5.2 earthquake, southeast of Easter Island - USGS
+22. (12.8) M5.2 earthquake, 77 km ENE of Hihifo, Tonga [Tonga] - USGS
+23. (12.8) M5.2 earthquake, 129 km ENE of Mocímboa, Mozambique - USGS
+24. (12.4) M5.1 earthquake, 5 km NE of San Andrés Paxtlán, Mexico [Mexico] - USGS
+25. (12) Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant [Arctic] - ScienceDaily Earth
 
 SOCIAL DESK (trending on YouTube, TikTok, Instagram):
 - [TikTok, format] Doomsday. You like that? / Not really.: Virlo counted 561 creators and 94.8M views on this Robert Downey Jr.–Gwyneth Paltrow lip-sync in the 7 days to 17 Dec 2026, with a top clip at 7.7M, timed to Avengers: Doomsday opening 18 Dec. Idea: What if the thing you are obsessed with is a real Carrington-scale solar storm — narrate the enthusiasm, then the deadpan 'not really' over a satellite map of what actually fails.

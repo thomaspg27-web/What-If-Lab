@@ -21,6 +21,15 @@
     "USGS"
    ],
    "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582816"
+  },
+  {
+   "title": "M7.1 earthquake, East of Hokkaido, Japan",
+   "date": "2026-12-18",
+   "score": 36.4,
+   "sources": [
+    "USGS"
+   ],
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
   }
  ],
  "videos": [],

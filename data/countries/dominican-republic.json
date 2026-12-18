@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Larimar, a rare blue variety of the mineral pectolite, is found only in the Dominican Republic.",
+   "source": "https://www.sciencedirect.com/science/article/abs/pii/S0895981124001718",
+   "added": "2026-12-18",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "The oldest known fossil of the malaria parasite was found inside a mosquito preserved in Dominican amber about 15 to 20 million years ago.",
+   "source": "https://www.eurekalert.org/multimedia/763128",
+   "added": "2026-12-18",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

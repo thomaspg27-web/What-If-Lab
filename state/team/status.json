@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-18T13:31:43Z",
+  "updated": "2026-12-18T17:09:20Z",
   "run": {
-    "id": "20261218-132943",
+    "id": "20261218-170741",
     "mode": "trends scan (no video)",
-    "started": "2026-12-18T13:29:43Z",
+    "started": "2026-12-18T17:07:41Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-18T13:29:43Z",
-        "seconds": 2.2
+        "started": "2026-12-18T17:07:41Z",
+        "seconds": 7.1
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-18T13:29:45Z",
+        "started": "2026-12-18T17:07:48Z",
         "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-18T13:29:45Z",
-        "seconds": 118.0
+        "started": "2026-12-18T17:07:48Z",
+        "seconds": 92.2
       }
     ],
-    "ended": "2026-12-18T13:31:43Z",
-    "seconds": 120,
+    "ended": "2026-12-18T17:09:20Z",
+    "seconds": 100,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 71
+      "done": 74
     },
     "video": {
       "name": "Video Dev",
@@ -381,6 +381,17 @@
       "title": "",
       "seconds": 120,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261218-170741",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-18T17:07:41Z",
+      "ended": "2026-12-18T17:09:20Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 100,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -395,6 +406,18 @@
     "score": 100
   },
   "news": [
+    {
+      "title": "M7.1 earthquake, East of Hokkaido, Japan",
+      "score": 36.4,
+      "region": "Japan",
+      "sources": [
+        "USGS"
+      ],
+      "lat": 44.0264,
+      "lon": 147.6085,
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+      "kind": "monitor"
+    },
     {
       "title": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
       "score": 24,
@@ -431,6 +454,18 @@
       "lon": 104,
       "link": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
       "kind": "news site"
+    },
+    {
+      "title": "Water crisis in Namibia: Dwindling dams and El Nino push toward stricter rationing \u2022 FRANCE 24",
+      "score": 20,
+      "region": "",
+      "sources": [
+        "France 24 English"
+      ],
+      "lat": null,
+      "lon": null,
+      "link": "https://www.youtube.com/watch?v=mTyclEQ79uk",
+      "kind": "news channel"
     },
     {
       "title": "Strong hurricanes are decaying faster after landfall while weaker storms linger longer",
@@ -516,30 +551,6 @@
       "lon": -160,
       "link": "https://phys.org/news/2026-12-links-la-nia-pacific-ocean.html",
       "kind": "news site"
-    },
-    {
-      "title": "Weather systems increase heat release from the ocean to the atmosphere worldwide",
-      "score": 15,
-      "region": "",
-      "sources": [
-        "Phys.org Earth"
-      ],
-      "lat": null,
-      "lon": null,
-      "link": "https://phys.org/news/2026-12-weather-ocean-atmosphere-worldwide.html",
-      "kind": "news site"
-    },
-    {
-      "title": "2026 will be UK's hottest year on record",
-      "score": 14,
-      "region": "UK",
-      "sources": [
-        "BBC Science"
-      ],
-      "lat": 54,
-      "lon": -2,
-      "link": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
-      "kind": "news site"
     }
   ],
   "news_sources": {
@@ -551,7 +562,7 @@
     "ABC News Australia": 15,
     "NBC News": 15,
     "CBS News": 15,
-    "BBC World": 22,
+    "BBC World": 21,
     "BBC Science": 25,
     "Al Jazeera": 25,
     "NPR World": 10,
@@ -562,9 +573,9 @@
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
-    "USGS": 113,
+    "USGS": 110,
     "NASA EONET": 10,
-    "NOAA SWPC": 9
+    "NOAA SWPC": 11
   },
   "social": {
     "youtube": [],
