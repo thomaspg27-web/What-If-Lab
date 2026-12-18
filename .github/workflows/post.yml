@@ -54,8 +54,6 @@ jobs:
         with: { python-version: "3.12" }
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
       - run: pip install -r requirements.txt
-      - name: Browser for the 3D globe
-        run: python -m playwright install --with-deps chromium
       - name: Pick lane
         id: lane
         run: |
