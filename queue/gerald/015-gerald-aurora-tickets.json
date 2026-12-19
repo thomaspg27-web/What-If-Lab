@@ -1,0 +1,137 @@
+{
+ "format": "gerald",
+ "topic": "Gerald sells the town tickets to the northern lights on the cop's roof",
+ "set": "town",
+ "title": "Goose Sells Tickets to the Sky 🌌🪿",
+ "title_youtube": "Goose Sells Tickets to the Northern Lights 🌌🪿",
+ "description": "A solar storm means northern lights. Gerald means business.\n\nFollow or Gerald sells your roof next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "northernlights"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald, you sold the whole town tickets to the sky?",
+   "shot": "cop holding a crumpled ticket, Gerald at a folding table with a cash box",
+   "sfx": "fahh",
+   "keywords": [
+    "tickets"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Northern lights. The Sun's throwing a solar storm at us.",
+   "shot": "Gerald gestures at the night sky",
+   "keywords": [
+    "solar",
+    "storm"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "The sky is free, Gerald.",
+   "shot": "cop, flat",
+   "keywords": [
+    "free,"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Not the good seats.",
+   "shot": "Gerald taps the cash box",
+   "sfx": "whoosh",
+   "keywords": [
+    "good",
+    "seats."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "What good seats?",
+   "shot": "cop, suspicious",
+   "keywords": [
+    "What"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Your roof. Fifty bucks a head.",
+   "shot": "Gerald, smug",
+   "sfx": "vineboom",
+   "keywords": [
+    "Fifty"
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 0.8,
+   "shot": "wide: forty neighbors in lawn chairs on the cop's roof, the roof creaking"
+  },
+  {
+   "who": "cop",
+   "line": "There's forty fucking people on my roof!",
+   "shot": "cop staring up",
+   "keywords": [
+    "forty"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Forty-one. Brenda's got VIP.",
+   "shot": "Gerald holds up one gold ticket",
+   "keywords": [
+    "VIP."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "What's VIP?",
+   "shot": "cop",
+   "keywords": [
+    "VIP?"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "The hot tub, the blanket, and me.",
+   "shot": "Gerald counting on his wing feathers",
+   "sfx": "amongus",
+   "keywords": [
+    "me."
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 1.0,
+   "shot": "clouds roll over the whole sky, total darkness, the crowd groans",
+   "sfx": "riser"
+  },
+  {
+   "who": "cop",
+   "line": "It's cloudy! I want refunds!",
+   "shot": "cop, furious, waving the ticket",
+   "keywords": [
+    "refunds!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "No refunds. Brenda saw the lights.",
+   "shot": "Gerald in a robe, Brenda in the hot tub behind him, glowing",
+   "sfx": "core",
+   "keywords": [
+    "saw",
+    "lights."
+   ]
+  }
+ ]
+}

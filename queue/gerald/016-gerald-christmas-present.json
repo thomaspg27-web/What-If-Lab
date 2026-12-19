@@ -1,0 +1,140 @@
+{
+ "format": "gerald",
+ "topic": "Gerald is wrapped under the cop's Christmas tree as Brenda's gift",
+ "set": "house",
+ "title": "Goose Wrapped Under the Tree 🎄🪿",
+ "title_youtube": "Goose Hides Under the Cop's Christmas Tree 🎄🪿",
+ "description": "Christmas at the cop's house. Gerald brought presents.\n\nFollow or Gerald ends up under your tree next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "christmas"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald, why are you wrapped up under my Christmas tree?",
+   "shot": "living room, Gerald's head poking out of a gift box with a bow",
+   "sfx": "fahh",
+   "keywords": [
+    "Christmas",
+    "tree?"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "I'm Brenda's gift. Open me on the twenty-fifth.",
+   "shot": "Gerald, calm, bow on his head",
+   "keywords": [
+    "Brenda's",
+    "gift."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Brenda's gift is from me!",
+   "shot": "cop, offended",
+   "keywords": [
+    "from",
+    "me!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Check the tag.",
+   "shot": "Gerald nods at a gift tag",
+   "keywords": [
+    "tag."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "'To Brenda, from Santa'?",
+   "shot": "close on the tag in cop's hand",
+   "keywords": [
+    "Santa'?"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Santa's busy. He subcontracts.",
+   "shot": "Gerald, smug close-up",
+   "sfx": "vineboom",
+   "keywords": [
+    "subcontracts."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Then where's my gift?",
+   "shot": "cop",
+   "keywords": [
+    "my",
+    "gift?"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Outside. Your golf cart.",
+   "shot": "Gerald points out the window",
+   "keywords": [
+    "golf",
+    "cart."
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 0.8,
+   "shot": "the cop's golf cart blasts past the window with a jet engine and Christmas lights",
+   "sfx": "whoosh"
+  },
+  {
+   "who": "cop",
+   "line": "You put a jet engine on my golf cart?!",
+   "shot": "cop pressed against the window",
+   "keywords": [
+    "jet",
+    "engine"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "And a bow. Merry Christmas.",
+   "shot": "Gerald, proud",
+   "keywords": [
+    "bow."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Then who's driving it?",
+   "shot": "cop, slowly turning",
+   "sfx": "riser",
+   "keywords": [
+    "driving"
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 1.0,
+   "shot": "Brenda roars past in the cart, suitcase strapped on the back, waving",
+   "sfx": "amongus"
+  },
+  {
+   "who": "gerald",
+   "line": "Relax. You still get the bow.",
+   "shot": "Gerald hands the cop the bow, then climbs back in his box",
+   "sfx": "core",
+   "keywords": [
+    "bow."
+   ]
+  }
+ ]
+}

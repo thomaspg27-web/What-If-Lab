@@ -1,0 +1,141 @@
+{
+ "format": "gerald",
+ "topic": "Gerald says birds can feel earthquakes coming and sends the cop to the shed",
+ "set": "town",
+ "title": "Goose Predicts the Earthquake 🌋🪿",
+ "title_youtube": "Goose Says Birds Can Predict Earthquakes 🌋🪿",
+ "description": "People swear animals can sense earthquakes coming. Gerald took it further.\n\nFollow or Gerald sends you to the shed next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "earthquake"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald, why are you honking on my roof at four in the morning?",
+   "shot": "night, cop in pajamas on the lawn, Gerald on the roof ridge honking",
+   "sfx": "fahh",
+   "keywords": [
+    "four"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Earthquake warning. Birds feel them coming.",
+   "shot": "Gerald, dead serious, wing to his ear",
+   "keywords": [
+    "Earthquake"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Scientists say that's not proven.",
+   "shot": "cop, arms crossed",
+   "keywords": [
+    "not",
+    "proven."
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Scientists aren't birds.",
+   "shot": "Gerald, smug close-up",
+   "sfx": "vineboom",
+   "keywords": [
+    "birds."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Fine. When's it hit?",
+   "shot": "cop, nervous",
+   "keywords": [
+    "When's"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Any second. Go stand in a doorway.",
+   "shot": "Gerald points down",
+   "keywords": [
+    "doorway."
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 0.8,
+   "shot": "cop braced in the front doorway in pajamas, nothing happens, one cricket chirps"
+  },
+  {
+   "who": "cop",
+   "line": "Nothing's happening, Gerald!",
+   "shot": "cop, still braced",
+   "keywords": [
+    "Nothing's"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Wrong doorway. Use the shed. Close the door.",
+   "shot": "Gerald points across the yard to the shed",
+   "sfx": "whoosh",
+   "keywords": [
+    "shed."
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 0.8,
+   "shot": "cop shuts himself in the shed; Gerald slips in through the bedroom window"
+  },
+  {
+   "who": "cop",
+   "line": "How long do I stay in here?",
+   "shot": "cop peeking through the shed window",
+   "keywords": [
+    "How",
+    "long"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Till the shaking stops.",
+   "shot": "Gerald's head out of the bedroom window, then gone",
+   "sfx": "riser",
+   "keywords": [
+    "shaking"
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 1.0,
+   "shot": "the whole house starts shaking, bedroom light flickering"
+  },
+  {
+   "who": "cop",
+   "line": "Brenda! Is that the earthquake?!",
+   "shot": "cop, horrified, pressed to the shed window",
+   "sfx": "amongus",
+   "keywords": [
+    "earthquake?!"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "Stay in the shed, babe! Gerald predicted it.",
+   "shot": "Brenda at the bedroom window, hair messed up, waves",
+   "sfx": "core",
+   "keywords": [
+    "predicted"
+   ]
+  }
+ ]
+}
