@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-19T05:09:29Z",
+  "updated": "2026-12-19T09:10:38Z",
   "run": {
-    "id": "20261219-050751",
+    "id": "20261219-090751",
     "mode": "trends scan (no video)",
-    "started": "2026-12-19T05:07:51Z",
+    "started": "2026-12-19T09:07:51Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-19T05:07:52Z",
-        "seconds": 4.8
+        "started": "2026-12-19T09:07:51Z",
+        "seconds": 20.3
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-19T05:07:57Z",
-        "seconds": 0.0
+        "started": "2026-12-19T09:08:12Z",
+        "seconds": 0.1
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-19T05:07:57Z",
-        "seconds": 92.3
+        "started": "2026-12-19T09:08:12Z",
+        "seconds": 146.4
       }
     ],
-    "ended": "2026-12-19T05:09:29Z",
-    "seconds": 97,
+    "ended": "2026-12-19T09:10:38Z",
+    "seconds": 167,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 83
+      "done": 86
     },
     "video": {
       "name": "Video Dev",
@@ -85,17 +85,6 @@
     }
   },
   "runs": [
-    {
-      "id": "20261214-055205",
-      "mode": "test (no posting)",
-      "started": "2026-12-14T05:52:05Z",
-      "ended": "2026-12-14T05:57:13Z",
-      "state": "done",
-      "topic": "What if aliens invaded Earth",
-      "title": "What If Aliens Invaded and Met Our Microbes?",
-      "seconds": 308,
-      "summary": "What If Aliens Invaded and Met Our Microbes?"
-    },
     {
       "id": "20261214-055849",
       "mode": "test (no posting)",
@@ -414,6 +403,17 @@
       "title": "",
       "seconds": 97,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261219-090751",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-19T09:07:51Z",
+      "ended": "2026-12-19T09:10:38Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 167,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -438,6 +438,18 @@
       "lat": 44.0264,
       "lon": 147.6085,
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+      "kind": "monitor"
+    },
+    {
+      "title": "M5.7 earthquake, Rat Islands, Aleutian Islands, Alaska",
+      "score": 30.8,
+      "region": "Alaska",
+      "sources": [
+        "USGS"
+      ],
+      "lat": 52.3539,
+      "lon": 178.2,
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me",
       "kind": "monitor"
     },
     {
@@ -526,19 +538,6 @@
       "kind": "monitor"
     },
     {
-      "title": "Green earthquake (Magnitude 5.6M, Depth:112.588km) in Mariana Islands 18/12/2026 22:28 UTC, [unknown].",
-      "score": 18,
-      "region": "",
-      "sources": [
-        "GDACS alerts",
-        "USGS"
-      ],
-      "lat": null,
-      "lon": null,
-      "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583272",
-      "kind": "monitor"
-    },
-    {
       "title": "Earth's next ice age may have already begun. Global warming stopped it",
       "score": 17,
       "region": "Arctic",
@@ -551,20 +550,6 @@
       "kind": "news site"
     },
     {
-      "title": "Afghanistan Earthquake LIVE: Powerful 4.9 Magnitude Tremors Shake Region | WION",
-      "score": 16,
-      "region": "",
-      "sources": [
-        "GDACS alerts",
-        "USGS",
-        "WION"
-      ],
-      "lat": null,
-      "lon": null,
-      "link": "https://www.youtube.com/watch?v=GgOxN2jsUbg",
-      "kind": "news channel"
-    },
-    {
       "title": "Security camera footage offers a new way to measure earthquakes and improve models",
       "score": 16,
       "region": "Japan",
@@ -575,6 +560,18 @@
       "lon": 138,
       "link": "https://phys.org/news/2026-12-camera-footage-earthquakes.html",
       "kind": "news site"
+    },
+    {
+      "title": "M5.9 earthquake, 76 km SSW of Ende, Indonesia",
+      "score": 15.6,
+      "region": "Indonesia",
+      "sources": [
+        "USGS"
+      ],
+      "lat": -9.4871,
+      "lon": 121.3981,
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
+      "kind": "monitor"
     }
   ],
   "news_sources": {
@@ -596,9 +593,9 @@
     "NASA": 10,
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
-    "GDACS alerts": 25,
+    "GDACS alerts": "failed: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max ret",
     "USGS": 117,
-    "NASA EONET": 12,
+    "NASA EONET": "failed: HTTPSConnectionPool(host='eonet.gsfc.nasa.gov', port=443): M",
     "NOAA SWPC": 11
   },
   "social": {

@@ -18,6 +18,23 @@
    ]
   },
   {
+   "title": "M5.7 earthquake, Rat Islands, Aleutian Islands, Alaska",
+   "text": "tsunami alert",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me",
+   "lat": 52.3539,
+   "lon": 178.2,
+   "when": "2026-12-16T21:13:02.197000+00:00",
+   "boost": 10.8,
+   "score": 30.8,
+   "avoid": [],
+   "region": "Alaska",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
    "title": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
    "text": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are generally considered unfavorable for magma formation.",
    "source": "ScienceDaily Earth",
@@ -126,21 +143,6 @@
    ]
   },
   {
-   "title": "Green earthquake (Magnitude 5.6M, Depth:112.588km) in Mariana Islands 18/12/2026 22:28 UTC, [unknown].",
-   "text": "On 12/18/2026 10:28:12 PM, an earthquake occurred in Mariana Islands potentially affecting [unknown]. The earthquake had Magnitude 5.6M, Depth:112.588km.",
-   "source": "GDACS alerts",
-   "kind": "monitor",
-   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583272",
-   "when": "Fri, 18 Dec 2026 22:44:32 GMT",
-   "score": 18,
-   "avoid": [],
-   "region": "",
-   "sources": [
-    "GDACS alerts",
-    "USGS"
-   ]
-  },
-  {
    "title": "Earth's next ice age may have already begun. Global warming stopped it",
    "text": "Scientists have uncovered surprising evidence that Earth\u2019s next ice age may have already begun, only to be stopped by global warming. By studying ancient plants preserved beneath the Barnes Ice Cap in the Canadian Arctic, researchers discovered that the remnants of a massive ice sheet began expanding again about 2,000 years ago, signaling the possible start of a new glacial period. But by the 1960",
    "source": "ScienceDaily Earth",
@@ -154,22 +156,6 @@
    "lon": 0,
    "sources": [
     "ScienceDaily Earth"
-   ]
-  },
-  {
-   "title": "Afghanistan Earthquake LIVE: Powerful 4.9 Magnitude Tremors Shake Region | WION",
-   "text": "Afghanistan Earthquake LIVE: Powerful 4.9 Magnitude Tremors Shake Region | WION \n    \n    \n    Afghanistan Earthquake LIVE: Powerful 4.9 Magnitude Tremors Shake Region | WION\n\nAfghanistan was rocked by a 4.9 magnitude earthquake early Saturday morning, with tremors recorded at around 4:51 AM local time. According to the National Centre for Seismology (NCS), the quake struck in the seismically acti",
-   "source": "WION",
-   "kind": "news channel",
-   "link": "https://www.youtube.com/watch?v=GgOxN2jsUbg",
-   "when": "2026-12-19T03:25:43+00:00",
-   "score": 16,
-   "avoid": [],
-   "region": "",
-   "sources": [
-    "GDACS alerts",
-    "USGS",
-    "WION"
    ]
   },
   {
@@ -206,17 +192,37 @@
    ]
   },
   {
-   "title": "Massive Sinkhole Opens Up In Brooklyn After Water Main Break | WION Shorts",
-   "text": "Massive Sinkhole Opens Up In Brooklyn After Water Main Break | WION Shorts \n    \n    \n    A massive sinkhole has opened up in Brooklyn, New York, following a water main break, disrupting the neighbourhood and raising concerns over road safety. The rupture caused water to flood the area, while emergency crews responded to the incident. Authorities are assessing the damage and working to repair the ",
-   "source": "WION",
-   "kind": "news channel",
-   "link": "https://www.youtube.com/shorts/BV9y6wDc77I",
-   "when": "2026-12-19T04:13:43+00:00",
-   "score": 14,
+   "title": "M5.7 earthquake, 252 km SE of Masohi, Indonesia",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
+   "lat": -5.059,
+   "lon": 130.4188,
+   "when": "2026-12-19T06:03:01.622000+00:00",
+   "boost": 4.800000000000001,
+   "score": 14.8,
+   "avoid": [],
+   "region": "Indonesia",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.6 earthquake, 244 km N of Saipan, Northern Mariana Islands",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p",
+   "lat": 17.4092,
+   "lon": 145.9585,
+   "when": "2026-12-18T22:28:12.078000+00:00",
+   "boost": 4.399999999999999,
+   "score": 14.4,
    "avoid": [],
    "region": "",
    "sources": [
-    "WION"
+    "USGS"
    ]
   },
   {
@@ -298,23 +304,6 @@
    ]
   },
   {
-   "title": "M5.3 earthquake, 45 km SSE of Champerico, Guatemala",
-   "text": "",
-   "source": "USGS",
-   "kind": "monitor",
-   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b",
-   "lat": 13.8943,
-   "lon": -91.8242,
-   "when": "2026-12-19T04:12:31.922000+00:00",
-   "boost": 3.1999999999999993,
-   "score": 13.2,
-   "avoid": [],
-   "region": "",
-   "sources": [
-    "USGS"
-   ]
-  },
-  {
    "title": "M5.3 earthquake, 24 km NW of Norsup, Vanuatu",
    "text": "",
    "source": "USGS",
@@ -329,23 +318,6 @@
    "region": "",
    "sources": [
     "USGS"
-   ]
-  },
-  {
-   "title": "Tropical Cyclone Yani (Severe Storms)",
-   "text": "Severe Storms",
-   "source": "NASA EONET",
-   "kind": "monitor",
-   "link": "https://www.metoc.navy.mil/jtwc/products/sh0727.tcw",
-   "lon": -165.7,
-   "lat": -10.5,
-   "when": "2026-12-16T18:00:00Z",
-   "boost": 3,
-   "score": 13,
-   "avoid": [],
-   "region": "",
-   "sources": [
-    "NASA EONET"
    ]
   },
   {
@@ -398,6 +370,40 @@
    "sources": [
     "USGS"
    ]
+  },
+  {
+   "title": "M5.1 earthquake, 100 km W of El Aguilar, Argentina",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t",
+   "lat": -23.1934,
+   "lon": -66.6654,
+   "when": "2026-12-18T22:38:17.823000+00:00",
+   "boost": 2.3999999999999986,
+   "score": 12.4,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.1 earthquake, 5 km NE of San Andr\u00e9s Paxtl\u00e1n, Mexico",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z",
+   "lat": 16.248,
+   "lon": -96.469,
+   "when": "2026-12-13T22:09:50.130000+00:00",
+   "boost": 2.3999999999999986,
+   "score": 12.4,
+   "avoid": [],
+   "region": "Mexico",
+   "sources": [
+    "USGS"
+   ]
   }
  ],
  "counts": {
@@ -419,9 +425,9 @@
   "NASA": 10,
   "ScienceDaily Earth": 25,
   "Phys.org Earth": 25,
-  "GDACS alerts": 25,
+  "GDACS alerts": "failed: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max ret",
   "USGS": 117,
-  "NASA EONET": 12,
+  "NASA EONET": "failed: HTTPSConnectionPool(host='eonet.gsfc.nasa.gov', port=443): M",
   "NOAA SWPC": 11
  }
 }

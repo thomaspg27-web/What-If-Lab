@@ -57,6 +57,15 @@
     "USGS"
    ],
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx"
+  },
+  {
+   "title": "M5.7 earthquake, 252 km SE of Masohi, Indonesia",
+   "date": "2026-12-19",
+   "score": 14.8,
+   "sources": [
+    "USGS"
+   ],
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j"
   }
  ],
  "videos": [],

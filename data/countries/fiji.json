@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Ancestors of Fiji’s iguanas rafted more than 8,000 kilometers across the Pacific Ocean from North America on floating vegetation, the longest known transoceanic dispersal of any terrestrial vertebrate.",
+   "source": "https://www.usgs.gov/publications/iguanas-rafted-more-8000-km-north-america-fiji",
+   "added": "2026-12-19",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "Fiji’s national flower, the tagimoucia, grows only on a single high mountain ridge beside a lake on the island of Taveuni and has never been successfully transplanted anywhere else.",
+   "source": "https://www.bbc.com/travel/article/20230123-tagimoucia-a-journey-to-earths-most-remote-flower",
+   "added": "2026-12-19",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [
