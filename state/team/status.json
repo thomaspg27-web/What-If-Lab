@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-18T21:08:21Z",
+  "updated": "2026-12-19T01:35:58Z",
   "run": {
-    "id": "20261218-210652",
+    "id": "20261219-013241",
     "mode": "trends scan (no video)",
-    "started": "2026-12-18T21:06:52Z",
+    "started": "2026-12-19T01:32:41Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-18T21:06:52Z",
-        "seconds": 5.2
+        "started": "2026-12-19T01:32:41Z",
+        "seconds": 2.4
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-18T21:06:58Z",
-        "seconds": 0.0
+        "started": "2026-12-19T01:32:44Z",
+        "seconds": 93.4
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-18T21:06:58Z",
-        "seconds": 83.7
+        "started": "2026-12-19T01:34:17Z",
+        "seconds": 100.7
       }
     ],
-    "ended": "2026-12-18T21:08:21Z",
-    "seconds": 89,
+    "ended": "2026-12-19T01:35:58Z",
+    "seconds": 197,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 77
+      "done": 80
     },
     "video": {
       "name": "Video Dev",
@@ -403,6 +403,17 @@
       "title": "",
       "seconds": 89,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261219-013241",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-19T01:32:41Z",
+      "ended": "2026-12-19T01:35:58Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 197,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -515,16 +526,16 @@
       "kind": "monitor"
     },
     {
-      "title": "Green earthquake (Magnitude 5.5M, Depth:10km) in Central Mid-Atlantic Ridge 18/12/2026 19:42 UTC, [unknown].",
+      "title": "Green earthquake (Magnitude 5.6M, Depth:112.588km) in Mariana Islands 18/12/2026 22:28 UTC, [unknown].",
       "score": 18,
-      "region": "Atlantic",
+      "region": "",
       "sources": [
         "GDACS alerts",
         "USGS"
       ],
-      "lat": 20,
-      "lon": -40,
-      "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583247",
+      "lat": null,
+      "lon": null,
+      "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583272",
       "kind": "monitor"
     },
     {
@@ -573,7 +584,7 @@
     "ABC News Australia": 15,
     "NBC News": 15,
     "CBS News": 15,
-    "BBC World": 21,
+    "BBC World": 22,
     "BBC Science": 25,
     "Al Jazeera": 25,
     "NPR World": 10,
@@ -584,7 +595,7 @@
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
-    "USGS": 113,
+    "USGS": 116,
     "NASA EONET": 12,
     "NOAA SWPC": 11
   },
@@ -593,87 +604,87 @@
     "tiktok_instagram": [
       {
         "platform": "TikTok",
+        "type": "topic",
+        "name": "Hokkaido M7.1\u20137.2 quake and rare megaquake advisory",
+        "why": "On Dec 18, 2026 a magnitude 7.1 (USGS) / 7.2 (JMA) quake hit east of Hokkaido, and on Dec 19 the Japan Times reported Japan\u2019s third-ever subsequent-huge-earthquake advisory for the Chishima\u2013Sanriku trench.",
+        "whatif": "What if Friday\u2019s Hokkaido quake was the opening slip of a Japan Trench megaquake \u2014 map the 40 km slab rupture, the advisory\u2019s actual odds, and how this trench compares with 2011."
+      },
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "Bird-flock earthquake precursor claims",
+        "why": "Within hours of the Dec 18 Hokkaido quake, videos of huge crow flocks over Fukushima spread on social media as a claimed precursor, while the JMA restated that animal behavior is not a reliable quake signal.",
+        "whatif": "What if animals really warn us before earthquakes \u2014 put the Fukushima bird clips on a satellite map and show what the seismic record actually did in the hours before the quake."
+      },
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "AI fake Mount Semeru eruption videos",
+        "why": "AFP\u2019s Dec 16, 2026 fact check found a viral \u201cSemeru erupting today\u201d clip was AI, even as the real East Java volcano erupted repeatedly in December and stayed at Alert Level III.",
+        "whatif": "What if that viral Semeru blast was real \u2014 freeze-frame the AI tells, then show the actual December ash columns, 5 km exclusion zone, and lahar paths from satellite."
+      },
+      {
+        "platform": "TikTok",
+        "type": "sound",
+        "name": "The End Of The World \u2014 Sienna Spiro (Avengers: Doomsday)",
+        "why": "Tokchart\u2019s December 2026 genre chart lists Sienna Spiro\u2019s Doomsday track at about 45,400 new videos a day and No. 11 overall, and YoTrends called it the fastest-rising TikTok sound on Dec 19.",
+        "whatif": "What if the world actually ended the way the song feels \u2014 ride the audio over a satellite countdown of the real kill-switches: a Carrington-scale solar storm, a VEI-8, and a city-killer asteroid."
+      },
+      {
+        "platform": "TikTok",
         "type": "format",
-        "name": "Doomsday. You like that? / Not really.",
-        "why": "Virlo counted 561 creators and 94.8M views on this Robert Downey Jr.\u2013Gwyneth Paltrow lip-sync in the 7 days to 17 Dec 2026, with a top clip at 7.7M, timed to Avengers: Doomsday opening 18 Dec.",
-        "whatif": "What if the thing you are obsessed with is a real Carrington-scale solar storm \u2014 narrate the enthusiasm, then the deadpan 'not really' over a satellite map of what actually fails."
+        "name": "Doomsday interview meme (\u201cyou like that?\u201d / \u201cnot really\u201d)",
+        "why": "Virlo\u2019s Dec 19, 2026 snapshot counted 608 creators and 644 videos in seven days, about 110.8 million views, with a top clip at 8.8 million, using the Robert Downey Jr.\u2013Gwyneth Paltrow Doomsday exchange.",
+        "whatif": "What if you explained Cascadia to someone who says \u201cnot really\u201d \u2014 split-screen the lip-sync and drop the 1700 magnitude-9, the 600-mile fault, and the 43 quakes in 10,000 years."
       },
       {
         "platform": "TikTok",
         "type": "topic",
-        "name": "K\u012blauea episode 58 pause",
-        "why": "On 17 Dec 2026 TikTok listed K\u012blauea summit fountaining as a rising search, with a 11 Dec clip from @808hiker among recent results, after USGS said episode 58 fountains reached about 500 feet and ended 14 Dec.",
-        "whatif": "What if the next fountain starts while you are standing on the rim \u2014 use the webcam pause, the 5 million cubic meters already erupted, and a map of how far lava would have to travel to reach a town."
-      },
-      {
-        "platform": "TikTok",
-        "type": "topic",
-        "name": "Geminids still on camera",
-        "why": "A \u22125.1 Geminid fireball was photographed over Abu Dhabi before dawn on 15 Dec 2026, a Chicago lakefront meteor clip circulated 17 Dec while NASA still had the shower active through 17 Dec, and ISS photos of a Geminid plus a red sprite were posted the same day.",
-        "whatif": "What if every December fireball is a chip off asteroid 3200 Phaethon, not a comet \u2014 trace one streak from a doorbell camera back to a rock that grazes the Sun."
-      },
-      {
-        "platform": "TikTok",
-        "type": "topic",
-        "name": "NOAA G1 watch for 20 Dec",
-        "why": "NOAA issued WATA20 at 08:37 UTC on 17 Dec 2026, a G1 watch for 20 Dec from a CME riding a high-speed stream, with aurora possible in the northern tier of the U.S.",
-        "whatif": "What if that minor storm were a Carrington repeat \u2014 same satellite view, real arrival speed, then the grid and GPS losses the G1 will not cause."
-      },
-      {
-        "platform": "TikTok",
-        "type": "topic",
-        "name": "Huancavelica huaico and a record El Ni\u00f1o",
-        "why": "BBC reported on 17 Dec 2026 that a mudslide the night of 16 Dec killed at least 13 in Ascensi\u00f3n, Huancavelica, burying three-storey homes while Peru was already under emergency for its strongest El Ni\u00f1o.",
-        "whatif": "What if this El Ni\u00f1o keeps the Andes this wet all season \u2014 map the channel that failed, the 23 homes destroyed, and which other Pacific coasts sit on the same rain pattern."
-      },
-      {
-        "platform": "TikTok",
-        "type": "topic",
-        "name": "Astronomical telescopes search spike",
-        "why": "TokConnect\u2019s 15 Dec 2026 pull of TikTok science search showed 'astronomical telescopes and observatories' at a pooled 6.4M, up more than 1,000% in seven days.",
-        "whatif": "What if you could stand inside every major observatory for one night \u2014 a satellite hop from Mauna Kea to the Atacama to Antarctica with one number nobody quotes for each mirror."
+        "name": "Dragon-shaped solar prominence",
+        "why": "NOAA Satellites posted the Dec 12\u201313, 2026 dragon-shaped prominence on Dec 15 (539 likes); solar physicist Ryan French\u2019s Dec 14 clip drew 1,989 likes, and IFLScience covered it Dec 16, noting it was not Earth-directed.",
+        "whatif": "What if the dragon on the Sun had been aimed at Earth \u2014 trace the prominence in GOES imagery, then show what the same plasma cloud would do to satellites, grids, and auroras."
       },
       {
         "platform": "TikTok",
         "type": "hashtag",
-        "name": "#kilauea #volcano #hawaii",
-        "why": "The 17 Dec 2026 TikTok search card for K\u012blauea summit fountaining was tagged #kilauea #hawaii #volcano #bigisland, led by webcam clips such as @808hiker\u2019s 11 Dec overflow video.",
-        "whatif": "What if episode 59 starts tonight \u2014 a 15-second map from the north vent to the nearest road, with fountain height, SO2 tonnes per day, and how long the last pause lasted."
+        "name": "#doomsday",
+        "why": "YoTrends\u2019 Dec 19, 2026 US chart had #doomsday up 4.6\u00d7 its median, used by 57 creators, riding Avengers: Doomsday opening day.",
+        "whatif": "What if doomsday were a geologic clock, not a movie \u2014 use #doomsday to rank real recurrence intervals for Cascadia, Nankai, and Yellowstone in one map zoom."
       },
       {
         "platform": "TikTok",
         "type": "topic",
-        "name": "SOHO 'alien ship' flash",
-        "why": "On 17 Dec 2026 Stefan Burns\u2019 YouTube breakdown of a 15 Dec object in NASA\u2019s SOHO LASCO C3 view had about 14.3K views and was already framed as debris, a micrometeor, or a spacecraft.",
-        "whatif": "What if that coronagraph streak were a ship \u2014 then show the Geminids still hitting Earth that week and the speed a real rock needs to cross the same frame."
-      },
-      {
-        "platform": "Instagram",
-        "type": "hashtag",
-        "name": "#avengersdoomsday",
-        "why": "Virlo\u2019s week to 16 Dec 2026 put #avengersdoomsday on 372 Reels and 114.9M views, up 79% from the week before, with #doomsday itself up 91%.",
-        "whatif": "What if Doomsday were a rock, not a villain \u2014 open on the hashtag, then the real asteroid that would end a city, with diameter, speed, and the ocean it would have to miss."
+        "name": "Earth-directed CME and pre-Christmas geomagnetic storm",
+        "why": "EarthSky\u2019s Dec 18, 2026 sun news said a partial-halo CME launched Dec 17 should arrive late Dec 20 or early Dec 21 and could drive G1 or G2 storm levels, possibly with auroras.",
+        "whatif": "What if a Christmas solar storm shut the lights off \u2014 map the CME\u2019s arrival window, the latitudes that could see aurora, and what a G2 storm has actually done to power grids."
       },
       {
         "platform": "Instagram",
         "type": "hashtag",
         "name": "#physics",
-        "why": "In the same Virlo week ending 16 Dec 2026, #physics sat on 351 Reels and 69.2M views, up 39%.",
-        "whatif": "What if gravity switched off for ten seconds \u2014 one equation, a satellite view of oceans lifting, and the number of seconds before the atmosphere follows."
+        "why": "Virlo\u2019s week ending Dec 17, 2026 counted #physics on 322 Reels with 56.1 million views, up 18% from the week before.",
+        "whatif": "What if gravity switched off for ten seconds \u2014 a numbered physics Reel on the climbing hashtag, with the ISS, oceans, and atmosphere shown as three satellite-scale consequences."
       },
       {
         "platform": "Instagram",
         "type": "hashtag",
         "name": "#simulation",
-        "why": "Virlo logged #simulation on 391 Reels and 50.9M views in the seven days to 16 Dec 2026, up 66%, the fastest non-sports riser in that science-adjacent set.",
-        "whatif": "What if Earth is a simulation and the winter solstice is a rounding error \u2014 show the 23.4\u00b0 tilt, the 21 Dec 20:50 UTC instant, and the one measurement that would break the sim."
+        "why": "In the same Virlo week to Dec 17, 2026, #simulation appeared on 371 Reels and 41.8 million views, up 44% week over week.",
+        "whatif": "What if you could watch every tectonic plate move for a year \u2014 ride the simulation spike with a real plate-motion globe and the centimeters the Pacific seafloor actually loses."
       },
       {
         "platform": "Instagram",
-        "type": "sound",
-        "name": "Avengers: Doomsday Theme (Vagda Music)",
-        "why": "Virlo\u2019s Instagram audio chart updated 17 Dec 2026 listed Avengers: Doomsday Theme as a breakout, 21 new Reels in seven days against 26 in thirty.",
-        "whatif": "What if the theme scored a real extinction \u2014 silent satellite frames of Chicxulub\u2019s crater, the 10 km impactor, and the year of darkness, cut to the drop."
+        "type": "hashtag",
+        "name": "#avengersdoomsday",
+        "why": "Virlo counted #avengersdoomsday on 418 Reels and 113.6 million views in the seven days to Dec 17, 2026, up 92% from the prior week.",
+        "whatif": "What if Doctor Doom\u2019s end of the world was a real extinction-level event \u2014 pair the hashtag with the three geologic ways a planet actually gets reset, each with a date and a death toll from the rock record."
+      },
+      {
+        "platform": "Instagram",
+        "type": "topic",
+        "name": "Methane seeps under Antarctic Ross Sea ice",
+        "why": "National Geographic posted on Dec 17, 2026 that explorers found dozens of methane seeps and microbial communities under the Ross Sea ice, and floated ice-loss pressure as the trigger.",
+        "whatif": "What if Antarctica\u2019s hidden methane woke up \u2014 map the Ross Sea seeps, the ice-unloading theory, and how much carbon a thawing seafloor could actually add."
       }
     ],
     "notes": {

@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Stone tools embedded in a fossil coral reef on Eritrea’s Red Sea coast, dated to about 125,000 years ago, provide some of the earliest evidence that early humans harvested shellfish and other marine foods.",
+   "source": "https://www.nature.com/articles/35011048",
+   "added": "2026-12-19",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "A roughly 27-million-year-old fossil from Eritrea belongs to a cow-sized elephant ancestor that already had the horizontal tooth-replacement system seen in modern elephants.",
+   "source": "https://www.pnas.org/doi/10.1073/pnas.0603689103",
+   "added": "2026-12-19",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

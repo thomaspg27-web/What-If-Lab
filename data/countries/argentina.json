@@ -27,7 +27,17 @@
    "used_in": []
   }
  ],
- "news": [],
+ "news": [
+  {
+   "title": "M5.1 earthquake, 100 km W of El Aguilar, Argentina",
+   "date": "2026-12-19",
+   "score": 12.4,
+   "sources": [
+    "USGS"
+   ],
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t"
+  }
+ ],
  "videos": [],
  "idea_title": "The Tallest Mountain Outside Asia"
 }

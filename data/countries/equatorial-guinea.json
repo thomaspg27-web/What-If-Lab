@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Despite its name, no part of the Equator passes through Equatorial Guinea.",
+   "source": "https://www.cia.gov/the-world-factbook/about/archives/2021/countries/equatorial-guinea",
+   "added": "2026-12-19",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "The world's only known albino gorilla, Snowflake, was captured in the rainforests of Equatorial Guinea in 1966.",
+   "source": "https://zoobarcelona.cat/en/snowflake",
+   "added": "2026-12-19",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],
