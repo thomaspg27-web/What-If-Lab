@@ -27,7 +27,19 @@
    "used_in": []
   }
  ],
- "news": [],
+ "news": [
+  {
+   "title": "Afghanistan Earthquake LIVE: Powerful 4.9 Magnitude Tremors Shake Region | WION",
+   "date": "2026-12-19",
+   "score": 16,
+   "sources": [
+    "GDACS alerts",
+    "USGS",
+    "WION"
+   ],
+   "link": "https://www.youtube.com/watch?v=GgOxN2jsUbg"
+  }
+ ],
  "videos": [],
  "idea_title": "The Blue Stone Mined for 6,000 Years"
 }

@@ -11,7 +11,17 @@
    "used_in": []
   }
  ],
- "news": [],
+ "news": [
+  {
+   "title": "M5.3 earthquake, 45 km SSE of Champerico, Guatemala",
+   "date": "2026-12-19",
+   "score": 13.2,
+   "sources": [
+    "USGS"
+   ],
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b"
+  }
+ ],
  "videos": [],
  "idea_title": "Pyramids Hidden in a Jungle"
 }

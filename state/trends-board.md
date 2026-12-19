@@ -1,4 +1,4 @@
-# Trends board 2026-12-19 01:34 UTC
+# Trends board 2026-12-19 05:07 UTC
 
 Read by the daily script task and the Trend Scout. Higher score = bigger effect on the planet.
 
@@ -13,21 +13,21 @@ NEWS DESK (scored for Earth impact):
 8. (20) Space weather watch: Geomagnetic Storm Category G1 Predicted - NOAA SWPC
 9. (18) Green earthquake (Magnitude 5.6M, Depth:112.588km) in Mariana Islands 18/12/2026 22:28 UTC, [unknown]. - GDACS alerts, USGS
 10. (17) Earth's next ice age may have already begun. Global warming stopped it [Arctic] - ScienceDaily Earth
-11. (16) Security camera footage offers a new way to measure earthquakes and improve models [Japan] - Phys.org Earth
-12. (15.6) M5.9 earthquake, 76 km SSW of Ende, Indonesia [Indonesia] - USGS
-13. (15) Antarctica’s ice cliffs are collapsing faster than expected, but there’s a twist [Antarctica] - ScienceDaily Earth
-14. (14) 2026 will be UK's hottest year on record [UK] - BBC Science
-15. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
-16. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
-17. (13.6) M5.4 earthquake, 91 km SW of El Palmarcito, Mexico [Mexico] - USGS
-18. (13.6) M5.4 earthquake, 74 km ENE of Dingxi, China [China] - USGS
-19. (13.2) M5.3 earthquake, 24 km NW of Norsup, Vanuatu - USGS
-20. (13) Tropical Cyclone Yani (Severe Storms) - NASA EONET
-21. (12.8) M5.2 earthquake, southeast of Easter Island - USGS
-22. (12.8) M5.2 earthquake, 77 km ENE of Hihifo, Tonga [Tonga] - USGS
-23. (12.8) M5.2 earthquake, 129 km ENE of Mocímboa, Mozambique - USGS
-24. (12.4) M5.1 earthquake, 100 km W of El Aguilar, Argentina - USGS
-25. (12.4) M5.1 earthquake, 5 km NE of San Andrés Paxtlán, Mexico [Mexico] - USGS
+11. (16) Afghanistan Earthquake LIVE: Powerful 4.9 Magnitude Tremors Shake Region | WION - GDACS alerts, USGS, WION
+12. (16) Security camera footage offers a new way to measure earthquakes and improve models [Japan] - Phys.org Earth
+13. (15.6) M5.9 earthquake, 76 km SSW of Ende, Indonesia [Indonesia] - USGS
+14. (14) Massive Sinkhole Opens Up In Brooklyn After Water Main Break | WION Shorts - WION
+15. (14) 2026 will be UK's hottest year on record [UK] - BBC Science
+16. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
+17. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
+18. (13.6) M5.4 earthquake, 91 km SW of El Palmarcito, Mexico [Mexico] - USGS
+19. (13.6) M5.4 earthquake, 74 km ENE of Dingxi, China [China] - USGS
+20. (13.2) M5.3 earthquake, 45 km SSE of Champerico, Guatemala - USGS
+21. (13.2) M5.3 earthquake, 24 km NW of Norsup, Vanuatu - USGS
+22. (13) Tropical Cyclone Yani (Severe Storms) - NASA EONET
+23. (12.8) M5.2 earthquake, southeast of Easter Island - USGS
+24. (12.8) M5.2 earthquake, 77 km ENE of Hihifo, Tonga [Tonga] - USGS
+25. (12.8) M5.2 earthquake, 129 km ENE of Mocímboa, Mozambique - USGS
 
 SOCIAL DESK (trending on YouTube, TikTok, Instagram):
 - [TikTok, topic] Hokkaido M7.1–7.2 quake and rare megaquake advisory: On Dec 18, 2026 a magnitude 7.1 (USGS) / 7.2 (JMA) quake hit east of Hokkaido, and on Dec 19 the Japan Times reported Japan’s third-ever subsequent-huge-earthquake advisory for the Chishima–Sanriku trench. Idea: What if Friday’s Hokkaido quake was the opening slip of a Japan Trench megaquake — map the 40 km slab rupture, the advisory’s actual odds, and how this trench compares with 2011.

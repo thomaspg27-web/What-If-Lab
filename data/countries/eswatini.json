@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Lion Cavern at Ngwenya is the world’s oldest known intensive ochre mine, where people dug red pigment about 48,000 years ago.",
+   "source": "https://www.nature.com/articles/s41467-024-53050-6",
+   "added": "2026-12-19",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "Part of Eswatini lies in the Barberton Makhonjwa Mountains, whose rocks are 3.2 to 3.6 billion years old and preserve some of Earth’s earliest evidence of life.",
+   "source": "https://science.nasa.gov/earth/earth-observatory/the-ancient-barberton-makhonjwa-mountains-148488/",
+   "added": "2026-12-19",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

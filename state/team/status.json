@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-19T01:35:58Z",
+  "updated": "2026-12-19T05:09:29Z",
   "run": {
-    "id": "20261219-013241",
+    "id": "20261219-050751",
     "mode": "trends scan (no video)",
-    "started": "2026-12-19T01:32:41Z",
+    "started": "2026-12-19T05:07:51Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-19T01:32:41Z",
-        "seconds": 2.4
+        "started": "2026-12-19T05:07:52Z",
+        "seconds": 4.8
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-19T01:32:44Z",
-        "seconds": 93.4
+        "started": "2026-12-19T05:07:57Z",
+        "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-19T01:34:17Z",
-        "seconds": 100.7
+        "started": "2026-12-19T05:07:57Z",
+        "seconds": 92.3
       }
     ],
-    "ended": "2026-12-19T01:35:58Z",
-    "seconds": 197,
+    "ended": "2026-12-19T05:09:29Z",
+    "seconds": 97,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 80
+      "done": 83
     },
     "video": {
       "name": "Video Dev",
@@ -85,17 +85,6 @@
     }
   },
   "runs": [
-    {
-      "id": "20261214-052335",
-      "mode": "test (no posting)",
-      "started": "2026-12-14T05:23:35Z",
-      "ended": "2026-12-14T05:28:48Z",
-      "state": "done",
-      "topic": "What if aliens invaded Earth",
-      "title": "What If Aliens Invaded Earth?",
-      "seconds": 313,
-      "summary": "What If Aliens Invaded Earth?"
-    },
     {
       "id": "20261214-055205",
       "mode": "test (no posting)",
@@ -414,6 +403,17 @@
       "title": "",
       "seconds": 197,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261219-050751",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-19T05:07:51Z",
+      "ended": "2026-12-19T05:09:29Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 97,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -551,6 +551,20 @@
       "kind": "news site"
     },
     {
+      "title": "Afghanistan Earthquake LIVE: Powerful 4.9 Magnitude Tremors Shake Region | WION",
+      "score": 16,
+      "region": "",
+      "sources": [
+        "GDACS alerts",
+        "USGS",
+        "WION"
+      ],
+      "lat": null,
+      "lon": null,
+      "link": "https://www.youtube.com/watch?v=GgOxN2jsUbg",
+      "kind": "news channel"
+    },
+    {
       "title": "Security camera footage offers a new way to measure earthquakes and improve models",
       "score": 16,
       "region": "Japan",
@@ -561,18 +575,6 @@
       "lon": 138,
       "link": "https://phys.org/news/2026-12-camera-footage-earthquakes.html",
       "kind": "news site"
-    },
-    {
-      "title": "M5.9 earthquake, 76 km SSW of Ende, Indonesia",
-      "score": 15.6,
-      "region": "Indonesia",
-      "sources": [
-        "USGS"
-      ],
-      "lat": -9.4871,
-      "lon": 121.3981,
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
-      "kind": "monitor"
     }
   ],
   "news_sources": {
@@ -595,7 +597,7 @@
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
-    "USGS": 116,
+    "USGS": 117,
     "NASA EONET": 12,
     "NOAA SWPC": 11
   },

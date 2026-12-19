@@ -157,6 +157,22 @@
    ]
   },
   {
+   "title": "Afghanistan Earthquake LIVE: Powerful 4.9 Magnitude Tremors Shake Region | WION",
+   "text": "Afghanistan Earthquake LIVE: Powerful 4.9 Magnitude Tremors Shake Region | WION \n    \n    \n    Afghanistan Earthquake LIVE: Powerful 4.9 Magnitude Tremors Shake Region | WION\n\nAfghanistan was rocked by a 4.9 magnitude earthquake early Saturday morning, with tremors recorded at around 4:51 AM local time. According to the National Centre for Seismology (NCS), the quake struck in the seismically acti",
+   "source": "WION",
+   "kind": "news channel",
+   "link": "https://www.youtube.com/watch?v=GgOxN2jsUbg",
+   "when": "2026-12-19T03:25:43+00:00",
+   "score": 16,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "GDACS alerts",
+    "USGS",
+    "WION"
+   ]
+  },
+  {
    "title": "Security camera footage offers a new way to measure earthquakes and improve models",
    "text": "A devastating earthquake earlier this year in southwestern Japan provided a rare opportunity to study these natural disasters in a new way. Closed-circuit television (CCTV) cameras happened to capture faults in the ground rupturing in real time, only the second time this is known to have been recorded.",
    "source": "Phys.org Earth",
@@ -190,19 +206,17 @@
    ]
   },
   {
-   "title": "Antarctica\u2019s ice cliffs are collapsing faster than expected, but there\u2019s a twist",
-   "text": "A surprising new study suggests Antarctica's towering ice cliffs may be less vulnerable to catastrophic collapse than scientists once feared. After tracking more than 15,000 ice cliffs, researchers discovered that even the tallest cliffs, which can collapse at alarming speeds, often stabilize rather than triggering an unstoppable chain reaction. Underwater ridges, surrounding water, and broken ice",
-   "source": "ScienceDaily Earth",
-   "kind": "news site",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261117033925.htm",
-   "when": "Thu, 19 Nov 2026 04:51:15 EST",
-   "score": 15,
+   "title": "Massive Sinkhole Opens Up In Brooklyn After Water Main Break | WION Shorts",
+   "text": "Massive Sinkhole Opens Up In Brooklyn After Water Main Break | WION Shorts \n    \n    \n    A massive sinkhole has opened up in Brooklyn, New York, following a water main break, disrupting the neighbourhood and raising concerns over road safety. The rupture caused water to flood the area, while emergency crews responded to the incident. Authorities are assessing the damage and working to repair the ",
+   "source": "WION",
+   "kind": "news channel",
+   "link": "https://www.youtube.com/shorts/BV9y6wDc77I",
+   "when": "2026-12-19T04:13:43+00:00",
+   "score": 14,
    "avoid": [],
-   "region": "Antarctica",
-   "lat": -80,
-   "lon": 0,
+   "region": "",
    "sources": [
-    "ScienceDaily Earth"
+    "WION"
    ]
   },
   {
@@ -279,6 +293,23 @@
    "score": 13.6,
    "avoid": [],
    "region": "China",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.3 earthquake, 45 km SSE of Champerico, Guatemala",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b",
+   "lat": 13.8943,
+   "lon": -91.8242,
+   "when": "2026-12-19T04:12:31.922000+00:00",
+   "boost": 3.1999999999999993,
+   "score": 13.2,
+   "avoid": [],
+   "region": "",
    "sources": [
     "USGS"
    ]
@@ -367,40 +398,6 @@
    "sources": [
     "USGS"
    ]
-  },
-  {
-   "title": "M5.1 earthquake, 100 km W of El Aguilar, Argentina",
-   "text": "",
-   "source": "USGS",
-   "kind": "monitor",
-   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t",
-   "lat": -23.1934,
-   "lon": -66.6654,
-   "when": "2026-12-18T22:38:17.823000+00:00",
-   "boost": 2.3999999999999986,
-   "score": 12.4,
-   "avoid": [],
-   "region": "",
-   "sources": [
-    "USGS"
-   ]
-  },
-  {
-   "title": "M5.1 earthquake, 5 km NE of San Andr\u00e9s Paxtl\u00e1n, Mexico",
-   "text": "",
-   "source": "USGS",
-   "kind": "monitor",
-   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z",
-   "lat": 16.248,
-   "lon": -96.469,
-   "when": "2026-12-13T22:09:50.130000+00:00",
-   "boost": 2.3999999999999986,
-   "score": 12.4,
-   "avoid": [],
-   "region": "Mexico",
-   "sources": [
-    "USGS"
-   ]
   }
  ],
  "counts": {
@@ -423,7 +420,7 @@
   "ScienceDaily Earth": 25,
   "Phys.org Earth": 25,
   "GDACS alerts": 25,
-  "USGS": 116,
+  "USGS": 117,
   "NASA EONET": 12,
   "NOAA SWPC": 11
  }
