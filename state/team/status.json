@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-19T09:10:38Z",
+  "updated": "2026-12-19T13:19:24Z",
   "run": {
-    "id": "20261219-090751",
+    "id": "20261219-131729",
     "mode": "trends scan (no video)",
-    "started": "2026-12-19T09:07:51Z",
+    "started": "2026-12-19T13:17:29Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-19T09:07:51Z",
-        "seconds": 20.3
+        "started": "2026-12-19T13:17:29Z",
+        "seconds": 2.8
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-19T09:08:12Z",
-        "seconds": 0.1
+        "started": "2026-12-19T13:17:32Z",
+        "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-19T09:08:12Z",
-        "seconds": 146.4
+        "started": "2026-12-19T13:17:32Z",
+        "seconds": 111.5
       }
     ],
-    "ended": "2026-12-19T09:10:38Z",
-    "seconds": 167,
+    "ended": "2026-12-19T13:19:24Z",
+    "seconds": 114,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 86
+      "done": 89
     },
     "video": {
       "name": "Video Dev",
@@ -85,17 +85,6 @@
     }
   },
   "runs": [
-    {
-      "id": "20261214-055849",
-      "mode": "test (no posting)",
-      "started": "2026-12-14T05:58:49Z",
-      "ended": "2026-12-14T06:05:05Z",
-      "state": "done",
-      "topic": "What if aliens invaded Earth",
-      "title": "What If Aliens Invaded Earth?",
-      "seconds": 376,
-      "summary": "What If Aliens Invaded Earth?"
-    },
     {
       "id": "20261214-063338",
       "mode": "test (no posting)",
@@ -414,6 +403,17 @@
       "title": "",
       "seconds": 167,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261219-131729",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-19T13:17:29Z",
+      "ended": "2026-12-19T13:19:24Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 114,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -438,18 +438,6 @@
       "lat": 44.0264,
       "lon": 147.6085,
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
-      "kind": "monitor"
-    },
-    {
-      "title": "M5.7 earthquake, Rat Islands, Aleutian Islands, Alaska",
-      "score": 30.8,
-      "region": "Alaska",
-      "sources": [
-        "USGS"
-      ],
-      "lat": 52.3539,
-      "lon": 178.2,
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me",
       "kind": "monitor"
     },
     {
@@ -502,18 +490,6 @@
       "kind": "news site"
     },
     {
-      "title": "Water crisis in Namibia: Dwindling dams and El Nino push toward stricter rationing \u2022 FRANCE 24",
-      "score": 20,
-      "region": "",
-      "sources": [
-        "France 24 English"
-      ],
-      "lat": null,
-      "lon": null,
-      "link": "https://www.youtube.com/watch?v=mTyclEQ79uk",
-      "kind": "news channel"
-    },
-    {
       "title": "Strong hurricanes are decaying faster after landfall while weaker storms linger longer",
       "score": 20,
       "region": "Texas",
@@ -535,6 +511,19 @@
       "lat": null,
       "lon": null,
       "link": "https://www.swpc.noaa.gov/",
+      "kind": "monitor"
+    },
+    {
+      "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Indonesia 19/12/2026 06:03 UTC, 20 thousand in MMI IV.",
+      "score": 18,
+      "region": "Indonesia",
+      "sources": [
+        "GDACS alerts",
+        "USGS"
+      ],
+      "lat": -2,
+      "lon": 118,
+      "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583318",
       "kind": "monitor"
     },
     {
@@ -572,6 +561,18 @@
       "lon": 121.3981,
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
       "kind": "monitor"
+    },
+    {
+      "title": "M5.7 earthquake, 252 km SE of Masohi, Indonesia",
+      "score": 14.8,
+      "region": "Indonesia",
+      "sources": [
+        "USGS"
+      ],
+      "lat": -5.059,
+      "lon": 130.4188,
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
+      "kind": "monitor"
     }
   ],
   "news_sources": {
@@ -593,9 +594,9 @@
     "NASA": 10,
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
-    "GDACS alerts": "failed: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max ret",
-    "USGS": 117,
-    "NASA EONET": "failed: HTTPSConnectionPool(host='eonet.gsfc.nasa.gov', port=443): M",
+    "GDACS alerts": 25,
+    "USGS": 115,
+    "NASA EONET": 12,
     "NOAA SWPC": 11
   },
   "social": {

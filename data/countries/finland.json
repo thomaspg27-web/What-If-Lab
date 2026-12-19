@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Finland is still rebounding from the weight of Ice Age ice, and along the Gulf of Bothnia the land rises fast enough that about 700 hectares of new shoreline emerge from the sea each year.",
+   "source": "https://science.nasa.gov/earth/earth-observatory/uplift-underway-in-finlands-kvarken-archipelago-153740/",
+   "added": "2026-12-19",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "The Saimaa ringed seal lives nowhere on Earth except Finland’s Lake Saimaa, where it has been isolated from the sea since the end of the last Ice Age.",
+   "source": "https://www.metsa.fi/en/protection-and-management/species/saimaa-ringed-seal/",
+   "added": "2026-12-19",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

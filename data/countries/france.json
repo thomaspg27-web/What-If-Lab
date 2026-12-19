@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "France’s longest land border is with Brazil, running about 730 kilometers through the Amazon between French Guiana and the Brazilian state of Amapá.",
+   "source": "https://en.wikipedia.org/wiki/Brazil%E2%80%93France_border",
+   "added": "2026-12-19",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "Mont Blanc has no fixed height, because surveyors measure a shifting cap of snow and ice whose official altitude has varied by several meters since systematic surveys began in 2001.",
+   "source": "https://www.theguardian.com/environment/2026/oct/14/mont-blanc-loses-metre-height",
+   "added": "2026-12-19",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

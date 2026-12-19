@@ -66,6 +66,16 @@
     "USGS"
    ],
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j"
+  },
+  {
+   "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Indonesia 19/12/2026 06:03 UTC, 20 thousand in MMI IV.",
+   "date": "2026-12-19",
+   "score": 18,
+   "sources": [
+    "GDACS alerts",
+    "USGS"
+   ],
+   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583318"
   }
  ],
  "videos": [],
