@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Pottery from Stone Age villages in Georgia holds the earliest known chemical evidence of wine made from grapes, dating to about 6000 BCE.",
+   "source": "https://www.nationalgeographic.com/history/article/oldest-winemaking-grapes-georgia-archaeology",
+   "added": "2026-12-19",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "A traditional Georgian polyphonic song, Tchakrulo, is among the pieces of Earth music carried into interstellar space on NASA’s Voyager Golden Records.",
+   "source": "https://science.nasa.gov/mission/voyager/golden-record-contents/sounds/",
+   "added": "2026-12-19",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

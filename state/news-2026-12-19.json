@@ -414,7 +414,7 @@
   "ABC News Australia": 15,
   "NBC News": 15,
   "CBS News": 15,
-  "BBC World": 22,
+  "BBC World": 25,
   "BBC Science": 25,
   "Al Jazeera": 25,
   "NPR World": 10,
@@ -425,7 +425,7 @@
   "ScienceDaily Earth": 25,
   "Phys.org Earth": 25,
   "GDACS alerts": 25,
-  "USGS": 115,
+  "USGS": 112,
   "NASA EONET": 12,
   "NOAA SWPC": 11
  }
