@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-19T17:05:21Z",
+  "updated": "2026-12-19T21:02:55Z",
   "run": {
-    "id": "20261219-170313",
+    "id": "20261219-205858",
     "mode": "trends scan (no video)",
-    "started": "2026-12-19T17:03:13Z",
+    "started": "2026-12-19T20:58:58Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-19T17:03:13Z",
-        "seconds": 2.8
+        "started": "2026-12-19T20:58:58Z",
+        "seconds": 2.3
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-19T17:03:16Z",
-        "seconds": 0.1
+        "started": "2026-12-19T20:59:00Z",
+        "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-19T17:03:16Z",
-        "seconds": 125.1
+        "started": "2026-12-19T20:59:00Z",
+        "seconds": 234.8
       }
     ],
-    "ended": "2026-12-19T17:05:21Z",
-    "seconds": 128,
+    "ended": "2026-12-19T21:02:55Z",
+    "seconds": 237,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 92
+      "done": 95
     },
     "video": {
       "name": "Video Dev",
@@ -85,17 +85,6 @@
     }
   },
   "runs": [
-    {
-      "id": "20261215-024456",
-      "mode": "test (no posting)",
-      "started": "2026-12-15T02:44:56Z",
-      "ended": "2026-12-15T02:52:13Z",
-      "state": "done",
-      "topic": "The coelacanth, the fish back from extinction, found in the Comoros",
-      "title": "The Fish That Was Extinct for 66 Million Years",
-      "seconds": 437,
-      "summary": "The Fish That Was Extinct for 66 Million Years"
-    },
     {
       "id": "20261215-025949",
       "mode": "live",
@@ -414,6 +403,17 @@
       "title": "",
       "seconds": 128,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261219-205858",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-19T20:58:58Z",
+      "ended": "2026-12-19T21:02:55Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 237,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -584,7 +584,7 @@
     "ABC News Australia": 15,
     "NBC News": 15,
     "CBS News": 15,
-    "BBC World": 25,
+    "BBC World": 22,
     "BBC Science": 25,
     "Al Jazeera": 25,
     "NPR World": 10,
@@ -595,8 +595,8 @@
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
-    "USGS": 112,
-    "NASA EONET": 12,
+    "USGS": 111,
+    "NASA EONET": 15,
     "NOAA SWPC": 11
   },
   "social": {

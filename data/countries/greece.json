@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "No place in Greece is more than 137 kilometers from the sea, even though nearly 80 percent of the country is mountainous and it has no navigable rivers.",
+   "source": "https://www.mfa.gr/france/fr/about-greece/energy-and-environment/environnement.html",
+   "added": "2026-12-19",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "The Delphic Hymns, composed in Greece in 128 BCE, are recognized as the oldest surviving notated music with known composers.",
+   "source": "https://www.guinnessworldrecords.com/world-records/729730-oldest-notated-music-with-a-known-composer",
+   "added": "2026-12-19",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

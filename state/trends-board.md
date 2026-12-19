@@ -1,4 +1,4 @@
-# Trends board 2026-12-19 17:03 UTC
+# Trends board 2026-12-19 20:59 UTC
 
 Read by the daily script task and the Trend Scout. Higher score = bigger effect on the planet.
 
@@ -16,18 +16,18 @@ NEWS DESK (scored for Earth impact):
 11. (15.6) M5.9 earthquake, 76 km SSW of Ende, Indonesia [Indonesia] - USGS
 12. (14.8) M5.7 earthquake, 252 km SE of Masohi, Indonesia [Indonesia] - USGS
 13. (14) 2026 will be UK's hottest year on record [UK] - BBC Science
-14. (14) Powerful floods leave 11 dead and more missing in Ecuador - Al Jazeera
-15. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
-16. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
-17. (13.6) M5.4 earthquake, 91 km SW of El Palmarcito, Mexico [Mexico] - USGS
-18. (13.6) M5.4 earthquake, 74 km ENE of Dingxi, China [China] - USGS
-19. (13.2) M5.3 earthquake, 24 km NW of Norsup, Vanuatu - USGS
-20. (13) Tropical Cyclone Yani (Severe Storms) - NASA EONET
-21. (12.8) M5.2 earthquake, southeast of Easter Island - USGS
-22. (12.8) M5.2 earthquake, 77 km ENE of Hihifo, Tonga [Tonga] - USGS
-23. (12.4) M5.1 earthquake, 100 km W of El Aguilar, Argentina - USGS
-24. (12.4) M5.1 earthquake, 5 km NE of San Andrés Paxtlán, Mexico [Mexico] - USGS
-25. (12) Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant [Arctic] - ScienceDaily Earth
+14. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
+15. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
+16. (13.6) M5.4 earthquake, 91 km SW of El Palmarcito, Mexico [Mexico] - USGS
+17. (13.6) M5.4 earthquake, 74 km ENE of Dingxi, China [China] - USGS
+18. (13.2) M5.3 earthquake, 24 km NW of Norsup, Vanuatu - USGS
+19. (13) Tropical Cyclone Yani (Severe Storms) - NASA EONET
+20. (12.8) M5.2 earthquake, southeast of Easter Island - USGS
+21. (12.8) M5.2 earthquake, 77 km ENE of Hihifo, Tonga [Tonga] - USGS
+22. (12.4) M5.1 earthquake, 100 km W of El Aguilar, Argentina - USGS
+23. (12.4) M5.1 earthquake, 5 km NE of San Andrés Paxtlán, Mexico [Mexico] - USGS
+24. (12) Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant [Arctic] - ScienceDaily Earth
+25. (12) How wildland managers in US and Europe are adapting to a changing climate [Europe] - Phys.org Earth
 
 SOCIAL DESK (trending on YouTube, TikTok, Instagram):
 - [TikTok, topic] Hokkaido M7.1–7.2 quake and rare megaquake advisory: On Dec 18, 2026 a magnitude 7.1 (USGS) / 7.2 (JMA) quake hit east of Hokkaido, and on Dec 19 the Japan Times reported Japan’s third-ever subsequent-huge-earthquake advisory for the Chishima–Sanriku trench. Idea: What if Friday’s Hokkaido quake was the opening slip of a Japan Trench megaquake — map the 40 km slab rupture, the advisory’s actual odds, and how this trench compares with 2011.

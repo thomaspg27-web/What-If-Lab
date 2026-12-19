@@ -211,20 +211,6 @@
    ]
   },
   {
-   "title": "Powerful floods leave 11 dead and more missing in Ecuador",
-   "text": "Intense flooding in western Ecuadoran towns of San Vicente and Manta is linked to El Nino storms.",
-   "source": "Al Jazeera",
-   "kind": "news site",
-   "link": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
-   "when": "Sat, 19 Dec 2026 10:17:20 +0000",
-   "score": 14,
-   "avoid": [],
-   "region": "",
-   "sources": [
-    "Al Jazeera"
-   ]
-  },
-  {
    "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
    "text": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away. Simulations suggest that passing seismic waves can increase fluid pressure inside geological faults, gradually weakening them without directly causing a rupture. This vulnerability can persist long after the waves have passed, potentially explaining mysterious delayed e",
    "source": "ScienceDaily Earth",
@@ -403,6 +389,22 @@
    "sources": [
     "ScienceDaily Earth"
    ]
+  },
+  {
+   "title": "How wildland managers in US and Europe are adapting to a changing climate",
+   "text": "In the American West, ponderosa pine forests\u2014long adapted to periodic wildfires\u2014are under threat as a result of more frequent high-intensity blazes. Some ecosystems are shifting from dry forests of mixed conifers to grasslands or shrublands that are often dominated by invasive species.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-wildland-europe-climate.html",
+   "when": "Fri, 18 Dec 2026 14:10:01 EST",
+   "score": 12,
+   "avoid": [],
+   "region": "Europe",
+   "lat": 50,
+   "lon": 10,
+   "sources": [
+    "Phys.org Earth"
+   ]
   }
  ],
  "counts": {
@@ -414,7 +416,7 @@
   "ABC News Australia": 15,
   "NBC News": 15,
   "CBS News": 15,
-  "BBC World": 25,
+  "BBC World": 22,
   "BBC Science": 25,
   "Al Jazeera": 25,
   "NPR World": 10,
@@ -425,8 +427,8 @@
   "ScienceDaily Earth": 25,
   "Phys.org Earth": 25,
   "GDACS alerts": 25,
-  "USGS": 112,
-  "NASA EONET": 12,
+  "USGS": 111,
+  "NASA EONET": 15,
   "NOAA SWPC": 11
  }
 }

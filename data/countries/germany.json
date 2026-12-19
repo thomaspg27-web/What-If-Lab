@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "The medieval town of Nördlingen in Bavaria sits inside a roughly 15-million-year-old meteor crater, and its buildings are made of impact rock containing an estimated 72,000 tons of microscopic diamonds created by the asteroid strike.",
+   "source": "https://www.smithsonianmag.com/travel/german-town-contains-millions-diamonds-180961467/",
+   "added": "2026-12-19",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "The oldest known musical instruments in the world are flutes carved from bird bone and mammoth ivory, dated to about 42,000–43,000 years ago, found in caves of the Swabian Jura in southern Germany.",
+   "source": "https://www.bbc.com/news/science-environment-18196349",
+   "added": "2026-12-19",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],
