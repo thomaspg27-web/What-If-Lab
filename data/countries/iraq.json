@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Iraq has a living coral reef about 28 square kilometers wide in the Persian Gulf, found by divers only in 2012, that survives some of the hottest and murkiest coastal water on Earth, with temperatures from 14 to 34 degrees Celsius.",
+   "source": "https://www.nature.com/articles/srep04250",
+   "added": "2026-12-20",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "The 60 minutes in an hour and the 360 degrees in a circle come from a base-60 number system created by the Sumerians in ancient Mesopotamia, in what is now Iraq.",
+   "source": "https://www.bbc.com/future/article/20260320-the-ancient-reason-there-are-60-minutes-in-an-hour-and-60-seconds-in-a-minute",
+   "added": "2026-12-20",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

@@ -270,23 +270,6 @@
    ]
   },
   {
-   "title": "M5.4 earthquake, 74 km ENE of Dingxi, China",
-   "text": "",
-   "source": "USGS",
-   "kind": "monitor",
-   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
-   "lat": 35.844,
-   "lon": 105.37,
-   "when": "2026-12-13T21:13:20.947000+00:00",
-   "boost": 3.6000000000000014,
-   "score": 13.6,
-   "avoid": [],
-   "region": "China",
-   "sources": [
-    "USGS"
-   ]
-  },
-  {
    "title": "M5.3 earthquake, 24 km NW of Norsup, Vanuatu",
    "text": "",
    "source": "USGS",
@@ -403,6 +386,22 @@
    "sources": [
     "CBS News"
    ]
+  },
+  {
+   "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
+   "text": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday    Get our  breaking news email ,  free app  or  daily news podcast     Large parts of Australia will face a sweltering lead-up to Christmas as the Bureau of Meteorology issued heatwave warnings for New South Wales, Victoria, Tasmania, South Australia and Western Australia.  On Tues",
+   "source": "Guardian World",
+   "kind": "news site",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
+   "when": "Sun, 20 Dec 2026 19:53:55 GMT",
+   "score": 12,
+   "avoid": [],
+   "region": "Australia",
+   "lat": -25,
+   "lon": 134,
+   "sources": [
+    "Guardian World"
+   ]
   }
  ],
  "counts": {
@@ -425,8 +424,8 @@
   "ScienceDaily Earth": 25,
   "Phys.org Earth": 25,
   "GDACS alerts": 25,
-  "USGS": 112,
-  "NASA EONET": 15,
+  "USGS": 109,
+  "NASA EONET": 14,
   "NOAA SWPC": 11
  }
 }
