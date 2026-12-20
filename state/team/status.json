@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-19T21:02:55Z",
+  "updated": "2026-12-20T01:30:53Z",
   "run": {
-    "id": "20261219-205858",
+    "id": "20261220-012654",
     "mode": "trends scan (no video)",
-    "started": "2026-12-19T20:58:58Z",
+    "started": "2026-12-20T01:26:54Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-19T20:58:58Z",
+        "started": "2026-12-20T01:26:54Z",
         "seconds": 2.3
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-19T20:59:00Z",
-        "seconds": 0.0
+        "started": "2026-12-20T01:26:56Z",
+        "seconds": 102.2
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-19T20:59:00Z",
-        "seconds": 234.8
+        "started": "2026-12-20T01:28:38Z",
+        "seconds": 134.8
       }
     ],
-    "ended": "2026-12-19T21:02:55Z",
-    "seconds": 237,
+    "ended": "2026-12-20T01:30:53Z",
+    "seconds": 240,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 95
+      "done": 98
     },
     "video": {
       "name": "Video Dev",
@@ -85,17 +85,6 @@
     }
   },
   "runs": [
-    {
-      "id": "20261215-025949",
-      "mode": "live",
-      "started": "2026-12-15T02:59:49Z",
-      "ended": "2026-12-15T03:05:57Z",
-      "state": "posted",
-      "topic": "Gabon's rainforest and the natural nuclear reactor at Oklo",
-      "title": "Earth Built a Nuclear Reactor 2 Billion Years Ago",
-      "seconds": 368,
-      "summary": "Earth Built a Nuclear Reactor 2 Billion Years Ago"
-    },
     {
       "id": "20261215-061540",
       "mode": "trends scan (no video)",
@@ -414,6 +403,17 @@
       "title": "",
       "seconds": 237,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261220-012654",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-20T01:26:54Z",
+      "ended": "2026-12-20T01:30:53Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 240,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -478,10 +478,9 @@
     },
     {
       "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-      "score": 22,
+      "score": 20,
       "region": "China",
       "sources": [
-        "Guardian Environment",
         "Guardian World"
       ],
       "lat": 35,
@@ -514,16 +513,16 @@
       "kind": "monitor"
     },
     {
-      "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Indonesia 19/12/2026 06:03 UTC, 20 thousand in MMI IV.",
+      "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].",
       "score": 18,
-      "region": "Indonesia",
+      "region": "",
       "sources": [
         "GDACS alerts",
         "USGS"
       ],
-      "lat": -2,
-      "lon": 118,
-      "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583318",
+      "lat": null,
+      "lon": null,
+      "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583448",
       "kind": "monitor"
     },
     {
@@ -563,15 +562,15 @@
       "kind": "monitor"
     },
     {
-      "title": "M5.7 earthquake, 252 km SE of Masohi, Indonesia",
-      "score": 14.8,
-      "region": "Indonesia",
+      "title": "M5.8 earthquake, 34 km ESE of Erci\u015f, Turkey",
+      "score": 15.2,
+      "region": "Turkey",
       "sources": [
         "USGS"
       ],
-      "lat": -5.059,
-      "lon": 130.4188,
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
+      "lat": 38.91,
+      "lon": 43.7259,
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
       "kind": "monitor"
     }
   ],
@@ -595,7 +594,7 @@
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
-    "USGS": 111,
+    "USGS": 113,
     "NASA EONET": 15,
     "NOAA SWPC": 11
   },
@@ -605,86 +604,86 @@
       {
         "platform": "TikTok",
         "type": "topic",
-        "name": "Hokkaido M7.1\u20137.2 quake and rare megaquake advisory",
-        "why": "On Dec 18, 2026 a magnitude 7.1 (USGS) / 7.2 (JMA) quake hit east of Hokkaido, and on Dec 19 the Japan Times reported Japan\u2019s third-ever subsequent-huge-earthquake advisory for the Chishima\u2013Sanriku trench.",
-        "whatif": "What if Friday\u2019s Hokkaido quake was the opening slip of a Japan Trench megaquake \u2014 map the 40 km slab rupture, the advisory\u2019s actual odds, and how this trench compares with 2011."
+        "name": "K\u012blauea Episode 58",
+        "why": "USGS said fountaining ended the morning of Dec 14, 2026 after roughly six hours and peaks near 500 feet, and TikTok\u2019s #kilaueavolcano page was packed with same-day clips calling it possibly the last big show of 2026.",
+        "whatif": "What if episode 59, forecast between Dec 26 and Jan 5, never paused \u2014 how many hours until Halema\u02bbuma\u02bbu fills, and how far would the real SO2 plume shut Hawaiian airports?"
       },
       {
         "platform": "TikTok",
         "type": "topic",
-        "name": "Bird-flock earthquake precursor claims",
-        "why": "Within hours of the Dec 18 Hokkaido quake, videos of huge crow flocks over Fukushima spread on social media as a claimed precursor, while the JMA restated that animal behavior is not a reliable quake signal.",
-        "whatif": "What if animals really warn us before earthquakes \u2014 put the Fukushima bird clips on a satellite map and show what the seismic record actually did in the hours before the quake."
-      },
-      {
-        "platform": "TikTok",
-        "type": "topic",
-        "name": "AI fake Mount Semeru eruption videos",
-        "why": "AFP\u2019s Dec 16, 2026 fact check found a viral \u201cSemeru erupting today\u201d clip was AI, even as the real East Java volcano erupted repeatedly in December and stayed at Alert Level III.",
-        "whatif": "What if that viral Semeru blast was real \u2014 freeze-frame the AI tells, then show the actual December ash columns, 5 km exclusion zone, and lahar paths from satellite."
-      },
-      {
-        "platform": "TikTok",
-        "type": "sound",
-        "name": "The End Of The World \u2014 Sienna Spiro (Avengers: Doomsday)",
-        "why": "Tokchart\u2019s December 2026 genre chart lists Sienna Spiro\u2019s Doomsday track at about 45,400 new videos a day and No. 11 overall, and YoTrends called it the fastest-rising TikTok sound on Dec 19.",
-        "whatif": "What if the world actually ended the way the song feels \u2014 ride the audio over a satellite countdown of the real kill-switches: a Carrington-scale solar storm, a VEI-8, and a city-killer asteroid."
+        "name": "Hokkaido M7.4 and megaquake advisory",
+        "why": "A quake off eastern Hokkaido on Dec 18, 2026, revised to about M7.4, led Japan to issue a week-long megaquake advisory after officials said the chance of an M8 rose from 0.1% to 1%, reported by AP and the LA Times.",
+        "whatif": "What if that 1% M8 hit the Kuril Trench this week \u2014 map the real tsunami travel time to Nemuro and how many meters of run-up the 2011-style coast would see."
       },
       {
         "platform": "TikTok",
         "type": "format",
-        "name": "Doomsday interview meme (\u201cyou like that?\u201d / \u201cnot really\u201d)",
-        "why": "Virlo\u2019s Dec 19, 2026 snapshot counted 608 creators and 644 videos in seven days, about 110.8 million views, with a top clip at 8.8 million, using the Robert Downey Jr.\u2013Gwyneth Paltrow Doomsday exchange.",
-        "whatif": "What if you explained Cascadia to someone who says \u201cnot really\u201d \u2014 split-screen the lip-sync and drop the 1700 magnitude-9, the 600-mile fault, and the 43 quakes in 10,000 years."
+        "name": "Earth zoom-out AI template",
+        "why": "CapCut\u2019s Earth zoom-out template was listed around 912.9K uses, with the wider AI zoom-out effect tracked past 3.5 billion views, and single clips such as an AI cat-dance zoom at 32.6M views on pages updated Dec 14, 2026.",
+        "whatif": "What if the zoom didn\u2019t stop at the planet \u2014 pull back until Earth is one pixel and show what a real GOES or ISS pixel can still measure about ice, storms and city lights."
       },
       {
         "platform": "TikTok",
         "type": "topic",
-        "name": "Dragon-shaped solar prominence",
-        "why": "NOAA Satellites posted the Dec 12\u201313, 2026 dragon-shaped prominence on Dec 15 (539 likes); solar physicist Ryan French\u2019s Dec 14 clip drew 1,989 likes, and IFLScience covered it Dec 16, noting it was not Earth-directed.",
-        "whatif": "What if the dragon on the Sun had been aimed at Earth \u2014 trace the prominence in GOES imagery, then show what the same plasma cloud would do to satellites, grids, and auroras."
-      },
-      {
-        "platform": "TikTok",
-        "type": "hashtag",
-        "name": "#doomsday",
-        "why": "YoTrends\u2019 Dec 19, 2026 US chart had #doomsday up 4.6\u00d7 its median, used by 57 creators, riding Avengers: Doomsday opening day.",
-        "whatif": "What if doomsday were a geologic clock, not a movie \u2014 use #doomsday to rank real recurrence intervals for Cascadia, Nankai, and Yellowstone in one map zoom."
+        "name": "Black-hole flyby POV",
+        "why": "A POV simulation of a black hole ten times the Sun\u2019s mass heading for Earth was listed at 12.3M views on TikTok\u2019s What If space discovery page refreshed Dec 14, 2026.",
+        "whatif": "What if that same black hole missed by 30 million miles \u2014 using the numbers already in those clips, how far would it drag the Moon, lift the seas and shrink the Sun in the sky?"
       },
       {
         "platform": "TikTok",
         "type": "topic",
-        "name": "Earth-directed CME and pre-Christmas geomagnetic storm",
-        "why": "EarthSky\u2019s Dec 18, 2026 sun news said a partial-halo CME launched Dec 17 should arrive late Dec 20 or early Dec 21 and could drive G1 or G2 storm levels, possibly with auroras.",
-        "whatif": "What if a Christmas solar storm shut the lights off \u2014 map the CME\u2019s arrival window, the latitudes that could see aurora, and what a G2 storm has actually done to power grids."
+        "name": "Southern California quake cluster",
+        "why": "USGS recorded an M3.6 near Simi Valley at 2:34 a.m. on Dec 19, 2026, with more than 1,000 Did You Feel It reports, weeks after a viral M5.0 off Manhattan Beach whose phone video made national TV.",
+        "whatif": "What if the Manhattan Beach sequence and this week\u2019s jolts were foreshocks on a longer fault \u2014 how many seconds of ShakeAlert would downtown LA actually get?"
+      },
+      {
+        "platform": "TikTok",
+        "type": "sound",
+        "name": "NASA sonified space audio",
+        "why": "Discovery pages updated Dec 14, 2026 showed multi-million-view clips of real NASA sonifications, including a SpaceMan \u201cWhat Space Sounds Like\u201d video at 25.4M views and a Chance Syms astronomy clip at 2.3M.",
+        "whatif": "What if you played Earth\u2019s real magnetic-field audio from orbit the way those clips play pulsars \u2014 what goes silent in the power grid and the aurora if that field dropped for a day?"
+      },
+      {
+        "platform": "TikTok",
+        "type": "hashtag",
+        "name": "#WhatIf #ScienceTok",
+        "why": "Accounts such as Science After Dark were still posting fresh \u201cWhat If Earth Had Rings\u201d and moon-swap clips in the days around Dec 14\u201319, 2026, on tags that routinely clear hundreds of thousands to millions of views.",
+        "whatif": "What if Earth grew thin rings from a shattered second moon this year \u2014 how bright would they be over which cities, and whose night sky would go first?"
+      },
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "Alien view of Earth\u2019s oceans",
+        "why": "ScienceAlert reported Dec 16\u201317, 2026 that NASA\u2019s OSIRIS-APEX, millions of kilometers out, caught the infrared glint of Earth\u2019s seas \u2014 the signature an alien astronomer would use to spot liquid water.",
+        "whatif": "What if a distant telescope only had that ocean glint and no continents \u2014 which real exoplanet candidates would pass the same test, and which would fail?"
       },
       {
         "platform": "Instagram",
-        "type": "hashtag",
-        "name": "#physics",
-        "why": "Virlo\u2019s week ending Dec 17, 2026 counted #physics on 322 Reels with 56.1 million views, up 18% from the week before.",
-        "whatif": "What if gravity switched off for ten seconds \u2014 a numbered physics Reel on the climbing hashtag, with the ISS, oceans, and atmosphere shown as three satellite-scale consequences."
-      },
-      {
-        "platform": "Instagram",
-        "type": "hashtag",
-        "name": "#simulation",
-        "why": "In the same Virlo week to Dec 17, 2026, #simulation appeared on 371 Reels and 41.8 million views, up 44% week over week.",
-        "whatif": "What if you could watch every tectonic plate move for a year \u2014 ride the simulation spike with a real plate-motion globe and the centimeters the Pacific seafloor actually loses."
-      },
-      {
-        "platform": "Instagram",
-        "type": "hashtag",
-        "name": "#avengersdoomsday",
-        "why": "Virlo counted #avengersdoomsday on 418 Reels and 113.6 million views in the seven days to Dec 17, 2026, up 92% from the prior week.",
-        "whatif": "What if Doctor Doom\u2019s end of the world was a real extinction-level event \u2014 pair the hashtag with the three geologic ways a planet actually gets reset, each with a date and a death toll from the rock record."
+        "type": "sound",
+        "name": "Avengers: Doomsday Theme",
+        "why": "Virlo\u2019s scan to Dec 18\u201319, 2026 put #avengersdoomsday on 529 Reels with 144M views, up 154% week over week, with the trailer theme among the fastest-growing Reels sounds.",
+        "whatif": "What if the trailer drop was a real Cascadia M9 or a Yellowstone-scale ash day \u2014 cut the same audio over satellite maps and read the first-24-hour numbers, not the movie ones."
       },
       {
         "platform": "Instagram",
         "type": "topic",
-        "name": "Methane seeps under Antarctic Ross Sea ice",
-        "why": "National Geographic posted on Dec 17, 2026 that explorers found dozens of methane seeps and microbial communities under the Ross Sea ice, and floated ice-loss pressure as the trigger.",
-        "whatif": "What if Antarctica\u2019s hidden methane woke up \u2014 map the Ross Sea seeps, the ice-unloading theory, and how much carbon a thawing seafloor could actually add."
+        "name": "K\u012blauea night fountains on Reels",
+        "why": "The Washington Post posted vertical Episode 58 lava video on Dec 19, 2026 after the Dec 13\u201314 fountains, the same clips filling TikTok and crossing into Reels.",
+        "whatif": "What if you were on the closed rim when the next episode starts \u2014 how hot, how loud, and how many feet of tephra would actually fall, using USGS numbers not movie lava?"
+      },
+      {
+        "platform": "Instagram",
+        "type": "hashtag",
+        "name": "#ai #aivideo volcano fakes",
+        "why": "Virlo counted #ai on 738 Reels (80.8M views) and #aivideo on 547 Reels (236M views) in the 7 days to Dec 18, 2026, the same week AFP fact-checked AI Semeru eruption clips spreading on Instagram.",
+        "whatif": "What if the viral helicopter-into-a-volcano clip were real \u2014 contrast the fake physics with what rock actually does in a lava lake, using this month\u2019s K\u012blauea measurements."
+      },
+      {
+        "platform": "Instagram",
+        "type": "topic",
+        "name": "Japan megaquake advisory maps",
+        "why": "AP reported Dec 18\u201319, 2026 that the advisory covered 182 municipalities from Hokkaido toward Chiba after the offshore M7.4, a story built for vertical map explainers.",
+        "whatif": "What if residents only had the advisory\u2019s one-week window \u2014 which coastal towns are inside the real inundation zones, and how many minutes of warning does each one get?"
       }
     ],
     "notes": {

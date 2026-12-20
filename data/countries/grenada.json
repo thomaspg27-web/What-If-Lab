@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Eight kilometers north of Grenada, Kick ’em Jenny is the only known active submarine volcano in the Eastern Caribbean and has erupted at least 14 times since 1939, yet its summit still sits about 197 meters below the sea.",
+   "source": "https://uwiseismic.com/volcanoes/kick-em-jenny/",
+   "added": "2026-12-20",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "The Grenada dove is native only to Grenada and is critically endangered, with an estimated 136 to 182 mature individuals remaining.",
+   "source": "https://www.iucnredlist.org/species/22690874/178391475",
+   "added": "2026-12-20",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

@@ -1,0 +1,432 @@
+{
+ "board": [
+  {
+   "title": "M7.1 earthquake, East of Hokkaido, Japan",
+   "text": "tsunami alert",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+   "lat": 44.0264,
+   "lon": 147.6085,
+   "when": "2026-12-18T12:54:45.853000+00:00",
+   "boost": 16.4,
+   "score": 36.4,
+   "avoid": [],
+   "region": "Japan",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
+   "text": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are generally considered unfavorable for magma formation.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+   "when": "Wed, 09 Dec 2026 22:10:07 EST",
+   "score": 24,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Earth's core may be leaking a 4.5-billion-year-old secret",
+   "text": "Scientists have discovered an unusual carbon signature in Hawaiian volcanic rocks that suggests some of Earth's carbon originated in ancient meteorites and later escaped from deep within the planet's core. The discovery raises an astonishing possibility: Carbon essential to life may have traveled from space to Earth's depths before emerging through volcanoes billions of years later.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261123005336.htm",
+   "when": "Mon, 23 Nov 2026 00:53:36 EST",
+   "score": 24,
+   "avoid": [],
+   "region": "Hawaii",
+   "lat": 20,
+   "lon": -156,
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Report assesses wind damage from Hurricane Ian's landfall in Florida",
+   "text": "When Hurricane Ian tore through southwest Florida on Sept. 28, 2022, it flooded homes, pulverized roadways and toppled trees in the coastal cities of Naples, Fort Myers and Cape Coral, along with inland towns near Orlando. The deadliest storm to strike the state since 1935, Ian had already flooded western Cuba, Jamaica and the Cayman Islands, and would extend its reach to eastern North Carolina, k",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-hurricane-ian-landfall-florida.html",
+   "when": "Fri, 18 Dec 2026 14:20:04 EST",
+   "score": 23,
+   "avoid": [],
+   "region": "Florida",
+   "lat": 28,
+   "lon": -82,
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+   "text": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people  A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit.  The National Weather Service issued 10 severe thunderstorm warnings and 11 tornado warnings across Florida on Monday, mainly",
+   "source": "Guardian World",
+   "kind": "news site",
+   "link": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+   "when": "Fri, 18 Dec 2026 11:17:06 GMT",
+   "score": 20,
+   "avoid": [],
+   "region": "China",
+   "lat": 35,
+   "lon": 104,
+   "sources": [
+    "Guardian World"
+   ]
+  },
+  {
+   "title": "Strong hurricanes are decaying faster after landfall while weaker storms linger longer",
+   "text": "Strong tropical cyclones are weakening faster after landfall than they did in past decades, while weaker storms are persisting longer, according to a study led by The University of Texas at Austin. The researchers link these opposing trends to changes in wind patterns, moisture and other conditions associated with a warming climate. They say that this diverging behavior is creating different threa",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-strong-hurricanes-decaying-faster-landfall.html",
+   "when": "Thu, 17 Dec 2026 19:00:04 EST",
+   "score": 20,
+   "avoid": [],
+   "region": "Texas",
+   "lat": 31,
+   "lon": -99,
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "Space weather watch: Geomagnetic Storm Category G1 Predicted",
+   "text": "solar storm geomagnetic",
+   "source": "NOAA SWPC",
+   "kind": "monitor",
+   "link": "https://www.swpc.noaa.gov/",
+   "when": "2026-12-18 14:57:31.720",
+   "boost": 0,
+   "score": 20,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "NOAA SWPC"
+   ]
+  },
+  {
+   "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].",
+   "text": "On 12/20/2026 1:00:18 AM, an earthquake occurred in South Sandwich Islands Region potentially affecting [unknown]. The earthquake had Magnitude 5.8M, Depth:10km.",
+   "source": "GDACS alerts",
+   "kind": "monitor",
+   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583448",
+   "when": "Sun, 20 Dec 2026 01:17:39 GMT",
+   "score": 18,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "GDACS alerts",
+    "USGS"
+   ]
+  },
+  {
+   "title": "Earth's next ice age may have already begun. Global warming stopped it",
+   "text": "Scientists have uncovered surprising evidence that Earth\u2019s next ice age may have already begun, only to be stopped by global warming. By studying ancient plants preserved beneath the Barnes Ice Cap in the Canadian Arctic, researchers discovered that the remnants of a massive ice sheet began expanding again about 2,000 years ago, signaling the possible start of a new glacial period. But by the 1960",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261123005350.htm",
+   "when": "Tue, 24 Nov 2026 04:29:15 EST",
+   "score": 17,
+   "avoid": [],
+   "region": "Arctic",
+   "lat": 80,
+   "lon": 0,
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Security camera footage offers a new way to measure earthquakes and improve models",
+   "text": "A devastating earthquake earlier this year in southwestern Japan provided a rare opportunity to study these natural disasters in a new way. Closed-circuit television (CCTV) cameras happened to capture faults in the ground rupturing in real time, only the second time this is known to have been recorded.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-camera-footage-earthquakes.html",
+   "when": "Fri, 18 Dec 2026 13:00:02 EST",
+   "score": 16,
+   "avoid": [],
+   "region": "Japan",
+   "lat": 36,
+   "lon": 138,
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "M5.9 earthquake, 76 km SSW of Ende, Indonesia",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
+   "lat": -9.4871,
+   "lon": 121.3981,
+   "when": "2026-12-18T07:06:48.168000+00:00",
+   "boost": 5.600000000000001,
+   "score": 15.6,
+   "avoid": [],
+   "region": "Indonesia",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.8 earthquake, 34 km ESE of Erci\u015f, Turkey",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
+   "lat": 38.91,
+   "lon": 43.7259,
+   "when": "2026-12-19T21:36:22.332000+00:00",
+   "boost": 5.199999999999999,
+   "score": 15.2,
+   "avoid": [],
+   "region": "Turkey",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.7 earthquake, 252 km SE of Masohi, Indonesia",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
+   "lat": -5.059,
+   "lon": 130.4188,
+   "when": "2026-12-19T06:03:01.622000+00:00",
+   "boost": 4.800000000000001,
+   "score": 14.8,
+   "avoid": [],
+   "region": "Indonesia",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "2026 will be UK's hottest year on record",
+   "text": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
+   "source": "BBC Science",
+   "kind": "news site",
+   "link": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
+   "when": "Thu, 17 Dec 2026 07:12:25 GMT",
+   "score": 14,
+   "avoid": [],
+   "region": "UK",
+   "lat": 54,
+   "lon": -2,
+   "sources": [
+    "BBC Science"
+   ]
+  },
+  {
+   "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
+   "text": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away. Simulations suggest that passing seismic waves can increase fluid pressure inside geological faults, gradually weakening them without directly causing a rupture. This vulnerability can persist long after the waves have passed, potentially explaining mysterious delayed e",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
+   "when": "Wed, 09 Dec 2026 07:31:22 EST",
+   "score": 14,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Facing extinction, the world\u2019s largest sea turtle is making a surprising move",
+   "text": "The world\u2019s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador\u2019s cooler coastline, where researchers have recorded unprecedented nesting activity and promising hatching rates. The discovery offers a rare glimmer of hope for a critically endangered population that has declined by more than 90% since the 1980s.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+   "when": "Fri, 27 Nov 2026 23:03:17 EST",
+   "score": 14,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "M5.4 earthquake, 91 km SW of El Palmarcito, Mexico",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb",
+   "lat": 14.994,
+   "lon": -93.887,
+   "when": "2026-12-16T05:59:49.675000+00:00",
+   "boost": 3.6000000000000014,
+   "score": 13.6,
+   "avoid": [],
+   "region": "Mexico",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.4 earthquake, 74 km ENE of Dingxi, China",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
+   "lat": 35.844,
+   "lon": 105.37,
+   "when": "2026-12-13T21:13:20.947000+00:00",
+   "boost": 3.6000000000000014,
+   "score": 13.6,
+   "avoid": [],
+   "region": "China",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.3 earthquake, 24 km NW of Norsup, Vanuatu",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1",
+   "lat": -15.9244,
+   "lon": 167.218,
+   "when": "2026-12-15T19:12:27.705000+00:00",
+   "boost": 3.1999999999999993,
+   "score": 13.2,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "Tropical Cyclone Yani (Severe Storms)",
+   "text": "Severe Storms",
+   "source": "NASA EONET",
+   "kind": "monitor",
+   "link": "https://www.metoc.navy.mil/jtwc/products/sh0727.tcw",
+   "lon": -165.7,
+   "lat": -10.5,
+   "when": "2026-12-16T18:00:00Z",
+   "boost": 3,
+   "score": 13,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "NASA EONET"
+   ]
+  },
+  {
+   "title": "M5.2 earthquake, southeast of Easter Island",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ik",
+   "lat": -35.9789,
+   "lon": -100.7414,
+   "when": "2026-12-16T10:53:59.428000+00:00",
+   "boost": 2.8000000000000007,
+   "score": 12.8,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.2 earthquake, 77 km ENE of Hihifo, Tonga",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m",
+   "lat": -15.6923,
+   "lon": -173.1255,
+   "when": "2026-12-14T02:09:23.581000+00:00",
+   "boost": 2.8000000000000007,
+   "score": 12.8,
+   "avoid": [],
+   "region": "Tonga",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.1 earthquake, 100 km W of El Aguilar, Argentina",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t",
+   "lat": -23.1934,
+   "lon": -66.6654,
+   "when": "2026-12-18T22:38:17.823000+00:00",
+   "boost": 2.3999999999999986,
+   "score": 12.4,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.1 earthquake, 5 km NE of San Andr\u00e9s Paxtl\u00e1n, Mexico",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z",
+   "lat": 16.248,
+   "lon": -96.469,
+   "when": "2026-12-13T22:09:50.130000+00:00",
+   "boost": 2.3999999999999986,
+   "score": 12.4,
+   "avoid": [],
+   "region": "Mexico",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+   "text": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual combination may help it thrive in nutrient-poor Arctic waters.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+   "when": "Thu, 17 Dec 2026 07:15:25 EST",
+   "score": 12,
+   "avoid": [],
+   "region": "Arctic",
+   "lat": 80,
+   "lon": 0,
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  }
+ ],
+ "counts": {
+  "Al Jazeera English": 15,
+  "DW News": 15,
+  "France 24 English": 15,
+  "Sky News": 15,
+  "WION": 15,
+  "ABC News Australia": 15,
+  "NBC News": 15,
+  "CBS News": 15,
+  "BBC World": 22,
+  "BBC Science": 25,
+  "Al Jazeera": 25,
+  "NPR World": 10,
+  "DW": 25,
+  "Guardian World": 25,
+  "Guardian Environment": 25,
+  "NASA": 10,
+  "ScienceDaily Earth": 25,
+  "Phys.org Earth": 25,
+  "GDACS alerts": 25,
+  "USGS": 113,
+  "NASA EONET": 15,
+  "NOAA SWPC": 11
+ }
+}
