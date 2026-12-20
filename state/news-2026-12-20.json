@@ -142,21 +142,6 @@
    ]
   },
   {
-   "title": "5.7 magnitude earthquake hits eastern Turkiye | AJ #shorts",
-   "text": "5.7 magnitude earthquake hits eastern Turkiye | AJ #shorts \n    \n    \n    Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning, leaving customers scrambling for safety at a restaurant. Authorities have deployed emergency and rescue teams to assess the extent of the damage.\n\nSubscribe to our channel: http://bit.ly/AJSubscribe\nFollow us on ",
-   "source": "Al Jazeera English",
-   "kind": "news channel",
-   "link": "https://www.youtube.com/shorts/9VP9LVPAw5s",
-   "when": "2026-12-20T03:31:29+00:00",
-   "score": 16,
-   "avoid": [],
-   "region": "",
-   "sources": [
-    "Al Jazeera",
-    "Al Jazeera English"
-   ]
-  },
-  {
    "title": "Security camera footage offers a new way to measure earthquakes and improve models",
    "text": "A devastating earthquake earlier this year in southwestern Japan provided a rare opportunity to study these natural disasters in a new way. Closed-circuit television (CCTV) cameras happened to capture faults in the ground rupturing in real time, only the second time this is known to have been recorded.",
    "source": "Phys.org Earth",
@@ -401,6 +386,22 @@
    "sources": [
     "CBS News"
    ]
+  },
+  {
+   "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+   "text": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual combination may help it thrive in nutrient-poor Arctic waters.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+   "when": "Thu, 17 Dec 2026 07:15:25 EST",
+   "score": 12,
+   "avoid": [],
+   "region": "Arctic",
+   "lat": 80,
+   "lon": 0,
+   "sources": [
+    "ScienceDaily Earth"
+   ]
   }
  ],
  "counts": {
@@ -412,7 +413,7 @@
   "ABC News Australia": 15,
   "NBC News": 15,
   "CBS News": 15,
-  "BBC World": 22,
+  "BBC World": 23,
   "BBC Science": 25,
   "Al Jazeera": 25,
   "NPR World": 10,

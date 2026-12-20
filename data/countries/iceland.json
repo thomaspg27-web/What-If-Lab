@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "A volcanic island called Surtsey rose from the sea off Iceland between 1963 and 1967 and has been kept closed to the public so scientists can study how life colonizes completely new land.",
+   "source": "https://whc.unesco.org/en/list/1267/",
+   "added": "2026-12-20",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "The Arctic fox is the only land mammal native to Iceland; every other land mammal living there was brought by humans.",
+   "source": "https://www.natt.is/en/fauna/mammals",
+   "added": "2026-12-20",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

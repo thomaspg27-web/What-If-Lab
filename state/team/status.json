@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-20T09:12:02Z",
+  "updated": "2026-12-20T13:25:20Z",
   "run": {
-    "id": "20261220-090917",
+    "id": "20261220-132146",
     "mode": "trends scan (no video)",
-    "started": "2026-12-20T09:09:17Z",
+    "started": "2026-12-20T13:21:46Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-20T09:09:17Z",
-        "seconds": 3.2
+        "started": "2026-12-20T13:21:46Z",
+        "seconds": 3.4
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-20T09:09:20Z",
+        "started": "2026-12-20T13:21:50Z",
         "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-20T09:09:20Z",
-        "seconds": 161.5
+        "started": "2026-12-20T13:21:50Z",
+        "seconds": 210.9
       }
     ],
-    "ended": "2026-12-20T09:12:02Z",
-    "seconds": 165,
+    "ended": "2026-12-20T13:25:20Z",
+    "seconds": 214,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 104
+      "done": 107
     },
     "video": {
       "name": "Video Dev",
@@ -85,17 +85,6 @@
     }
   },
   "runs": [
-    {
-      "id": "20261215-142315",
-      "mode": "trends scan (no video)",
-      "started": "2026-12-15T14:23:15Z",
-      "ended": "2026-12-15T14:26:16Z",
-      "state": "done",
-      "topic": "",
-      "title": "",
-      "seconds": 181,
-      "summary": "Trends board refreshed"
-    },
     {
       "id": "20261215-175707",
       "mode": "trends scan (no video)",
@@ -414,6 +403,17 @@
       "title": "",
       "seconds": 165,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261220-132146",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-20T13:21:46Z",
+      "ended": "2026-12-20T13:25:20Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 214,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -538,19 +538,6 @@
       "kind": "news site"
     },
     {
-      "title": "5.7 magnitude earthquake hits eastern Turkiye | AJ #shorts",
-      "score": 16,
-      "region": "",
-      "sources": [
-        "Al Jazeera",
-        "Al Jazeera English"
-      ],
-      "lat": null,
-      "lon": null,
-      "link": "https://www.youtube.com/shorts/9VP9LVPAw5s",
-      "kind": "news channel"
-    },
-    {
       "title": "Security camera footage offers a new way to measure earthquakes and improve models",
       "score": 16,
       "region": "Japan",
@@ -573,6 +560,18 @@
       "lon": 121.3981,
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
       "kind": "monitor"
+    },
+    {
+      "title": "M5.8 earthquake, 34 km ESE of Erci\u015f, Turkey",
+      "score": 15.2,
+      "region": "Turkey",
+      "sources": [
+        "USGS"
+      ],
+      "lat": 38.91,
+      "lon": 43.7259,
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
+      "kind": "monitor"
     }
   ],
   "news_sources": {
@@ -584,7 +583,7 @@
     "ABC News Australia": 15,
     "NBC News": 15,
     "CBS News": 15,
-    "BBC World": 22,
+    "BBC World": 23,
     "BBC Science": 25,
     "Al Jazeera": 25,
     "NPR World": 10,

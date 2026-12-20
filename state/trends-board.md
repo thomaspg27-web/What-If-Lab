@@ -1,4 +1,4 @@
-# Trends board 2026-12-20 09:09 UTC
+# Trends board 2026-12-20 13:21 UTC
 
 Read by the daily script task and the Trend Scout. Higher score = bigger effect on the planet.
 
@@ -12,22 +12,22 @@ NEWS DESK (scored for Earth impact):
 7. (20) Space weather watch: Geomagnetic Storm Category G1 Predicted - NOAA SWPC
 8. (18) Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown]. - GDACS alerts, USGS
 9. (17) Earth's next ice age may have already begun. Global warming stopped it [Arctic] - ScienceDaily Earth
-10. (16) 5.7 magnitude earthquake hits eastern Turkiye | AJ #shorts - Al Jazeera, Al Jazeera English
-11. (16) Security camera footage offers a new way to measure earthquakes and improve models [Japan] - Phys.org Earth
-12. (15.6) M5.9 earthquake, 76 km SSW of Ende, Indonesia [Indonesia] - USGS
-13. (15.2) M5.8 earthquake, 34 km ESE of Erciş, Turkey [Turkey] - USGS
-14. (14.8) M5.7 earthquake, 252 km SE of Masohi, Indonesia [Indonesia] - USGS
-15. (14) 2026 will be UK's hottest year on record [UK] - BBC Science
-16. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
-17. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
-18. (13.6) M5.4 earthquake, 91 km SW of El Palmarcito, Mexico [Mexico] - USGS
-19. (13.6) M5.4 earthquake, 74 km ENE of Dingxi, China [China] - USGS
-20. (13.2) M5.3 earthquake, 24 km NW of Norsup, Vanuatu - USGS
-21. (13) Tropical Cyclone Yani (Severe Storms) - NASA EONET
-22. (12.8) M5.2 earthquake, 77 km ENE of Hihifo, Tonga [Tonga] - USGS
-23. (12.4) M5.1 earthquake, 100 km W of El Aguilar, Argentina - USGS
-24. (12.4) M5.1 earthquake, 5 km NE of San Andrés Paxtlán, Mexico [Mexico] - USGS
-25. (12) Watch: SpaceX launches Falcon 9 rocket carrying 24 Amazon satellites into orbit #shorts [Amazon] - CBS News
+10. (16) Security camera footage offers a new way to measure earthquakes and improve models [Japan] - Phys.org Earth
+11. (15.6) M5.9 earthquake, 76 km SSW of Ende, Indonesia [Indonesia] - USGS
+12. (15.2) M5.8 earthquake, 34 km ESE of Erciş, Turkey [Turkey] - USGS
+13. (14.8) M5.7 earthquake, 252 km SE of Masohi, Indonesia [Indonesia] - USGS
+14. (14) 2026 will be UK's hottest year on record [UK] - BBC Science
+15. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
+16. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
+17. (13.6) M5.4 earthquake, 91 km SW of El Palmarcito, Mexico [Mexico] - USGS
+18. (13.6) M5.4 earthquake, 74 km ENE of Dingxi, China [China] - USGS
+19. (13.2) M5.3 earthquake, 24 km NW of Norsup, Vanuatu - USGS
+20. (13) Tropical Cyclone Yani (Severe Storms) - NASA EONET
+21. (12.8) M5.2 earthquake, 77 km ENE of Hihifo, Tonga [Tonga] - USGS
+22. (12.4) M5.1 earthquake, 100 km W of El Aguilar, Argentina - USGS
+23. (12.4) M5.1 earthquake, 5 km NE of San Andrés Paxtlán, Mexico [Mexico] - USGS
+24. (12) Watch: SpaceX launches Falcon 9 rocket carrying 24 Amazon satellites into orbit #shorts [Amazon] - CBS News
+25. (12) Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant [Arctic] - ScienceDaily Earth
 
 SOCIAL DESK (trending on YouTube, TikTok, Instagram):
 - [TikTok, topic] Kīlauea Episode 58: USGS said fountaining ended the morning of Dec 14, 2026 after roughly six hours and peaks near 500 feet, and TikTok’s #kilaueavolcano page was packed with same-day clips calling it possibly the last big show of 2026. Idea: What if episode 59, forecast between Dec 26 and Jan 5, never paused — how many hours until Halemaʻumaʻu fills, and how far would the real SO2 plume shut Hawaiian airports?
