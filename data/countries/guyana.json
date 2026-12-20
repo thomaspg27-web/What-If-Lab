@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Georgetown, Guyana’s capital, lies below sea level and is protected by dikes along the river and the sea.",
+   "source": "https://kids.britannica.com/scholars/article/Guyana/106274",
+   "added": "2026-12-20",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "Seasonal flooding in Guyana’s Rupununi savannas creates a temporary hydrological link, the Rupununi Portal, that connects the Amazon and Essequibo river basins.",
+   "source": "https://www.frontiersin.org/journals/forests-and-global-change/articles/10.3389/ffgc.2020.00008/full",
+   "added": "2026-12-20",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],
