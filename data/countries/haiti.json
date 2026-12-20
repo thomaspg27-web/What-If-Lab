@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Haiti produces more than half of the world's vetiver oil, a woody essential oil distilled from the roots of a grass and used as a fixative in fine perfumes.",
+   "source": "https://apnews.com/article/7bf4a524daf244028060b97a61bc6155",
+   "added": "2026-12-20",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "A single seed a bird carried from Cuba to Haiti's Massif de la Hotte about 1.6 million years ago evolved into 18 plant species, most of them found nowhere else.",
+   "source": "https://news.ufl.edu/2026/02/bird-flight-paths/",
+   "added": "2026-12-20",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

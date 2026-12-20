@@ -336,23 +336,6 @@
    ]
   },
   {
-   "title": "M5.2 earthquake, southeast of Easter Island",
-   "text": "",
-   "source": "USGS",
-   "kind": "monitor",
-   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ik",
-   "lat": -35.9789,
-   "lon": -100.7414,
-   "when": "2026-12-16T10:53:59.428000+00:00",
-   "boost": 2.8000000000000007,
-   "score": 12.8,
-   "avoid": [],
-   "region": "",
-   "sources": [
-    "USGS"
-   ]
-  },
-  {
    "title": "M5.2 earthquake, 77 km ENE of Hihifo, Tonga",
    "text": "",
    "source": "USGS",
@@ -402,6 +385,22 @@
    "sources": [
     "USGS"
    ]
+  },
+  {
+   "title": "Watch: SpaceX launches Falcon 9 rocket carrying 24 Amazon satellites into orbit #shorts",
+   "text": "Watch: SpaceX launches Falcon 9 rocket carrying 24 Amazon satellites into orbit #shorts \n    \n    \n    CBS News 24/7 is the premier anchored streaming news service from CBS News and Stations that is available free to everyone with access to the internet and is the destination for breaking news, live events, original reporting and storytelling, and programs from CBS News and Stations' top anchors a",
+   "source": "CBS News",
+   "kind": "news channel",
+   "link": "https://www.youtube.com/shorts/Thzh4MtWGSI",
+   "when": "2026-12-20T04:12:31+00:00",
+   "score": 12,
+   "avoid": [],
+   "region": "Amazon",
+   "lat": -4,
+   "lon": -62,
+   "sources": [
+    "CBS News"
+   ]
   }
  ],
  "counts": {
@@ -413,7 +412,7 @@
   "ABC News Australia": 15,
   "NBC News": 15,
   "CBS News": 15,
-  "BBC World": 23,
+  "BBC World": 22,
   "BBC Science": 25,
   "Al Jazeera": 25,
   "NPR World": 10,

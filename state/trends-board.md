@@ -1,4 +1,4 @@
-# Trends board 2026-12-20 05:09 UTC
+# Trends board 2026-12-20 09:09 UTC
 
 Read by the daily script task and the Trend Scout. Higher score = bigger effect on the planet.
 
@@ -24,10 +24,10 @@ NEWS DESK (scored for Earth impact):
 19. (13.6) M5.4 earthquake, 74 km ENE of Dingxi, China [China] - USGS
 20. (13.2) M5.3 earthquake, 24 km NW of Norsup, Vanuatu - USGS
 21. (13) Tropical Cyclone Yani (Severe Storms) - NASA EONET
-22. (12.8) M5.2 earthquake, southeast of Easter Island - USGS
-23. (12.8) M5.2 earthquake, 77 km ENE of Hihifo, Tonga [Tonga] - USGS
-24. (12.4) M5.1 earthquake, 100 km W of El Aguilar, Argentina - USGS
-25. (12.4) M5.1 earthquake, 5 km NE of San Andrés Paxtlán, Mexico [Mexico] - USGS
+22. (12.8) M5.2 earthquake, 77 km ENE of Hihifo, Tonga [Tonga] - USGS
+23. (12.4) M5.1 earthquake, 100 km W of El Aguilar, Argentina - USGS
+24. (12.4) M5.1 earthquake, 5 km NE of San Andrés Paxtlán, Mexico [Mexico] - USGS
+25. (12) Watch: SpaceX launches Falcon 9 rocket carrying 24 Amazon satellites into orbit #shorts [Amazon] - CBS News
 
 SOCIAL DESK (trending on YouTube, TikTok, Instagram):
 - [TikTok, topic] Kīlauea Episode 58: USGS said fountaining ended the morning of Dec 14, 2026 after roughly six hours and peaks near 500 feet, and TikTok’s #kilaueavolcano page was packed with same-day clips calling it possibly the last big show of 2026. Idea: What if episode 59, forecast between Dec 26 and Jan 5, never paused — how many hours until Halemaʻumaʻu fills, and how far would the real SO2 plume shut Hawaiian airports?

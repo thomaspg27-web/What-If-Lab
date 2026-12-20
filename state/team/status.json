@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-20T05:12:51Z",
+  "updated": "2026-12-20T09:12:02Z",
   "run": {
-    "id": "20261220-050925",
+    "id": "20261220-090917",
     "mode": "trends scan (no video)",
-    "started": "2026-12-20T05:09:25Z",
+    "started": "2026-12-20T09:09:17Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-20T05:09:25Z",
-        "seconds": 2.6
+        "started": "2026-12-20T09:09:17Z",
+        "seconds": 3.2
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-20T05:09:28Z",
+        "started": "2026-12-20T09:09:20Z",
         "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-20T05:09:28Z",
-        "seconds": 203.4
+        "started": "2026-12-20T09:09:20Z",
+        "seconds": 161.5
       }
     ],
-    "ended": "2026-12-20T05:12:51Z",
-    "seconds": 206,
+    "ended": "2026-12-20T09:12:02Z",
+    "seconds": 165,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 101
+      "done": 104
     },
     "video": {
       "name": "Video Dev",
@@ -85,17 +85,6 @@
     }
   },
   "runs": [
-    {
-      "id": "20261215-102110",
-      "mode": "trends scan (no video)",
-      "started": "2026-12-15T10:21:10Z",
-      "ended": "2026-12-15T10:23:40Z",
-      "state": "done",
-      "topic": "",
-      "title": "",
-      "seconds": 150,
-      "summary": "Trends board refreshed"
-    },
     {
       "id": "20261215-142315",
       "mode": "trends scan (no video)",
@@ -414,6 +403,17 @@
       "title": "",
       "seconds": 206,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261220-090917",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-20T09:09:17Z",
+      "ended": "2026-12-20T09:12:02Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 165,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -584,7 +584,7 @@
     "ABC News Australia": 15,
     "NBC News": 15,
     "CBS News": 15,
-    "BBC World": 23,
+    "BBC World": 22,
     "BBC Science": 25,
     "Al Jazeera": 25,
     "NPR World": 10,

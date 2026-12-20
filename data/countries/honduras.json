@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "The only confirmed dinosaur fossil from all of Central America is a mid-Cretaceous ornithopod femur found in 1971 near San Luis, Comayagua, Honduras.",
+   "source": "https://revistas.unitec.edu/innovare/en/article/view/91",
+   "added": "2026-12-20",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "At El Gigante rockshelter in western Honduras, people were already selecting larger avocados with thicker rinds by about 7,500 years ago, long before maize became a local staple.",
+   "source": "https://www.pnas.org/doi/10.1073/pnas.2417072122",
+   "added": "2026-12-20",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],
