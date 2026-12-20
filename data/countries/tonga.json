@@ -20,6 +20,15 @@
     "USGS"
    ],
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m"
+  },
+  {
+   "title": "M5.2 earthquake, 185 km NE of Neiafu, Tonga",
+   "date": "2026-12-20",
+   "score": 12.8,
+   "sources": [
+    "USGS"
+   ],
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7f6"
   }
  ],
  "videos": [],

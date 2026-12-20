@@ -321,6 +321,23 @@
    ]
   },
   {
+   "title": "M5.2 earthquake, 185 km NE of Neiafu, Tonga",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7f6",
+   "lat": -17.6194,
+   "lon": -172.5998,
+   "when": "2026-12-20T13:09:25.881000+00:00",
+   "boost": 2.8000000000000007,
+   "score": 12.8,
+   "avoid": [],
+   "region": "Tonga",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
    "title": "M5.2 earthquake, 77 km ENE of Hihifo, Tonga",
    "text": "",
    "source": "USGS",
@@ -386,22 +403,6 @@
    "sources": [
     "CBS News"
    ]
-  },
-  {
-   "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
-   "text": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual combination may help it thrive in nutrient-poor Arctic waters.",
-   "source": "ScienceDaily Earth",
-   "kind": "news site",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
-   "when": "Thu, 17 Dec 2026 07:15:25 EST",
-   "score": 12,
-   "avoid": [],
-   "region": "Arctic",
-   "lat": 80,
-   "lon": 0,
-   "sources": [
-    "ScienceDaily Earth"
-   ]
   }
  ],
  "counts": {
@@ -413,7 +414,7 @@
   "ABC News Australia": 15,
   "NBC News": 15,
   "CBS News": 15,
-  "BBC World": 23,
+  "BBC World": 22,
   "BBC Science": 25,
   "Al Jazeera": 25,
   "NPR World": 10,
@@ -424,7 +425,7 @@
   "ScienceDaily Earth": 25,
   "Phys.org Earth": 25,
   "GDACS alerts": 25,
-  "USGS": 114,
+  "USGS": 112,
   "NASA EONET": 15,
   "NOAA SWPC": 11
  }

@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "An invisible boundary called Wallace's Line runs through Indonesia and marks an abrupt shift from Asian animals to Australasian ones, even between islands only tens of kilometers apart.",
+   "source": "https://www.britannica.com/science/Wallace-Line",
+   "added": "2026-12-20",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "The world's oldest known narrative cave art, depicting human-like figures interacting with a pig and dated to at least 51,200 years ago, is found in a cave on Sulawesi.",
+   "source": "https://www.nature.com/articles/s41586-024-07541-7",
+   "added": "2026-12-20",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [
