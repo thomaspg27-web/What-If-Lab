@@ -1,0 +1,140 @@
+{
+ "format": "gerald",
+ "topic": "Gerald sells 'Earth's core helium' balloons for $400 and Brenda floats off in the cop's golf cart",
+ "set": "store",
+ "title": "Goose Sells Earth's Core Helium 🎈🪿",
+ "title_youtube": "Goose Sells Earth's Core Helium 🎈🪿",
+ "description": "Scientists say Earth's core may be leaking ancient helium. Gerald is selling it.\n\nFollow or Gerald sells you a balloon next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "science"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald, you're selling balloons for four hundred bucks?!",
+   "shot": "store parking lot, Gerald at a folding table under a sign '$400 CORE HELIUM', huge balloon bunch",
+   "sfx": "fahh",
+   "keywords": [
+    "four",
+    "hundred"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Not balloons. Helium from the Earth's core.",
+   "shot": "Gerald, calm, tapping a balloon",
+   "keywords": [
+    "Earth's",
+    "core."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "That's party helium!",
+   "shot": "cop, red-faced",
+   "keywords": [
+    "party"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Scientists say the core's leaking it. I'm catching it.",
+   "shot": "Gerald holds a butterfly net over a crack in the asphalt",
+   "keywords": [
+    "leaking"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Who'd pay four hundred bucks for that?!",
+   "shot": "cop throws his arms up",
+   "keywords": [
+    "Who'd"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Your wife. She bought six hundred.",
+   "shot": "Gerald, smug close-up",
+   "sfx": "vineboom",
+   "keywords": [
+    "six",
+    "hundred."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Six hundred?! Where are they?",
+   "shot": "cop looking around wildly",
+   "keywords": [
+    "Where"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Tied to your golf cart.",
+   "shot": "Gerald points up",
+   "keywords": [
+    "golf",
+    "cart."
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 1.0,
+   "shot": "camera tilts up: the cop's golf cart lifting off the lot under a giant cloud of balloons",
+   "sfx": "riser"
+  },
+  {
+   "who": "cop",
+   "line": "Who's in my cart?!",
+   "shot": "cop staring up, hat falling off",
+   "keywords": [
+    "my",
+    "cart?!"
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 0.8,
+   "shot": "Brenda in the floating cart, sunglasses on, sipping a drink, waving",
+   "sfx": "amongus"
+  },
+  {
+   "who": "brenda",
+   "line": "Bye, babe! The core says hi!",
+   "shot": "Brenda leaning over the side of the cart, high in the sky",
+   "keywords": [
+    "Bye,"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "When does it come down?!",
+   "shot": "cop jumping, grabbing at a dangling string",
+   "keywords": [
+    "come",
+    "down?!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Relax. It took four and a half billion years to get out. It's not coming back.",
+   "shot": "Gerald pats the cop's shoulder, cart is a dot in the sky",
+   "sfx": "core",
+   "keywords": [
+    "not",
+    "coming"
+   ]
+  }
+ ]
+}

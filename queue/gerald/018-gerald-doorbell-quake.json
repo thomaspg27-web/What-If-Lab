@@ -1,0 +1,149 @@
+{
+ "format": "gerald",
+ "topic": "Scientists use the cop's doorbell camera to measure an 'earthquake' at his house at 2 a.m. while he was at work",
+ "set": "house",
+ "title": "Cop's Doorbell Cam Ends Up in Science 📹🪿",
+ "title_youtube": "Cop's Doorbell Cam Ends Up in Science 📹🪿",
+ "description": "Scientists really do measure earthquakes with security cameras now. The cop wishes they didn't.\n\nFollow or Gerald shakes your house next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "earthquake"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald, why is my doorbell camera in a science journal?!",
+   "shot": "cop's kitchen, cop slams a journal on the table, his porch photo on the cover; Gerald eating cereal",
+   "sfx": "fahh",
+   "keywords": [
+    "science",
+    "journal?!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Scientists use security cameras to measure earthquakes now.",
+   "shot": "Gerald, calm, mouth full",
+   "keywords": [
+    "earthquakes"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "There was no earthquake!",
+   "shot": "cop, furious",
+   "keywords": [
+    "no",
+    "earthquake!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Two a.m. Tuesday. Your whole house was shaking.",
+   "shot": "doorbell cam footage: the house visibly wobbling, timestamp 02:00 TUE",
+   "keywords": [
+    "shaking."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "I was at work Tuesday!",
+   "shot": "cop",
+   "keywords": [
+    "work"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Exactly.",
+   "shot": "Gerald sips his cereal milk, deadpan",
+   "sfx": "vineboom",
+   "keywords": [
+    "Exactly."
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "cop slowly turns toward the stairs",
+   "sfx": "riser"
+  },
+  {
+   "who": "cop",
+   "line": "Brenda?!",
+   "shot": "cop yelling up the stairs",
+   "keywords": [
+    "Brenda?!"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "Babe, it was a natural disaster.",
+   "shot": "Brenda walks in wearing Gerald's tiny robe, unbothered, pouring coffee",
+   "sfx": "amongus",
+   "keywords": [
+    "natural",
+    "disaster."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "How big?!",
+   "shot": "cop grabbing his head",
+   "keywords": [
+    "How",
+    "big?!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Six point eight. The neighbors filed reports.",
+   "shot": "neighbors on their porches holding up clipboards",
+   "keywords": [
+    "Six",
+    "point eight."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Who even wrote this paper?!",
+   "shot": "cop flipping pages",
+   "keywords": [
+    "wrote"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Me. Brenda's co-author.",
+   "shot": "close on the byline: 'G. Goose, B. (Cop's Wife)'",
+   "keywords": [
+    "co-author."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "And me?!",
+   "shot": "cop, desperate",
+   "keywords": [
+    "me?!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "You're in the acknowledgements.",
+   "shot": "Gerald slides the journal back, a tiny line 'thanks to the husband' highlighted",
+   "sfx": "core",
+   "keywords": [
+    "acknowledgements."
+   ]
+  }
+ ]
+}

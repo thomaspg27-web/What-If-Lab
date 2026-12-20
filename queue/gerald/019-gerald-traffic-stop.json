@@ -1,0 +1,139 @@
+{
+ "format": "gerald",
+ "topic": "The cop pulls Gerald over in his own golf cart and Gerald hands him the cop's own license",
+ "set": "town",
+ "title": "Cop Pulls Over a Goose 🚔🪿",
+ "title_youtube": "Cop Pulls Over a Goose 🚔🪿",
+ "description": "Routine traffic stop. Gerald brought ID. Not his.\n\nFollow or Gerald borrows your license next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "police"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald! Pull over! That's my golf cart!",
+   "shot": "town road, cop sprinting on foot behind his golf cart, siren light on his hat",
+   "sfx": "fahh",
+   "keywords": [
+    "my",
+    "golf"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Officer, do you know how fast you were running?",
+   "shot": "Gerald, sunglasses, one wing on the wheel",
+   "keywords": [
+    "running?"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "License and registration!",
+   "shot": "cop, panting, hand out",
+   "keywords": [
+    "License"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Here.",
+   "shot": "Gerald hands over a card without looking",
+   "keywords": []
+  },
+  {
+   "who": "cop",
+   "line": "This is my license!",
+   "shot": "close on the license: the cop's photo",
+   "keywords": [
+    "my",
+    "license!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "We look alike.",
+   "shot": "Gerald lowers his sunglasses, smug",
+   "sfx": "vineboom",
+   "keywords": [
+    "alike."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "You're a goose!",
+   "shot": "cop, veins popping",
+   "keywords": [
+    "goose!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "I'm a fucking goose with your license.",
+   "shot": "Gerald close-up, deadpan",
+   "keywords": [
+    "fucking",
+    "goose"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Get out of the cart, now!",
+   "shot": "cop points at the ground",
+   "keywords": [
+    "now!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Shh. My passenger's sleeping.",
+   "shot": "Gerald puts a wing to his beak",
+   "keywords": [
+    "passenger's"
+   ],
+   "sfx": "riser"
+  },
+  {
+   "who": "beat",
+   "seconds": 1.0,
+   "shot": "the blanket on the back seat moves, Brenda sits up in sunglasses",
+   "sfx": "amongus"
+  },
+  {
+   "who": "brenda",
+   "line": "Babe, why'd we stop?",
+   "shot": "Brenda talking to Gerald, not even looking at the cop",
+   "keywords": [
+    "Babe,"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "I'm babe!",
+   "shot": "cop, voice cracking",
+   "keywords": [
+    "I'm",
+    "babe!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Told you. We look alike.",
+   "shot": "Gerald slides his sunglasses back on and drives off",
+   "sfx": "core",
+   "keywords": [
+    "look",
+    "alike."
+   ]
+  }
+ ]
+}
