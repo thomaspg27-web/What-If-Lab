@@ -63,6 +63,22 @@
    ]
   },
   {
+   "title": "Antarctic sea ice loss reshapes marine ecosystems as krill fishery shifts",
+   "text": "Despite Antarctica's remoteness, what happens to the icy continent and its ecosystem is deeply tied to daily life due to its global influence on the climate and nutrient flows. Its massive ice sheet and surrounding Southern Ocean regulate temperatures across the planet, and its nutrient-rich waters feed the plankton and other tiny organisms that form the foundation of marine food webs worldwide.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-antarctic-sea-ice-loss-reshapes.html",
+   "when": "Mon, 21 Dec 2026 10:00:08 EST",
+   "score": 24,
+   "avoid": [],
+   "region": "Antarctica",
+   "lat": -80,
+   "lon": 0,
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
    "title": "Report assesses wind damage from Hurricane Ian's landfall in Florida",
    "text": "When Hurricane Ian tore through southwest Florida on Sept. 28, 2022, it flooded homes, pulverized roadways and toppled trees in the coastal cities of Naples, Fort Myers and Cape Coral, along with inland towns near Orlando. The deadliest storm to strike the state since 1935, Ian had already flooded western Cuba, Jamaica and the Cayman Islands, and would extend its reach to eastern North Carolina, k",
    "source": "Phys.org Earth",
@@ -74,6 +90,22 @@
    "region": "Florida",
    "lat": 28,
    "lon": -82,
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "The salty depths of ice shelves may creep a bit faster than we thought",
+   "text": "Though Antarctica's ice shelves look solid from afar, they are actually slowly flowing as the ice deforms under its own massive weight. This deformation, or creep, occurs in both ice shelves and glaciers. It is one factor controlling the speed at which ice moves toward the ocean, where it eventually melts or breaks away. Scientists have studied ice creep in labs, but the ice they use is typically ",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-salty-depths-ice-shelves-bit.html",
+   "when": "Mon, 21 Dec 2026 10:40:04 EST",
+   "score": 21,
+   "avoid": [],
+   "region": "Antarctica",
+   "lat": -80,
+   "lon": 0,
    "sources": [
     "Phys.org Earth"
    ]
@@ -122,22 +154,6 @@
    "sources": [
     "GDACS alerts",
     "USGS"
-   ]
-  },
-  {
-   "title": "Security camera footage offers a new way to measure earthquakes and improve models",
-   "text": "A devastating earthquake earlier this year in southwestern Japan provided a rare opportunity to study these natural disasters in a new way. Closed-circuit television (CCTV) cameras happened to capture faults in the ground rupturing in real time, only the second time this is known to have been recorded.",
-   "source": "Phys.org Earth",
-   "kind": "news site",
-   "link": "https://phys.org/news/2026-12-camera-footage-earthquakes.html",
-   "when": "Fri, 18 Dec 2026 13:00:02 EST",
-   "score": 16,
-   "avoid": [],
-   "region": "Japan",
-   "lat": 36,
-   "lon": 138,
-   "sources": [
-    "Phys.org Earth"
    ]
   },
   {
@@ -204,6 +220,22 @@
    "region": "Indonesia",
    "sources": [
     "USGS"
+   ]
+  },
+  {
+   "title": "Pacific Ring of Fire on Alert, Japan Warns of Megaquake as New Zealand Faces M8 Threat | Gravitas",
+   "text": "Pacific Ring of Fire on Alert, Japan Warns of Megaquake as New Zealand Faces M8 Threat | Gravitas \n    \n    \n    Two Earthquake Warnings Are Putting the Pacific on Alert. Japan Has Issued a Megaquake Advisory After a Magnitude 7.4 Earthquake Off Hokkaido, Raising the Estimated Probability of an M8 or Stronger Earthquake Within a Week From 0.1% to 1%.\n\nMeanwhile, New Zealand's Alpine Fault Carries ",
+   "source": "WION",
+   "kind": "news channel",
+   "link": "https://www.youtube.com/watch?v=nSEjAB77M_c",
+   "when": "2026-12-21T16:45:30+00:00",
+   "score": 14,
+   "avoid": [],
+   "region": "Japan",
+   "lat": 36,
+   "lon": 138,
+   "sources": [
+    "WION"
    ]
   },
   {
@@ -302,22 +334,6 @@
    ]
   },
   {
-   "title": "England\u2019s rivers to get 10-year plan to save endangered salmon",
-   "text": "Pollution, poor water quality and low flows have left native species at severe risk of extinction  A 10-year plan with a little less fanfare than  Andy Burnham\u2019s  is to be rolled out across England\u2019s rivers and streams in an attempt to rescue severely endangered native wild salmon.  Poor water quality is driving the decline in wild Atlantic salmon, populations of which are  at record lows . A cock",
-   "source": "Guardian Environment",
-   "kind": "news site",
-   "link": "https://www.theguardian.com/environment/2026/dec/21/salmon-england-rivers-rescue-plan-endangered-fish-extinction-risk",
-   "when": "Mon, 21 Dec 2026 10:00:33 GMT",
-   "score": 13,
-   "avoid": [],
-   "region": "Atlantic",
-   "lat": 20,
-   "lon": -40,
-   "sources": [
-    "Guardian Environment"
-   ]
-  },
-  {
    "title": "Indonesia seeds clouds hoping to limit floods, landslides",
    "text": "Planes are crisscrossing the skies over Indonesia's Sumatra and Java islands, seeding clouds in a bid to move rainfall from land to sea as flooding has damaged hundreds of homes across the vast archipelago and claimed at least three lives, officials said Monday.",
    "source": "Phys.org Earth",
@@ -379,20 +395,6 @@
    "sources": [
     "CBS News"
    ]
-  },
-  {
-   "title": "Darwin\u2019s \u2018tree of life\u2019 sketch evolves into a garden at Cambridge college",
-   "text": "Exclusive: Paths replicate lines of scientist\u2019s drawing, with some ending abruptly to highlight extinction of species  In 1837, shortly after he returned from his voyage onboard HMS Beagle, Charles Darwin sat down with a notebook to contemplate the answer to what one of his contemporaries, John Herschel, called \u201cthat mystery of mysteries\u201d: the origin of new species.  Darwin wrote \u201cI think\u201d at the ",
-   "source": "Guardian Environment",
-   "kind": "news site",
-   "link": "https://www.theguardian.com/science/2026/dec/21/darwin-tree-of-life-sketch-evolves-garden-cambridge-college",
-   "when": "Mon, 21 Dec 2026 11:00:34 GMT",
-   "score": 12,
-   "avoid": [],
-   "region": "",
-   "sources": [
-    "Guardian Environment"
-   ]
   }
  ],
  "counts": {
@@ -415,8 +417,8 @@
   "ScienceDaily Earth": 25,
   "Phys.org Earth": 25,
   "GDACS alerts": 25,
-  "USGS": 104,
-  "NASA EONET": 12,
+  "USGS": 105,
+  "NASA EONET": 11,
   "NOAA SWPC": 14
  }
 }

@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-21T13:40:20Z",
+  "updated": "2026-12-21T17:17:41Z",
   "run": {
-    "id": "20261221-133733",
+    "id": "20261221-171538",
     "mode": "trends scan (no video)",
-    "started": "2026-12-21T13:37:33Z",
+    "started": "2026-12-21T17:15:38Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-21T13:37:33Z",
-        "seconds": 1.9
+        "started": "2026-12-21T17:15:38Z",
+        "seconds": 3.7
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-21T13:37:35Z",
+        "started": "2026-12-21T17:15:42Z",
         "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-21T13:37:35Z",
-        "seconds": 165.0
+        "started": "2026-12-21T17:15:42Z",
+        "seconds": 118.8
       }
     ],
-    "ended": "2026-12-21T13:40:20Z",
-    "seconds": 167,
+    "ended": "2026-12-21T17:17:41Z",
+    "seconds": 123,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 125
+      "done": 128
     },
     "video": {
       "name": "Video Dev",
@@ -85,17 +85,6 @@
     }
   },
   "runs": [
-    {
-      "id": "20261216-171310",
-      "mode": "trends scan (no video)",
-      "started": "2026-12-16T17:13:10Z",
-      "ended": "2026-12-16T17:15:47Z",
-      "state": "done",
-      "topic": "",
-      "title": "",
-      "seconds": 157,
-      "summary": "Trends board refreshed"
-    },
     {
       "id": "20261216-211417",
       "mode": "trends scan (no video)",
@@ -414,6 +403,17 @@
       "title": "",
       "seconds": 167,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261221-171538",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-21T17:15:38Z",
+      "ended": "2026-12-21T17:17:41Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 123,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -477,6 +477,18 @@
       "kind": "news site"
     },
     {
+      "title": "Antarctic sea ice loss reshapes marine ecosystems as krill fishery shifts",
+      "score": 24,
+      "region": "Antarctica",
+      "sources": [
+        "Phys.org Earth"
+      ],
+      "lat": -80,
+      "lon": 0,
+      "link": "https://phys.org/news/2026-12-antarctic-sea-ice-loss-reshapes.html",
+      "kind": "news site"
+    },
+    {
       "title": "Report assesses wind damage from Hurricane Ian's landfall in Florida",
       "score": 23,
       "region": "Florida",
@@ -486,6 +498,18 @@
       "lat": 28,
       "lon": -82,
       "link": "https://phys.org/news/2026-12-hurricane-ian-landfall-florida.html",
+      "kind": "news site"
+    },
+    {
+      "title": "The salty depths of ice shelves may creep a bit faster than we thought",
+      "score": 21,
+      "region": "Antarctica",
+      "sources": [
+        "Phys.org Earth"
+      ],
+      "lat": -80,
+      "lon": 0,
+      "link": "https://phys.org/news/2026-12-salty-depths-ice-shelves-bit.html",
       "kind": "news site"
     },
     {
@@ -526,18 +550,6 @@
       "kind": "monitor"
     },
     {
-      "title": "Security camera footage offers a new way to measure earthquakes and improve models",
-      "score": 16,
-      "region": "Japan",
-      "sources": [
-        "Phys.org Earth"
-      ],
-      "lat": 36,
-      "lon": 138,
-      "link": "https://phys.org/news/2026-12-camera-footage-earthquakes.html",
-      "kind": "news site"
-    },
-    {
       "title": "M5.9 earthquake, 76 km SSW of Ende, Indonesia",
       "score": 15.6,
       "region": "Indonesia",
@@ -560,19 +572,6 @@
       "lon": 43.7259,
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
       "kind": "monitor"
-    },
-    {
-      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
-      "score": 15,
-      "region": "",
-      "sources": [
-        "BBC Science",
-        "BBC World"
-      ],
-      "lat": null,
-      "lon": null,
-      "link": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
-      "kind": "news site"
     }
   ],
   "news_sources": {
@@ -595,8 +594,8 @@
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
-    "USGS": 104,
-    "NASA EONET": 12,
+    "USGS": 105,
+    "NASA EONET": 11,
     "NOAA SWPC": 14
   },
   "social": {
