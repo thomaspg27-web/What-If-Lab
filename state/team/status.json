@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-21T02:01:19Z",
+  "updated": "2026-12-21T05:35:08Z",
   "run": {
-    "id": "20261221-015656",
+    "id": "20261221-053023",
     "mode": "trends scan (no video)",
-    "started": "2026-12-21T01:56:56Z",
+    "started": "2026-12-21T05:30:23Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-21T01:56:56Z",
-        "seconds": 2.8
+        "started": "2026-12-21T05:30:23Z",
+        "seconds": 3.3
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-21T01:56:59Z",
-        "seconds": 103.5
+        "started": "2026-12-21T05:30:27Z",
+        "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-21T01:58:42Z",
-        "seconds": 156.6
+        "started": "2026-12-21T05:30:27Z",
+        "seconds": 281.8
       }
     ],
-    "ended": "2026-12-21T02:01:19Z",
-    "seconds": 263,
+    "ended": "2026-12-21T05:35:08Z",
+    "seconds": 285,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 116
+      "done": 119
     },
     "video": {
       "name": "Video Dev",
@@ -85,17 +85,6 @@
     }
   },
   "runs": [
-    {
-      "id": "20261216-051335",
-      "mode": "trends scan (no video)",
-      "started": "2026-12-16T05:13:35Z",
-      "ended": "2026-12-16T05:15:55Z",
-      "state": "done",
-      "topic": "",
-      "title": "",
-      "seconds": 140,
-      "summary": "Trends board refreshed"
-    },
     {
       "id": "20261216-092604",
       "mode": "trends scan (no video)",
@@ -414,6 +403,17 @@
       "title": "",
       "seconds": 263,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261221-053023",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-21T05:30:23Z",
+      "ended": "2026-12-21T05:35:08Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 285,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -594,7 +594,7 @@
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
-    "USGS": 110,
+    "USGS": 109,
     "NASA EONET": 14,
     "NOAA SWPC": 14
   },

@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Parts of Italy, including the Apennine Mountains and the heel of the boot, are remnants of a lost Greenland-sized continent called Greater Adria that was largely destroyed by tectonic forces millions of years ago.",
+   "source": "https://www.nationalgeographic.com/science/article/lost-continent-revealed-by-plate-tectonics-model-greater-adria-mediterranean",
+   "added": "2026-12-21",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "The Dolomite mountains are a unique fossil archipelago whose rocks preserve ancient coral reefs and atolls that began forming in a tropical sea around 240 million years ago.",
+   "source": "https://www.dolomitiunesco.it/en/the-dolomites/origins/",
+   "added": "2026-12-21",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

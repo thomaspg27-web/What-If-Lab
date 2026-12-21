@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Archaeologists excavating in Taï National Park found 4,300-year-old stone hammers that chimpanzees used to crack nuts, the first prehistoric evidence of a chimpanzee tool culture.",
+   "source": "https://www.science.org/content/article/chimpanzee-stone-age",
+   "added": "2026-12-21",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "The Nimba toad, restricted to high grasslands on Mount Nimba in Ivory Coast, Guinea and Liberia, is viviparous and nourishes its developing young internally during a nine-month gestation before giving birth to fully formed toadlets.",
+   "source": "https://amphibiaweb.org/cgi/amphib_query?where-genus=Nimbaphrynoides&where-species=occidentalis",
+   "added": "2026-12-21",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],
