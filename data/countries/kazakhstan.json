@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "The world's tallest chimney, a 420-meter stack completed in 1987 that is taller than the Eiffel Tower, stands at the Ekibastuz power plant in Kazakhstan.",
+   "source": "https://www.guinnessworldrecords.com/world-records/69059-tallest-chimney",
+   "added": "2026-12-21",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "The wild apple species Malus sieversii in Kazakhstan's Tian Shan mountains is the primary progenitor of the modern cultivated apple, and the nearby city of Almaty means 'father of apples.'",
+   "source": "https://www.bbc.com/travel/article/20181120-the-birthplace-of-the-modern-apple",
+   "added": "2026-12-21",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

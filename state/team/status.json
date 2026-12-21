@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-21T09:36:18Z",
+  "updated": "2026-12-21T13:40:20Z",
   "run": {
-    "id": "20261221-093249",
+    "id": "20261221-133733",
     "mode": "trends scan (no video)",
-    "started": "2026-12-21T09:32:49Z",
+    "started": "2026-12-21T13:37:33Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-21T09:32:50Z",
-        "seconds": 4.4
+        "started": "2026-12-21T13:37:33Z",
+        "seconds": 1.9
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-21T09:32:54Z",
+        "started": "2026-12-21T13:37:35Z",
         "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-21T09:32:54Z",
-        "seconds": 203.3
+        "started": "2026-12-21T13:37:35Z",
+        "seconds": 165.0
       }
     ],
-    "ended": "2026-12-21T09:36:18Z",
-    "seconds": 208,
+    "ended": "2026-12-21T13:40:20Z",
+    "seconds": 167,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 122
+      "done": 125
     },
     "video": {
       "name": "Video Dev",
@@ -85,17 +85,6 @@
     }
   },
   "runs": [
-    {
-      "id": "20261216-133112",
-      "mode": "trends scan (no video)",
-      "started": "2026-12-16T13:31:12Z",
-      "ended": "2026-12-16T13:33:02Z",
-      "state": "done",
-      "topic": "",
-      "title": "",
-      "seconds": 110,
-      "summary": "Trends board refreshed"
-    },
     {
       "id": "20261216-171310",
       "mode": "trends scan (no video)",
@@ -414,6 +403,17 @@
       "title": "",
       "seconds": 208,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261221-133733",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-21T13:37:33Z",
+      "ended": "2026-12-21T13:40:20Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 167,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -453,6 +453,18 @@
       "kind": "monitor"
     },
     {
+      "title": "A single volcanic eruption could plunge Earth into centuries of cold",
+      "score": 24,
+      "region": "",
+      "sources": [
+        "ScienceDaily Earth"
+      ],
+      "lat": null,
+      "lon": null,
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212075405.htm",
+      "kind": "news site"
+    },
+    {
       "title": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
       "score": 24,
       "region": "",
@@ -465,18 +477,6 @@
       "kind": "news site"
     },
     {
-      "title": "Earth's core may be leaking a 4.5-billion-year-old secret",
-      "score": 24,
-      "region": "Hawaii",
-      "sources": [
-        "ScienceDaily Earth"
-      ],
-      "lat": 20,
-      "lon": -156,
-      "link": "https://www.sciencedaily.com/releases/2026/11/261123005336.htm",
-      "kind": "news site"
-    },
-    {
       "title": "Report assesses wind damage from Hurricane Ian's landfall in Florida",
       "score": 23,
       "region": "Florida",
@@ -486,6 +486,18 @@
       "lat": 28,
       "lon": -82,
       "link": "https://phys.org/news/2026-12-hurricane-ian-landfall-florida.html",
+      "kind": "news site"
+    },
+    {
+      "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+      "score": 20,
+      "region": "Antarctica",
+      "sources": [
+        "ScienceDaily Earth"
+      ],
+      "lat": -80,
+      "lon": 0,
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
       "kind": "news site"
     },
     {
@@ -512,18 +524,6 @@
       "lon": null,
       "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583448",
       "kind": "monitor"
-    },
-    {
-      "title": "Earth's next ice age may have already begun. Global warming stopped it",
-      "score": 17,
-      "region": "Arctic",
-      "sources": [
-        "ScienceDaily Earth"
-      ],
-      "lat": 80,
-      "lon": 0,
-      "link": "https://www.sciencedaily.com/releases/2026/11/261123005350.htm",
-      "kind": "news site"
     },
     {
       "title": "Security camera footage offers a new way to measure earthquakes and improve models",
@@ -562,16 +562,17 @@
       "kind": "monitor"
     },
     {
-      "title": "M5.7 earthquake, 252 km SE of Masohi, Indonesia",
-      "score": 14.8,
-      "region": "Indonesia",
+      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+      "score": 15,
+      "region": "",
       "sources": [
-        "USGS"
+        "BBC Science",
+        "BBC World"
       ],
-      "lat": -5.059,
-      "lon": 130.4188,
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
-      "kind": "monitor"
+      "lat": null,
+      "lon": null,
+      "link": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+      "kind": "news site"
     }
   ],
   "news_sources": {
@@ -594,7 +595,7 @@
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
-    "USGS": 105,
+    "USGS": 104,
     "NASA EONET": 12,
     "NOAA SWPC": 14
   },

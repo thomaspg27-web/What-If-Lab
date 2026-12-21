@@ -1,33 +1,33 @@
-# Trends board 2026-12-21 09:32 UTC
+# Trends board 2026-12-21 13:37 UTC
 
 Read by the daily script task and the Trend Scout. Higher score = bigger effect on the planet.
 
 NEWS DESK (scored for Earth impact):
 1. (36.4) M7.1 earthquake, East of Hokkaido, Japan [Japan] - USGS
 2. (30.8) M5.7 earthquake, Rat Islands, Aleutian Islands, Alaska [Alaska] - USGS
-3. (24) Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench - ScienceDaily Earth
-4. (24) Earth's core may be leaking a 4.5-billion-year-old secret [Hawaii] - ScienceDaily Earth
+3. (24) A single volcanic eruption could plunge Earth into centuries of cold - ScienceDaily Earth
+4. (24) Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench - ScienceDaily Earth
 5. (23) Report assesses wind damage from Hurricane Ian's landfall in Florida [Florida] - Phys.org Earth
-6. (20) Space weather warning: Geomagnetic K-index of 4 expected - NOAA SWPC
-7. (18) Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown]. - GDACS alerts, USGS
-8. (17) Earth's next ice age may have already begun. Global warming stopped it [Arctic] - ScienceDaily Earth
+6. (20) One of the biggest ozone holes in nearly 50 years has formed over Antarctica [Antarctica] - ScienceDaily Earth
+7. (20) Space weather warning: Geomagnetic K-index of 4 expected - NOAA SWPC
+8. (18) Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown]. - GDACS alerts, USGS
 9. (16) Security camera footage offers a new way to measure earthquakes and improve models [Japan] - Phys.org Earth
 10. (15.6) M5.9 earthquake, 76 km SSW of Ende, Indonesia [Indonesia] - USGS
 11. (15.2) M5.8 earthquake, 34 km ESE of Erciş, Turkey [Turkey] - USGS
-12. (14.8) M5.7 earthquake, 252 km SE of Masohi, Indonesia [Indonesia] - USGS
-13. (14) 2026 will be UK's hottest year on record [UK] - BBC Science
-14. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
-15. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
-16. (13.6) M5.4 earthquake, 91 km SW of El Palmarcito, Mexico [Mexico] - USGS
-17. (13.2) M5.3 earthquake, 24 km NW of Norsup, Vanuatu - USGS
-18. (13) Indonesia seeds clouds hoping to limit floods, landslides [Indonesia] - Phys.org Earth
-19. (13) Machine learning finds thousands of previously undetected earthquakes off Puerto Rico - Phys.org Earth
-20. (13) Tropical Cyclone Yani (Severe Storms) - NASA EONET
-21. (12) Watch: SpaceX launches Falcon 9 rocket carrying 24 Amazon satellites into orbit #shorts [Amazon] - CBS News
-22. (12) Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant [Arctic] - ScienceDaily Earth
-23. (12) How wildland managers in US and Europe are adapting to a changing climate [Europe] - Phys.org Earth
-24. (12) MBARI technology tracks how ocean predators respond to El Niño - Phys.org Earth
-25. (12.0) M5.0 earthquake, 8 km NE of La Cocha, Argentina - USGS
+12. (15) Five children among 19 dead after flash flood engulfs Ecuadorean coastal town - BBC Science, BBC World
+13. (14.8) M5.7 earthquake, 252 km SE of Masohi, Indonesia [Indonesia] - USGS
+14. (14) 2026 will be UK's hottest year on record [UK] - BBC Science
+15. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
+16. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
+17. (13.6) M5.4 earthquake, 91 km SW of El Palmarcito, Mexico [Mexico] - USGS
+18. (13.2) M5.3 earthquake, 32 km ESE of Erciş, Turkey [Turkey] - USGS
+19. (13.2) M5.3 earthquake, 24 km NW of Norsup, Vanuatu - USGS
+20. (13) England’s rivers to get 10-year plan to save endangered salmon [Atlantic] - Guardian Environment
+21. (13) Indonesia seeds clouds hoping to limit floods, landslides [Indonesia] - Phys.org Earth
+22. (13) Machine learning finds thousands of previously undetected earthquakes off Puerto Rico - Phys.org Earth
+23. (13) Tropical Cyclone Yani (Severe Storms) - NASA EONET
+24. (12) Watch: SpaceX launches Falcon 9 rocket carrying 24 Amazon satellites into orbit #shorts [Amazon] - CBS News
+25. (12) Darwin’s ‘tree of life’ sketch evolves into a garden at Cambridge college - Guardian Environment
 
 SOCIAL DESK (trending on YouTube, TikTok, Instagram):
 - [TikTok, topic] Japan Hokkaido quake and the crow-prediction clip: A M7.1–7.4 quake off Hokkaido on 18 Dec 2026 triggered a week-long megaquake advisory, and a clip of hundreds of crows was widely shared as a ‘warning,’ which Indian Express and fact-checks called out on 19 Dec. Idea: What if animals really could warn us days ahead—map the Kuril Trench, the 10x jump in odds Japan cited, and the actual science of why birds cannot forecast a megaquake.
