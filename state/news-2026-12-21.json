@@ -81,22 +81,6 @@
    ]
   },
   {
-   "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-   "text": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people  A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit.  The National Weather Service issued 10 severe thunderstorm warnings and 11 tornado warnings across Florida on Monday, mainly",
-   "source": "Guardian World",
-   "kind": "news site",
-   "link": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-   "when": "Fri, 18 Dec 2026 11:17:06 GMT",
-   "score": 20,
-   "avoid": [],
-   "region": "China",
-   "lat": 35,
-   "lon": 104,
-   "sources": [
-    "Guardian World"
-   ]
-  },
-  {
    "title": "Space weather warning: Geomagnetic K-index of 4 expected",
    "text": "solar storm geomagnetic",
    "source": "NOAA SWPC",
@@ -288,6 +272,22 @@
    ]
   },
   {
+   "title": "Indonesia seeds clouds hoping to limit floods, landslides",
+   "text": "Planes are crisscrossing the skies over Indonesia's Sumatra and Java islands, seeding clouds in a bid to move rainfall from land to sea as flooding has damaged hundreds of homes across the vast archipelago and claimed at least three lives, officials said Monday.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-indonesia-seeds-clouds-limit-landslides.html",
+   "when": "Mon, 21 Dec 2026 04:24:16 EST",
+   "score": 13,
+   "avoid": [],
+   "region": "Indonesia",
+   "lat": -2,
+   "lon": 118,
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
    "title": "Machine learning finds thousands of previously undetected earthquakes off Puerto Rico",
    "text": "An SMU-led research team has more than doubled the number of earthquakes detected in a seismically active zone north of Puerto Rico and the Virgin Islands by combining several existing machine learning tools. Many of the earthquakes were small. The results reveal a gap in deeper seismicity that suggests a possible tear in a tectonic plate beneath the region.",
    "source": "Phys.org Earth",
@@ -335,22 +335,6 @@
    ]
   },
   {
-   "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
-   "text": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday    Get our  breaking news email ,  free app  or  daily news podcast     Large parts of Australia will face a sweltering lead-up to Christmas as the Bureau of Meteorology issued heatwave warnings for New South Wales, Victoria, Tasmania, South Australia and Western Australia.  Tempera",
-   "source": "Guardian World",
-   "kind": "news site",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
-   "when": "Mon, 21 Dec 2026 00:09:06 GMT",
-   "score": 12,
-   "avoid": [],
-   "region": "Australia",
-   "lat": -25,
-   "lon": 134,
-   "sources": [
-    "Guardian World"
-   ]
-  },
-  {
    "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
    "text": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual combination may help it thrive in nutrient-poor Arctic waters.",
    "source": "ScienceDaily Earth",
@@ -395,6 +379,23 @@
    "sources": [
     "Phys.org Earth"
    ]
+  },
+  {
+   "title": "M5.0 earthquake, 8 km NE of La Cocha, Argentina",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7kb",
+   "lat": -27.7143,
+   "lon": -65.5325,
+   "when": "2026-12-21T07:23:11.957000+00:00",
+   "boost": 2.0,
+   "score": 12.0,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "USGS"
+   ]
   }
  ],
  "counts": {
@@ -406,7 +407,7 @@
   "ABC News Australia": 15,
   "NBC News": 15,
   "CBS News": 15,
-  "BBC World": 22,
+  "BBC World": 25,
   "BBC Science": 25,
   "Al Jazeera": 25,
   "NPR World": 10,
@@ -417,8 +418,8 @@
   "ScienceDaily Earth": 25,
   "Phys.org Earth": 25,
   "GDACS alerts": 25,
-  "USGS": 109,
-  "NASA EONET": 14,
+  "USGS": 105,
+  "NASA EONET": 12,
   "NOAA SWPC": 14
  }
 }

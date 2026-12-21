@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "A 2023 digital recount by Japan’s Geospatial Information Authority found 14,125 islands—more than double the 6,852 counted by hand in 1987—without adding any new land.",
+   "source": "https://www.nippon.com/en/japan-data/h01615/",
+   "added": "2026-12-21",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "Each spring, tiny bioluminescent firefly squid rise into Toyama Bay and streak the sea neon blue, and the waters where they gather are a Special Natural Monument of Japan.",
+   "source": "https://www.japan.travel/en/gastronomy/article-treasures-from-the-bay-of-toyama/",
+   "added": "2026-12-21",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [

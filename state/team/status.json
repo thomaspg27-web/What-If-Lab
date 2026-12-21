@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-21T05:35:08Z",
+  "updated": "2026-12-21T09:36:18Z",
   "run": {
-    "id": "20261221-053023",
+    "id": "20261221-093249",
     "mode": "trends scan (no video)",
-    "started": "2026-12-21T05:30:23Z",
+    "started": "2026-12-21T09:32:49Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-21T05:30:23Z",
-        "seconds": 3.3
+        "started": "2026-12-21T09:32:50Z",
+        "seconds": 4.4
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-21T05:30:27Z",
+        "started": "2026-12-21T09:32:54Z",
         "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-21T05:30:27Z",
-        "seconds": 281.8
+        "started": "2026-12-21T09:32:54Z",
+        "seconds": 203.3
       }
     ],
-    "ended": "2026-12-21T05:35:08Z",
-    "seconds": 285,
+    "ended": "2026-12-21T09:36:18Z",
+    "seconds": 208,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 119
+      "done": 122
     },
     "video": {
       "name": "Video Dev",
@@ -85,17 +85,6 @@
     }
   },
   "runs": [
-    {
-      "id": "20261216-092604",
-      "mode": "trends scan (no video)",
-      "started": "2026-12-16T09:26:04Z",
-      "ended": "2026-12-16T09:28:31Z",
-      "state": "done",
-      "topic": "",
-      "title": "",
-      "seconds": 147,
-      "summary": "Trends board refreshed"
-    },
     {
       "id": "20261216-133112",
       "mode": "trends scan (no video)",
@@ -414,6 +403,17 @@
       "title": "",
       "seconds": 285,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261221-093249",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-21T09:32:49Z",
+      "ended": "2026-12-21T09:36:18Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 208,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -489,18 +489,6 @@
       "kind": "news site"
     },
     {
-      "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-      "score": 20,
-      "region": "China",
-      "sources": [
-        "Guardian World"
-      ],
-      "lat": 35,
-      "lon": 104,
-      "link": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-      "kind": "news site"
-    },
-    {
       "title": "Space weather warning: Geomagnetic K-index of 4 expected",
       "score": 20,
       "region": "",
@@ -572,6 +560,18 @@
       "lon": 43.7259,
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
       "kind": "monitor"
+    },
+    {
+      "title": "M5.7 earthquake, 252 km SE of Masohi, Indonesia",
+      "score": 14.8,
+      "region": "Indonesia",
+      "sources": [
+        "USGS"
+      ],
+      "lat": -5.059,
+      "lon": 130.4188,
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
+      "kind": "monitor"
     }
   ],
   "news_sources": {
@@ -583,7 +583,7 @@
     "ABC News Australia": 15,
     "NBC News": 15,
     "CBS News": 15,
-    "BBC World": 22,
+    "BBC World": 25,
     "BBC Science": 25,
     "Al Jazeera": 25,
     "NPR World": 10,
@@ -594,8 +594,8 @@
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
-    "USGS": 109,
-    "NASA EONET": 14,
+    "USGS": 105,
+    "NASA EONET": 12,
     "NOAA SWPC": 14
   },
   "social": {
