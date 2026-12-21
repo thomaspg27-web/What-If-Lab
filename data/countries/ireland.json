@@ -9,6 +9,14 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "All of today’s polar bears trace their maternal ancestry to brown bears that lived in Ireland during the last Ice Age.",
+   "source": "https://www.bbc.com/news/uk-scotland-highlands-islands-13965286",
+   "added": "2026-12-21",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],
