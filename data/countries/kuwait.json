@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "The earliest known remains of seagoing boats, dating to around 5000 BC and consisting of bitumen fragments with reed impressions and barnacles, were discovered at an archaeological site in Kuwait.",
+   "source": "https://www.researchgate.net/publication/30052546_Boat_remains_and_maritime_trade_in_the_Persian_Gulf_during_sixth_and_fifth_millennia_BC",
+   "added": "2026-12-21",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "Kuwait holds Asia's highest recorded temperature of 53.9°C, measured at Mitribah in 2016 and verified by the World Meteorological Organization as one of the hottest temperatures ever recorded on Earth.",
+   "source": "https://wmo.int/news/media-centre/wmo-verifies-3rd-and-4th-hottest-temperature-recorded-earth",
+   "added": "2026-12-21",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

@@ -111,6 +111,15 @@
     "USGS"
    ],
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me"
+  },
+  {
+   "title": "M5.5 earthquake, 54 km W of Atka, Alaska",
+   "date": "2026-12-21",
+   "score": 30.0,
+   "sources": [
+    "USGS"
+   ],
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qu"
   }
  ],
  "videos": [],

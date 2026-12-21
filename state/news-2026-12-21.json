@@ -35,6 +35,23 @@
    ]
   },
   {
+   "title": "M5.5 earthquake, 54 km W of Atka, Alaska",
+   "text": "tsunami alert",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qu",
+   "lat": 52.2169,
+   "lon": -174.9995,
+   "when": "2026-12-21T20:47:04.311000+00:00",
+   "boost": 10.0,
+   "score": 30.0,
+   "avoid": [],
+   "region": "Alaska",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
    "title": "A single volcanic eruption could plunge Earth into centuries of cold",
    "text": "Scientists have discovered that powerful volcanic eruptions likely triggered Earth's mysterious centuries-long cold periods by setting off a cascading series of climate disruptions. The findings reveal how a single eruption could potentially alter ocean currents, expand glaciers, and keep parts of the planet cold for generations.",
    "source": "ScienceDaily Earth",
@@ -74,22 +91,6 @@
    "region": "Antarctica",
    "lat": -80,
    "lon": 0,
-   "sources": [
-    "Phys.org Earth"
-   ]
-  },
-  {
-   "title": "Report assesses wind damage from Hurricane Ian's landfall in Florida",
-   "text": "When Hurricane Ian tore through southwest Florida on Sept. 28, 2022, it flooded homes, pulverized roadways and toppled trees in the coastal cities of Naples, Fort Myers and Cape Coral, along with inland towns near Orlando. The deadliest storm to strike the state since 1935, Ian had already flooded western Cuba, Jamaica and the Cayman Islands, and would extend its reach to eastern North Carolina, k",
-   "source": "Phys.org Earth",
-   "kind": "news site",
-   "link": "https://phys.org/news/2026-12-hurricane-ian-landfall-florida.html",
-   "when": "Fri, 18 Dec 2026 14:20:04 EST",
-   "score": 23,
-   "avoid": [],
-   "region": "Florida",
-   "lat": 28,
-   "lon": -82,
    "sources": [
     "Phys.org Earth"
    ]
@@ -223,38 +224,6 @@
    ]
   },
   {
-   "title": "Pacific Ring of Fire on Alert, Japan Warns of Megaquake as New Zealand Faces M8 Threat | Gravitas",
-   "text": "Pacific Ring of Fire on Alert, Japan Warns of Megaquake as New Zealand Faces M8 Threat | Gravitas \n    \n    \n    Two Earthquake Warnings Are Putting the Pacific on Alert. Japan Has Issued a Megaquake Advisory After a Magnitude 7.4 Earthquake Off Hokkaido, Raising the Estimated Probability of an M8 or Stronger Earthquake Within a Week From 0.1% to 1%.\n\nMeanwhile, New Zealand's Alpine Fault Carries ",
-   "source": "WION",
-   "kind": "news channel",
-   "link": "https://www.youtube.com/watch?v=nSEjAB77M_c",
-   "when": "2026-12-21T16:45:30+00:00",
-   "score": 14,
-   "avoid": [],
-   "region": "Japan",
-   "lat": 36,
-   "lon": 138,
-   "sources": [
-    "WION"
-   ]
-  },
-  {
-   "title": "2026 will be UK's hottest year on record",
-   "text": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
-   "source": "BBC Science",
-   "kind": "news site",
-   "link": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
-   "when": "Thu, 17 Dec 2026 07:12:25 GMT",
-   "score": 14,
-   "avoid": [],
-   "region": "UK",
-   "lat": 54,
-   "lon": -2,
-   "sources": [
-    "BBC Science"
-   ]
-  },
-  {
    "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
    "text": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away. Simulations suggest that passing seismic waves can increase fluid pressure inside geological faults, gradually weakening them without directly causing a rupture. This vulnerability can persist long after the waves have passed, potentially explaining mysterious delayed e",
    "source": "ScienceDaily Earth",
@@ -300,6 +269,23 @@
    ]
   },
   {
+   "title": "M4.6 earthquake, 136 km S of Dampit, Indonesia",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7nf",
+   "lat": -9.4352,
+   "lon": 112.8761,
+   "when": "2026-12-21T16:56:42.307000+00:00",
+   "boost": 0.3999999999999986,
+   "score": 13.4,
+   "avoid": [],
+   "region": "Indonesia",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
    "title": "M5.3 earthquake, 32 km ESE of Erci\u015f, Turkey",
    "text": "",
    "source": "USGS",
@@ -331,6 +317,22 @@
    "region": "",
    "sources": [
     "USGS"
+   ]
+  },
+  {
+   "title": "Amazon deforestation can mean more rain locally but less across larger areas",
+   "text": "The Amazon rainforest plays an important role in the regional water cycle. Trees absorb water from the soil and release it into the atmosphere through their leaves. Some of this moisture subsequently falls as rain, either in the same area or farther away. Deforestation disrupts this cycle and also alters land surface temperatures and air circulation. How these processes interact to influence rainf",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-amazon-deforestation-locally-larger-areas.html",
+   "when": "Mon, 21 Dec 2026 13:20:10 EST",
+   "score": 13,
+   "avoid": [],
+   "region": "Amazon",
+   "lat": -4,
+   "lon": -62,
+   "sources": [
+    "Phys.org Earth"
    ]
   },
   {
@@ -417,7 +419,7 @@
   "ScienceDaily Earth": 25,
   "Phys.org Earth": 25,
   "GDACS alerts": 25,
-  "USGS": 105,
+  "USGS": 106,
   "NASA EONET": 11,
   "NOAA SWPC": 14
  }

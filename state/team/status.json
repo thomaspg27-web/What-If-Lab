@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-21T17:17:41Z",
+  "updated": "2026-12-21T21:17:12Z",
   "run": {
-    "id": "20261221-171538",
+    "id": "20261221-211452",
     "mode": "trends scan (no video)",
-    "started": "2026-12-21T17:15:38Z",
+    "started": "2026-12-21T21:14:52Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-21T17:15:38Z",
-        "seconds": 3.7
+        "started": "2026-12-21T21:14:53Z",
+        "seconds": 3.0
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-21T17:15:42Z",
+        "started": "2026-12-21T21:14:56Z",
         "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-21T17:15:42Z",
-        "seconds": 118.8
+        "started": "2026-12-21T21:14:56Z",
+        "seconds": 135.9
       }
     ],
-    "ended": "2026-12-21T17:17:41Z",
-    "seconds": 123,
+    "ended": "2026-12-21T21:17:12Z",
+    "seconds": 139,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 128
+      "done": 131
     },
     "video": {
       "name": "Video Dev",
@@ -85,17 +85,6 @@
     }
   },
   "runs": [
-    {
-      "id": "20261216-211417",
-      "mode": "trends scan (no video)",
-      "started": "2026-12-16T21:14:17Z",
-      "ended": "2026-12-16T21:15:52Z",
-      "state": "done",
-      "topic": "",
-      "title": "",
-      "seconds": 95,
-      "summary": "Trends board refreshed"
-    },
     {
       "id": "20261217-013236",
       "mode": "trends scan (no video)",
@@ -414,6 +403,17 @@
       "title": "",
       "seconds": 123,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261221-211452",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-21T21:14:52Z",
+      "ended": "2026-12-21T21:17:12Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 139,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -453,6 +453,18 @@
       "kind": "monitor"
     },
     {
+      "title": "M5.5 earthquake, 54 km W of Atka, Alaska",
+      "score": 30.0,
+      "region": "Alaska",
+      "sources": [
+        "USGS"
+      ],
+      "lat": 52.2169,
+      "lon": -174.9995,
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qu",
+      "kind": "monitor"
+    },
+    {
       "title": "A single volcanic eruption could plunge Earth into centuries of cold",
       "score": 24,
       "region": "",
@@ -486,18 +498,6 @@
       "lat": -80,
       "lon": 0,
       "link": "https://phys.org/news/2026-12-antarctic-sea-ice-loss-reshapes.html",
-      "kind": "news site"
-    },
-    {
-      "title": "Report assesses wind damage from Hurricane Ian's landfall in Florida",
-      "score": 23,
-      "region": "Florida",
-      "sources": [
-        "Phys.org Earth"
-      ],
-      "lat": 28,
-      "lon": -82,
-      "link": "https://phys.org/news/2026-12-hurricane-ian-landfall-florida.html",
       "kind": "news site"
     },
     {
@@ -594,7 +594,7 @@
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
-    "USGS": 105,
+    "USGS": 106,
     "NASA EONET": 11,
     "NOAA SWPC": 14
   },

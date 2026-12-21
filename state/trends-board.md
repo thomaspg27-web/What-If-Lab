@@ -1,14 +1,14 @@
-# Trends board 2026-12-21 17:15 UTC
+# Trends board 2026-12-21 21:14 UTC
 
 Read by the daily script task and the Trend Scout. Higher score = bigger effect on the planet.
 
 NEWS DESK (scored for Earth impact):
 1. (36.4) M7.1 earthquake, East of Hokkaido, Japan [Japan] - USGS
 2. (30.8) M5.7 earthquake, Rat Islands, Aleutian Islands, Alaska [Alaska] - USGS
-3. (24) A single volcanic eruption could plunge Earth into centuries of cold - ScienceDaily Earth
-4. (24) Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench - ScienceDaily Earth
-5. (24) Antarctic sea ice loss reshapes marine ecosystems as krill fishery shifts [Antarctica] - Phys.org Earth
-6. (23) Report assesses wind damage from Hurricane Ian's landfall in Florida [Florida] - Phys.org Earth
+3. (30.0) M5.5 earthquake, 54 km W of Atka, Alaska [Alaska] - USGS
+4. (24) A single volcanic eruption could plunge Earth into centuries of cold - ScienceDaily Earth
+5. (24) Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench - ScienceDaily Earth
+6. (24) Antarctic sea ice loss reshapes marine ecosystems as krill fishery shifts [Antarctica] - Phys.org Earth
 7. (21) The salty depths of ice shelves may creep a bit faster than we thought [Antarctica] - Phys.org Earth
 8. (20) One of the biggest ozone holes in nearly 50 years has formed over Antarctica [Antarctica] - ScienceDaily Earth
 9. (20) Space weather warning: Geomagnetic K-index of 4 expected - NOAA SWPC
@@ -17,13 +17,13 @@ NEWS DESK (scored for Earth impact):
 12. (15.2) M5.8 earthquake, 34 km ESE of Erciş, Turkey [Turkey] - USGS
 13. (15) Five children among 19 dead after flash flood engulfs Ecuadorean coastal town - BBC Science, BBC World
 14. (14.8) M5.7 earthquake, 252 km SE of Masohi, Indonesia [Indonesia] - USGS
-15. (14) Pacific Ring of Fire on Alert, Japan Warns of Megaquake as New Zealand Faces M8 Threat | Gravitas [Japan] - WION
-16. (14) 2026 will be UK's hottest year on record [UK] - BBC Science
-17. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
-18. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
-19. (13.6) M5.4 earthquake, 91 km SW of El Palmarcito, Mexico [Mexico] - USGS
-20. (13.2) M5.3 earthquake, 32 km ESE of Erciş, Turkey [Turkey] - USGS
-21. (13.2) M5.3 earthquake, 24 km NW of Norsup, Vanuatu - USGS
+15. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
+16. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
+17. (13.6) M5.4 earthquake, 91 km SW of El Palmarcito, Mexico [Mexico] - USGS
+18. (13.4) M4.6 earthquake, 136 km S of Dampit, Indonesia [Indonesia] - USGS
+19. (13.2) M5.3 earthquake, 32 km ESE of Erciş, Turkey [Turkey] - USGS
+20. (13.2) M5.3 earthquake, 24 km NW of Norsup, Vanuatu - USGS
+21. (13) Amazon deforestation can mean more rain locally but less across larger areas [Amazon] - Phys.org Earth
 22. (13) Indonesia seeds clouds hoping to limit floods, landslides [Indonesia] - Phys.org Earth
 23. (13) Machine learning finds thousands of previously undetected earthquakes off Puerto Rico - Phys.org Earth
 24. (13) Tropical Cyclone Yani (Severe Storms) - NASA EONET
