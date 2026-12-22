@@ -27,7 +27,17 @@
    "used_in": []
   }
  ],
- "news": [],
+ "news": [
+  {
+   "title": "M5.4 earthquake, 120 km S of Akureyri, Iceland",
+   "date": "2026-12-22",
+   "score": 13.6,
+   "sources": [
+    "USGS"
+   ],
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7xj"
+  }
+ ],
  "videos": [],
  "idea_title": "What If Your Country Grew Every Year?"
 }

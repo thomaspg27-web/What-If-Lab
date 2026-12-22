@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-22T17:20:52Z",
+  "updated": "2026-12-22T21:16:48Z",
   "run": {
-    "id": "20261222-171847",
+    "id": "20261222-211304",
     "mode": "trends scan (no video)",
-    "started": "2026-12-22T17:18:47Z",
+    "started": "2026-12-22T21:13:04Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-22T17:18:47Z",
-        "seconds": 2.6
+        "started": "2026-12-22T21:13:04Z",
+        "seconds": 3.1
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-22T17:18:49Z",
+        "started": "2026-12-22T21:13:07Z",
         "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-22T17:18:49Z",
-        "seconds": 123.2
+        "started": "2026-12-22T21:13:07Z",
+        "seconds": 220.7
       }
     ],
-    "ended": "2026-12-22T17:20:52Z",
-    "seconds": 126,
+    "ended": "2026-12-22T21:16:48Z",
+    "seconds": 224,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 146
+      "done": 149
     },
     "video": {
       "name": "Video Dev",
@@ -85,17 +85,6 @@
     }
   },
   "runs": [
-    {
-      "id": "20261217-211021",
-      "mode": "trends scan (no video)",
-      "started": "2026-12-17T21:10:21Z",
-      "ended": "2026-12-17T21:12:09Z",
-      "state": "done",
-      "topic": "",
-      "title": "",
-      "seconds": 108,
-      "summary": "Trends board refreshed"
-    },
     {
       "id": "20261218-013335",
       "mode": "trends scan (no video)",
@@ -414,6 +403,17 @@
       "title": "",
       "seconds": 126,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261222-211304",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-22T21:13:04Z",
+      "ended": "2026-12-22T21:16:48Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 224,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -465,6 +465,18 @@
       "kind": "monitor"
     },
     {
+      "title": "Heatwave eases but eastern Australia faces severe thunderstorm risk | ABC NEWS",
+      "score": 24,
+      "region": "Australia",
+      "sources": [
+        "ABC News Australia"
+      ],
+      "lat": -25,
+      "lon": 134,
+      "link": "https://www.youtube.com/watch?v=GPVZivnXabc",
+      "kind": "news channel"
+    },
+    {
       "title": "A single volcanic eruption could plunge Earth into centuries of cold",
       "score": 24,
       "region": "",
@@ -474,18 +486,6 @@
       "lat": null,
       "lon": null,
       "link": "https://www.sciencedaily.com/releases/2026/12/261212075405.htm",
-      "kind": "news site"
-    },
-    {
-      "title": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
-      "score": 24,
-      "region": "",
-      "sources": [
-        "ScienceDaily Earth"
-      ],
-      "lat": null,
-      "lon": null,
-      "link": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
       "kind": "news site"
     },
     {
@@ -594,7 +594,7 @@
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
-    "USGS": 100,
+    "USGS": 98,
     "NASA EONET": 11,
     "NOAA SWPC": 14
   },

@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Lake Malawi is the world's fourth-largest freshwater lake by volume and holds about 7 percent of Earth's available freshwater.",
+   "source": "https://portals.iucn.org/library/sites/library/files/documents/RL-2019-001-En.pdf",
+   "added": "2026-12-22",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "Central Malawi's Chongoni Rock-Art Area contains 127 sites that form the richest concentration of rock art in Central Africa, and Chewa farmers kept painting there into the 20th century.",
+   "source": "https://whc.unesco.org/en/list/476/",
+   "added": "2026-12-22",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

@@ -52,26 +52,28 @@
    ]
   },
   {
+   "title": "Heatwave eases but eastern Australia faces severe thunderstorm risk | ABC NEWS",
+   "text": "Heatwave eases but eastern Australia faces severe thunderstorm risk | ABC NEWS \n    \n    \n    A cool change and a band of rain are bringing relief to parts of Victoria, Tasmania and South Australia after a severe heatwave. \nThe Bureau of Meteorology\u2019s Sarah Scully warns a cold front could bring severe thunderstorms with damaging winds, hail and possible flash flooding to eastern states in the lead",
+   "source": "ABC News Australia",
+   "kind": "news channel",
+   "link": "https://www.youtube.com/watch?v=GPVZivnXabc",
+   "when": "2026-12-22T20:53:02+00:00",
+   "score": 24,
+   "avoid": [],
+   "region": "Australia",
+   "lat": -25,
+   "lon": 134,
+   "sources": [
+    "ABC News Australia"
+   ]
+  },
+  {
    "title": "A single volcanic eruption could plunge Earth into centuries of cold",
    "text": "Scientists have discovered that powerful volcanic eruptions likely triggered Earth's mysterious centuries-long cold periods by setting off a cascading series of climate disruptions. The findings reveal how a single eruption could potentially alter ocean currents, expand glaciers, and keep parts of the planet cold for generations.",
    "source": "ScienceDaily Earth",
    "kind": "news site",
    "link": "https://www.sciencedaily.com/releases/2026/12/261212075405.htm",
    "when": "Sat, 19 Dec 2026 08:30:03 EST",
-   "score": 24,
-   "avoid": [],
-   "region": "",
-   "sources": [
-    "ScienceDaily Earth"
-   ]
-  },
-  {
-   "title": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
-   "text": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are generally considered unfavorable for magma formation.",
-   "source": "ScienceDaily Earth",
-   "kind": "news site",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
-   "when": "Wed, 09 Dec 2026 22:10:07 EST",
    "score": 24,
    "avoid": [],
    "region": "",
@@ -223,19 +225,25 @@
    ]
   },
   {
-   "title": "Pacific's Megaquake Nightmare LIVE: Japan Sounds Quake Alarm as New Zealand Faces M8 Threat | WION",
-   "text": "Pacific's Megaquake Nightmare LIVE: Japan Sounds Quake Alarm as New Zealand Faces M8 Threat | WION \n    \n    \n    Two earthquake warnings are putting the Pacific on alert. Japan has issued a megaquake advisory after a magnitude 7.4 earthquake off hokkaido, raising the estimated probability of an m8 or stronger earthquake within a week from 0.1% to 1%.\n\nMeanwhile, New Zealand's alpine fault carries",
-   "source": "WION",
+   "title": "BREAKING: SpaceX achieves world-first 'double-catch' as Starship returns to Earth",
+   "text": "BREAKING: SpaceX achieves world-first 'double-catch' as Starship returns to Earth \n    \n    \n    SpaceX has competed the 'double capture' of an entire spacecraft for the first time.\n\nIts Starship rocket was caught by huge mechanical 'chopsticks' at the firm's base in Texas after re-entering earth's atmosphere. \n\nIt comes 22 hours after the first capture - of the ship's booster - and is a landmark ",
+   "source": "Sky News",
    "kind": "news channel",
-   "link": "https://www.youtube.com/watch?v=pzdIYmoWKjw",
-   "when": "2026-12-22T16:54:42+00:00",
+   "link": "https://www.youtube.com/watch?v=dY-x8NQH0mc",
+   "when": "2026-12-22T20:19:32+00:00",
    "score": 14,
    "avoid": [],
-   "region": "Japan",
-   "lat": 36,
-   "lon": 138,
+   "region": "Texas",
+   "lat": 31,
+   "lon": -99,
    "sources": [
-    "WION"
+    "BBC Science",
+    "BBC World",
+    "CBS News",
+    "NASA",
+    "NBC News",
+    "ScienceDaily Earth",
+    "Sky News"
    ]
   },
   {
@@ -278,6 +286,23 @@
    "region": "",
    "sources": [
     "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "M5.4 earthquake, 120 km S of Akureyri, Iceland",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7xj",
+   "lat": 64.6137,
+   "lon": -17.7905,
+   "when": "2026-12-22T17:43:31.332000+00:00",
+   "boost": 3.6000000000000014,
+   "score": 13.6,
+   "avoid": [],
+   "region": "Iceland",
+   "sources": [
+    "USGS"
    ]
   },
   {
@@ -332,42 +357,6 @@
    ]
   },
   {
-   "title": "M5.3 earthquake, 24 km NW of Norsup, Vanuatu",
-   "text": "",
-   "source": "USGS",
-   "kind": "monitor",
-   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1",
-   "lat": -15.9244,
-   "lon": 167.218,
-   "when": "2026-12-15T19:12:27.705000+00:00",
-   "boost": 3.1999999999999993,
-   "score": 13.2,
-   "avoid": [],
-   "region": "",
-   "sources": [
-    "USGS"
-   ]
-  },
-  {
-   "title": "SpaceX attempts to catch Starship rocket and complete world's first 'double catch'",
-   "text": "SpaceX attempts to catch Starship rocket and complete world's first 'double catch' \n    \n    \n    The moment has finally arrived as SpaceX's historic \"double catch\" mission reaches its climax, with the Starship returning to the launch tower in Texas after almost 24 hours in orbit.\n\nElon Musk's company has already caught the rocket booster and will now look to recover the Starship upper-stage using",
-   "source": "Sky News",
-   "kind": "news channel",
-   "link": "https://www.youtube.com/watch?v=piM3nXaePxE",
-   "when": "2026-12-22T15:19:50+00:00",
-   "score": 13,
-   "avoid": [],
-   "region": "Texas",
-   "lat": 31,
-   "lon": -99,
-   "sources": [
-    "BBC Science",
-    "BBC World",
-    "NASA",
-    "Sky News"
-   ]
-  },
-  {
    "title": "Amazon deforestation can mean more rain locally but less across larger areas",
    "text": "The Amazon rainforest plays an important role in the regional water cycle. Trees absorb water from the soil and release it into the atmosphere through their leaves. Some of this moisture subsequently falls as rain, either in the same area or farther away. Deforestation disrupts this cycle and also alters land surface temperatures and air circulation. How these processes interact to influence rainf",
    "source": "Phys.org Earth",
@@ -384,19 +373,37 @@
    ]
   },
   {
-   "title": "Indonesia seeds clouds hoping to limit floods, landslides",
-   "text": "Planes are crisscrossing the skies over Indonesia's Sumatra and Java islands, seeding clouds in a bid to move rainfall from land to sea as flooding has damaged hundreds of homes across the vast archipelago and claimed at least three lives, officials said Monday.",
-   "source": "Phys.org Earth",
-   "kind": "news site",
-   "link": "https://phys.org/news/2026-12-indonesia-seeds-clouds-limit-landslides.html",
-   "when": "Mon, 21 Dec 2026 04:24:16 EST",
+   "title": "Tropical Cyclone 08P (Severe Storms)",
+   "text": "Severe Storms",
+   "source": "NASA EONET",
+   "kind": "monitor",
+   "link": "https://www.metoc.navy.mil/jtwc/products/sh0827.tcw",
+   "lon": -147.0,
+   "lat": -10.3,
+   "when": "2026-12-22T06:00:00Z",
+   "boost": 3,
    "score": 13,
    "avoid": [],
-   "region": "Indonesia",
-   "lat": -2,
-   "lon": 118,
+   "region": "",
    "sources": [
-    "Phys.org Earth"
+    "NASA EONET"
+   ]
+  },
+  {
+   "title": "M5.2 earthquake, 229 km SE of Hihifo, Tonga",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y7",
+   "lat": -17.2391,
+   "lon": -172.1082,
+   "when": "2026-12-22T20:21:08.767000+00:00",
+   "boost": 2.8000000000000007,
+   "score": 12.8,
+   "avoid": [],
+   "region": "Tonga",
+   "sources": [
+    "USGS"
    ]
   }
  ],
@@ -420,7 +427,7 @@
   "ScienceDaily Earth": 25,
   "Phys.org Earth": 25,
   "GDACS alerts": 25,
-  "USGS": 100,
+  "USGS": 98,
   "NASA EONET": 11,
   "NOAA SWPC": 14
  }

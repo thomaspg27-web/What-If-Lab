@@ -1,4 +1,4 @@
-# Trends board 2026-12-22 17:18 UTC
+# Trends board 2026-12-22 21:13 UTC
 
 Read by the daily script task and the Trend Scout. Higher score = bigger effect on the planet.
 
@@ -6,8 +6,8 @@ NEWS DESK (scored for Earth impact):
 1. (36.4) M7.1 earthquake, East of Hokkaido, Japan [Japan] - USGS
 2. (30.8) M5.7 earthquake, Rat Islands, Aleutian Islands, Alaska [Alaska] - USGS
 3. (30.0) M5.5 earthquake, 54 km W of Atka, Alaska [Alaska] - USGS
-4. (24) A single volcanic eruption could plunge Earth into centuries of cold - ScienceDaily Earth
-5. (24) Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench - ScienceDaily Earth
+4. (24) Heatwave eases but eastern Australia faces severe thunderstorm risk | ABC NEWS [Australia] - ABC News Australia
+5. (24) A single volcanic eruption could plunge Earth into centuries of cold - ScienceDaily Earth
 6. (24) Antarctic sea ice loss reshapes marine ecosystems as krill fishery shifts [Antarctica] - Phys.org Earth
 7. (21) El Niño watch: The impacts around the world this week - Phys.org Earth
 8. (21) The salty depths of ice shelves may creep a bit faster than we thought [Antarctica] - Phys.org Earth
@@ -17,17 +17,17 @@ NEWS DESK (scored for Earth impact):
 12. (15.6) M5.9 earthquake, 76 km SSW of Ende, Indonesia [Indonesia] - USGS
 13. (15.2) M5.8 earthquake, 34 km ESE of Erciş, Turkey [Turkey] - USGS
 14. (14.8) M5.7 earthquake, 252 km SE of Masohi, Indonesia [Indonesia] - USGS
-15. (14) Pacific's Megaquake Nightmare LIVE: Japan Sounds Quake Alarm as New Zealand Faces M8 Threat | WION [Japan] - WION
+15. (14) BREAKING: SpaceX achieves world-first 'double-catch' as Starship returns to Earth [Texas] - BBC Science, BBC World, CBS News, NASA, NBC News, ScienceDaily Earth, Sky News
 16. (14) Ancient forests swallowed by the ocean have become thriving underwater reefs - ScienceDaily Earth
 17. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
 18. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
-19. (13.6) M5.4 earthquake, 91 km SW of El Palmarcito, Mexico [Mexico] - USGS
-20. (13.4) M4.6 earthquake, 136 km S of Dampit, Indonesia [Indonesia] - USGS
-21. (13.2) M5.3 earthquake, 32 km ESE of Erciş, Turkey [Turkey] - USGS
-22. (13.2) M5.3 earthquake, 24 km NW of Norsup, Vanuatu - USGS
-23. (13) SpaceX attempts to catch Starship rocket and complete world's first 'double catch' [Texas] - BBC Science, BBC World, NASA, Sky News
-24. (13) Amazon deforestation can mean more rain locally but less across larger areas [Amazon] - Phys.org Earth
-25. (13) Indonesia seeds clouds hoping to limit floods, landslides [Indonesia] - Phys.org Earth
+19. (13.6) M5.4 earthquake, 120 km S of Akureyri, Iceland [Iceland] - USGS
+20. (13.6) M5.4 earthquake, 91 km SW of El Palmarcito, Mexico [Mexico] - USGS
+21. (13.4) M4.6 earthquake, 136 km S of Dampit, Indonesia [Indonesia] - USGS
+22. (13.2) M5.3 earthquake, 32 km ESE of Erciş, Turkey [Turkey] - USGS
+23. (13) Amazon deforestation can mean more rain locally but less across larger areas [Amazon] - Phys.org Earth
+24. (13) Tropical Cyclone 08P (Severe Storms) - NASA EONET
+25. (12.8) M5.2 earthquake, 229 km SE of Hihifo, Tonga [Tonga] - USGS
 
 SOCIAL DESK (trending on YouTube, TikTok, Instagram):
 - [TikTok, format] Earth zoom-out (#earthzoomout): TikTok’s Earth zoom-out discover page, updated 21 Dec 2026, still lists clips at 6.4M, 19.4M and 32.6M views pulling a photo out to the planet and beyond. Idea: What if you started on one city street and never cut until the edge of the observable universe — real kilometers at every stop?
