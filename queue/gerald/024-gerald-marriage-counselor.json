@@ -1,0 +1,125 @@
+{
+ "format": "gerald",
+ "topic": "The cop books marriage counseling with Brenda, and the counselor is Gerald",
+ "set": "therapist's office",
+ "title": "Goose Is Our Marriage Counselor 🛋️🪿",
+ "title_youtube": "Goose Is Our Marriage Counselor 🛋️🪿",
+ "description": "The cop wanted to save his marriage. He should have checked who was running the session.\n\nFollow or Gerald books your next appointment.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "marriage"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Brenda, why is our marriage counselor a goose?!",
+   "shot": "cozy office, cop and Brenda on a couch, Gerald in the armchair with glasses and a notepad",
+   "keywords": [
+    "counselor",
+    "goose?!"
+   ],
+   "sfx": "fahh"
+  },
+  {
+   "who": "gerald",
+   "line": "And how does that make you feel?",
+   "shot": "Gerald crosses his legs, clicks his pen",
+   "keywords": [
+    "feel?"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Like you're sleeping with my wife!",
+   "shot": "cop jumps up off the couch",
+   "keywords": [
+    "wife!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Good. We're naming our fears.",
+   "shot": "Gerald writes it down, nodding",
+   "keywords": [
+    "fears."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "cop",
+   "line": "What the hell do you know about marriage?!",
+   "shot": "cop leans over the coffee table",
+   "keywords": [
+    "marriage?!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "I'm a fucking goose. We mate for life.",
+   "shot": "Gerald takes his glasses off, slow and dramatic",
+   "keywords": [
+    "fucking",
+    "life."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "With who?!",
+   "shot": "cop close-up, eye twitching",
+   "keywords": [
+    "who?!"
+   ],
+   "sfx": "riser"
+  },
+  {
+   "who": "beat",
+   "seconds": 1.0,
+   "shot": "Brenda slowly scoots down the couch, stands, and sits on the arm of Gerald's chair",
+   "sfx": "amongus"
+  },
+  {
+   "who": "brenda",
+   "line": "I feel very heard, babe.",
+   "shot": "Brenda, flat, a wing around her shoulder",
+   "keywords": [
+    "heard,"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "That's it! This is the worst first session ever!",
+   "shot": "cop kicks over the tissue box, storms to the door",
+   "keywords": [
+    "first",
+    "session"
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "who": "gerald",
+   "line": "Your first session.",
+   "shot": "Gerald flips back through a very thick notepad",
+   "keywords": [
+    "Your"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Brenda's been coming since March.",
+   "shot": "Gerald closes the notepad, looks at the cop over his glasses",
+   "keywords": [
+    "since",
+    "March."
+   ],
+   "sfx": "core"
+  }
+ ]
+}

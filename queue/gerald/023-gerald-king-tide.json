@@ -1,0 +1,124 @@
+{
+ "format": "gerald",
+ "topic": "King tides are back for Christmas: Gerald parks a boat in the cop's flooded living room, in Ohio",
+ "set": "cop's house",
+ "title": "Goose Parked a Boat in My Living Room 🌊🪿",
+ "title_youtube": "Goose Parked a Boat in My Living Room 🌊🪿",
+ "description": "King tides are back for Christmas. The cop lives in Ohio.\n\nFollow or Gerald docks at your house next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "kingtide"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald! Why is there a boat in my living room?!",
+   "shot": "flooded living room, a small motorboat bumping the Christmas tree, cop waist-deep in the doorway in pajamas",
+   "keywords": [
+    "boat"
+   ],
+   "sfx": "fahh"
+  },
+  {
+   "who": "gerald",
+   "line": "King tide. It's on the news.",
+   "shot": "Gerald in a captain's hat at the wheel, points a wing at a floating TV",
+   "keywords": [
+    "King",
+    "tide."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "That's California! We're in Ohio!",
+   "shot": "cop, veins popping, a throw pillow floats past",
+   "keywords": [
+    "Ohio!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "That's how you know it's a big one.",
+   "shot": "Gerald close-up, dead serious",
+   "keywords": [
+    "big"
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "cop",
+   "line": "Then why is it coming from upstairs?!",
+   "shot": "cop points at a waterfall pouring down the staircase",
+   "keywords": [
+    "upstairs?!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "High tide.",
+   "shot": "Gerald looks up the stairs, nods slowly",
+   "keywords": [
+    "High"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "That's my fucking bathtub!",
+   "shot": "cop grabs the banister as a rubber duck shoots past",
+   "keywords": [
+    "fucking",
+    "bathtub!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Brenda said let it run.",
+   "shot": "Gerald drops a tiny anchor through the coffee table",
+   "keywords": [
+    "Brenda"
+   ],
+   "sfx": "riser"
+  },
+  {
+   "who": "beat",
+   "seconds": 1.0,
+   "shot": "Brenda rides the waterfall down the stairs on an inflatable flamingo, bathrobe, cucumber slices on her eyes",
+   "sfx": "amongus"
+  },
+  {
+   "who": "brenda",
+   "line": "Come on in, babe. Water's warm.",
+   "shot": "Brenda drifts past, does not lift the cucumbers",
+   "keywords": [
+    "warm."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Brenda, you know I can't swim!",
+   "shot": "cop up to his chin, clinging to the Christmas tree",
+   "keywords": [
+    "can't",
+    "swim!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Why do you think she ran it?",
+   "shot": "Gerald helps Brenda into the boat, looks straight at the cop",
+   "keywords": [
+    "she",
+    "ran"
+   ],
+   "sfx": "core"
+  }
+ ]
+}

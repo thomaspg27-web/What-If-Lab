@@ -1,0 +1,121 @@
+{
+ "format": "gerald",
+ "topic": "Day after Christmas at the store: Gerald returns the cop at Brenda's returns counter",
+ "set": "store",
+ "title": "Goose Tried to Return a Cop 🧾🪿",
+ "title_youtube": "Goose Tried to Return a Cop 🧾🪿",
+ "description": "Longest line of the year at the returns counter, and Gerald brought the cop.\n\nFollow or Gerald returns you next. No receipt needed.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "christmas"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Why is there a barcode on my forehead?!",
+   "shot": "store returns counter after Christmas, cop sitting on the counter with a barcode sticker and a bow",
+   "keywords": [
+    "barcode"
+   ],
+   "sfx": "fahh"
+  },
+  {
+   "who": "gerald",
+   "line": "Hold still. I'm returning you.",
+   "shot": "Gerald at the front of a long line, wing on the cop's shoulder",
+   "keywords": [
+    "returning"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "You can't return a husband!",
+   "shot": "cop, wriggling, zip-tied to a toaster box",
+   "keywords": [
+    "husband!"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "Receipt?",
+   "shot": "Brenda behind the register, chewing gum, not looking up",
+   "keywords": [
+    "Receipt?"
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "gerald",
+   "line": "Marriage license.",
+   "shot": "Gerald slides a framed marriage license across the counter",
+   "keywords": [
+    "Marriage"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "Reason for return?",
+   "shot": "Brenda typing with one finger",
+   "keywords": [
+    "Reason"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Loud. Finishes early.",
+   "shot": "Gerald, helpful, like describing a blender",
+   "keywords": [
+    "early."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Brenda! Tell him you're keeping me!",
+   "shot": "cop, voice cracking, the whole line is filming",
+   "keywords": [
+    "keeping"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "Sir, I'm with a customer.",
+   "shot": "Brenda holds one finger up to the cop",
+   "keywords": [
+    "customer."
+   ],
+   "sfx": "riser"
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Brenda scans the cop's forehead, BEEP, the register screen flips to $4.99",
+   "sfx": "amongus"
+  },
+  {
+   "who": "cop",
+   "line": "Four ninety-nine?! That's all I'm fucking worth?!",
+   "shot": "cop stares at the register screen",
+   "keywords": [
+    "fucking",
+    "worth?!"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "You were on clearance when I got you, babe.",
+   "shot": "Brenda slaps a RETURNED sticker over his mouth",
+   "keywords": [
+    "clearance"
+   ],
+   "sfx": "core"
+  }
+ ]
+}
