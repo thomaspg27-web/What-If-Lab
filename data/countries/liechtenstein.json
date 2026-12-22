@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "No prince of Liechtenstein set foot in the country until 1842, more than a century after the principality was founded in 1719.",
+   "source": "https://www.liechtensteinusa.org/history",
+   "added": "2026-12-22",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "Liechtenstein’s largest natural lake, the Gampriner Seelein, was formed by erosion during a Rhine River flood in 1927.",
+   "source": "https://historisches-lexikon.li/Gampriner_Seelein_(Gampriner_Seele)",
+   "added": "2026-12-22",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],
