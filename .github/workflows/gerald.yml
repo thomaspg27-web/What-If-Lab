@@ -1,0 +1,72 @@
+name: Post a Gerald skit
+
+on:
+  schedule:
+    # UTC. 9:30 AM, 1:30 PM, 7:30 PM US Eastern: one skit each (Instagram + TikTok uncut, YouTube bleeped)
+    - cron: "30 14 * * *"
+    - cron: "30 18 * * *"
+    - cron: "30 0 * * *"
+  push:  # a change to the renderer makes a test video (nothing is posted)
+    paths: ["gerald/**"]
+  workflow_dispatch:
+    inputs:
+      skit:
+        description: "Optional: this exact skit, e.g. queue/gerald/020-gerald-supermoon-launch.json"
+        type: string
+        default: ""
+      post:
+        description: "Post it? Untick to only make the videos (download them from the run page)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency: { group: gerald, cancel-in-progress: false }
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install numpy soundfile requests pillow kokoro-onnx
+      - name: Kokoro voice model (Brenda)
+        uses: actions/cache@v4
+        with: { path: tts, key: kokoro-v1.0-int8 }
+      - run: |
+          mkdir -p tts
+          [ -f tts/kokoro.onnx ] || curl -sSL -o tts/kokoro.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx
+          [ -f tts/voices.bin ] || curl -sSL -o tts/voices.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+      - name: Make and post
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          UPLOADPOST_API_KEY: ${{ secrets.UPLOADPOST_API_KEY }}
+          UPLOADPOST_USER: ${{ secrets.UPLOADPOST_USER }}
+          KOKORO_DIR: tts
+          PYTHONUNBUFFERED: "1"
+        run: |
+          args=""
+          [ -n "${{ github.event.inputs.skit }}" ] && args="--skit ${{ github.event.inputs.skit }}"
+          [ "${{ github.event.inputs.post }}" = "false" ] && args="$args --no-post"
+          [ "${{ github.event_name }}" = "push" ] && args="--skit queue/gerald/020-gerald-supermoon-launch.json --no-post"
+          python -m gerald.post $args
+      - name: Save queue and post log
+        if: always() && github.event_name != 'push' && github.event.inputs.post != 'false'
+        run: |
+          git config user.name "autochannel-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add queue/gerald state/gerald.json state/gerald-posted.json
+          git commit -m "Gerald: posted skit" || echo "nothing to commit"
+          git pull --rebase --autostash -q && git push
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gerald-${{ github.run_id }}
+          path: |
+            out/*/ig/video.mp4
+            out/*/yt/video.mp4
+          retention-days: 7

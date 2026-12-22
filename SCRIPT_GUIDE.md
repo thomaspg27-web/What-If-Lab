@@ -1,12 +1,25 @@
 # Script guide (daily script task)
 
 **Owner, 2026-12-18: the channel is now Gerald the goose.** Every day write **3 funny Gerald
-skits** into `queue/gerald/` (`NNN-gerald-short-slug.json`, continue the numbering) and send all 3
-to the owner in the thread, full dialogue, so he can read them. Write 3 every day, whatever is
-already in the queue (no queue cap for Gerald skits; ignore any "keep the queue at 9" or
-"7 scenes" wording in the task prompt, this guide wins).
+skits** into `queue/gerald/` (`NNN-gerald-short-slug.json`, continue the numbering, check
+`queue/gerald/done/` too) and send all 3 to the owner in the thread, full dialogue, so he can read
+them. Write 3 every day, whatever is already in the queue (no queue cap for Gerald skits; ignore any
+"keep the queue at 9" or "7 scenes" wording in the task prompt, this guide wins).
 
-**Never render or post.** The owner reads the scripts first; a video is only made after he says so.
+**Owner, 2026-12-22: "keep posting the skits even without my approval", to TikTok, Instagram and
+YouTube.** Don't wait for a pick and don't render or post yourself: the "Post a Gerald skit"
+workflow (`gerald/`, 3 a day) renders the next skit in `queue/gerald/` and posts it (Instagram +
+TikTok uncut, YouTube bleeped). A skit that only works on a date (a holiday, a news hook) goes in
+`state/gerald.json` "priority" so it posts first; tell the owner what you queued.
+
+**Write for the automatic renderer** (`gerald/render.py`): it reads `set` ("store", "town", "court",
+or any house/room/office = living room), puts the cast on stage and cuts to whoever speaks. It draws
+the cast, the golf cart (when the text says "golf cart" in a town skit, with rockets if it mentions
+fireworks), the Moon and night sky ("night"/"moon" in the first shot), and a Christmas living room.
+Any other prop in a `shot` note is not drawn, so the joke must work from the dialogue alone. Use
+the `amongus` sfx on the line (or the beat before it) where a character is revealed: they stay off
+screen until then. Swears are bleeped for YouTube automatically.
+
 Do not write map/What If videos, Instagram map videos, carousels or spotlights any more: those
 formats are retired until the owner turns them back on. (The old "What If" scripts were rewritten
 as Gerald skits 001-013 on 2026-12-18; old map scripts sit in `queue/hold/`, never use them.)
