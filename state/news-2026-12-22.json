@@ -223,6 +223,36 @@
    ]
   },
   {
+   "title": "Pacific's Megaquake Nightmare LIVE: Japan Sounds Quake Alarm as New Zealand Faces M8 Threat | WION",
+   "text": "Pacific's Megaquake Nightmare LIVE: Japan Sounds Quake Alarm as New Zealand Faces M8 Threat | WION \n    \n    \n    Two earthquake warnings are putting the Pacific on alert. Japan has issued a megaquake advisory after a magnitude 7.4 earthquake off hokkaido, raising the estimated probability of an m8 or stronger earthquake within a week from 0.1% to 1%.\n\nMeanwhile, New Zealand's alpine fault carries",
+   "source": "WION",
+   "kind": "news channel",
+   "link": "https://www.youtube.com/watch?v=pzdIYmoWKjw",
+   "when": "2026-12-22T16:54:42+00:00",
+   "score": 14,
+   "avoid": [],
+   "region": "Japan",
+   "lat": 36,
+   "lon": 138,
+   "sources": [
+    "WION"
+   ]
+  },
+  {
+   "title": "Ancient forests swallowed by the ocean have become thriving underwater reefs",
+   "text": "Ancient forests swallowed by rising seas thousands of years ago have become extraordinary underwater ecosystems that rival coral reefs in fish biodiversity. These hidden peat reefs may also harbor significant reserves of ancient carbon and provide critical refuges for marine life as coral reefs decline.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
+   "when": "Tue, 22 Dec 2026 06:51:55 EST",
+   "score": 14,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
    "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
    "text": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away. Simulations suggest that passing seismic waves can increase fluid pressure inside geological faults, gradually weakening them without directly causing a rupture. This vulnerability can persist long after the waves have passed, potentially explaining mysterious delayed e",
    "source": "ScienceDaily Earth",
@@ -319,6 +349,25 @@
    ]
   },
   {
+   "title": "SpaceX attempts to catch Starship rocket and complete world's first 'double catch'",
+   "text": "SpaceX attempts to catch Starship rocket and complete world's first 'double catch' \n    \n    \n    The moment has finally arrived as SpaceX's historic \"double catch\" mission reaches its climax, with the Starship returning to the launch tower in Texas after almost 24 hours in orbit.\n\nElon Musk's company has already caught the rocket booster and will now look to recover the Starship upper-stage using",
+   "source": "Sky News",
+   "kind": "news channel",
+   "link": "https://www.youtube.com/watch?v=piM3nXaePxE",
+   "when": "2026-12-22T15:19:50+00:00",
+   "score": 13,
+   "avoid": [],
+   "region": "Texas",
+   "lat": 31,
+   "lon": -99,
+   "sources": [
+    "BBC Science",
+    "BBC World",
+    "NASA",
+    "Sky News"
+   ]
+  },
+  {
    "title": "Amazon deforestation can mean more rain locally but less across larger areas",
    "text": "The Amazon rainforest plays an important role in the regional water cycle. Trees absorb water from the soil and release it into the atmosphere through their leaves. Some of this moisture subsequently falls as rain, either in the same area or farther away. Deforestation disrupts this cycle and also alters land surface temperatures and air circulation. How these processes interact to influence rainf",
    "source": "Phys.org Earth",
@@ -349,52 +398,6 @@
    "sources": [
     "Phys.org Earth"
    ]
-  },
-  {
-   "title": "Machine learning finds thousands of previously undetected earthquakes off Puerto Rico",
-   "text": "An SMU-led research team has more than doubled the number of earthquakes detected in a seismically active zone north of Puerto Rico and the Virgin Islands by combining several existing machine learning tools. Many of the earthquakes were small. The results reveal a gap in deeper seismicity that suggests a possible tear in a tectonic plate beneath the region.",
-   "source": "Phys.org Earth",
-   "kind": "news site",
-   "link": "https://phys.org/news/2026-12-machine-thousands-previously-undetected-earthquakes.html",
-   "when": "Sun, 20 Dec 2026 17:00:02 EST",
-   "score": 13,
-   "avoid": [],
-   "region": "",
-   "sources": [
-    "Phys.org Earth"
-   ]
-  },
-  {
-   "title": "SpaceX successfully catches booster after Starship rocket launch",
-   "text": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
-   "source": "BBC World",
-   "kind": "news site",
-   "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-   "when": "Mon, 21 Dec 2026 22:13:31 GMT",
-   "score": 12,
-   "avoid": [],
-   "region": "",
-   "sources": [
-    "BBC Science",
-    "BBC World",
-    "NASA"
-   ]
-  },
-  {
-   "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
-   "text": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual combination may help it thrive in nutrient-poor Arctic waters.",
-   "source": "ScienceDaily Earth",
-   "kind": "news site",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
-   "when": "Thu, 17 Dec 2026 07:15:25 EST",
-   "score": 12,
-   "avoid": [],
-   "region": "Arctic",
-   "lat": 80,
-   "lon": 0,
-   "sources": [
-    "ScienceDaily Earth"
-   ]
   }
  ],
  "counts": {
@@ -417,8 +420,8 @@
   "ScienceDaily Earth": 25,
   "Phys.org Earth": 25,
   "GDACS alerts": 25,
-  "USGS": 101,
-  "NASA EONET": 10,
+  "USGS": 100,
+  "NASA EONET": 11,
   "NOAA SWPC": 14
  }
 }
