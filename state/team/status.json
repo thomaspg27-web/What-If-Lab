@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-22T05:26:40Z",
+  "updated": "2026-12-22T09:21:57Z",
   "run": {
-    "id": "20261222-052313",
+    "id": "20261222-091859",
     "mode": "trends scan (no video)",
-    "started": "2026-12-22T05:23:13Z",
+    "started": "2026-12-22T09:18:59Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-22T05:23:13Z",
-        "seconds": 2.0
+        "started": "2026-12-22T09:18:59Z",
+        "seconds": 3.4
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-22T05:23:15Z",
-        "seconds": 0.0
+        "started": "2026-12-22T09:19:03Z",
+        "seconds": 0.1
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-22T05:23:15Z",
-        "seconds": 205.5
+        "started": "2026-12-22T09:19:03Z",
+        "seconds": 174.2
       }
     ],
-    "ended": "2026-12-22T05:26:40Z",
-    "seconds": 208,
+    "ended": "2026-12-22T09:21:57Z",
+    "seconds": 178,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 137
+      "done": 140
     },
     "video": {
       "name": "Video Dev",
@@ -85,17 +85,6 @@
     }
   },
   "runs": [
-    {
-      "id": "20261217-092053",
-      "mode": "trends scan (no video)",
-      "started": "2026-12-17T09:20:53Z",
-      "ended": "2026-12-17T09:23:26Z",
-      "state": "done",
-      "topic": "",
-      "title": "",
-      "seconds": 153,
-      "summary": "Trends board refreshed"
-    },
     {
       "id": "20261217-133511",
       "mode": "trends scan (no video)",
@@ -414,6 +403,17 @@
       "title": "",
       "seconds": 208,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261222-091859",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-22T09:18:59Z",
+      "ended": "2026-12-22T09:21:57Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 178,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -501,6 +501,18 @@
       "kind": "news site"
     },
     {
+      "title": "El Ni\u00f1o watch: The impacts around the world this week",
+      "score": 21,
+      "region": "",
+      "sources": [
+        "Phys.org Earth"
+      ],
+      "lat": null,
+      "lon": null,
+      "link": "https://phys.org/news/2026-12-el-nio-impacts-world-week.html",
+      "kind": "news site"
+    },
+    {
       "title": "The salty depths of ice shelves may creep a bit faster than we thought",
       "score": 21,
       "region": "Antarctica",
@@ -525,7 +537,7 @@
       "kind": "news site"
     },
     {
-      "title": "Space weather warning: Geomagnetic K-index of 4 expected",
+      "title": "Space weather watch: Geomagnetic Storm Category G1 Predicted",
       "score": 20,
       "region": "",
       "sources": [
@@ -560,29 +572,17 @@
       "lon": 121.3981,
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
       "kind": "monitor"
-    },
-    {
-      "title": "M5.8 earthquake, 34 km ESE of Erci\u015f, Turkey",
-      "score": 15.2,
-      "region": "Turkey",
-      "sources": [
-        "USGS"
-      ],
-      "lat": 38.91,
-      "lon": 43.7259,
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
-      "kind": "monitor"
     }
   ],
   "news_sources": {
-    "Al Jazeera English": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+    "Al Jazeera English": 15,
     "DW News": 15,
     "France 24 English": 15,
-    "Sky News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-    "WION": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-    "ABC News Australia": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-    "NBC News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-    "CBS News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+    "Sky News": 15,
+    "WION": 15,
+    "ABC News Australia": 15,
+    "NBC News": 15,
+    "CBS News": 15,
     "BBC World": 25,
     "BBC Science": 25,
     "Al Jazeera": 25,
@@ -594,7 +594,7 @@
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
-    "USGS": 103,
+    "USGS": 101,
     "NASA EONET": 10,
     "NOAA SWPC": 14
   },

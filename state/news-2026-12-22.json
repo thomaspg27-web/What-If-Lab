@@ -96,6 +96,20 @@
    ]
   },
   {
+   "title": "El Ni\u00f1o watch: The impacts around the world this week",
+   "text": "This week's deadly floods in Ecuador and Tanzania, drought emergency in Fiji and unusual warmth in Thailand serve as another reminder of the destructive potential of this record-breaking El Ni\u00f1o.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-el-nio-impacts-world-week.html",
+   "when": "Tue, 22 Dec 2026 02:40:01 EST",
+   "score": 21,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
    "title": "The salty depths of ice shelves may creep a bit faster than we thought",
    "text": "Though Antarctica's ice shelves look solid from afar, they are actually slowly flowing as the ice deforms under its own massive weight. This deformation, or creep, occurs in both ice shelves and glaciers. It is one factor controlling the speed at which ice moves toward the ocean, where it eventually melts or breaks away. Scientists have studied ice creep in labs, but the ice they use is typically ",
    "source": "Phys.org Earth",
@@ -128,12 +142,12 @@
    ]
   },
   {
-   "title": "Space weather warning: Geomagnetic K-index of 4 expected",
+   "title": "Space weather watch: Geomagnetic Storm Category G1 Predicted",
    "text": "solar storm geomagnetic",
    "source": "NOAA SWPC",
    "kind": "monitor",
    "link": "https://www.swpc.noaa.gov/",
-   "when": "2026-12-20 23:57:14.543",
+   "when": "2026-12-22 05:38:54.130",
    "boost": 0,
    "score": 20,
    "avoid": [],
@@ -221,6 +235,22 @@
    "region": "Indonesia",
    "sources": [
     "USGS"
+   ]
+  },
+  {
+   "title": "Pacific's Megaquake Nightmare LIVE: Japan Sounds Quake Alarm as New Zealand Faces M8 Threat | WION",
+   "text": "Pacific's Megaquake Nightmare LIVE: Japan Sounds Quake Alarm as New Zealand Faces M8 Threat | WION \n    \n    \n    Two earthquake warnings are putting the Pacific on alert. Japan has issued a megaquake advisory after a magnitude 7.4 earthquake off hokkaido, raising the estimated probability of an m8 or stronger earthquake within a week from 0.1% to 1%.\n\nMeanwhile, New Zealand's alpine fault carries",
+   "source": "WION",
+   "kind": "news channel",
+   "link": "https://www.youtube.com/watch?v=pzdIYmoWKjw",
+   "when": "2026-12-22T08:16:40+00:00",
+   "score": 14,
+   "avoid": [],
+   "region": "Japan",
+   "lat": 36,
+   "lon": 138,
+   "sources": [
+    "WION"
    ]
   },
   {
@@ -320,22 +350,6 @@
    ]
   },
   {
-   "title": "England\u2019s rivers to get 10-year plan to save endangered salmon",
-   "text": "Pollution, poor water quality and low flows have left native species at severe risk of extinction  A 10-year plan with a little less fanfare than  Andy Burnham\u2019s  is to be rolled out across England\u2019s rivers and streams in an attempt to rescue severely endangered native wild salmon.  Poor water quality is driving the decline in wild Atlantic salmon, populations of which are  at record lows . A cock",
-   "source": "Guardian Environment",
-   "kind": "news site",
-   "link": "https://www.theguardian.com/environment/2026/dec/21/salmon-england-rivers-rescue-plan-endangered-fish-extinction-risk",
-   "when": "Mon, 21 Dec 2026 10:00:33 GMT",
-   "score": 13,
-   "avoid": [],
-   "region": "Atlantic",
-   "lat": 20,
-   "lon": -40,
-   "sources": [
-    "Guardian Environment"
-   ]
-  },
-  {
    "title": "Amazon deforestation can mean more rain locally but less across larger areas",
    "text": "The Amazon rainforest plays an important role in the regional water cycle. Trees absorb water from the soil and release it into the atmosphere through their leaves. Some of this moisture subsequently falls as rain, either in the same area or farther away. Deforestation disrupts this cycle and also alters land surface temperatures and air circulation. How these processes interact to influence rainf",
    "source": "Phys.org Earth",
@@ -380,33 +394,17 @@
    "sources": [
     "Phys.org Earth"
    ]
-  },
-  {
-   "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
-   "text": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual combination may help it thrive in nutrient-poor Arctic waters.",
-   "source": "ScienceDaily Earth",
-   "kind": "news site",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
-   "when": "Thu, 17 Dec 2026 07:15:25 EST",
-   "score": 12,
-   "avoid": [],
-   "region": "Arctic",
-   "lat": 80,
-   "lon": 0,
-   "sources": [
-    "ScienceDaily Earth"
-   ]
   }
  ],
  "counts": {
-  "Al Jazeera English": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+  "Al Jazeera English": 15,
   "DW News": 15,
   "France 24 English": 15,
-  "Sky News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-  "WION": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-  "ABC News Australia": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-  "NBC News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-  "CBS News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+  "Sky News": 15,
+  "WION": 15,
+  "ABC News Australia": 15,
+  "NBC News": 15,
+  "CBS News": 15,
   "BBC World": 25,
   "BBC Science": 25,
   "Al Jazeera": 25,
@@ -418,7 +416,7 @@
   "ScienceDaily Earth": 25,
   "Phys.org Earth": 25,
   "GDACS alerts": 25,
-  "USGS": 103,
+  "USGS": 101,
   "NASA EONET": 10,
   "NOAA SWPC": 14
  }

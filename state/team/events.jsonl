@@ -349,3 +349,9 @@
 {"t": "2026-12-22T05:23:15Z", "run": "20261222-052313", "from": "trends", "to": "ceo", "kind": "msg", "text": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends"}
 {"t": "2026-12-22T05:26:40Z", "run": "20261222-052313", "from": "trends", "to": "ceo", "kind": "msg", "text": "Added 4 new country facts. Database: 197 countries, 385 facts, 76 news stories."}
 {"t": "2026-12-22T05:26:40Z", "run": "20261222-052313", "from": "trends", "to": "video", "kind": "msg", "text": "Board refreshed. Video Dev and the script writer will use it next."}
+{"t": "2026-12-22T09:18:59Z", "run": "20261222-091859", "from": "ceo", "to": "trends", "kind": "msg", "text": "Trends, refresh the board between videos."}
+{"t": "2026-12-22T09:19:03Z", "run": "20261222-091859", "from": "trends", "to": "ceo", "kind": "msg", "text": "News desk: 22/22 sources read, 25 stories that could change the planet. Biggest: M7.1 earthquake, East of Hokkaido, Japan"}
+{"t": "2026-12-22T09:19:03Z", "run": "20261222-091859", "from": "trends", "to": "mgmt", "kind": "msg", "text": "Filed 6 news stories into the country fact database."}
+{"t": "2026-12-22T09:19:03Z", "run": "20261222-091859", "from": "trends", "to": "ceo", "kind": "msg", "text": "Social desk: YouTube no YOUTUBE_API_KEY (free from Google Cloud), skipped; TikTok + Instagram 16 trends"}
+{"t": "2026-12-22T09:21:57Z", "run": "20261222-091859", "from": "trends", "to": "ceo", "kind": "msg", "text": "Added 4 new country facts. Database: 197 countries, 389 facts, 82 news stories."}
+{"t": "2026-12-22T09:21:57Z", "run": "20261222-091859", "from": "trends", "to": "video", "kind": "msg", "text": "Board refreshed. Video Dev and the script writer will use it next."}
