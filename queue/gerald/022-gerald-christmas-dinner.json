@@ -1,0 +1,132 @@
+{
+ "format": "gerald",
+ "topic": "Christmas dinner: Brenda said they're having goose for Christmas, and Gerald is sitting in the cop's chair",
+ "set": "house",
+ "title": "We're Having Goose for Christmas 🍗🪿",
+ "title_youtube": "We're Having Goose for Christmas 🍗🪿",
+ "description": "Brenda promised goose for Christmas dinner. Technically, she delivered.\n\nFollow or Gerald takes your chair next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "christmasdinner"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Why is the goose in my chair, in my sweater?!",
+   "shot": "Christmas dinner table, Gerald at the head in the cop's ugly sweater, cop in the doorway",
+   "keywords": [
+    "my",
+    "sweater?!"
+   ],
+   "sfx": "fahh"
+  },
+  {
+   "who": "gerald",
+   "line": "Merry Christmas to you too.",
+   "shot": "Gerald raises a glass of eggnog",
+   "keywords": [
+    "Merry"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Get out of my house!",
+   "shot": "cop points at the door",
+   "keywords": [
+    "house!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "I was invited.",
+   "shot": "Gerald slides a card across the table",
+   "keywords": [
+    "invited."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "'Christmas dinner, goose'?! That means we EAT a goose!",
+   "shot": "close on the card: 'Christmas dinner. Goose. B.'",
+   "keywords": [
+    "EAT"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Weird thing to put on a card.",
+   "shot": "Gerald sips eggnog, side-eye",
+   "keywords": [
+    "Weird"
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "cop",
+   "line": "I'll cook you myself!",
+   "shot": "cop grabs the carving knife, cartoon wobbly",
+   "keywords": [
+    "cook"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "You can't even cook a turkey, babe.",
+   "shot": "Gerald points at a burnt black turkey on the table, smoke puff",
+   "keywords": [
+    "babe."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "cop",
+   "line": "Don't call me babe! Only Brenda calls me babe!",
+   "shot": "cop, veins popping",
+   "keywords": [
+    "Only",
+    "Brenda"
+   ],
+   "sfx": "riser"
+  },
+  {
+   "who": "beat",
+   "seconds": 1.0,
+   "shot": "Brenda walks in with the gravy boat and kisses Gerald on the head",
+   "sfx": "amongus"
+  },
+  {
+   "who": "brenda",
+   "line": "Hi, babe.",
+   "shot": "Brenda, to Gerald, ignoring the cop",
+   "keywords": [
+    "babe."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Brenda! You said we were having goose for Christmas!",
+   "shot": "cop drops the knife",
+   "keywords": [
+    "goose"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "I am, babe.",
+   "shot": "Brenda sits on Gerald's chair arm, flat",
+   "keywords": [
+    "I",
+    "am,"
+   ],
+   "sfx": "core"
+  }
+ ]
+}

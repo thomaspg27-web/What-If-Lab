@@ -1,0 +1,123 @@
+{
+ "format": "gerald",
+ "topic": "Christmas Eve at the store: Gerald is the store Santa, Brenda is his elf, and the cop is on the naughty list",
+ "set": "store",
+ "title": "Goose Is the Store Santa 🎅🪿",
+ "title_youtube": "Goose Is the Store Santa 🎅🪿",
+ "description": "The store hired a new Santa. He's a goose, and he has notes on the cop.\n\nFollow or Gerald checks your list next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "christmas"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Why is the goose the Santa?!",
+   "shot": "store, Gerald in a Santa suit and beard on a throne, cop storming in",
+   "keywords": [
+    "goose",
+    "Santa?!"
+   ],
+   "sfx": "fahh"
+  },
+  {
+   "who": "gerald",
+   "line": "Ho.",
+   "shot": "Gerald, deadpan, one flat 'ho'",
+   "keywords": [
+    "Ho."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Get off that chair!",
+   "shot": "cop points at the throne",
+   "keywords": [
+    "chair!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Sit on my lap and tell me what you want.",
+   "shot": "Gerald pats his lap",
+   "keywords": [
+    "lap"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "I want you gone!",
+   "shot": "cop, red in the face",
+   "keywords": [
+    "gone!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Noted. I'm making a list.",
+   "shot": "Gerald unrolls a scroll that rolls out the door",
+   "keywords": [
+    "list."
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "who": "cop",
+   "line": "Am I on it?!",
+   "shot": "cop leaning over the scroll",
+   "keywords": [
+    "on",
+    "it?!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Naughty. Page one.",
+   "shot": "Gerald taps the top of the scroll: the cop's photo",
+   "keywords": [
+    "Naughty."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "cop",
+   "line": "Then who's on the nice list?!",
+   "shot": "cop grabs the scroll",
+   "keywords": [
+    "nice"
+   ],
+   "sfx": "riser"
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "an elf steps out from behind the throne: Brenda, pointy ears, winks at Gerald",
+   "sfx": "amongus"
+  },
+  {
+   "who": "cop",
+   "line": "Brenda?!",
+   "shot": "cop, jaw on the floor",
+   "keywords": [
+    "Brenda?!"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "Relax, babe. He checked it twice.",
+   "shot": "Brenda sits on the armrest next to Gerald",
+   "keywords": [
+    "twice."
+   ],
+   "sfx": "core"
+  }
+ ]
+}

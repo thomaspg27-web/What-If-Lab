@@ -1,0 +1,133 @@
+{
+ "format": "gerald",
+ "topic": "Christmas Eve supermoon: Gerald straps the cop's golf cart to fireworks to drive to the closest Christmas Eve Moon since 1787",
+ "set": "town",
+ "title": "Goose Strapped My Golf Cart to Fireworks 🎆🪿",
+ "title_youtube": "Goose Strapped My Golf Cart to Fireworks 🎆🪿",
+ "description": "Biggest full Moon in years, and Gerald is not missing it. Neither is the cop's golf cart.\n\nFollow or Gerald launches your car next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "supermoon"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald! Why is my golf cart strapped to fireworks?!",
+   "shot": "night driveway, giant full Moon, the cop's golf cart covered in rockets, cop in pajamas",
+   "keywords": [
+    "fireworks?!"
+   ],
+   "sfx": "fahh"
+  },
+  {
+   "who": "gerald",
+   "line": "Closest Christmas Eve Moon since 1787. Shortest drive I'll ever get.",
+   "shot": "Gerald in the driver's seat, scarf, pointing a wing at the huge Moon",
+   "keywords": [
+    "1787."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "You can't drive to the Moon!",
+   "shot": "cop, arms flailing",
+   "keywords": [
+    "Moon!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Not with that attitude.",
+   "shot": "Gerald adjusts the rear-view mirror, calm",
+   "keywords": [
+    "attitude."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Where'd you even get that many fireworks?!",
+   "shot": "cop pointing at the rockets",
+   "keywords": [
+    "fireworks?!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Your garage. Fourth of July.",
+   "shot": "Gerald holds up the cop's garage remote",
+   "keywords": [
+    "garage."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "cop",
+   "line": "You don't even have a space suit!",
+   "shot": "cop, voice cracking",
+   "keywords": [
+    "space"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "I'm a fucking goose. I have feathers.",
+   "shot": "Gerald close-up, fluffs his feathers",
+   "keywords": [
+    "fucking",
+    "feathers."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Then who's that in the other seat?!",
+   "shot": "cop squints at a shape in a fishbowl helmet",
+   "keywords": [
+    "other",
+    "seat?!"
+   ],
+   "sfx": "riser"
+  },
+  {
+   "who": "beat",
+   "seconds": 1.0,
+   "shot": "the fishbowl helmet turns: Brenda, candy cane in her mouth, waves",
+   "sfx": "amongus"
+  },
+  {
+   "who": "brenda",
+   "line": "Long drive, babe. Don't wait up.",
+   "shot": "Brenda, flat, buckling her seatbelt",
+   "keywords": [
+    "Don't",
+    "wait"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Brenda! When are you coming back?!",
+   "shot": "cop runs at the cart as the fuse sparks",
+   "keywords": [
+    "coming",
+    "back?!"
+   ],
+   "sfx": "bang"
+  },
+  {
+   "who": "gerald",
+   "line": "Next time it's this close. Last time was 1787.",
+   "shot": "the cart blasts off toward the Moon, Gerald salutes",
+   "keywords": [
+    "1787."
+   ],
+   "sfx": "core"
+  }
+ ]
+}
