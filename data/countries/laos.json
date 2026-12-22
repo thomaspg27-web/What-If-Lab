@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "In the limestone hills of Laos, the kha-nyou is the sole living member of a rodent family scientists had thought extinct for about 11 million years.",
+   "source": "https://www.science.org/doi/10.1126/science.1124187",
+   "added": "2026-12-22",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "The crater of the largest known young meteorite impact on Earth, which about 790,000 years ago scattered glassy debris across roughly a tenth of the planet, lies buried under volcanic lava on southern Laos’s Bolaven Plateau.",
+   "source": "https://www.pnas.org/doi/10.1073/pnas.1904368116",
+   "added": "2026-12-22",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],
