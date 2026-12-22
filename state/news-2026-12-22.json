@@ -192,22 +192,6 @@
    ]
   },
   {
-   "title": "'Incredibly dangerous' fire weather as heatwave grips southern Australia: BOM | ABC NEWS",
-   "text": "'Incredibly dangerous' fire weather as heatwave grips southern Australia: BOM | ABC NEWS \n    \n    \n    The Bureau of Meteorology is warning of an \u2018incredibly dangerous\u2019 day of bushfire conditions as southern Australia swelters through a severe heatwave.\nA total fire ban is in place for South Australia, Victoria and Tasmania as strong winds and possible thunderstorms threaten to ignite and fan bus",
-   "source": "ABC News Australia",
-   "kind": "news channel",
-   "link": "https://www.youtube.com/watch?v=J5VuayD1g8o",
-   "when": "2026-12-21T21:18:00+00:00",
-   "score": 15,
-   "avoid": [],
-   "region": "Australia",
-   "lat": -25,
-   "lon": 134,
-   "sources": [
-    "ABC News Australia"
-   ]
-  },
-  {
    "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
    "text": "San Vicente has been hit by flash floods as torrential rains associated with El Ni\u00f1o cause rivers to overflow.",
    "source": "BBC World",
@@ -336,6 +320,22 @@
    ]
   },
   {
+   "title": "England\u2019s rivers to get 10-year plan to save endangered salmon",
+   "text": "Pollution, poor water quality and low flows have left native species at severe risk of extinction  A 10-year plan with a little less fanfare than  Andy Burnham\u2019s  is to be rolled out across England\u2019s rivers and streams in an attempt to rescue severely endangered native wild salmon.  Poor water quality is driving the decline in wild Atlantic salmon, populations of which are  at record lows . A cock",
+   "source": "Guardian Environment",
+   "kind": "news site",
+   "link": "https://www.theguardian.com/environment/2026/dec/21/salmon-england-rivers-rescue-plan-endangered-fish-extinction-risk",
+   "when": "Mon, 21 Dec 2026 10:00:33 GMT",
+   "score": 13,
+   "avoid": [],
+   "region": "Atlantic",
+   "lat": 20,
+   "lon": -40,
+   "sources": [
+    "Guardian Environment"
+   ]
+  },
+  {
    "title": "Amazon deforestation can mean more rain locally but less across larger areas",
    "text": "The Amazon rainforest plays an important role in the regional water cycle. Trees absorb water from the soil and release it into the atmosphere through their leaves. Some of this moisture subsequently falls as rain, either in the same area or farther away. Deforestation disrupts this cycle and also alters land surface temperatures and air circulation. How these processes interact to influence rainf",
    "source": "Phys.org Earth",
@@ -382,32 +382,31 @@
    ]
   },
   {
-   "title": "Tropical Cyclone Yani (Severe Storms)",
-   "text": "Severe Storms",
-   "source": "NASA EONET",
-   "kind": "monitor",
-   "link": "https://www.metoc.navy.mil/jtwc/products/sh0727.tcw",
-   "lon": -165.7,
-   "lat": -10.5,
-   "when": "2026-12-16T18:00:00Z",
-   "boost": 3,
-   "score": 13,
+   "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+   "text": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual combination may help it thrive in nutrient-poor Arctic waters.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+   "when": "Thu, 17 Dec 2026 07:15:25 EST",
+   "score": 12,
    "avoid": [],
-   "region": "",
+   "region": "Arctic",
+   "lat": 80,
+   "lon": 0,
    "sources": [
-    "NASA EONET"
+    "ScienceDaily Earth"
    ]
   }
  ],
  "counts": {
-  "Al Jazeera English": 15,
+  "Al Jazeera English": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
   "DW News": 15,
   "France 24 English": 15,
-  "Sky News": 15,
-  "WION": 15,
-  "ABC News Australia": 15,
-  "NBC News": 15,
-  "CBS News": 15,
+  "Sky News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+  "WION": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+  "ABC News Australia": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+  "NBC News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+  "CBS News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
   "BBC World": 25,
   "BBC Science": 25,
   "Al Jazeera": 25,
@@ -419,8 +418,8 @@
   "ScienceDaily Earth": 25,
   "Phys.org Earth": 25,
   "GDACS alerts": 25,
-  "USGS": 105,
-  "NASA EONET": 11,
+  "USGS": 103,
+  "NASA EONET": 10,
   "NOAA SWPC": 14
  }
 }

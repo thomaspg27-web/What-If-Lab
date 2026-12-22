@@ -1,4 +1,4 @@
-# Trends board 2026-12-22 01:43 UTC
+# Trends board 2026-12-22 05:23 UTC
 
 Read by the daily script task and the Trend Scout. Higher score = bigger effect on the planet.
 
@@ -15,19 +15,19 @@ NEWS DESK (scored for Earth impact):
 10. (18) Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 20:47 UTC, Few people affected in MMI III. - GDACS alerts, USGS
 11. (15.6) M5.9 earthquake, 76 km SSW of Ende, Indonesia [Indonesia] - USGS
 12. (15.2) M5.8 earthquake, 34 km ESE of Erciş, Turkey [Turkey] - USGS
-13. (15) 'Incredibly dangerous' fire weather as heatwave grips southern Australia: BOM | ABC NEWS [Australia] - ABC News Australia
-14. (15) Five children among 19 dead after flash flood engulfs Ecuadorean coastal town - BBC Science, BBC World
-15. (14.8) M5.7 earthquake, 252 km SE of Masohi, Indonesia [Indonesia] - USGS
-16. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
-17. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
-18. (13.6) M5.4 earthquake, 91 km SW of El Palmarcito, Mexico [Mexico] - USGS
-19. (13.4) M4.6 earthquake, 136 km S of Dampit, Indonesia [Indonesia] - USGS
-20. (13.2) M5.3 earthquake, 32 km ESE of Erciş, Turkey [Turkey] - USGS
-21. (13.2) M5.3 earthquake, 24 km NW of Norsup, Vanuatu - USGS
+13. (15) Five children among 19 dead after flash flood engulfs Ecuadorean coastal town - BBC Science, BBC World
+14. (14.8) M5.7 earthquake, 252 km SE of Masohi, Indonesia [Indonesia] - USGS
+15. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
+16. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
+17. (13.6) M5.4 earthquake, 91 km SW of El Palmarcito, Mexico [Mexico] - USGS
+18. (13.4) M4.6 earthquake, 136 km S of Dampit, Indonesia [Indonesia] - USGS
+19. (13.2) M5.3 earthquake, 32 km ESE of Erciş, Turkey [Turkey] - USGS
+20. (13.2) M5.3 earthquake, 24 km NW of Norsup, Vanuatu - USGS
+21. (13) England’s rivers to get 10-year plan to save endangered salmon [Atlantic] - Guardian Environment
 22. (13) Amazon deforestation can mean more rain locally but less across larger areas [Amazon] - Phys.org Earth
 23. (13) Indonesia seeds clouds hoping to limit floods, landslides [Indonesia] - Phys.org Earth
 24. (13) Machine learning finds thousands of previously undetected earthquakes off Puerto Rico - Phys.org Earth
-25. (13) Tropical Cyclone Yani (Severe Storms) - NASA EONET
+25. (12) Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant [Arctic] - ScienceDaily Earth
 
 SOCIAL DESK (trending on YouTube, TikTok, Instagram):
 - [TikTok, format] Earth zoom-out (#earthzoomout): TikTok’s Earth zoom-out discover page, updated 21 Dec 2026, still lists clips at 6.4M, 19.4M and 32.6M views pulling a photo out to the planet and beyond. Idea: What if you started on one city street and never cut until the edge of the observable universe — real kilometers at every stop?

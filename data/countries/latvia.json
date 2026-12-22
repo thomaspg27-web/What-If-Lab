@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "At the Venta Rapid in Kuldīga, a waterfall only about two metres high, spawning fish leap over the drop, and centuries ago baskets were set along it so the fish jumped straight into them.",
+   "source": "https://www.latvia.travel/en/sight/venta-waterfall",
+   "added": "2026-12-22",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "A wooden cabinet built in 1880, with 70 drawers, holds more than 350,000 handwritten slips of nearly 218,000 Latvian folk-song texts and is listed in UNESCO’s Memory of the World Register.",
+   "source": "https://www.unesco.org/en/memory-world/dainu-skapis-cabinet-folksongs",
+   "added": "2026-12-22",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],
