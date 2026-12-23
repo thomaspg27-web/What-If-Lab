@@ -44,6 +44,19 @@
   "requests": [
    "1e11134e51a946aeb801052b0a25a778",
    "effa7895680948b2b7f944db2bbc3060"
+  ],
+  "links": {
+   "tiktok": "https://www.tiktok.com/@whatiflab3tv/video/7722212426137046303",
+   "instagram": "https://www.instagram.com/reel/DhQziMpyqZ6/",
+   "youtube": "error: None"
+  }
+ },
+ {
+  "skit": "016-gerald-christmas-present",
+  "title": "Goose Wrapped Under the Tree \ud83c\udf84\ud83e\udebf",
+  "requests": [
+   "94477bfac3214e69aaeeb36ded2ceba1",
+   "be671dc53bd34bfd9c9e91bc9a170dca"
   ]
  }
 ]
