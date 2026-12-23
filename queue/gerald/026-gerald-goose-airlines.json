@@ -1,0 +1,143 @@
+{
+ "format": "gerald",
+ "topic": "Winter storm wrecks holiday flights, so Gerald runs an airline out of the cop's golf cart",
+ "set": "town",
+ "title": "Goose Started His Own Airline ✈️🪿",
+ "title_youtube": "Goose Started His Own Airline ✈️🪿",
+ "description": "The storm messed up everyone's flights. Gerald saw a business opportunity.\n\nFollow or Gerald loses your luggage next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "winterstorm"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald! Why is there a boarding line behind my golf cart?!",
+   "shot": "snowy street, Gerald in a pilot hat at the wheel of the golf cart, cop running up",
+   "keywords": [
+    "boarding",
+    "line"
+   ],
+   "sfx": "fahh"
+  },
+  {
+   "who": "gerald",
+   "line": "Storm canceled the flights. I'm an airline now.",
+   "shot": "Gerald adjusts his pilot hat",
+   "keywords": [
+    "airline"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "You can't fly people in a golf cart!",
+   "shot": "cop waves both arms",
+   "keywords": [
+    "golf",
+    "cart!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "I'm a fucking goose. Which part of flying worries you?",
+   "shot": "Gerald close-up, spreads one wing",
+   "keywords": [
+    "fucking",
+    "flying"
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "cop",
+   "line": "Fine! How much to my mother's?!",
+   "shot": "cop pulls out his wallet",
+   "keywords": [
+    "much"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Nine hundred.",
+   "shot": "Gerald holds out a wing for the money",
+   "keywords": [
+    "Nine",
+    "hundred."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "It's my fucking cart!",
+   "shot": "cop slams the hood",
+   "keywords": [
+    "fucking",
+    "cart!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "That's the family discount.",
+   "shot": "Gerald stamps a ticket",
+   "keywords": [
+    "family"
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "who": "cop",
+   "line": "Then give me first class!",
+   "shot": "cop slaps down cash",
+   "keywords": [
+    "first",
+    "class!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "First class is taken.",
+   "shot": "Gerald nods at the passenger seat",
+   "keywords": [
+    "taken."
+   ],
+   "sfx": "riser"
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Brenda leans out of the passenger seat, sunglasses on, tiny champagne",
+   "sfx": "amongus"
+  },
+  {
+   "who": "brenda",
+   "line": "Window seat, babe.",
+   "shot": "Brenda raises the champagne",
+   "keywords": [
+    "Window"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Brenda?! You said your flight was canceled!",
+   "shot": "cop, jaw on the floor",
+   "keywords": [
+    "canceled!"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "It was, babe. I got upgraded.",
+   "shot": "Brenda clicks her seat belt, looks at Gerald",
+   "keywords": [
+    "upgraded."
+   ],
+   "sfx": "core"
+  }
+ ]
+}

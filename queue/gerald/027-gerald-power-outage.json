@@ -1,0 +1,147 @@
+{
+ "format": "gerald",
+ "topic": "Storm blackout: the cop's house is the only one on the street with no power, and an extension cord leads to Gerald's pond",
+ "set": "cop's house",
+ "title": "Goose Stole My Electricity 🔌🪿",
+ "title_youtube": "Goose Stole My Electricity 🔌🪿",
+ "description": "Power's out on the whole street. Well, one house.\n\nFollow or Gerald plugs into your house next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "poweroutage"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald! Why is my house the only one with no power?!",
+   "shot": "living room, pitch dark, cop in pajamas holding a flashlight on Gerald",
+   "keywords": [
+    "only",
+    "power?!"
+   ],
+   "sfx": "fahh"
+  },
+  {
+   "who": "gerald",
+   "line": "Storm.",
+   "shot": "Gerald, squinting in the flashlight",
+   "keywords": [
+    "Storm."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "The neighbors have lights!",
+   "shot": "cop points out the window",
+   "keywords": [
+    "neighbors"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Picky storm.",
+   "shot": "Gerald shrugs",
+   "keywords": [
+    "Picky"
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "cop",
+   "line": "Then what's this extension cord?!",
+   "shot": "cop holds up an orange cord running out the window",
+   "keywords": [
+    "extension"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Don't unplug that. My pond's heated.",
+   "shot": "Gerald, first sign of concern",
+   "keywords": [
+    "heated."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "You're heating a pond with my fucking house?!",
+   "shot": "cop shakes the cord",
+   "keywords": [
+    "fucking",
+    "house?!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Somebody said her feet were cold.",
+   "shot": "Gerald looks away, whistling",
+   "keywords": [
+    "her",
+    "feet"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Whose feet?!",
+   "shot": "cop close-up, flashlight under his chin",
+   "keywords": [
+    "Whose"
+   ],
+   "sfx": "riser"
+  },
+  {
+   "who": "beat",
+   "seconds": 1.0,
+   "shot": "Brenda tiptoes through the flashlight beam in a bathrobe, stops",
+   "sfx": "amongus"
+  },
+  {
+   "who": "brenda",
+   "line": "Don't mind me, babe.",
+   "shot": "Brenda, caught, totally unbothered",
+   "keywords": [
+    "mind"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Brenda?! Where are you going with my pillow?!",
+   "shot": "cop, flashlight trembling",
+   "keywords": [
+    "pillow?!"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "Gerald's, babe. I can't sleep here.",
+   "shot": "Brenda tucks the pillow under her arm",
+   "keywords": [
+    "Gerald's,"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Why not?!",
+   "shot": "cop, voice cracking",
+   "keywords": [
+    "not?!"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "There's no power.",
+   "shot": "Brenda clicks his flashlight off",
+   "keywords": [
+    "power."
+   ],
+   "sfx": "core"
+  }
+ ]
+}
