@@ -70,6 +70,19 @@
   "requests": [
    "5adb11263172452ea618697ced6f3e38",
    "bc19a9fe290346908fe0ea3058103a83"
+  ],
+  "links": {
+   "instagram": "https://www.instagram.com/reel/DhS7knmNasm/",
+   "tiktok": "https://www.tiktok.com/@whatiflab3tv/video/7722518828415978765",
+   "youtube": "https://www.youtube.com/watch?v=QEqYWBuWHE4"
+  }
+ },
+ {
+  "skit": "027-gerald-power-outage",
+  "title": "Goose Stole My Electricity \ud83d\udd0c\ud83e\udebf",
+  "requests": [
+   "b1cea32e001641048665b3233bcd6fd2",
+   "8007890aa2f24de9b08dd33825f4f377"
   ]
  }
 ]
