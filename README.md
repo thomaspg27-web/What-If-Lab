@@ -86,7 +86,8 @@ GitHub Actions run page, available in Telegram with `/team`, and shown on the Wh
 - **Social desk** (`autochannel/social.py`): YouTube trending charts and the week's most-viewed
   "What if" Shorts (needs a free `YOUTUBE_API_KEY` secret), plus Grok searching what's trending on TikTok
   and Instagram (twice a day, ~$0.10/day).
-- `.github/workflows/trends.yml` refreshes both every 4 hours into `state/trends-board.md`. It never posts.
+- `.github/workflows/trends.yml` writes both into `state/trends-board.md`. It never posts. **Turned off on
+  2026-12-23** (with `reels.yml`) to stop Grok charges: its country-fact searches ran up about $6 a day.
 
 ### Country fact database
 `data/countries/` holds one file per country (197): facts, news stories filed by the news desk,
