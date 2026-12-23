@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "The English word “atoll,” for a ring-shaped coral reef enclosing a lagoon, comes from the Dhivehi word atholhu used in the Maldives.",
+   "source": "https://en.wikipedia.org/wiki/Atoll",
+   "added": "2026-12-23",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "Parrotfish build much of the Maldives’ white sand by grinding coral and excreting the indigestible grains, producing about 85 percent of the new sand on studied Maldivian reefs.",
+   "source": "https://www.scientificamerican.com/podcast/episode/parrotfish-build-islands-with-their-poop/",
+   "added": "2026-12-23",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

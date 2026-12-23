@@ -1,0 +1,428 @@
+{
+ "board": [
+  {
+   "title": "M7.1 earthquake, East of Hokkaido, Japan",
+   "text": "tsunami alert",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+   "lat": 44.0264,
+   "lon": 147.6085,
+   "when": "2026-12-18T12:54:45.853000+00:00",
+   "boost": 16.4,
+   "score": 36.4,
+   "avoid": [],
+   "region": "Japan",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.7 earthquake, Rat Islands, Aleutian Islands, Alaska",
+   "text": "tsunami alert",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me",
+   "lat": 52.3539,
+   "lon": 178.2,
+   "when": "2026-12-16T21:13:02.197000+00:00",
+   "boost": 10.8,
+   "score": 30.8,
+   "avoid": [],
+   "region": "Alaska",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.5 earthquake, 54 km W of Atka, Alaska",
+   "text": "tsunami alert",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qu",
+   "lat": 52.2169,
+   "lon": -174.9995,
+   "when": "2026-12-21T20:47:04.311000+00:00",
+   "boost": 10.0,
+   "score": 30.0,
+   "avoid": [],
+   "region": "Alaska",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "Heatwave eases but eastern Australia faces severe thunderstorm risk | ABC NEWS",
+   "text": "Heatwave eases but eastern Australia faces severe thunderstorm risk | ABC NEWS \n    \n    \n    A cool change and a band of rain are bringing relief to parts of Victoria, Tasmania and South Australia after a severe heatwave. \nThe Bureau of Meteorology\u2019s Sarah Scully warns a cold front could bring severe thunderstorms with damaging winds, hail and possible flash flooding to eastern states in the lead",
+   "source": "ABC News Australia",
+   "kind": "news channel",
+   "link": "https://www.youtube.com/watch?v=GPVZivnXabc",
+   "when": "2026-12-22T20:53:02+00:00",
+   "score": 24,
+   "avoid": [],
+   "region": "Australia",
+   "lat": -25,
+   "lon": 134,
+   "sources": [
+    "ABC News Australia"
+   ]
+  },
+  {
+   "title": "A single volcanic eruption could plunge Earth into centuries of cold",
+   "text": "Scientists have discovered that powerful volcanic eruptions likely triggered Earth's mysterious centuries-long cold periods by setting off a cascading series of climate disruptions. The findings reveal how a single eruption could potentially alter ocean currents, expand glaciers, and keep parts of the planet cold for generations.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212075405.htm",
+   "when": "Sat, 19 Dec 2026 08:30:03 EST",
+   "score": 24,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
+   "text": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are generally considered unfavorable for magma formation.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+   "when": "Wed, 09 Dec 2026 22:10:07 EST",
+   "score": 24,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "El Ni\u00f1o watch: The impacts around the world this week",
+   "text": "This week's deadly floods in Ecuador and Tanzania, drought emergency in Fiji and unusual warmth in Thailand serve as another reminder of the destructive potential of this record-breaking El Ni\u00f1o.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-el-nio-impacts-world-week.html",
+   "when": "Tue, 22 Dec 2026 02:40:01 EST",
+   "score": 21,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+   "text": "Antarctica\u2019s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer\u2019s long-term recovery remains on track.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+   "when": "Mon, 21 Dec 2026 05:18:40 EST",
+   "score": 20,
+   "avoid": [],
+   "region": "Antarctica",
+   "lat": -80,
+   "lon": 0,
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Space weather watch: Geomagnetic Storm Category G1 Predicted",
+   "text": "solar storm geomagnetic",
+   "source": "NOAA SWPC",
+   "kind": "monitor",
+   "link": "https://www.swpc.noaa.gov/",
+   "when": "2026-12-22 05:38:54.130",
+   "boost": 0,
+   "score": 20,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "NOAA SWPC"
+   ]
+  },
+  {
+   "title": "Rare cyclone pair straddles the equator, where tropical storms usually struggle to form",
+   "text": "Dr. Shammi Akhter, postdoctoral research associate in Atmospheric, Oceanic and Planetary Physics at Oxford University's Department of Physics, explores why recent tropical cyclones have been so unusual, what we might expect over the coming months, and how a warming climate could change cyclone activity in the longer term.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-rare-cyclone-pair-straddles-equator.html",
+   "when": "Tue, 22 Dec 2026 17:10:04 EST",
+   "score": 18,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "NASA EONET",
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 20:47 UTC, Few people affected in MMI III.",
+   "text": "On 12/21/2026 8:47:04 PM, an earthquake occurred in United States potentially affecting Few people affected in MMI III. The earthquake had Magnitude 5.5M, Depth:118.503km.",
+   "source": "GDACS alerts",
+   "kind": "monitor",
+   "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583745",
+   "when": "Mon, 21 Dec 2026 20:53:31 GMT",
+   "score": 18,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "GDACS alerts",
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.9 earthquake, 76 km SSW of Ende, Indonesia",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
+   "lat": -9.4871,
+   "lon": 121.3981,
+   "when": "2026-12-18T07:06:48.168000+00:00",
+   "boost": 5.600000000000001,
+   "score": 15.6,
+   "avoid": [],
+   "region": "Indonesia",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.8 earthquake, 34 km ESE of Erci\u015f, Turkey",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
+   "lat": 38.91,
+   "lon": 43.7259,
+   "when": "2026-12-19T21:36:22.332000+00:00",
+   "boost": 5.199999999999999,
+   "score": 15.2,
+   "avoid": [],
+   "region": "Turkey",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.7 earthquake, 252 km SE of Masohi, Indonesia",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
+   "lat": -5.059,
+   "lon": 130.4188,
+   "when": "2026-12-19T06:03:01.622000+00:00",
+   "boost": 4.800000000000001,
+   "score": 14.8,
+   "avoid": [],
+   "region": "Indonesia",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.6 earthquake, 244 km N of Saipan, Northern Mariana Islands",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p",
+   "lat": 17.4092,
+   "lon": 145.9585,
+   "when": "2026-12-18T22:28:12.078000+00:00",
+   "boost": 4.399999999999999,
+   "score": 14.4,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "SpaceX completes historic double-catch of orbital rocket | AJ Shorts",
+   "text": "SpaceX completes historic double-catch of orbital rocket | AJ Shorts \n    \n    \n    SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft. It's the first full recovery of an orbital rocket system, advancing the company\u2019s push for fully reusable rockets.\n\nSubscribe to our channel: http://bit.ly/AJSubscribe\nFollow us on X : https://twitter.com/AJEnglish\nFind us on Fa",
+   "source": "Al Jazeera English",
+   "kind": "news channel",
+   "link": "https://www.youtube.com/shorts/bn0fR2YOnQU",
+   "when": "2026-12-23T00:41:55+00:00",
+   "score": 14,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ABC News Australia",
+    "Al Jazeera",
+    "Al Jazeera English",
+    "BBC Science",
+    "BBC World",
+    "CBS News",
+    "DW",
+    "NBC News",
+    "Sky News"
+   ]
+  },
+  {
+   "title": "Ancient forests swallowed by the ocean have become thriving underwater reefs",
+   "text": "Ancient forests swallowed by rising seas thousands of years ago have become extraordinary underwater ecosystems that rival coral reefs in fish biodiversity. These hidden peat reefs may also harbor significant reserves of ancient carbon and provide critical refuges for marine life as coral reefs decline.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
+   "when": "Tue, 22 Dec 2026 06:51:55 EST",
+   "score": 14,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
+   "text": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away. Simulations suggest that passing seismic waves can increase fluid pressure inside geological faults, gradually weakening them without directly causing a rupture. This vulnerability can persist long after the waves have passed, potentially explaining mysterious delayed e",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
+   "when": "Wed, 09 Dec 2026 07:31:22 EST",
+   "score": 14,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "Facing extinction, the world\u2019s largest sea turtle is making a surprising move",
+   "text": "The world\u2019s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador\u2019s cooler coastline, where researchers have recorded unprecedented nesting activity and promising hatching rates. The discovery offers a rare glimmer of hope for a critically endangered population that has declined by more than 90% since the 1980s.",
+   "source": "ScienceDaily Earth",
+   "kind": "news site",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+   "when": "Fri, 27 Nov 2026 23:03:17 EST",
+   "score": 14,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "ScienceDaily Earth"
+   ]
+  },
+  {
+   "title": "M5.4 earthquake, 120 km S of Akureyri, Iceland",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7xj",
+   "lat": 64.6137,
+   "lon": -17.7905,
+   "when": "2026-12-22T17:43:31.332000+00:00",
+   "boost": 3.6000000000000014,
+   "score": 13.6,
+   "avoid": [],
+   "region": "Iceland",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.4 earthquake, 91 km SW of El Palmarcito, Mexico",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb",
+   "lat": 14.994,
+   "lon": -93.887,
+   "when": "2026-12-16T05:59:49.675000+00:00",
+   "boost": 3.6000000000000014,
+   "score": 13.6,
+   "avoid": [],
+   "region": "Mexico",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M4.6 earthquake, 136 km S of Dampit, Indonesia",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7nf",
+   "lat": -9.4352,
+   "lon": 112.8761,
+   "when": "2026-12-21T16:56:42.307000+00:00",
+   "boost": 0.3999999999999986,
+   "score": 13.4,
+   "avoid": [],
+   "region": "Indonesia",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "M5.3 earthquake, 32 km ESE of Erci\u015f, Turkey",
+   "text": "",
+   "source": "USGS",
+   "kind": "monitor",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg",
+   "lat": 38.866,
+   "lon": 43.6766,
+   "when": "2026-12-21T12:40:37.432000+00:00",
+   "boost": 3.1999999999999993,
+   "score": 13.2,
+   "avoid": [],
+   "region": "Turkey",
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
+   "title": "U.S. tornadoes could become 30% more frequent by midcentury under high emissions",
+   "text": "A new climate simulation study found that tornado occurrence will increase by about 30% on average in the midcentury period of 2040\u20132059, with more storms popping up in the southeastern United States\u2014away from the traditional focus of Tornado Alley. The study, led by University of Illinois Urbana-Champaign researchers Songning Wang and Robert Trapp, is published in the journal npj Natural Hazards.",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-tornadoes-frequent-midcentury-high-emissions.html",
+   "when": "Tue, 22 Dec 2026 19:20:04 EST",
+   "score": 13,
+   "avoid": [],
+   "region": "",
+   "sources": [
+    "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "Nepal's deadly flood is a warning for Himalayan valleys below unstable slopes, scientists say",
+   "text": "On the morning of Aug. 26, 2026, ice and rock broke away from a glacier on the northern side of the Langtang range in Nepal and fell into the Lhende Khola in China, about 20 km (12 miles) upstream of the Rasuwagadhi border point, setting off a flood that crossed back into Nepal and traveled almost 200 km (124 miles) down the Bhote Koshi\u2013Trishuli\u2013Narayani river system. As of Dec. 3, 2026, Nepal rep",
+   "source": "Phys.org Earth",
+   "kind": "news site",
+   "link": "https://phys.org/news/2026-12-nepal-deadly-himalayan-valleys-unstable.html",
+   "when": "Tue, 22 Dec 2026 16:30:01 EST",
+   "score": 13,
+   "avoid": [],
+   "region": "China",
+   "lat": 35,
+   "lon": 104,
+   "sources": [
+    "Phys.org Earth"
+   ]
+  }
+ ],
+ "counts": {
+  "Al Jazeera English": 15,
+  "DW News": 15,
+  "France 24 English": 15,
+  "Sky News": 15,
+  "WION": 15,
+  "ABC News Australia": 15,
+  "NBC News": 15,
+  "CBS News": 15,
+  "BBC World": 25,
+  "BBC Science": 25,
+  "Al Jazeera": 25,
+  "NPR World": 10,
+  "DW": 25,
+  "Guardian World": 25,
+  "Guardian Environment": 25,
+  "NASA": 10,
+  "ScienceDaily Earth": 25,
+  "Phys.org Earth": 25,
+  "GDACS alerts": 25,
+  "USGS": 98,
+  "NASA EONET": 11,
+  "NOAA SWPC": 14
+ }
+}

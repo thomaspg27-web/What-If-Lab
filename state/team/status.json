@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-22T21:16:48Z",
+  "updated": "2026-12-23T01:45:09Z",
   "run": {
-    "id": "20261222-211304",
+    "id": "20261223-014229",
     "mode": "trends scan (no video)",
-    "started": "2026-12-22T21:13:04Z",
+    "started": "2026-12-23T01:42:29Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-22T21:13:04Z",
-        "seconds": 3.1
+        "started": "2026-12-23T01:42:30Z",
+        "seconds": 3.8
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-22T21:13:07Z",
-        "seconds": 0.0
+        "started": "2026-12-23T01:42:34Z",
+        "seconds": 82.6
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-22T21:13:07Z",
-        "seconds": 220.7
+        "started": "2026-12-23T01:43:56Z",
+        "seconds": 73.2
       }
     ],
-    "ended": "2026-12-22T21:16:48Z",
-    "seconds": 224,
+    "ended": "2026-12-23T01:45:09Z",
+    "seconds": 160,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 149
+      "done": 152
     },
     "video": {
       "name": "Video Dev",
@@ -85,17 +85,6 @@
     }
   },
   "runs": [
-    {
-      "id": "20261218-013335",
-      "mode": "trends scan (no video)",
-      "started": "2026-12-18T01:33:35Z",
-      "ended": "2026-12-18T01:37:33Z",
-      "state": "done",
-      "topic": "",
-      "title": "",
-      "seconds": 238,
-      "summary": "Trends board refreshed"
-    },
     {
       "id": "20261218-051516",
       "mode": "trends scan (no video)",
@@ -414,6 +403,17 @@
       "title": "",
       "seconds": 224,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261223-014229",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-23T01:42:29Z",
+      "ended": "2026-12-23T01:45:09Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 160,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -489,15 +489,15 @@
       "kind": "news site"
     },
     {
-      "title": "Antarctic sea ice loss reshapes marine ecosystems as krill fishery shifts",
+      "title": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
       "score": 24,
-      "region": "Antarctica",
+      "region": "",
       "sources": [
-        "Phys.org Earth"
+        "ScienceDaily Earth"
       ],
-      "lat": -80,
-      "lon": 0,
-      "link": "https://phys.org/news/2026-12-antarctic-sea-ice-loss-reshapes.html",
+      "lat": null,
+      "lon": null,
+      "link": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
       "kind": "news site"
     },
     {
@@ -510,18 +510,6 @@
       "lat": null,
       "lon": null,
       "link": "https://phys.org/news/2026-12-el-nio-impacts-world-week.html",
-      "kind": "news site"
-    },
-    {
-      "title": "The salty depths of ice shelves may creep a bit faster than we thought",
-      "score": 21,
-      "region": "Antarctica",
-      "sources": [
-        "Phys.org Earth"
-      ],
-      "lat": -80,
-      "lon": 0,
-      "link": "https://phys.org/news/2026-12-salty-depths-ice-shelves-bit.html",
       "kind": "news site"
     },
     {
@@ -547,6 +535,19 @@
       "lon": null,
       "link": "https://www.swpc.noaa.gov/",
       "kind": "monitor"
+    },
+    {
+      "title": "Rare cyclone pair straddles the equator, where tropical storms usually struggle to form",
+      "score": 18,
+      "region": "",
+      "sources": [
+        "NASA EONET",
+        "Phys.org Earth"
+      ],
+      "lat": null,
+      "lon": null,
+      "link": "https://phys.org/news/2026-12-rare-cyclone-pair-straddles-equator.html",
+      "kind": "news site"
     },
     {
       "title": "Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 20:47 UTC, Few people affected in MMI III.",
@@ -604,86 +605,86 @@
       {
         "platform": "TikTok",
         "type": "format",
-        "name": "Earth zoom-out (#earthzoomout)",
-        "why": "TikTok\u2019s Earth zoom-out discover page, updated 21 Dec 2026, still lists clips at 6.4M, 19.4M and 32.6M views pulling a photo out to the planet and beyond.",
-        "whatif": "What if you started on one city street and never cut until the edge of the observable universe \u2014 real kilometers at every stop?"
+        "name": "If [country] was the only country left",
+        "why": "FYPNow\u2019s geography niche still lists \u201cIf [Country] was the only country\u201d as an open trend as of 22 Dec 2026, and related \u201cone country\u201d clips include Daxs at 2.1M views and Wascemal at 1.8M.",
+        "whatif": "What if Japan were the only country left on Earth \u2014 real numbers on rice, energy, and how long a Mount Fuji queue would actually last."
       },
       {
         "platform": "TikTok",
-        "type": "topic",
-        "name": "Christmas Eve Cold Supermoon",
-        "why": "Forbes and Travel+Leisure on 21 Dec 2026 report the full Moon at about 356,740 km on 24 Dec UTC, the closest full Moon since January 2018 and the closest 24 Dec full Moon since 1787.",
-        "whatif": "What if the Moon stayed this close all year \u2014 how much higher would tides run, and which coastal cities would notice first?"
-      },
-      {
-        "platform": "TikTok",
-        "type": "topic",
-        "name": "Japan Hokkaido follow-up quake advisory",
-        "why": "After the 18 Dec M7.4 off eastern Hokkaido, JMA\u2019s subsequent-earthquake advisory covers 182 municipalities through 25 Dec, and LunarCrush logged 30.2M earthquake engagements in 24 hours on 21 Dec.",
-        "whatif": "What if a Japan Trench quake the size of 2011 hit during this advisory week \u2014 tsunami travel times to each coast, in minutes?"
+        "type": "sound",
+        "name": "The End Of The World \u2014 Sienna Spiro (Avengers: Doomsday)",
+        "why": "Tokchart on 22 Dec 2026 had this audio at +16,600 videos/day and 161K videos, and a Masterhooks roundup counted 18M+ views across six Doomsday edits in six days.",
+        "whatif": "What if a dinosaur-scale asteroid hit during Christmas week \u2014 hour-by-hour blast, tsunami, and sky-darkening, cut to that sound over a satellite map."
       },
       {
         "platform": "TikTok",
         "type": "hashtag",
         "name": "#doomsday",
-        "why": "Virlo\u2019s week ending 21 Dec 2026 counted #doomsday on 3,536 TikToks for 764M views, up 186% from the week before, tied to Avengers: Doomsday.",
-        "whatif": "What if two Earths actually collided the way the movie jokes about \u2014 the real energy, the real debris, and which places would still be standing?"
-      },
-      {
-        "platform": "TikTok",
-        "type": "sound",
-        "name": "The End Of The World (from Avengers: Doomsday) \u2014 Sienna Spiro",
-        "why": "YoTrends on 21 Dec 2026 listed this as the fastest-rising US TikTok sound, up 86 videos in three days, over the film that opened 18 Dec.",
-        "whatif": "What if the Sun\u2019s red-giant phase really was \u2018the end of the world\u2019 \u2014 a satellite-map countdown in years, not a movie lyric?"
+        "why": "YoTrends on 22 Dec 2026 showed #doomsday up 6.4\u00d7 its median across 127 creators, with #avengersdoomsday also sitting in the US trending-hashtag set that week.",
+        "whatif": "What if the Doomsday Clock hit midnight tomorrow \u2014 rank nuclear war, climate tipping points, and asteroid impact by published odds, not movie lore."
       },
       {
         "platform": "TikTok",
         "type": "topic",
-        "name": "Stargazing search spike + Ursids on the solstice",
-        "why": "TokConnect\u2019s 20 Dec 2026 read put \u2018stargazing views and telescope observation\u2019 at 15.1M, up more than 1,000% in seven days, the same week CNN said the Ursids peak on the 21 Dec solstice under an 89% Moon.",
-        "whatif": "What if the Moon were new on solstice night \u2014 how many Ursids would a dark sky actually show versus the one or two per hour NASA expects now?"
+        "name": "Stargazing and telescope views",
+        "why": "TokConnect\u2019s weekly science-search table put \u201cstargazing views and telescope observation\u201d at 15.1M searches in seven days, up more than 1,000%.",
+        "whatif": "What if you tried to see every naked-eye winter object in one night \u2014 which cities actually can, and what a phone sensor misses that a telescope does not."
       },
       {
         "platform": "TikTok",
         "type": "topic",
-        "name": "G1 geomagnetic storm and northern lights",
-        "why": "Forbes on 18 Dec 2026 said a 17 Dec CME could push aurora into as many as 20 northern US states through the solstice, and TikTok\u2019s #spaceweathernews page was still carrying those alerts on 20 Dec.",
-        "whatif": "What if this week\u2019s minor storm were a Carrington-class hit \u2014 which power grids, flight routes and cities would go dark on the map?"
+        "name": "Amazon rainforest wildlife footage",
+        "why": "The same TokConnect table ranked \u201cAmazon rainforest wildlife video footage\u201d at 7.2M seven-day searches, also up more than 1,000%, as the Amazon Fund\u2019s $9.3M monitoring grant was announced 16 Dec.",
+        "whatif": "What if the Amazon stopped being a carbon sink \u2014 the flying-rivers rainfall number and which downwind cities dry out first."
       },
       {
         "platform": "TikTok",
-        "type": "topic",
-        "name": "Christmas king tides stacked on a record El Ni\u00f1o",
-        "why": "National Geographic on 21 Dec 2026 said West Coast water could sit 2.5 feet above a normal high-tide line by Christmas, with flood risk about three times average, after November\u2019s king tides already broke gauges.",
-        "whatif": "What if every coastline got this same stacked tide \u2014 which harbors, airports and luxury waterfronts flood first, in centimeters?"
-      },
-      {
-        "platform": "Instagram",
-        "type": "hashtag",
-        "name": "#doomsday",
-        "why": "Virlo\u2019s Instagram count for the week ending 21 Dec 2026 put #doomsday on 328 Reels with 143M views, up 76%, the fastest-rising tag in that set.",
-        "whatif": "What if \u2018Doomsday\u2019 meant a real planetary impact this Christmas \u2014 crater size, blast radius and which countries sit inside the danger ring?"
-      },
-      {
-        "platform": "Instagram",
-        "type": "sound",
-        "name": "The End Of The World (From Avengers: Doomsday) \u2014 Sienna Spiro",
-        "why": "Ignix\u2019s 21 Dec 2026 Instagram audio chart ranked the track No. 2, tagged Fresh, on about 92K Reels.",
-        "whatif": "What if the song\u2019s last night on Earth were a map of the last places sunlight still hits as the planet freezes or burns?"
-      },
-      {
-        "platform": "Instagram",
-        "type": "sound",
-        "name": "Avengers: Doomsday Theme \u2014 Vagda Music",
-        "why": "Ignix on 21 Dec 2026 had this theme at about 117K Reels with 23K new in the week, and Virlo counted 122 new Reels on it in seven days \u2014 the top new audio it tracked.",
-        "whatif": "What if you scored a silent satellite pass over every active volcano and storm on Earth right now to that theme, with one real number per frame?"
-      },
-      {
-        "platform": "Instagram",
         "type": "format",
-        "name": "Define Aura",
-        "why": "Virlo on 22 Dec 2026 called \u2018Define Aura\u2019 the top Instagram Reels trend of the week, with on-screen text \u2018Define aura\u2019 across creators it sampled (43 this week).",
-        "whatif": "What if \u2018aura\u2019 meant Earth\u2019s magnetic field \u2014 define it in kilometers, then show what the sky does when a solar storm punches a hole in it?"
+        "name": "Earth zoom from space to street",
+        "why": "TikTok\u2019s Space-to-Earth Zoom discover page, updated 21 Dec 2026, surfaces cinematic and tutorial zooms at 2.5M views (Astro Launch) and 3.4M views (\u1d0b\u028f\u1d0f).",
+        "whatif": "What if the zoom kept going from orbit into the Bank of England gold vault \u2014 tonnes stored, depth underground, and what share of all mined gold that actually is."
+      },
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "Live volcano and quake cluster",
+        "why": "On 22 Dec 2026 PHIVOLCS raised Kanlaon to Alert Level 3 after a volcano-tectonic swarm, and Iceland\u2019s IMO logged a M5.4 under B\u00e1r\u00f0arbunga the same day, inside a USGS week of 358 M2.5+ quakes.",
+        "whatif": "What if Kanlaon and a glacier-capped Icelandic volcano erupted the same week \u2014 people inside each hazard radius, ash-flight shutdowns, and which one is actually the bigger threat."
+      },
+      {
+        "platform": "TikTok",
+        "type": "topic",
+        "name": "Paranormal experiment demos and mystery-object claims",
+        "why": "TokConnect logged \u201cScientific and paranormal experiment demonstrations\u201d at 4.3M seven-day searches, up more than 1,000%, while NASA/SOHO \u201cmysterious object\u201d clips were still circulating on TikTok discover pages updated 21 Dec.",
+        "whatif": "What if the bright object SOHO caught near the Sun on 15 Dec was not debris \u2014 walk comet fragment, satellite glint, and processing artifact with the numbers that kill the alien claim."
+      },
+      {
+        "platform": "Instagram",
+        "type": "topic",
+        "name": "Christmas-week cross-country winter storm",
+        "why": "Ignix on 22 Dec 2026 ranked snowstorm (2M posts) and winterstorm (3M posts) among US trending topics, the same day CNN and the Washington Post led with a Rockies-to-East-Coast storm hitting peak holiday travel.",
+        "whatif": "What if this storm stalled over the Midwest for seven days \u2014 inches, wind, and how many of the roughly 18 million holiday flyers actually get grounded."
+      },
+      {
+        "platform": "Instagram",
+        "type": "topic",
+        "name": "Seattle snow and Pacific Northwest blackouts",
+        "why": "BBC reported 21 Dec that Seattle got 5 inches of snow, near a full year\u2019s normal, with more than 150,000 Washington customers still without power, and Ignix listed seattlesnow as a US trending topic on 22 Dec.",
+        "whatif": "What if a city that barely sees snow got a Buffalo winter in one weekend \u2014 why the grid fails there and barely notices the same storm in the Upper Midwest."
+      },
+      {
+        "platform": "Instagram",
+        "type": "topic",
+        "name": "Winter solstice",
+        "why": "Ignix listed solstice as a US trending Instagram topic on 22 Dec 2026 with 6.2M posts, two days after the Northern Hemisphere\u2019s longest night.",
+        "whatif": "What if Earth had no axial tilt on the solstice \u2014 which cities lose seasons entirely, and why we are actually closer to the Sun in December."
+      },
+      {
+        "platform": "Instagram",
+        "type": "hashtag",
+        "name": "#doomsday",
+        "why": "Virlo\u2019s Instagram table for the seven days to 21 Dec 2026 shows #doomsday on 455 Reels with 201.3M views, up 145% from the week before.",
+        "whatif": "What if a G5 solar storm hit on Christmas Eve \u2014 which satellites drop, how far south the aurora reaches, and which grids are actually hardened."
       }
     ],
     "notes": {

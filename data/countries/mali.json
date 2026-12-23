@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "The Great Mosque of Djenné is the largest mud construction in the world.",
+   "source": "https://www.britannica.com/place/Djenne",
+   "added": "2026-12-23",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "Mali’s Gourma elephants form Africa’s northernmost elephant population and follow the longest known elephant migration circuit, ranging over more than 32,000 square kilometers.",
+   "source": "https://savetheelephants.org/news/the-desert-elephants-of-mali/",
+   "added": "2026-12-23",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],
