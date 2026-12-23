@@ -1,4 +1,4 @@
-# Trends board 2026-12-23 01:43 UTC
+# Trends board 2026-12-23 05:22 UTC
 
 Read by the daily script task and the Trend Scout. Higher score = bigger effect on the planet.
 
@@ -18,16 +18,16 @@ NEWS DESK (scored for Earth impact):
 13. (15.2) M5.8 earthquake, 34 km ESE of Erciş, Turkey [Turkey] - USGS
 14. (14.8) M5.7 earthquake, 252 km SE of Masohi, Indonesia [Indonesia] - USGS
 15. (14.4) M5.6 earthquake, 244 km N of Saipan, Northern Mariana Islands - USGS
-16. (14) SpaceX completes historic double-catch of orbital rocket | AJ Shorts - ABC News Australia, Al Jazeera, Al Jazeera English, BBC Science, BBC World, CBS News, DW, NBC News, Sky News
-17. (14) Ancient forests swallowed by the ocean have become thriving underwater reefs - ScienceDaily Earth
-18. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
-19. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
-20. (13.6) M5.4 earthquake, 120 km S of Akureyri, Iceland [Iceland] - USGS
-21. (13.6) M5.4 earthquake, 91 km SW of El Palmarcito, Mexico [Mexico] - USGS
-22. (13.4) M4.6 earthquake, 136 km S of Dampit, Indonesia [Indonesia] - USGS
-23. (13.2) M5.3 earthquake, 32 km ESE of Erciş, Turkey [Turkey] - USGS
-24. (13) U.S. tornadoes could become 30% more frequent by midcentury under high emissions - Phys.org Earth
-25. (13) Nepal's deadly flood is a warning for Himalayan valleys below unstable slopes, scientists say [China] - Phys.org Earth
+16. (14) UN says ‘exceptional’ El Nino will peak in January, then remain strong - Al Jazeera
+17. (14) After the heatwave come the storms: Sydney braces for damaging winds and heavy rainfall [Australia] - Guardian World
+18. (14) Ancient forests swallowed by the ocean have become thriving underwater reefs - ScienceDaily Earth
+19. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
+20. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
+21. (13.6) M5.4 earthquake, 120 km S of Akureyri, Iceland [Iceland] - USGS
+22. (13.6) M5.4 earthquake, 91 km SW of El Palmarcito, Mexico [Mexico] - USGS
+23. (13.4) M4.6 earthquake, 136 km S of Dampit, Indonesia [Indonesia] - USGS
+24. (13.2) M5.3 earthquake, 32 km ESE of Erciş, Turkey [Turkey] - USGS
+25. (13) MOMENT: SpaceX recovers entire Starship rocket in historic first | ABC NEWS [Texas] - ABC News Australia, Al Jazeera, BBC Science, BBC World
 
 SOCIAL DESK (trending on YouTube, TikTok, Instagram):
 - [TikTok, format] If [country] was the only country left: FYPNow’s geography niche still lists “If [Country] was the only country” as an open trend as of 22 Dec 2026, and related “one country” clips include Daxs at 2.1M views and Wascemal at 1.8M. Idea: What if Japan were the only country left on Earth — real numbers on rice, energy, and how long a Mount Fuji queue would actually last.

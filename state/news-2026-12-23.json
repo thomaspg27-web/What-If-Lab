@@ -239,25 +239,33 @@
    ]
   },
   {
-   "title": "SpaceX completes historic double-catch of orbital rocket | AJ Shorts",
-   "text": "SpaceX completes historic double-catch of orbital rocket | AJ Shorts \n    \n    \n    SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft. It's the first full recovery of an orbital rocket system, advancing the company\u2019s push for fully reusable rockets.\n\nSubscribe to our channel: http://bit.ly/AJSubscribe\nFollow us on X : https://twitter.com/AJEnglish\nFind us on Fa",
-   "source": "Al Jazeera English",
-   "kind": "news channel",
-   "link": "https://www.youtube.com/shorts/bn0fR2YOnQU",
-   "when": "2026-12-23T00:41:55+00:00",
+   "title": "UN says \u2018exceptional\u2019 El Nino will peak in January, then remain strong",
+   "text": "WMO says 2026 is among the hottest years on record as El Nino strengthens, and warns that 2027 could be even hotter.",
+   "source": "Al Jazeera",
+   "kind": "news site",
+   "link": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
+   "when": "Wed, 23 Dec 2026 02:55:49 +0000",
    "score": 14,
    "avoid": [],
    "region": "",
    "sources": [
-    "ABC News Australia",
-    "Al Jazeera",
-    "Al Jazeera English",
-    "BBC Science",
-    "BBC World",
-    "CBS News",
-    "DW",
-    "NBC News",
-    "Sky News"
+    "Al Jazeera"
+   ]
+  },
+  {
+   "title": "After the heatwave come the storms: Sydney braces for damaging winds and heavy rainfall",
+   "text": "Rainfall has helped calm bushfires burning out of control in Victoria, South Australia and Tasmania as temperatures dropped as much as 20C    Get our  breaking news email ,  free app  or  daily news podcast     Severe thunderstroms with damaging winds and heavy rainfall have been forecast for Sydney less than a day after heatwave temperatures were recorded across south-eastern Australia.  In Melbo",
+   "source": "Guardian World",
+   "kind": "news site",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+   "when": "Wed, 23 Dec 2026 05:14:09 GMT",
+   "score": 14,
+   "avoid": [],
+   "region": "Australia",
+   "lat": -25,
+   "lon": 134,
+   "sources": [
+    "Guardian World"
    ]
   },
   {
@@ -371,45 +379,34 @@
    ]
   },
   {
-   "title": "U.S. tornadoes could become 30% more frequent by midcentury under high emissions",
-   "text": "A new climate simulation study found that tornado occurrence will increase by about 30% on average in the midcentury period of 2040\u20132059, with more storms popping up in the southeastern United States\u2014away from the traditional focus of Tornado Alley. The study, led by University of Illinois Urbana-Champaign researchers Songning Wang and Robert Trapp, is published in the journal npj Natural Hazards.",
-   "source": "Phys.org Earth",
-   "kind": "news site",
-   "link": "https://phys.org/news/2026-12-tornadoes-frequent-midcentury-high-emissions.html",
-   "when": "Tue, 22 Dec 2026 19:20:04 EST",
+   "title": "MOMENT: SpaceX recovers entire Starship rocket in historic first | ABC NEWS",
+   "text": "MOMENT: SpaceX recovers entire Starship rocket in historic first | ABC NEWS \n    \n    \n    SpaceX has landed its giant Starship in Texas after a historic orbital test flight.\nIt's the first time every major part of an orbital launch system had been fully recovered, marking a huge step towards reusability and lowering costs for space missions. \n\nSubscribe: http://ab.co/1svxLVE\nRead more here: https",
+   "source": "ABC News Australia",
+   "kind": "news channel",
+   "link": "https://www.youtube.com/watch?v=IA0fcbdPTzA",
+   "when": "2026-12-22T22:28:19+00:00",
    "score": 13,
    "avoid": [],
-   "region": "",
+   "region": "Texas",
+   "lat": 31,
+   "lon": -99,
    "sources": [
-    "Phys.org Earth"
-   ]
-  },
-  {
-   "title": "Nepal's deadly flood is a warning for Himalayan valleys below unstable slopes, scientists say",
-   "text": "On the morning of Aug. 26, 2026, ice and rock broke away from a glacier on the northern side of the Langtang range in Nepal and fell into the Lhende Khola in China, about 20 km (12 miles) upstream of the Rasuwagadhi border point, setting off a flood that crossed back into Nepal and traveled almost 200 km (124 miles) down the Bhote Koshi\u2013Trishuli\u2013Narayani river system. As of Dec. 3, 2026, Nepal rep",
-   "source": "Phys.org Earth",
-   "kind": "news site",
-   "link": "https://phys.org/news/2026-12-nepal-deadly-himalayan-valleys-unstable.html",
-   "when": "Tue, 22 Dec 2026 16:30:01 EST",
-   "score": 13,
-   "avoid": [],
-   "region": "China",
-   "lat": 35,
-   "lon": 104,
-   "sources": [
-    "Phys.org Earth"
+    "ABC News Australia",
+    "Al Jazeera",
+    "BBC Science",
+    "BBC World"
    ]
   }
  ],
  "counts": {
-  "Al Jazeera English": 15,
+  "Al Jazeera English": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
   "DW News": 15,
-  "France 24 English": 15,
-  "Sky News": 15,
-  "WION": 15,
+  "France 24 English": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+  "Sky News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+  "WION": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
   "ABC News Australia": 15,
   "NBC News": 15,
-  "CBS News": 15,
+  "CBS News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
   "BBC World": 25,
   "BBC Science": 25,
   "Al Jazeera": 25,
@@ -421,7 +418,7 @@
   "ScienceDaily Earth": 25,
   "Phys.org Earth": 25,
   "GDACS alerts": 25,
-  "USGS": 98,
+  "USGS": 97,
   "NASA EONET": 11,
   "NOAA SWPC": 14
  }

@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Traditional Marshallese navigators made stick charts from coconut midribs and seashells that mapped ocean swells and currents rather than land, memorizing the patterns on shore and never carrying the charts to sea.",
+   "source": "https://blogs.loc.gov/maps/2021/11/the-unique-seafaring-charts-of-the-marshall-islands/",
+   "added": "2026-12-23",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "Jeh Island in the Marshall Islands grew about 13 percent in area between 1943 and 2015 despite rising seas, because nearby coral reefs kept producing fresh sediment that built up the land.",
+   "source": "https://doi.org/10.1029/2020GL088752",
+   "added": "2026-12-23",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

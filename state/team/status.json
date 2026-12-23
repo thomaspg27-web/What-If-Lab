@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-23T01:45:09Z",
+  "updated": "2026-12-23T05:24:11Z",
   "run": {
-    "id": "20261223-014229",
+    "id": "20261223-052220",
     "mode": "trends scan (no video)",
-    "started": "2026-12-23T01:42:29Z",
+    "started": "2026-12-23T05:22:20Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-23T01:42:30Z",
-        "seconds": 3.8
+        "started": "2026-12-23T05:22:20Z",
+        "seconds": 3.2
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-23T01:42:34Z",
-        "seconds": 82.6
+        "started": "2026-12-23T05:22:23Z",
+        "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-23T01:43:56Z",
-        "seconds": 73.2
+        "started": "2026-12-23T05:22:23Z",
+        "seconds": 107.3
       }
     ],
-    "ended": "2026-12-23T01:45:09Z",
-    "seconds": 160,
+    "ended": "2026-12-23T05:24:11Z",
+    "seconds": 111,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 152
+      "done": 155
     },
     "video": {
       "name": "Video Dev",
@@ -85,17 +85,6 @@
     }
   },
   "runs": [
-    {
-      "id": "20261218-051516",
-      "mode": "trends scan (no video)",
-      "started": "2026-12-18T05:15:16Z",
-      "ended": "2026-12-18T05:16:44Z",
-      "state": "done",
-      "topic": "",
-      "title": "",
-      "seconds": 87,
-      "summary": "Trends board refreshed"
-    },
     {
       "id": "20261218-091829",
       "mode": "trends scan (no video)",
@@ -414,6 +403,17 @@
       "title": "",
       "seconds": 160,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261223-052220",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-23T05:22:20Z",
+      "ended": "2026-12-23T05:24:11Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 111,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -576,14 +576,14 @@
     }
   ],
   "news_sources": {
-    "Al Jazeera English": 15,
+    "Al Jazeera English": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
     "DW News": 15,
-    "France 24 English": 15,
-    "Sky News": 15,
-    "WION": 15,
+    "France 24 English": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+    "Sky News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+    "WION": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
     "ABC News Australia": 15,
     "NBC News": 15,
-    "CBS News": 15,
+    "CBS News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
     "BBC World": 25,
     "BBC Science": 25,
     "Al Jazeera": 25,
@@ -595,7 +595,7 @@
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
-    "USGS": 98,
+    "USGS": 97,
     "NASA EONET": 11,
     "NOAA SWPC": 14
   },

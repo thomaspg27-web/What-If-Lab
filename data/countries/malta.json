@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "During the last Ice Age, when global sea levels were about 130 metres lower than today, a land bridge connected Malta to Sicily until rising waters submerged it around 13,000 years ago.",
+   "source": "https://www.ogs.it/en/news/reconstructing-ancient-mediterranean-bridges-scientific-campaign-investigating-submerged",
+   "added": "2026-12-23",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "Malta was once home to Palaeoloxodon falconeri, the smallest elephant species ever known, whose fully grown adults stood only about one metre tall.",
+   "source": "https://www.nhm.ac.uk/discover/news/2021/november/worlds-smallest-elephants-led-long-lives.html",
+   "added": "2026-12-23",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],
