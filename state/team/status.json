@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-23T05:24:11Z",
+  "updated": "2026-12-23T09:21:48Z",
   "run": {
-    "id": "20261223-052220",
+    "id": "20261223-091929",
     "mode": "trends scan (no video)",
-    "started": "2026-12-23T05:22:20Z",
+    "started": "2026-12-23T09:19:29Z",
     "state": "done",
     "topic": "",
     "title": "",
@@ -12,26 +12,26 @@
         "step": "news",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-23T05:22:20Z",
-        "seconds": 3.2
+        "started": "2026-12-23T09:19:29Z",
+        "seconds": 3.1
       },
       {
         "step": "social",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-23T05:22:23Z",
+        "started": "2026-12-23T09:19:33Z",
         "seconds": 0.0
       },
       {
         "step": "research",
         "bot": "trends",
         "state": "done",
-        "started": "2026-12-23T05:22:23Z",
-        "seconds": 107.3
+        "started": "2026-12-23T09:19:33Z",
+        "seconds": 135.8
       }
     ],
-    "ended": "2026-12-23T05:24:11Z",
-    "seconds": 111,
+    "ended": "2026-12-23T09:21:48Z",
+    "seconds": 139,
     "summary": "Trends board refreshed"
   },
   "bots": {
@@ -65,7 +65,7 @@
       "state": "idle",
       "doing": "",
       "last": "Board refreshed. Video Dev and the script writer will use it next.",
-      "done": 155
+      "done": 158
     },
     "video": {
       "name": "Video Dev",
@@ -85,17 +85,6 @@
     }
   },
   "runs": [
-    {
-      "id": "20261218-091829",
-      "mode": "trends scan (no video)",
-      "started": "2026-12-18T09:18:29Z",
-      "ended": "2026-12-18T09:20:21Z",
-      "state": "done",
-      "topic": "",
-      "title": "",
-      "seconds": 112,
-      "summary": "Trends board refreshed"
-    },
     {
       "id": "20261218-132943",
       "mode": "trends scan (no video)",
@@ -414,6 +403,17 @@
       "title": "",
       "seconds": 111,
       "summary": "Trends board refreshed"
+    },
+    {
+      "id": "20261223-091929",
+      "mode": "trends scan (no video)",
+      "started": "2026-12-23T09:19:29Z",
+      "ended": "2026-12-23T09:21:48Z",
+      "state": "done",
+      "topic": "",
+      "title": "",
+      "seconds": 139,
+      "summary": "Trends board refreshed"
     }
   ],
   "health": {
@@ -465,16 +465,17 @@
       "kind": "monitor"
     },
     {
-      "title": "Heatwave eases but eastern Australia faces severe thunderstorm risk | ABC NEWS",
-      "score": 24,
-      "region": "Australia",
+      "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+      "score": 25,
+      "region": "",
       "sources": [
-        "ABC News Australia"
+        "Guardian Environment",
+        "Guardian World"
       ],
-      "lat": -25,
-      "lon": 134,
-      "link": "https://www.youtube.com/watch?v=GPVZivnXabc",
-      "kind": "news channel"
+      "lat": null,
+      "lon": null,
+      "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+      "kind": "news site"
     },
     {
       "title": "A single volcanic eruption could plunge Earth into centuries of cold",
@@ -501,6 +502,18 @@
       "kind": "news site"
     },
     {
+      "title": "Green notification for tropical cyclone ZITA-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).",
+      "score": 24,
+      "region": "Pacific",
+      "sources": [
+        "GDACS alerts"
+      ],
+      "lat": 0,
+      "lon": -160,
+      "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
+      "kind": "monitor"
+    },
+    {
       "title": "El Ni\u00f1o watch: The impacts around the world this week",
       "score": 21,
       "region": "",
@@ -511,6 +524,18 @@
       "lon": null,
       "link": "https://phys.org/news/2026-12-el-nio-impacts-world-week.html",
       "kind": "news site"
+    },
+    {
+      "title": "EL Nino Floods Trap Bolivian Miners: Six Dead, 60 Others Feared Missing | WION Climate Tracker",
+      "score": 20,
+      "region": "Brazil",
+      "sources": [
+        "WION"
+      ],
+      "lat": -10,
+      "lon": -52,
+      "link": "https://www.youtube.com/watch?v=0fgTLfjbYB0",
+      "kind": "news channel"
     },
     {
       "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
@@ -537,53 +562,33 @@
       "kind": "monitor"
     },
     {
-      "title": "Rare cyclone pair straddles the equator, where tropical storms usually struggle to form",
+      "title": "Mexican fisherman says SpaceX is hurting his catch | AJ Shorts",
       "score": 18,
-      "region": "",
+      "region": "Mexico",
       "sources": [
-        "NASA EONET",
-        "Phys.org Earth"
+        "Al Jazeera",
+        "Al Jazeera English",
+        "BBC Science",
+        "BBC World",
+        "CBS News",
+        "DW",
+        "Sky News"
       ],
-      "lat": null,
-      "lon": null,
-      "link": "https://phys.org/news/2026-12-rare-cyclone-pair-straddles-equator.html",
-      "kind": "news site"
-    },
-    {
-      "title": "Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 20:47 UTC, Few people affected in MMI III.",
-      "score": 18,
-      "region": "",
-      "sources": [
-        "GDACS alerts",
-        "USGS"
-      ],
-      "lat": null,
-      "lon": null,
-      "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583745",
-      "kind": "monitor"
-    },
-    {
-      "title": "M5.9 earthquake, 76 km SSW of Ende, Indonesia",
-      "score": 15.6,
-      "region": "Indonesia",
-      "sources": [
-        "USGS"
-      ],
-      "lat": -9.4871,
-      "lon": 121.3981,
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
-      "kind": "monitor"
+      "lat": 23,
+      "lon": -102,
+      "link": "https://www.youtube.com/shorts/p5KXH_kD_9c",
+      "kind": "news channel"
     }
   ],
   "news_sources": {
-    "Al Jazeera English": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+    "Al Jazeera English": 15,
     "DW News": 15,
-    "France 24 English": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-    "Sky News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-    "WION": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+    "France 24 English": 15,
+    "Sky News": 15,
+    "WION": 15,
     "ABC News Australia": 15,
     "NBC News": 15,
-    "CBS News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+    "CBS News": 15,
     "BBC World": 25,
     "BBC Science": 25,
     "Al Jazeera": 25,
@@ -591,11 +596,11 @@
     "DW": 25,
     "Guardian World": 25,
     "Guardian Environment": 25,
-    "NASA": 10,
+    "NASA": "failed: 429 Client Error: Too Many Requests for url: https://www.nas",
     "ScienceDaily Earth": 25,
     "Phys.org Earth": 25,
     "GDACS alerts": 25,
-    "USGS": 97,
+    "USGS": 96,
     "NASA EONET": 11,
     "NOAA SWPC": 14
   },

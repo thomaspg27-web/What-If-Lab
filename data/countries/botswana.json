@@ -27,7 +27,18 @@
    "used_in": []
   }
  ],
- "news": [],
+ "news": [
+  {
+   "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+   "date": "2026-12-23",
+   "score": 25,
+   "sources": [
+    "Guardian Environment",
+    "Guardian World"
+   ],
+   "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics"
+  }
+ ],
  "videos": [],
  "idea_title": "What If a River Never Reached the Ocean?"
 }

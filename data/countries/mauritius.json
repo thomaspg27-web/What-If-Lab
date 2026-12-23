@@ -9,6 +9,22 @@
    "by": "claude",
    "verified": true,
    "used_in": []
+  },
+  {
+   "fact": "Zircon crystals up to 3 billion years old, found inside Mauritius’s roughly 6-million-year-old volcanic rock, show that a fragment of ancient continental crust lies hidden beneath the young island.",
+   "source": "https://www.nature.com/articles/ncomms14086",
+   "added": "2026-12-23",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
+  },
+  {
+   "fact": "The famous “underwater waterfall” off Mauritius’s southwest coast is not falling water, but an optical illusion made by pale sand and silt spilling over a steep undersea shelf into the deep ocean.",
+   "source": "https://www.snopes.com/fact-check/underwater-waterfall-mauritius/",
+   "added": "2026-12-23",
+   "by": "trends-research",
+   "verified": false,
+   "used_in": []
   }
  ],
  "news": [],

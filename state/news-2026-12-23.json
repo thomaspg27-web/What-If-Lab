@@ -52,19 +52,18 @@
    ]
   },
   {
-   "title": "Heatwave eases but eastern Australia faces severe thunderstorm risk | ABC NEWS",
-   "text": "Heatwave eases but eastern Australia faces severe thunderstorm risk | ABC NEWS \n    \n    \n    A cool change and a band of rain are bringing relief to parts of Victoria, Tasmania and South Australia after a severe heatwave. \nThe Bureau of Meteorology\u2019s Sarah Scully warns a cold front could bring severe thunderstorms with damaging winds, hail and possible flash flooding to eastern states in the lead",
-   "source": "ABC News Australia",
-   "kind": "news channel",
-   "link": "https://www.youtube.com/watch?v=GPVZivnXabc",
-   "when": "2026-12-22T20:53:02+00:00",
-   "score": 24,
+   "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+   "text": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form  Ancient continental plates are the most stable places on the planet, but now one of them appears to be cracking open. The discovery has been a surprise to geologists and is challenging assumptions about how plate tectonics works.  In April 2017, a magnitude 6.5 earthquake shook the 3.7",
+   "source": "Guardian World",
+   "kind": "news site",
+   "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+   "when": "Wed, 23 Dec 2026 06:00:25 GMT",
+   "score": 25,
    "avoid": [],
-   "region": "Australia",
-   "lat": -25,
-   "lon": 134,
+   "region": "",
    "sources": [
-    "ABC News Australia"
+    "Guardian Environment",
+    "Guardian World"
    ]
   },
   {
@@ -96,6 +95,22 @@
    ]
   },
   {
+   "title": "Green notification for tropical cyclone ZITA-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).",
+   "text": "From 22/12/2026 to 23/12/2026, a Hurricane/Typhoon > 74 mph (maximum wind speed of 139 km/h) ZITA-26 was active in SEPacific. The cyclone affects these countries: French Polynesia (vulnerability High). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0  (0 in tropical storm).",
+   "source": "GDACS alerts",
+   "kind": "monitor",
+   "link": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
+   "when": "Tue, 22 Dec 2026 08:20:34 GMT",
+   "score": 24,
+   "avoid": [],
+   "region": "Pacific",
+   "lat": 0,
+   "lon": -160,
+   "sources": [
+    "GDACS alerts"
+   ]
+  },
+  {
    "title": "El Ni\u00f1o watch: The impacts around the world this week",
    "text": "This week's deadly floods in Ecuador and Tanzania, drought emergency in Fiji and unusual warmth in Thailand serve as another reminder of the destructive potential of this record-breaking El Ni\u00f1o.",
    "source": "Phys.org Earth",
@@ -107,6 +122,22 @@
    "region": "",
    "sources": [
     "Phys.org Earth"
+   ]
+  },
+  {
+   "title": "EL Nino Floods Trap Bolivian Miners: Six Dead, 60 Others Feared Missing | WION Climate Tracker",
+   "text": "EL Nino Floods Trap Bolivian Miners: Six Dead, 60 Others Feared Missing | WION Climate Tracker \n    \n    \n    Severe flooding linked to the El Ni\u00f1o weather phenomenon has struck Bolivia, trapping miners and triggering a major emergency. At least six people have died, while around 60 others are feared missing following the disaster.\n\n#brazil #elnino #wion \n\n\n\nAbout Channel: \n\nWION The World is One ",
+   "source": "WION",
+   "kind": "news channel",
+   "link": "https://www.youtube.com/watch?v=0fgTLfjbYB0",
+   "when": "2026-12-23T08:25:29+00:00",
+   "score": 20,
+   "avoid": [],
+   "region": "Brazil",
+   "lat": -10,
+   "lon": -52,
+   "sources": [
+    "WION"
    ]
   },
   {
@@ -138,6 +169,28 @@
    "region": "",
    "sources": [
     "NOAA SWPC"
+   ]
+  },
+  {
+   "title": "Mexican fisherman says SpaceX is hurting his catch | AJ Shorts",
+   "text": "Mexican fisherman says SpaceX is hurting his catch | AJ Shorts \n    \n    \n    A Mexican fisherman says repeated SpaceX rocket launches across the border in Texas are scaring away fish and damaging his livelihood. Mexico is only three kilometres from Starbase.\n\nSubscribe to our channel: http://bit.ly/AJSubscribe\nFollow us on X : https://twitter.com/AJEnglish\nFind us on Facebook: https://www.faceboo",
+   "source": "Al Jazeera English",
+   "kind": "news channel",
+   "link": "https://www.youtube.com/shorts/p5KXH_kD_9c",
+   "when": "2026-12-23T06:41:33+00:00",
+   "score": 18,
+   "avoid": [],
+   "region": "Mexico",
+   "lat": 23,
+   "lon": -102,
+   "sources": [
+    "Al Jazeera",
+    "Al Jazeera English",
+    "BBC Science",
+    "BBC World",
+    "CBS News",
+    "DW",
+    "Sky News"
    ]
   },
   {
@@ -253,12 +306,12 @@
    ]
   },
   {
-   "title": "After the heatwave come the storms: Sydney braces for damaging winds and heavy rainfall",
-   "text": "Rainfall has helped calm bushfires burning out of control in Victoria, South Australia and Tasmania as temperatures dropped as much as 20C    Get our  breaking news email ,  free app  or  daily news podcast     Severe thunderstroms with damaging winds and heavy rainfall have been forecast for Sydney less than a day after heatwave temperatures were recorded across south-eastern Australia.  In Melbo",
+   "title": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain",
+   "text": "Rainfall helps calm bushfires in Victoria, South Australia and Tasmania as temperatures drop by up to 20C    Get our  breaking news email ,  free app  or  daily news podcast     Sydney has been lashed with severe thunderstorms and damaging winds less than a day after heatwave temperatures were recorded across south-eastern Australia.  The New South Wales State Emergency Service responded to 437 re",
    "source": "Guardian World",
    "kind": "news site",
    "link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-   "when": "Wed, 23 Dec 2026 05:14:09 GMT",
+   "when": "Wed, 23 Dec 2026 06:42:29 GMT",
    "score": 14,
    "avoid": [],
    "region": "Australia",
@@ -328,23 +381,6 @@
    ]
   },
   {
-   "title": "M5.4 earthquake, 91 km SW of El Palmarcito, Mexico",
-   "text": "",
-   "source": "USGS",
-   "kind": "monitor",
-   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb",
-   "lat": 14.994,
-   "lon": -93.887,
-   "when": "2026-12-16T05:59:49.675000+00:00",
-   "boost": 3.6000000000000014,
-   "score": 13.6,
-   "avoid": [],
-   "region": "Mexico",
-   "sources": [
-    "USGS"
-   ]
-  },
-  {
    "title": "M4.6 earthquake, 136 km S of Dampit, Indonesia",
    "text": "",
    "source": "USGS",
@@ -360,53 +396,17 @@
    "sources": [
     "USGS"
    ]
-  },
-  {
-   "title": "M5.3 earthquake, 32 km ESE of Erci\u015f, Turkey",
-   "text": "",
-   "source": "USGS",
-   "kind": "monitor",
-   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg",
-   "lat": 38.866,
-   "lon": 43.6766,
-   "when": "2026-12-21T12:40:37.432000+00:00",
-   "boost": 3.1999999999999993,
-   "score": 13.2,
-   "avoid": [],
-   "region": "Turkey",
-   "sources": [
-    "USGS"
-   ]
-  },
-  {
-   "title": "MOMENT: SpaceX recovers entire Starship rocket in historic first | ABC NEWS",
-   "text": "MOMENT: SpaceX recovers entire Starship rocket in historic first | ABC NEWS \n    \n    \n    SpaceX has landed its giant Starship in Texas after a historic orbital test flight.\nIt's the first time every major part of an orbital launch system had been fully recovered, marking a huge step towards reusability and lowering costs for space missions. \n\nSubscribe: http://ab.co/1svxLVE\nRead more here: https",
-   "source": "ABC News Australia",
-   "kind": "news channel",
-   "link": "https://www.youtube.com/watch?v=IA0fcbdPTzA",
-   "when": "2026-12-22T22:28:19+00:00",
-   "score": 13,
-   "avoid": [],
-   "region": "Texas",
-   "lat": 31,
-   "lon": -99,
-   "sources": [
-    "ABC News Australia",
-    "Al Jazeera",
-    "BBC Science",
-    "BBC World"
-   ]
   }
  ],
  "counts": {
-  "Al Jazeera English": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+  "Al Jazeera English": 15,
   "DW News": 15,
-  "France 24 English": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-  "Sky News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
-  "WION": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+  "France 24 English": 15,
+  "Sky News": 15,
+  "WION": 15,
   "ABC News Australia": 15,
   "NBC News": 15,
-  "CBS News": "failed: 503 Server Error: Service Unavailable for url: https://www.y",
+  "CBS News": 15,
   "BBC World": 25,
   "BBC Science": 25,
   "Al Jazeera": 25,
@@ -414,11 +414,11 @@
   "DW": 25,
   "Guardian World": 25,
   "Guardian Environment": 25,
-  "NASA": 10,
+  "NASA": "failed: 429 Client Error: Too Many Requests for url: https://www.nas",
   "ScienceDaily Earth": 25,
   "Phys.org Earth": 25,
   "GDACS alerts": 25,
-  "USGS": 97,
+  "USGS": 96,
   "NASA EONET": 11,
   "NOAA SWPC": 14
  }

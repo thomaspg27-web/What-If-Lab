@@ -1,4 +1,4 @@
-# Trends board 2026-12-23 05:22 UTC
+# Trends board 2026-12-23 09:19 UTC
 
 Read by the daily script task and the Trend Scout. Higher score = bigger effect on the planet.
 
@@ -6,28 +6,28 @@ NEWS DESK (scored for Earth impact):
 1. (36.4) M7.1 earthquake, East of Hokkaido, Japan [Japan] - USGS
 2. (30.8) M5.7 earthquake, Rat Islands, Aleutian Islands, Alaska [Alaska] - USGS
 3. (30.0) M5.5 earthquake, 54 km W of Atka, Alaska [Alaska] - USGS
-4. (24) Heatwave eases but eastern Australia faces severe thunderstorm risk | ABC NEWS [Australia] - ABC News Australia
+4. (25) A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics - Guardian Environment, Guardian World
 5. (24) A single volcanic eruption could plunge Earth into centuries of cold - ScienceDaily Earth
 6. (24) Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench - ScienceDaily Earth
-7. (21) El Niño watch: The impacts around the world this week - Phys.org Earth
-8. (20) One of the biggest ozone holes in nearly 50 years has formed over Antarctica [Antarctica] - ScienceDaily Earth
-9. (20) Space weather watch: Geomagnetic Storm Category G1 Predicted - NOAA SWPC
-10. (18) Rare cyclone pair straddles the equator, where tropical storms usually struggle to form - NASA EONET, Phys.org Earth
-11. (18) Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 20:47 UTC, Few people affected in MMI III. - GDACS alerts, USGS
-12. (15.6) M5.9 earthquake, 76 km SSW of Ende, Indonesia [Indonesia] - USGS
-13. (15.2) M5.8 earthquake, 34 km ESE of Erciş, Turkey [Turkey] - USGS
-14. (14.8) M5.7 earthquake, 252 km SE of Masohi, Indonesia [Indonesia] - USGS
-15. (14.4) M5.6 earthquake, 244 km N of Saipan, Northern Mariana Islands - USGS
-16. (14) UN says ‘exceptional’ El Nino will peak in January, then remain strong - Al Jazeera
-17. (14) After the heatwave come the storms: Sydney braces for damaging winds and heavy rainfall [Australia] - Guardian World
-18. (14) Ancient forests swallowed by the ocean have become thriving underwater reefs - ScienceDaily Earth
-19. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
-20. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
-21. (13.6) M5.4 earthquake, 120 km S of Akureyri, Iceland [Iceland] - USGS
-22. (13.6) M5.4 earthquake, 91 km SW of El Palmarcito, Mexico [Mexico] - USGS
-23. (13.4) M4.6 earthquake, 136 km S of Dampit, Indonesia [Indonesia] - USGS
-24. (13.2) M5.3 earthquake, 32 km ESE of Erciş, Turkey [Turkey] - USGS
-25. (13) MOMENT: SpaceX recovers entire Starship rocket in historic first | ABC NEWS [Texas] - ABC News Australia, Al Jazeera, BBC Science, BBC World
+7. (24) Green notification for tropical cyclone ZITA-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm). [Pacific] - GDACS alerts
+8. (21) El Niño watch: The impacts around the world this week - Phys.org Earth
+9. (20) EL Nino Floods Trap Bolivian Miners: Six Dead, 60 Others Feared Missing | WION Climate Tracker [Brazil] - WION
+10. (20) One of the biggest ozone holes in nearly 50 years has formed over Antarctica [Antarctica] - ScienceDaily Earth
+11. (20) Space weather watch: Geomagnetic Storm Category G1 Predicted - NOAA SWPC
+12. (18) Mexican fisherman says SpaceX is hurting his catch | AJ Shorts [Mexico] - Al Jazeera, Al Jazeera English, BBC Science, BBC World, CBS News, DW, Sky News
+13. (18) Rare cyclone pair straddles the equator, where tropical storms usually struggle to form - NASA EONET, Phys.org Earth
+14. (18) Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 20:47 UTC, Few people affected in MMI III. - GDACS alerts, USGS
+15. (15.6) M5.9 earthquake, 76 km SSW of Ende, Indonesia [Indonesia] - USGS
+16. (15.2) M5.8 earthquake, 34 km ESE of Erciş, Turkey [Turkey] - USGS
+17. (14.8) M5.7 earthquake, 252 km SE of Masohi, Indonesia [Indonesia] - USGS
+18. (14.4) M5.6 earthquake, 244 km N of Saipan, Northern Mariana Islands - USGS
+19. (14) UN says ‘exceptional’ El Nino will peak in January, then remain strong - Al Jazeera
+20. (14) After the heatwave came the storms: Sydney battered by damaging winds and heavy rain [Australia] - Guardian World
+21. (14) Ancient forests swallowed by the ocean have become thriving underwater reefs - ScienceDaily Earth
+22. (14) One earthquake can trigger another thousands of miles away. Now we may know why - ScienceDaily Earth
+23. (14) Facing extinction, the world’s largest sea turtle is making a surprising move - ScienceDaily Earth
+24. (13.6) M5.4 earthquake, 120 km S of Akureyri, Iceland [Iceland] - USGS
+25. (13.4) M4.6 earthquake, 136 km S of Dampit, Indonesia [Indonesia] - USGS
 
 SOCIAL DESK (trending on YouTube, TikTok, Instagram):
 - [TikTok, format] If [country] was the only country left: FYPNow’s geography niche still lists “If [Country] was the only country” as an open trend as of 22 Dec 2026, and related “one country” clips include Daxs at 2.1M views and Wascemal at 1.8M. Idea: What if Japan were the only country left on Earth — real numbers on rice, energy, and how long a Mount Fuji queue would actually last.
