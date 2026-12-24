@@ -1,0 +1,148 @@
+{
+ "format": "gerald",
+ "topic": "Gerald becomes police chief by arresting himself for stealing the golf cart",
+ "set": "town",
+ "title": "Goose Is My New Police Chief 🚨🪿",
+ "title_youtube": "Goose Is My New Police Chief 🚨🪿",
+ "description": "Gerald solved the golf cart case. He had inside information.\n\nFollow or Gerald takes over your job next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "police"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald! Why are you wearing my badge?!",
+   "shot": "Gerald sits in the golf cart with a police badge on",
+   "keywords": [
+    "badge?!"
+   ],
+   "sfx": "fahh"
+  },
+  {
+   "who": "gerald",
+   "line": "I'm the new chief.",
+   "shot": "Gerald close-up, badge shining",
+   "keywords": [
+    "chief."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Since when?!",
+   "shot": "cop throws his arms up",
+   "keywords": [
+    "when?!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Since I solved a case.",
+   "shot": "Gerald leans on the wheel",
+   "keywords": [
+    "solved"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "What case?!",
+   "shot": "cop leans in",
+   "keywords": [
+    "case?!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Who stole your golf cart.",
+   "shot": "Gerald taps the golf cart",
+   "keywords": [
+    "golf",
+    "cart."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "cop",
+   "line": "You did!",
+   "shot": "cop points",
+   "keywords": [
+    "You"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Correct. I confessed. Fastest arrest in town history.",
+   "shot": "Gerald, modest",
+   "keywords": [
+    "confessed."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Then why the fuck aren't you in jail?!",
+   "shot": "cop, veins out",
+   "keywords": [
+    "fuck",
+    "jail?!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "I let me off with a warning. I've got a wife at home.",
+   "shot": "Gerald, hand on heart",
+   "keywords": [
+    "warning.",
+    "wife"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Whose wife?!",
+   "shot": "cop squints",
+   "keywords": [
+    "Whose"
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Brenda sits up in the passenger seat with a donut box",
+   "sfx": "amongus"
+  },
+  {
+   "who": "brenda",
+   "line": "Long shift, chief?",
+   "shot": "Brenda hands Gerald a donut",
+   "keywords": [
+    "chief?"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Brenda?! That's my wife! I want to report a theft!",
+   "shot": "cop pulls out his own notepad",
+   "keywords": [
+    "theft!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "I'll put my best goose on it.",
+   "shot": "Gerald puts on sunglasses",
+   "keywords": [
+    "best",
+    "goose"
+   ],
+   "sfx": "core"
+  }
+ ]
+}

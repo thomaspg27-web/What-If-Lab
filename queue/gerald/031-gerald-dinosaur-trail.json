@@ -1,0 +1,139 @@
+{
+ "format": "gerald",
+ "topic": "The cop follows muddy goose prints through his house and Gerald narrates them like a dinosaur dig",
+ "set": "cop's house",
+ "title": "Goose Left a Dinosaur Trail in My House 🦖🪿",
+ "title_youtube": "Goose Left a Dinosaur Trail in My House 🦖🪿",
+ "description": "Scientists really did follow a 519-foot dinosaur trail. This one is shorter and ends worse.\n\nFollow or Gerald leaves tracks in your house next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "dinosaur"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald! Why are there muddy footprints all over my house?!",
+   "shot": "cop on his knees with a magnifying glass",
+   "keywords": [
+    "footprints"
+   ],
+   "sfx": "fahh"
+  },
+  {
+   "who": "gerald",
+   "line": "Careful. That's a dinosaur trail.",
+   "shot": "Gerald in a tiny explorer hat",
+   "keywords": [
+    "dinosaur"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Those are goose feet!",
+   "shot": "cop points at the floor",
+   "keywords": [
+    "goose"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Birds are dinosaurs. Scientists just followed a trail for five hundred feet.",
+   "shot": "Gerald, lecturing",
+   "keywords": [
+    "dinosaurs.",
+    "five",
+    "hundred"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Well, this one goes to my fridge!",
+   "shot": "cop follows the prints",
+   "keywords": [
+    "fridge!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Feeding ground.",
+   "shot": "Gerald nods",
+   "keywords": [
+    "Feeding"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Then up my fucking stairs!",
+   "shot": "cop looks up",
+   "keywords": [
+    "fucking",
+    "stairs!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Migration.",
+   "shot": "Gerald, serious",
+   "keywords": [
+    "Migration."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "cop",
+   "line": "Into my bedroom?!",
+   "shot": "cop, slowly getting it",
+   "keywords": [
+    "bedroom?!"
+   ],
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "Nesting ground.",
+   "shot": "Gerald takes off his hat out of respect",
+   "keywords": [
+    "Nesting"
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Brenda walks in wearing a bathrobe and muddy slippers",
+   "sfx": "amongus"
+  },
+  {
+   "who": "brenda",
+   "line": "Don't step on the exhibit, babe.",
+   "shot": "Brenda, flat, puts up a velvet rope",
+   "keywords": [
+    "exhibit,"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Brenda?! If he's the dinosaur, what the hell am I?!",
+   "shot": "cop, voice cracking",
+   "keywords": [
+    "dinosaur,"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Extinct.",
+   "shot": "Gerald close-up, dead calm",
+   "keywords": [
+    "Extinct."
+   ],
+   "sfx": "core"
+  }
+ ]
+}

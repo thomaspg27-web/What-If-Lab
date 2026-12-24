@@ -1,0 +1,147 @@
+{
+ "format": "gerald",
+ "topic": "Gerald gets around the store's no-animals rule as an emotional support goose, and the patient is Brenda",
+ "set": "store",
+ "title": "Goose Is an Emotional Support Animal 🦺🪿",
+ "title_youtube": "Goose Is an Emotional Support Animal 🦺🪿",
+ "description": "Gerald is a licensed professional. The cop would like to see the license.\n\nFollow or Gerald gets prescribed to your wife next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "emotionalsupport"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald! No animals in the store!",
+   "shot": "cop points at the door sign, Gerald in a tiny vest",
+   "keywords": [
+    "animals"
+   ],
+   "sfx": "fahh"
+  },
+  {
+   "who": "gerald",
+   "line": "I'm an emotional support goose.",
+   "shot": "Gerald close-up, proud",
+   "keywords": [
+    "support",
+    "goose."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "You're why people need emotional support!",
+   "shot": "cop leans over him",
+   "keywords": [
+    "You're"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Then business is good.",
+   "shot": "Gerald shrugs a wing",
+   "keywords": [
+    "business"
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "cop",
+   "line": "There's a study! Pets don't fix stress!",
+   "shot": "cop waves his phone",
+   "keywords": [
+    "study!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "They tested cats and dogs. Nobody tested a goose.",
+   "shot": "Gerald, smug",
+   "keywords": [
+    "goose."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Nobody would fucking hire a goose!",
+   "shot": "cop laughing at him",
+   "keywords": [
+    "fucking",
+    "hire"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "I'm booked all week.",
+   "shot": "Gerald flips through a tiny calendar",
+   "keywords": [
+    "booked"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "By who?!",
+   "shot": "cop leans in",
+   "keywords": [
+    "who?!"
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Brenda rises behind the register holding a pill bottle with a goose on it",
+   "sfx": "amongus"
+  },
+  {
+   "who": "brenda",
+   "line": "He's prescribed, babe.",
+   "shot": "Brenda, flat",
+   "keywords": [
+    "prescribed,"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Brenda?! For what condition?!",
+   "shot": "cop, betrayed",
+   "keywords": [
+    "condition?!"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "Marriage.",
+   "shot": "Brenda close-up, does not blink",
+   "keywords": [
+    "Marriage."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "cop",
+   "line": "How long do you have to take him?!",
+   "shot": "cop grabs the bottle",
+   "keywords": [
+    "long"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "Till death do us part, babe.",
+   "shot": "Brenda pats Gerald on the head",
+   "keywords": [
+    "death"
+   ],
+   "sfx": "core"
+  }
+ ]
+}
