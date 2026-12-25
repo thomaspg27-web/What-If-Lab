@@ -1,0 +1,132 @@
+{
+ "format": "gerald",
+ "topic": "Gerald sues the cop for child support because the cop hatched his eggs by sleeping on the couch",
+ "set": "court",
+ "title": "Goose Sued Me for Child Support 🥚🪿",
+ "title_youtube": "Goose Sued Me for Child Support 🥚🪿",
+ "description": "Goose eggs take about 28 days to hatch. The cop takes longer to notice.\n\nFollow or Gerald leaves his kids with you next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "court"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald",
+  "judge"
+ ],
+ "lines": [
+  {
+   "who": "judge",
+   "line": "Officer, why is a goose suing you for child support?!",
+   "shot": "judge holding the paperwork",
+   "keywords": [
+    "child",
+    "support?!"
+   ],
+   "sfx": "fahh"
+  },
+  {
+   "who": "cop",
+   "line": "He doesn't even have kids!",
+   "shot": "cop jumps up",
+   "keywords": [
+    "kids!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Six eggs, your honor.",
+   "shot": "Gerald straightens his tie",
+   "keywords": [
+    "Six",
+    "eggs,"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Those aren't my fucking eggs!",
+   "shot": "cop slams the table",
+   "keywords": [
+    "eggs!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Then who kept them warm for twenty-eight days?",
+   "shot": "Gerald, lawyer voice",
+   "keywords": [
+    "twenty-eight"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Not me!",
+   "shot": "cop, too fast",
+   "keywords": [
+    "Not"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Check under your couch cushion.",
+   "shot": "Gerald, not looking at him",
+   "keywords": [
+    "couch"
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "cop",
+   "line": "I thought that was a spring!",
+   "shot": "cop holds his lower back",
+   "keywords": [
+    "spring!"
+   ]
+  },
+  {
+   "who": "judge",
+   "line": "Who puts eggs under a police officer?!",
+   "shot": "judge leans over the bench",
+   "keywords": [
+    "Who"
+   ],
+   "sfx": "riser"
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Brenda stands up next to the bench in sunglasses, holding a tiny baby bonnet",
+   "sfx": "amongus"
+  },
+  {
+   "who": "brenda",
+   "line": "You never get up, babe. It was perfect.",
+   "shot": "Brenda, flat",
+   "keywords": [
+    "perfect."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Brenda?! So now I'm raising his kids?!",
+   "shot": "cop, voice cracking",
+   "keywords": [
+    "raising"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Just weekends. That's when I have your wife.",
+   "shot": "Gerald close-up, dead calm",
+   "keywords": [
+    "weekends.",
+    "wife."
+   ],
+   "sfx": "core"
+  }
+ ]
+}

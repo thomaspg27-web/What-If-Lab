@@ -1,0 +1,139 @@
+{
+ "format": "gerald",
+ "topic": "Brenda is awake at 3 a.m. and Gerald blames the Moon's gravity, using a real sleep study",
+ "set": "cop's house at night",
+ "title": "Goose Blames the Moon 🌕🪿",
+ "title_youtube": "Goose Blames the Moon 🌕🪿",
+ "description": "A new study really did link the Moon's gravity to when people fall asleep. It did not mention a goose.\n\nFollow or Gerald keeps your house up next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "moon"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald! Why is my wife wide awake at three in the morning?!",
+   "shot": "cop in pajamas with a flashlight, night",
+   "keywords": [
+    "awake"
+   ],
+   "sfx": "fahh"
+  },
+  {
+   "who": "gerald",
+   "line": "It's the Moon.",
+   "shot": "Gerald by the window, calm",
+   "keywords": [
+    "Moon."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "The fucking Moon?!",
+   "shot": "cop squints at the window",
+   "keywords": [
+    "Moon?!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "New study. People fall asleep later when its gravity acts up.",
+   "shot": "Gerald, lecturing",
+   "keywords": [
+    "gravity"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "How much later?!",
+   "shot": "cop, arms out",
+   "keywords": [
+    "later?!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "About half an hour.",
+   "shot": "Gerald shrugs",
+   "keywords": [
+    "half",
+    "hour."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "She's been up since eleven!",
+   "shot": "cop points at the clock",
+   "keywords": [
+    "eleven!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Strong Moon.",
+   "shot": "Gerald, flat",
+   "keywords": [
+    "Strong"
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "cop",
+   "line": "Then why was my bed squeaking?!",
+   "shot": "cop, slowly getting it",
+   "keywords": [
+    "squeaking?!"
+   ],
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "Tides.",
+   "shot": "Gerald close-up, no blink",
+   "keywords": [
+    "Tides."
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Brenda walks in wearing a bathrobe, hair everywhere",
+   "sfx": "amongus"
+  },
+  {
+   "who": "brenda",
+   "line": "It's science, babe. Go back to the couch.",
+   "shot": "Brenda, flat, sipping water",
+   "keywords": [
+    "science,",
+    "couch."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Brenda?! When do I get my own bed back?!",
+   "shot": "cop hugging his pillow",
+   "keywords": [
+    "bed"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "Once in a blue moon, babe.",
+   "shot": "Brenda close-up, dead calm",
+   "keywords": [
+    "blue",
+    "moon,"
+   ],
+   "sfx": "core"
+  }
+ ]
+}

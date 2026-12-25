@@ -1,0 +1,147 @@
+{
+ "format": "gerald",
+ "topic": "There is a goose-shaped hole in the cop's bedroom wall and Gerald says it's the ozone hole",
+ "set": "cop's bedroom",
+ "title": "Goose Put a Hole in My Bedroom 🕳️🪿",
+ "title_youtube": "Goose Put a Hole in My Bedroom 🕳️🪿",
+ "description": "This year's ozone hole really was one of the biggest in nearly 50 years. The one in the cop's wall is newer.\n\nFollow or Gerald comes through your wall next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "ozone"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald! Why is there a giant hole in my bedroom wall?!",
+   "shot": "cop pointing at the wall",
+   "keywords": [
+    "hole"
+   ],
+   "sfx": "fahh"
+  },
+  {
+   "who": "gerald",
+   "line": "Ozone hole. One of the biggest in nearly fifty years.",
+   "shot": "Gerald, lecturing",
+   "keywords": [
+    "Ozone",
+    "fifty"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "That's over Antarctica!",
+   "shot": "cop, furious",
+   "keywords": [
+    "Antarctica!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "It travels.",
+   "shot": "Gerald shrugs",
+   "keywords": [
+    "travels."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Then why is it shaped like a goose?!",
+   "shot": "cop traces the outline with his finger",
+   "keywords": [
+    "goose?!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Nature's beautiful.",
+   "shot": "Gerald, moved",
+   "keywords": [
+    "beautiful."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "cop",
+   "line": "Where the hell does it go?!",
+   "shot": "cop looks into the hole",
+   "keywords": [
+    "Where"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "My place.",
+   "shot": "Gerald, flat",
+   "keywords": [
+    "My",
+    "place."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "It has a fucking welcome mat!",
+   "shot": "cop looks down",
+   "keywords": [
+    "welcome",
+    "mat!"
+   ],
+   "sfx": "riser"
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Brenda climbs out of the hole in a bathrobe and slippers",
+   "sfx": "amongus"
+  },
+  {
+   "who": "brenda",
+   "line": "Wipe your feet, babe.",
+   "shot": "Brenda, flat",
+   "keywords": [
+    "feet,"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Brenda?! What the hell is this hole for?!",
+   "shot": "cop, voice cracking",
+   "keywords": [
+    "hole"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "Emergency exit.",
+   "shot": "Brenda, bored",
+   "keywords": [
+    "Emergency"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "What emergency?!",
+   "shot": "cop, arms out",
+   "keywords": [
+    "emergency?!"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "You came home early.",
+   "shot": "Brenda close-up, dead calm",
+   "keywords": [
+    "early."
+   ],
+   "sfx": "core"
+  }
+ ]
+}
