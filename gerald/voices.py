@@ -24,7 +24,7 @@ EL = {
     'cop': (['pNInz6obpgDQGcFmaJgB'], 1.1, 1.0, 'am_fenrir'),   # Adam - Dominant, Firm
     'judge': (['pqHfZKP75CvOlQylNhV4', 'FrS6cKLB1wg4WYgPa9GW'], 1.1, 1.25, 'am_onyx'),   # Bill, then Wyatt
 }
-ACTOR_VOICES = {  # new library voice first, the default voice it replaces second
+ACTOR_VOICES = {  # mostly the new library voice first, then the default voice it replaces
     'dry_woman': (['WQP7cQUF5aAS6Axh5yaa', 'FGY2WhTYpPnrIDTdsKH5'], 1.1, 1.05, 'af_kore'),
     'loud_woman': (['g7LVvkPWALzPxOQbF6OE', 'cgSgspJ2msm6clMCkdW9'], 1.15, 1.05, 'af_bella'),
     'warm_woman': (['QtY3JBOUKEB5xzrRfOKc', 'XrExE9yKIg1WjnnlVkGX'], 1.1, 1.05, 'af_nicole'),
@@ -32,7 +32,7 @@ ACTOR_VOICES = {  # new library voice first, the default voice it replaces secon
     'nervous_man': (['ktkP7Nsj67dw2zcplQYt', 'TX3LPaxmHKxFdv7VOQHJ'], 1.15, 1.05, 'am_puck'),
     'bro': (['7QN34D2r3hCNwbOYIeK0', 'bIHbv24MWmeRgasZH58o'], 1.15, 1.05, 'am_liam'),
     'posh_man': (['fnYMz3F5gMEDGMWcH1ex', 'onwK4e9ZLuTAKqWW03F9'], 1.1, 1.05, 'bm_george'),
-    'gruff_man': (['fs2OqxduwXgp9foh2xjK', 'N2lVS1w4EtoT3dr4eOWO'], 1.1, 1.05, 'am_onyx'),
+    'gruff_man': (['N2lVS1w4EtoT3dr4eOWO', '8dEUmyPMdDdK91vboYih'], 1.1, 1.05, 'am_onyx'),
     'average_man': (['l7kNoIfnJKPg7779LI2t', 'cjVigY5qzO86Huf0OWal'], 1.1, 1.05, 'am_eric'),
     'deep_man': (['8dEUmyPMdDdK91vboYih', 'nPczCjzI2devNBz1zQrb'], 1.1, 1.05, 'am_michael'),
     'old_man': (['FrS6cKLB1wg4WYgPa9GW', 'pqHfZKP75CvOlQylNhV4'], 1.0, 1.1, 'am_santa'),
