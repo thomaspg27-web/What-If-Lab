@@ -51,9 +51,10 @@ already owning something of the cop's.
 
 ## Topics
 Everyday situations blown up (the store, a traffic stop, court, a date, a holiday), plus a news or
-science hook from `state/trends-board.md` dropped into Gerald's world ("record heatwave" = Gerald
-buys all the ice). Use a real fact or number as a setup line when it fits, never as a lecture.
-At least one of each day's 3 skits should use something from the trends board.
+science hook from the last few days, found with a quick web search, dropped into Gerald's world
+("record heatwave" = Gerald buys all the ice). Use a real fact or number as a setup line when it fits, never as a lecture.
+At least one of each day's 3 skits should use a current news or science story. Check it against a real
+source. Don't use `state/trends-board.md`: that scan was turned off on 2026-12-23 and the file is out of date.
 
 ## How a skit works (owner's notes)
 1. **Line 1 is already a problem.** Someone is mad, confused or caught. No setup lines, no "so".
