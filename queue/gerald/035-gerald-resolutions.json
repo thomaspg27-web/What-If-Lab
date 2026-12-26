@@ -1,0 +1,129 @@
+{
+ "format": "gerald",
+ "topic": "Gerald is coaching Brenda through her New Year's resolution: lose two hundred and forty pounds, which is exactly what the cop weighs",
+ "set": "cop's living room",
+ "title": "Goose Read My Wife's Resolutions 📝🪿",
+ "title_youtube": "Goose Read My Wife's Resolutions 📝🪿",
+ "description": "New year, new Brenda, same goose.\n\nFollow or Gerald coaches your wife next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "newyear"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald! Why do you have my wife's New Year's resolutions?!",
+   "shot": "cop pointing at a list under Gerald's wing",
+   "keywords": [
+    "resolutions?!"
+   ],
+   "sfx": "fahh"
+  },
+  {
+   "who": "gerald",
+   "line": "I'm her coach.",
+   "shot": "Gerald with a whistle",
+   "keywords": [
+    "coach."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "What's number one?!",
+   "shot": "cop leans in",
+   "keywords": [
+    "one?!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Lose two hundred and forty pounds.",
+   "shot": "Gerald reads it out",
+   "keywords": [
+    "forty",
+    "pounds."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "She doesn't even weigh that much!",
+   "shot": "cop, baffled",
+   "keywords": [
+    "weigh"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Step on the scale, officer.",
+   "shot": "Gerald slides a scale over",
+   "keywords": [
+    "scale,"
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "cop",
+   "line": "Two hundred and... hey! That's me!",
+   "shot": "cop looks down, then up",
+   "keywords": [
+    "me!"
+   ],
+   "sfx": "riser"
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Brenda walks in wearing gym clothes and holding a packed suitcase",
+   "sfx": "amongus"
+  },
+  {
+   "who": "brenda",
+   "line": "New year, new me, babe.",
+   "shot": "Brenda, flat",
+   "keywords": [
+    "new"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Brenda?! Nobody keeps their fucking resolutions!",
+   "shot": "cop, voice cracking",
+   "keywords": [
+    "Nobody"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "She kept last year's.",
+   "shot": "Gerald, smug",
+   "keywords": [
+    "kept"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "What was last year's?!",
+   "shot": "cop, terrified",
+   "keywords": [
+    "last"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "Get closer to nature, babe.",
+   "shot": "Brenda close-up, dead calm, Gerald beside her",
+   "keywords": [
+    "nature,"
+   ],
+   "sfx": "core"
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "format": "gerald",
+ "topic": "Gerald cut the cop out of his own wedding photos and blames a real worm that deletes most of its DNA",
+ "set": "cop's living room",
+ "title": "Goose Cut Me Out of My Wedding Photos ✂️🪿",
+ "title_youtube": "Goose Cut Me Out of My Wedding Photos ✂️🪿",
+ "description": "There's a real worm that deletes about 61% of its own DNA. Gerald took notes.\n\nFollow or Gerald edits your wedding next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "science"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald! Why am I cut out of all my wedding photos?!",
+   "shot": "cop holding a photo with a hole in it",
+   "keywords": [
+    "cut",
+    "out"
+   ],
+   "sfx": "fahh"
+  },
+  {
+   "who": "gerald",
+   "line": "There's a worm that deletes sixty-one percent of its DNA.",
+   "shot": "Gerald, lecturing",
+   "keywords": [
+    "worm",
+    "deletes"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "What's that got to do with my wedding?!",
+   "shot": "cop, furious",
+   "keywords": [
+    "wedding?!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "It dumps the parts it doesn't need.",
+   "shot": "Gerald, calm",
+   "keywords": [
+    "dumps"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "I'm the fucking groom!",
+   "shot": "cop, arms out",
+   "keywords": [
+    "groom!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "The worm made some tough calls.",
+   "shot": "Gerald shrugs",
+   "keywords": [
+    "tough"
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "cop",
+   "line": "Then why is there a goose taped over my face?!",
+   "shot": "cop squints at the photo",
+   "keywords": [
+    "goose"
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Brenda walks in holding scissors and a glue stick",
+   "sfx": "amongus"
+  },
+  {
+   "who": "brenda",
+   "line": "Don't touch, babe. Glue's wet.",
+   "shot": "Brenda, bored",
+   "keywords": [
+    "wet."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Brenda?! He wasn't even at our wedding!",
+   "shot": "cop, voice cracking",
+   "keywords": [
+    "wasn't"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Third row.",
+   "shot": "Gerald, flat",
+   "keywords": [
+    "Third",
+    "row."
+   ],
+   "sfx": "riser"
+  },
+  {
+   "who": "cop",
+   "line": "Prove it!",
+   "shot": "cop, shouting",
+   "keywords": [
+    "Prove"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Look at her face. Who do you think she's smiling at?",
+   "shot": "Gerald close-up, dead calm",
+   "keywords": [
+    "smiling"
+   ],
+   "sfx": "core"
+  }
+ ]
+}

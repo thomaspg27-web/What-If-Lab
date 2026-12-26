@@ -1,0 +1,127 @@
+{
+ "format": "gerald",
+ "topic": "Gerald copies the first ever rocket double catch by catching Brenda's suitcase and then Brenda as they leave the cop",
+ "set": "town",
+ "title": "Goose Is Catching Things From My Window 🚀🪿",
+ "title_youtube": "Goose Is Catching Things From My Window 🚀🪿",
+ "description": "This week a rocket really did get both of its halves caught for the first time. Gerald only needed a suitcase and a wife.\n\nFollow or Gerald stands under your window next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "rocket"
+ ],
+ "cast": [
+  "brenda",
+  "cop",
+  "gerald"
+ ],
+ "lines": [
+  {
+   "who": "cop",
+   "line": "Gerald! Why are you standing under my bedroom window?!",
+   "shot": "cop storms up the driveway",
+   "keywords": [
+    "window?!"
+   ],
+   "sfx": "fahh"
+  },
+  {
+   "who": "gerald",
+   "line": "They just caught both halves of a rocket. First time ever. I'm practicing.",
+   "shot": "Gerald, wings out, looking up",
+   "keywords": [
+    "both",
+    "halves"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Practicing with what?!",
+   "shot": "cop looks up",
+   "keywords": [
+    "what?!"
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 0.7,
+   "shot": "a pink suitcase drops from above, Gerald does not blink",
+   "sfx": "bang"
+  },
+  {
+   "who": "gerald",
+   "line": "First half. Clean catch.",
+   "shot": "Gerald, proud",
+   "keywords": [
+    "Clean"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "That's a fucking suitcase!",
+   "shot": "cop points at it",
+   "keywords": [
+    "suitcase!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Stand back. Second half's heavier.",
+   "shot": "Gerald, wings out again",
+   "keywords": [
+    "Second"
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Brenda drops out of the sky and lands next to Gerald in a bathrobe",
+   "sfx": "amongus"
+  },
+  {
+   "who": "brenda",
+   "line": "We have a landing, babe.",
+   "shot": "Brenda, flat",
+   "keywords": [
+    "landing,"
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "Brenda?! We have a front door!",
+   "shot": "cop, voice cracking",
+   "keywords": [
+    "door!"
+   ]
+  },
+  {
+   "who": "brenda",
+   "line": "You'd ask questions.",
+   "shot": "Brenda, bored",
+   "keywords": [
+    "questions."
+   ]
+  },
+  {
+   "who": "cop",
+   "line": "So what the hell does that make me?!",
+   "shot": "cop, arms out",
+   "keywords": [
+    "me?!"
+   ],
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "The launch pad. You stay here and get burned.",
+   "shot": "Gerald close-up, dead calm",
+   "keywords": [
+    "burned."
+   ],
+   "sfx": "core"
+  }
+ ]
+}
