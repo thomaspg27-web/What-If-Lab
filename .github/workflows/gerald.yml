@@ -52,7 +52,8 @@ jobs:
           args=""
           [ -n "${{ github.event.inputs.skit }}" ] && args="--skit ${{ github.event.inputs.skit }}"
           [ "${{ github.event.inputs.post }}" = "false" ] && args="$args --no-post"
-          [ "${{ github.event_name }}" = "push" ] && args="--skit queue/gerald/020-gerald-supermoon-launch.json --no-post"
+          [ "${{ github.event_name }}" = "push" ] && args="--skit samples/gerald-cast-test.json --no-post"
+          [ "${{ github.event_name }}" = "push" ] && python -m gerald.voices
           python -m gerald.post $args
       - name: Save queue and post log
         if: always() && github.event_name != 'push' && github.event.inputs.post != 'false'

@@ -1,0 +1,164 @@
+{
+ "format": "gerald",
+ "topic": "Gerald recognizes the duck on a fancy restaurant menu",
+ "set": "restaurant",
+ "place": "restaurant",
+ "title": "Goose Read the Menu and Cried 🍽️🪿",
+ "title_youtube": "Goose Read the Menu and Cried 🍽️🪿",
+ "description": "Rest in peace, Kevin.\n\nFollow or Gerald orders you next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "restaurant"
+ ],
+ "actors": {
+  "waiter": {
+   "name": "Pierre, the waiter",
+   "voice": "posh_man",
+   "look": {
+    "skin": "#ecc2a0",
+    "shirt": "#1f2026",
+    "pants": "#1f2026",
+    "hair": "flat",
+    "hcol": "#1c1614",
+    "suit": true,
+    "tie": "#1f2026",
+    "mustache": true
+   }
+  },
+  "chef": {
+   "name": "Chef Marco",
+   "voice": "gruff_man",
+   "look": {
+    "skin": "#cf9468",
+    "shirt": "#f4f4f0",
+    "hair": "bald",
+    "hcol": "#3a2a22",
+    "hat": "chef",
+    "beard": true
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "waiter",
+  "chef"
+ ],
+ "lines": [
+  {
+   "who": "waiter",
+   "line": "Sir, please stop crying on the menu.",
+   "shot": "waiter close-up",
+   "keywords": [
+    "crying"
+   ],
+   "sfx": "fahh",
+   "face": "sus"
+  },
+  {
+   "who": "gerald",
+   "line": "It says duck.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "duck."
+   ]
+  },
+  {
+   "who": "waiter",
+   "line": "Yes, sir. Roasted, with cherries.",
+   "shot": "waiter close-up",
+   "keywords": [
+    "Roasted,"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "That's Kevin.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Kevin."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "waiter",
+   "line": "You knew the duck?!",
+   "shot": "waiter close-up",
+   "keywords": [
+    "knew"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Fifteen years. I was at his fucking wedding.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "fucking",
+    "wedding."
+   ]
+  },
+  {
+   "who": "chef",
+   "line": "Who's crying about my duck?!",
+   "shot": "chef close-up",
+   "keywords": [
+    "duck?!"
+   ],
+   "sfx": "amongus",
+   "face": "angry"
+  },
+  {
+   "who": "waiter",
+   "line": "Chef, he knew the duck.",
+   "shot": "waiter close-up",
+   "keywords": [
+    "knew"
+   ],
+   "face": "sheepish"
+  },
+  {
+   "who": "chef",
+   "line": "Oh my God. Sir, everything's free tonight.",
+   "shot": "chef close-up",
+   "keywords": [
+    "free"
+   ],
+   "face": "sheepish"
+  },
+  {
+   "who": "beat",
+   "seconds": 1.1,
+   "shot": "Gerald looks down at the menu for a long time",
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "I'll have the duck.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "duck."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "waiter",
+   "line": "You said that was Kevin!",
+   "shot": "waiter close-up",
+   "keywords": [
+    "Kevin!"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "gerald",
+   "line": "Kevin owed me money.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "money."
+   ],
+   "sfx": "core"
+  }
+ ]
+}

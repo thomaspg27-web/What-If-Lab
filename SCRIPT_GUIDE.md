@@ -12,8 +12,15 @@ workflow (`gerald/`, 3 a day) renders the next skit in `queue/gerald/` and posts
 TikTok uncut, YouTube bleeped). A skit that only works on a date (a holiday, a news hook) goes in
 `state/gerald.json` "priority" so it posts first; tell the owner what you queued.
 
-**Write for the automatic renderer** (`gerald/render.py`): it reads `set` ("store", "town", "court",
-or any house/room/office = living room), puts the cast on stage and cuts to whoever speaks. It draws
+**Owner, 2026-12-26: "I need a new script and actors in every script and make it funnier. Keep Gerald
+in every one as the main person."** So every skit gets a brand-new story and 1-3 brand-new characters
+next to Gerald. The old Gerald / Brenda / cop love triangle is retired: don't write it any more. The
+skits written that way are parked in `queue/gerald/old/` (never posted from there, don't copy them).
+
+**Write for the automatic renderer** (`gerald/render.py`): set `place` to one of `office`, `restaurant`,
+`plane`, `gym`, `church`, `car` (Gerald driving, first actor beside him, second one on the hood), `house`,
+`store`, `town` (the street) or `court`; `sign` changes the words on the wall in office, restaurant, plane
+and gym (`office` + "sign": "DMV" is a DMV). It puts the cast on stage and cuts to whoever speaks. It draws
 the cast, the golf cart (when the text says "golf cart" in a town skit, with rockets if it mentions
 fireworks), the Moon and night sky ("night"/"moon" in the first shot), and a Christmas living room.
 Any other prop in a `shot` note is not drawn, so the joke must work from the dialogue alone. Use
@@ -33,21 +40,27 @@ See `queue/gerald/` for finished examples.
   quick back-and-forth. Hard cut on every line.
 - Profanity is fine and expected (the YouTube cut gets bleeped automatically, IG/TikTok run uncut).
   Funny and unhinged, never mean to real groups. Cartoon slapstick only: no blood, no gore,
-  no real people, no slurs, nothing sexual beyond the Brenda innuendo.
+  no real people, no slurs, nothing sexual.
 
-## The cast (keep them consistent)
-- **Gerald** (`gerald`): the goose. Deadpan, smug, zero shame, always one step ahead. Talks like a
-  guy who has never once been wrong. Running line: "I'm a fucking goose." (use it in at most 1 of
-  each day's 3 skits, it gets old).
-- **Brenda** (`brenda`): cashier at the store, the cop's wife, very obviously sleeping with Gerald.
-  Calls the cop "babe". Flat, unbothered, always on Gerald's side.
-- **The cop** (`cop`): Brenda's husband. Loud, furious, always the last to know. Owns the golf cart.
-- **The judge** (`judge`): only in court skits. Tired of Gerald.
-- A one-off character is fine once in a while; add `"extra_voices": {"name": "voice description"}`.
+## The cast
+- **Gerald** (`gerald`) is in every skit, is the main character and gets the last word or causes it.
+  Deadpan, smug, zero shame, always one step ahead. Talks like a guy who has never once been wrong.
+  "I'm a fucking goose." is his old catchphrase: once a week at most.
+- **1-3 new actors per skit**, each with a job and a reason to be in the scene (HR lady, waiter, burglar).
+  Never the same job or name twice: check the `actors` in `queue/gerald/` and `queue/gerald/done/`.
+  Give each one a different comic engine: the one losing it, the one who takes Gerald's side, the one who
+  has met Gerald before, the one who is weirdly fine with it. A straight man alone is only half a skit.
+- **The judge** (`judge`) comes with the courtroom. Brenda and the cop only if the owner asks.
+- Bring the second actor in halfway, with `amongus` on their first line: their entrance changes the scene.
 
-Running gags to reuse (not all at once): the cop's golf cart (Gerald keeps stealing it, once with a
-jet engine), Gerald getting carded at the store, Gerald and Brenda, "Brenda?!" from the cop, Gerald
-already owning something of the cop's.
+Each actor goes in `actors`, with a voice and a look:
+- `voice`: `dry_woman`, `loud_woman`, `warm_woman`, `posh_woman`, `nervous_man`, `bro`, `posh_man`,
+  `gruff_man`, `average_man`, `deep_man`, `old_man`, `aussie_man`. Different voices within one skit.
+- `look`: colors `skin`, `shirt`, `pants`, `hcol` (hair); `hair` = `curly`, `flat`, `bun`, `bob`, `long`,
+  `bald`, `cap`, `none`; `hat` = `chef`, `pilot`, `headband`, `flatcap`, `visor`, `veil`, `bandage` (+ `hatcol`);
+  true/false: `suit` (+ `tie` color), `glasses`, `mustache`, `beard`, `mask` (burglar), `badge`; `apron` and `vest` = color.
+  `{"goose": true}` makes an old lady goose (Gerald's mother).
+- `face` on a line sets the expression: `neutral`, `sus`, `angry`, `shock`, `panic`, `happy`, `deadpan`, `sheepish`.
 
 ## Topics
 Everyday situations blown up (the store, a traffic stop, court, a date, a holiday), plus a news or
@@ -60,12 +73,16 @@ At least one of each day's 3 skits should use something from the trends board.
 2. **Gerald answers every question in the worst possible way**, short and calm. Each answer opens
    the next question (the loop chain: there is always a question open, never 3 seconds without one).
 3. **Escalate 3-4 times**, each step bigger or weirder.
-4. **One reveal** that flips the scene (it's Brenda, it's the cop's stuff, Gerald planned it).
+4. **One reveal** that flips the scene (the TV is the burglar's own, the pilot has met Gerald before).
+   Not an affair: that joke is used up.
    A silent `beat` with a riser before it works well.
 5. **Strong ending (owner: endings must hit).** The last line is the hardest punchline of the skit,
    ideally a callback that recontextualises something said earlier. Never end on a reaction,
    an explanation, a "Follow" line or a soft line. Cut right after it.
-6. Read it out loud: if a line could be cut without losing a laugh, cut it.
+6. **Make it funnier than the first draft (owner, 2026-12-26).** Write 3 different last lines and keep the best.
+   Specific beats general ("roasted, with cherries" beats "cooked"). No two answers with the same kind of joke.
+   Something small from the first half must pay off at the end (the sandwich, the dog, the wheat bread).
+7. Read it out loud: if a line could be cut without losing a laugh, cut it.
 
 ## Sound effects (owner, 2026-12-16)
 Put at most one `sfx` on a line: `fahh` = grab attention (line 1), `riser` = build suspense,
@@ -82,9 +99,11 @@ line), `vineboom` = comedic statement, `bang` = a crash. 4-7 per skit.
 ## JSON format
 {"format": "gerald", "topic": "one-line premise", "set": "store|town|court|... (where it happens)",
  "title": "...", "title_youtube": "...", "description": "...", "hashtags": ["goose", "funny", "animation", "comedy", "x"],
- "cast": ["brenda", "cop", "gerald"],
+ "place": "restaurant", "sign": "optional words on the wall",
+ "actors": {"waiter": {"name": "Pierre, the waiter", "voice": "posh_man", "look": {"skin": "#ecc2a0", "shirt": "#1f2026", "hair": "flat", "suit": true}}},
+ "cast": ["gerald", "waiter"],
  "lines": [
-   {"who": "gerald|brenda|cop|judge|<extra>", "line": "exact spoken words",
+   {"who": "gerald|judge|<an actor>", "line": "exact spoken words", "face": "optional, see above",
     "shot": "what we see: framing + action", "sfx": "optional, see above",
     "keywords": ["1-2 exact words from the line to flash red"]},
    {"who": "beat", "seconds": 0.6-1.2, "shot": "silent visual gag", "sfx": "optional"}

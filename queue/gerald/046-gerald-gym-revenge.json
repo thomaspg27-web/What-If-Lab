@@ -1,0 +1,166 @@
+{
+ "format": "gerald",
+ "topic": "Gerald's fitness goal is revenge on the old man who stopped bringing bread",
+ "set": "gym",
+ "place": "gym",
+ "title": "Goose Hired a Personal Trainer 🏋️🪿",
+ "title_youtube": "Goose Hired a Personal Trainer 🏋️🪿",
+ "description": "Whole wheat was fine, Walter. Lettuce was personal.\n\nFollow or Gerald trains for you next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "gym"
+ ],
+ "actors": {
+  "chad": {
+   "name": "Chad, the trainer",
+   "voice": "bro",
+   "look": {
+    "skin": "#d99a6c",
+    "shirt": "#e2574c",
+    "pants": "#22242c",
+    "hair": "flat",
+    "hcol": "#e0b850",
+    "hat": "headband",
+    "hatcol": "#ffffff"
+   }
+  },
+  "walter": {
+   "name": "Walter, 84",
+   "voice": "old_man",
+   "look": {
+    "skin": "#f0c8ac",
+    "shirt": "#a99a7c",
+    "pants": "#6b5b45",
+    "hair": "bald",
+    "hcol": "#e8e8e8",
+    "hat": "flatcap",
+    "hatcol": "#7a6a52",
+    "glasses": true
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "chad",
+  "walter"
+ ],
+ "lines": [
+  {
+   "who": "chad",
+   "line": "Bro, you've been on that treadmill six hours. It's off!",
+   "shot": "chad close-up",
+   "keywords": [
+    "off!"
+   ],
+   "sfx": "fahh",
+   "face": "shock"
+  },
+  {
+   "who": "gerald",
+   "line": "I'm pacing myself.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "pacing"
+   ]
+  },
+  {
+   "who": "chad",
+   "line": "Okay! What's our fitness goal?",
+   "shot": "chad close-up",
+   "keywords": [
+    "goal?"
+   ],
+   "face": "happy"
+  },
+  {
+   "who": "gerald",
+   "line": "Revenge.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Revenge."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "chad",
+   "line": "Love the energy! On who?",
+   "shot": "chad close-up",
+   "keywords": [
+    "who?"
+   ],
+   "face": "happy"
+  },
+  {
+   "who": "gerald",
+   "line": "Walter.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Walter."
+   ]
+  },
+  {
+   "who": "walter",
+   "line": "Hello, Gerald.",
+   "shot": "walter close-up",
+   "keywords": [
+    "Gerald."
+   ],
+   "sfx": "amongus"
+  },
+  {
+   "who": "chad",
+   "line": "Bro, he's eighty-four!",
+   "shot": "chad close-up",
+   "keywords": [
+    "eighty-four!"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "gerald",
+   "line": "Six years, Walter. Every Sunday. Bread.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Bread."
+   ]
+  },
+  {
+   "who": "walter",
+   "line": "Bread's bad for geese! I read an article!",
+   "shot": "walter close-up",
+   "keywords": [
+    "article!"
+   ],
+   "face": "sheepish"
+  },
+  {
+   "who": "gerald",
+   "line": "You brought me fucking lettuce.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "lettuce."
+   ]
+  },
+  {
+   "who": "walter",
+   "line": "I did it for your heart!",
+   "shot": "walter close-up",
+   "keywords": [
+    "heart!"
+   ],
+   "face": "sheepish"
+  },
+  {
+   "who": "gerald",
+   "line": "You broke it, Walter.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "broke"
+   ],
+   "sfx": "core"
+  }
+ ]
+}
