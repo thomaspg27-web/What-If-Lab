@@ -15,7 +15,8 @@ TikTok uncut, YouTube bleeped). A skit that only works on a date (a holiday, a n
 **Owner, 2026-12-26: "I need a new script and actors in every script and make it funnier. Keep Gerald
 in every one as the main person."** So every skit gets a brand-new story and 1-3 brand-new characters
 next to Gerald. The old Gerald / Brenda / cop love triangle is retired: don't write it any more. The
-skits written that way are parked in `queue/gerald/old/` (never posted from there, don't copy them).
+unposted skits written that way have no `actors` block, so the poster skips them. Don't copy them, and
+always give a new skit its `actors`.
 
 **Write for the automatic renderer** (`gerald/render.py`): set `place` to one of `office`, `restaurant`,
 `plane`, `gym`, `church`, `car` (Gerald driving, first actor beside him, second one on the hood), `house`,
