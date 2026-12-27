@@ -1,0 +1,181 @@
+{
+ "format": "gerald",
+ "topic": "A goose with no teeth will not leave the dentist, and he has already treated the next patient",
+ "set": "office",
+ "place": "office",
+ "sign": "DENTIST",
+ "title": "Goose Won't Leave the Dentist 🦷🪿",
+ "title_youtube": "Goose Won't Leave the Dentist 🦷🪿",
+ "description": "He has never had a cavity. Or a license.\n\nFollow or Gerald does your cleaning next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "dentist"
+ ],
+ "actors": {
+  "neil": {
+   "name": "Dr. Neil, the dentist",
+   "voice": "nervous_man",
+   "look": {
+    "skin": "#efc3a4",
+    "shirt": "#7cc4c0",
+    "pants": "#7cc4c0",
+    "hair": "flat",
+    "hcol": "#4a3426",
+    "glasses": true
+   }
+  },
+  "marge": {
+   "name": "Marge, the two o'clock",
+   "voice": "warm_woman",
+   "look": {
+    "skin": "#f0c8ac",
+    "shirt": "#9a6bc0",
+    "pants": "#5c4a6e",
+    "hair": "curly",
+    "hcol": "#dcdcdc"
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "neil",
+  "marge"
+ ],
+ "lines": [
+  {
+   "who": "neil",
+   "line": "Get out of my chair! You're a goose! You don't have teeth!",
+   "shot": "neil close-up",
+   "keywords": [
+    "teeth!"
+   ],
+   "sfx": "fahh",
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "Never had a cavity.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "cavity."
+   ]
+  },
+  {
+   "who": "neil",
+   "line": "Then why are you here?!",
+   "shot": "neil close-up",
+   "keywords": [
+    "why"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "The gas.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "gas."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "neil",
+   "line": "That tank was full this morning!",
+   "shot": "neil close-up",
+   "keywords": [
+    "full"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "gerald",
+   "line": "So was I.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "I."
+   ]
+  },
+  {
+   "who": "neil",
+   "line": "I have a patient at two o'clock!",
+   "shot": "neil close-up",
+   "keywords": [
+    "patient"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Marge? I did her already.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "already."
+   ],
+   "sfx": "riser"
+  },
+  {
+   "who": "neil",
+   "line": "You did what?!",
+   "shot": "neil close-up",
+   "keywords": [
+    "what?!"
+   ],
+   "face": "panic"
+  },
+  {
+   "who": "marge",
+   "line": "Fastest dentist I ever had!",
+   "shot": "marge close-up",
+   "keywords": [
+    "Fastest"
+   ],
+   "sfx": "amongus",
+   "face": "happy"
+  },
+  {
+   "who": "neil",
+   "line": "Marge! You came in for a cleaning! There's one tooth left!",
+   "shot": "neil close-up",
+   "keywords": [
+    "one"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "marge",
+   "line": "Easier to brush!",
+   "shot": "marge close-up",
+   "keywords": [
+    "brush!"
+   ],
+   "sfx": "vineboom",
+   "face": "happy"
+  },
+  {
+   "who": "neil",
+   "line": "Where the fuck are the rest?!",
+   "shot": "neil close-up",
+   "keywords": [
+    "rest?!"
+   ],
+   "face": "panic"
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Gerald stares at the dentist without blinking",
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "Tell me again I don't have teeth.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "teeth."
+   ],
+   "sfx": "core",
+   "face": "deadpan"
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "format": "gerald",
+ "topic": "Gerald files an insurance claim in Ohio for an earthquake in Alaska, and his dead roommate walks in",
+ "set": "house",
+ "place": "house",
+ "title": "Goose Files an Insurance Claim 📋🪿",
+ "title_youtube": "Goose Files an Insurance Claim 📋🪿",
+ "description": "Big earthquakes really can set off others thousands of miles away. They do not swing a golf club.\n\nFollow or Gerald insures you next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "earthquake"
+ ],
+ "actors": {
+  "paula": {
+   "name": "Paula, the insurance adjuster",
+   "voice": "dry_woman",
+   "look": {
+    "skin": "#c98f68",
+    "shirt": "#5a6b52",
+    "pants": "#3a4236",
+    "hair": "long",
+    "hcol": "#2a1d1a",
+    "suit": true,
+    "tie": "#5a6b52"
+   }
+  },
+  "dennis": {
+   "name": "Dennis, the roommate",
+   "voice": "bro",
+   "look": {
+    "skin": "#eebd9b",
+    "shirt": "#f2b93b",
+    "pants": "#6f7f94",
+    "hair": "curly",
+    "hcol": "#a5522a",
+    "beard": true
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "paula",
+  "dennis"
+ ],
+ "lines": [
+  {
+   "who": "paula",
+   "line": "An earthquake in Alaska broke your fridge? You live in Ohio!",
+   "shot": "paula close-up",
+   "keywords": [
+    "Ohio!"
+   ],
+   "sfx": "fahh",
+   "face": "sus"
+  },
+  {
+   "who": "gerald",
+   "line": "One quake can trigger another thousands of miles away. Science.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Science."
+   ]
+  },
+  {
+   "who": "paula",
+   "line": "There's a golf club in it.",
+   "shot": "paula close-up",
+   "keywords": [
+    "golf"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Aftershock.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Aftershock."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "paula",
+   "line": "You also claimed a boat.",
+   "shot": "paula close-up",
+   "keywords": [
+    "boat."
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Sank.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Sank."
+   ]
+  },
+  {
+   "who": "paula",
+   "line": "In your driveway?!",
+   "shot": "paula close-up",
+   "keywords": [
+    "driveway?!"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "gerald",
+   "line": "Tragic. We lost Dennis.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Dennis."
+   ]
+  },
+  {
+   "who": "paula",
+   "line": "Your roommate. Yes. That's half a million dollars.",
+   "shot": "paula close-up",
+   "keywords": [
+    "million"
+   ]
+  },
+  {
+   "who": "dennis",
+   "line": "Gerald, what the fuck happened to the fridge?",
+   "shot": "dennis close-up",
+   "keywords": [
+    "fridge?"
+   ],
+   "sfx": "amongus",
+   "face": "shock"
+  },
+  {
+   "who": "paula",
+   "line": "Dennis?! You're dead!",
+   "shot": "paula close-up",
+   "keywords": [
+    "dead!"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "dennis",
+   "line": "Again?!",
+   "shot": "dennis close-up",
+   "keywords": [
+    "Again?!"
+   ],
+   "sfx": "vineboom",
+   "face": "panic"
+  },
+  {
+   "who": "paula",
+   "line": "Claim denied, sir. He's standing right there!",
+   "shot": "paula close-up",
+   "keywords": [
+    "denied,"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "beat",
+   "seconds": 1.0,
+   "shot": "Gerald slowly turns to look at Dennis",
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "Give it a minute. Aftershocks.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Aftershocks."
+   ],
+   "sfx": "core",
+   "face": "deadpan"
+  }
+ ]
+}
