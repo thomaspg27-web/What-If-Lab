@@ -1,0 +1,171 @@
+{
+ "format": "gerald",
+ "topic": "A scientist puts a GPS backpack on Gerald to study what geese eat, and it tracks him to a bank",
+ "set": "office",
+ "place": "office",
+ "sign": "GOOSE LAB",
+ "title": "Goose Wore a GPS Backpack 🎒🪿",
+ "title_youtube": "Goose Wore a GPS Backpack 🎒🪿",
+ "description": "Scientists really do put GPS backpacks on geese to learn what they eat. This one went to the bank.\n\nFollow or Gerald borrows your backpack next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "science"
+ ],
+ "actors": {
+  "fern": {
+   "name": "Dr. Fern, the goose scientist",
+   "voice": "posh_woman",
+   "look": {
+    "skin": "#e6b894",
+    "shirt": "#f4f6f5",
+    "pants": "#4a5568",
+    "hair": "bun",
+    "hcol": "#8a4a2b",
+    "glasses": true
+   }
+  },
+  "ray": {
+   "name": "Ray, bank security",
+   "voice": "gruff_man",
+   "look": {
+    "skin": "#8d5a3b",
+    "shirt": "#2f3f5c",
+    "pants": "#1f2838",
+    "hair": "cap",
+    "hcol": "#1f2838",
+    "mustache": true,
+    "badge": true
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "fern",
+  "ray"
+ ],
+ "lines": [
+  {
+   "who": "fern",
+   "line": "Gerald! Your GPS backpack says you spent nine hours at a casino!",
+   "shot": "fern close-up",
+   "keywords": [
+    "casino!"
+   ],
+   "sfx": "fahh",
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "Migration.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Migration."
+   ]
+  },
+  {
+   "who": "fern",
+   "line": "You're supposed to be eating grass! For science!",
+   "shot": "fern close-up",
+   "keywords": [
+    "grass!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "The buffet had parsley.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "parsley."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "fern",
+   "line": "Then you went to a bank! At three in the morning!",
+   "shot": "fern close-up",
+   "keywords": [
+    "bank!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "I was nesting.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "nesting."
+   ]
+  },
+  {
+   "who": "fern",
+   "line": "In the vault?!",
+   "shot": "fern close-up",
+   "keywords": [
+    "vault?!"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "gerald",
+   "line": "It's quiet.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "quiet."
+   ]
+  },
+  {
+   "who": "ray",
+   "line": "Somebody robbed my bank! Whose backpack is this?!",
+   "shot": "ray close-up",
+   "keywords": [
+    "backpack"
+   ],
+   "sfx": "amongus",
+   "face": "angry"
+  },
+  {
+   "who": "fern",
+   "line": "Mine! It's got my fucking name on it!",
+   "shot": "fern close-up",
+   "keywords": [
+    "name"
+   ]
+  },
+  {
+   "who": "ray",
+   "line": "It's full of cash, ma'am.",
+   "shot": "ray close-up",
+   "keywords": [
+    "cash,"
+   ],
+   "face": "sus"
+  },
+  {
+   "who": "fern",
+   "line": "Gerald! Tell him who was wearing it!",
+   "shot": "fern close-up",
+   "keywords": [
+    "wearing"
+   ],
+   "face": "panic"
+  },
+  {
+   "who": "beat",
+   "seconds": 1.1,
+   "shot": "everyone slowly turns to look at Gerald",
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "Honk.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Honk."
+   ],
+   "sfx": "core",
+   "face": "neutral"
+  }
+ ]
+}
