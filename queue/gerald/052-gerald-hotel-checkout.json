@@ -1,0 +1,181 @@
+{
+ "format": "gerald",
+ "topic": "Gerald checked into a hotel for one night in 2019 and has been renting out a floor that was not there before",
+ "set": "office",
+ "place": "office",
+ "sign": "HOTEL",
+ "title": "Goose Won't Check Out of the Hotel 🛎️🪿",
+ "title_youtube": "Goose Won't Check Out of the Hotel 🛎️🪿",
+ "description": "He asked for a late checkout. Seven years ago.\n\nFollow or Gerald rents out your room next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "hotel"
+ ],
+ "actors": {
+  "priya": {
+   "name": "Priya, the hotel receptionist",
+   "voice": "dry_woman",
+   "look": {
+    "skin": "#a9714b",
+    "shirt": "#1f6b5c",
+    "pants": "#173f38",
+    "hair": "bob",
+    "hcol": "#1c1518",
+    "suit": true,
+    "tie": "#e6c56a"
+   }
+  },
+  "doug": {
+   "name": "Doug, from the third floor",
+   "voice": "aussie_man",
+   "look": {
+    "skin": "#eab48f",
+    "shirt": "#f7f3ea",
+    "pants": "#d9cfbb",
+    "hair": "curly",
+    "hcol": "#c98a3d"
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "priya",
+  "doug"
+ ],
+ "lines": [
+  {
+   "who": "priya",
+   "line": "Sir, you checked in for one night! In 2019!",
+   "shot": "priya close-up",
+   "keywords": [
+    "2019!"
+   ],
+   "sfx": "fahh",
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "I asked for a late checkout.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "late"
+   ]
+  },
+  {
+   "who": "priya",
+   "line": "You emptied the minibar!",
+   "shot": "priya close-up",
+   "keywords": [
+    "minibar!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "I refilled it.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "refilled"
+   ]
+  },
+  {
+   "who": "priya",
+   "line": "With what?!",
+   "shot": "priya close-up",
+   "keywords": [
+    "what?!"
+   ],
+   "face": "sus"
+  },
+  {
+   "who": "gerald",
+   "line": "Pond.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Pond."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "priya",
+   "line": "That's it! I need your room back!",
+   "shot": "priya close-up",
+   "keywords": [
+    "room"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Can't. I rented it to Doug.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Doug."
+   ],
+   "sfx": "riser"
+  },
+  {
+   "who": "doug",
+   "line": "Morning! Love the third floor!",
+   "shot": "doug close-up",
+   "keywords": [
+    "third"
+   ],
+   "sfx": "amongus",
+   "face": "happy"
+  },
+  {
+   "who": "priya",
+   "line": "We only have two fucking floors!",
+   "shot": "priya close-up",
+   "keywords": [
+    "two"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "gerald",
+   "line": "Had.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Had."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "doug",
+   "line": "Forty rooms, all full! Best landlord ever!",
+   "shot": "doug close-up",
+   "keywords": [
+    "Forty"
+   ],
+   "face": "happy"
+  },
+  {
+   "who": "priya",
+   "line": "If they're all full, where do you sleep?!",
+   "shot": "priya close-up",
+   "keywords": [
+    "sleep?!"
+   ],
+   "face": "panic"
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Gerald looks at Priya like it is obvious",
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "The minibar. It has a pond.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "pond."
+   ],
+   "sfx": "core",
+   "face": "deadpan"
+  }
+ ]
+}

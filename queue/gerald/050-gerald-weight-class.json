@@ -1,0 +1,175 @@
+{
+ "format": "gerald",
+ "topic": "Birds are shrinking, but Gerald gained eleven pounds overnight, and his weight loss class lost it",
+ "set": "gym",
+ "place": "gym",
+ "sign": "WEIGHT CLUB",
+ "title": "Goose Gained 11 Pounds Overnight ⚖️🪿",
+ "title_youtube": "Goose Gained 11 Pounds Overnight ⚖️🪿",
+ "description": "Scientists weighed 70,000 birds collected over 40 years: they got 2.6 percent lighter. Gerald was not in the study.\n\nFollow or Gerald packs your lunch next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "science"
+ ],
+ "actors": {
+  "brandi": {
+   "name": "Brandi, the weight loss coach",
+   "voice": "loud_woman",
+   "look": {
+    "skin": "#d9a07a",
+    "shirt": "#e2557a",
+    "pants": "#2f3440",
+    "hair": "long",
+    "hcol": "#d9b25c",
+    "hat": "headband",
+    "hatcol": "#7fe0c8"
+   }
+  },
+  "hank": {
+   "name": "Hank, from the weight loss class",
+   "voice": "average_man",
+   "look": {
+    "skin": "#f0c3a0",
+    "shirt": "#6fa86a",
+    "pants": "#8a8f99",
+    "hair": "bald",
+    "hcol": "#7a5a3c",
+    "mustache": true
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "brandi",
+  "hank"
+ ],
+ "lines": [
+  {
+   "who": "brandi",
+   "line": "Gerald! You gained eleven pounds since Monday! It's Tuesday!",
+   "shot": "brandi close-up",
+   "keywords": [
+    "eleven"
+   ],
+   "sfx": "fahh",
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "Birds are shrinking. Two point six percent. I'm covering for everybody.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "everybody."
+   ]
+  },
+  {
+   "who": "brandi",
+   "line": "You signed a pledge! No bread!",
+   "shot": "brandi close-up",
+   "keywords": [
+    "pledge!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "I ate the pledge.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "ate"
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "hank",
+   "line": "Coach! My pants fell off at church!",
+   "shot": "hank close-up",
+   "keywords": [
+    "pants"
+   ],
+   "sfx": "amongus",
+   "face": "happy"
+  },
+  {
+   "who": "brandi",
+   "line": "Hank! What's your secret?!",
+   "shot": "brandi close-up",
+   "keywords": [
+    "secret?!"
+   ],
+   "face": "happy"
+  },
+  {
+   "who": "hank",
+   "line": "I open my lunch box, and there's a goose in it.",
+   "shot": "hank close-up",
+   "keywords": [
+    "goose"
+   ]
+  },
+  {
+   "who": "brandi",
+   "line": "He's eating your lunch?!",
+   "shot": "brandi close-up",
+   "keywords": [
+    "lunch?!"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "hank",
+   "line": "And breakfast. He has a key.",
+   "shot": "hank close-up",
+   "keywords": [
+    "key."
+   ],
+   "sfx": "vineboom",
+   "face": "happy"
+  },
+  {
+   "who": "brandi",
+   "line": "I went to school for this! Six fucking years!",
+   "shot": "brandi close-up",
+   "keywords": [
+    "Six"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "hank",
+   "line": "The whole class is doing it!",
+   "shot": "hank close-up",
+   "keywords": [
+    "class"
+   ],
+   "face": "happy"
+  },
+  {
+   "who": "brandi",
+   "line": "How much did they all lose?!",
+   "shot": "brandi close-up",
+   "keywords": [
+    "lose?!"
+   ],
+   "face": "panic"
+  },
+  {
+   "who": "beat",
+   "seconds": 1.0,
+   "shot": "Brandi slowly turns to look at Gerald",
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "Eleven pounds.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Eleven"
+   ],
+   "sfx": "core",
+   "face": "deadpan"
+  }
+ ]
+}

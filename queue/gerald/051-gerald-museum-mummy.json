@@ -1,0 +1,175 @@
+{
+ "format": "gerald",
+ "topic": "Gerald sold a museum a mummy online, and it is snoring",
+ "set": "office",
+ "place": "office",
+ "sign": "MUSEUM",
+ "title": "Goose Sold a Museum a Mummy 🏺🪿",
+ "title_youtube": "Goose Sold a Museum a Mummy 🏺🪿",
+ "description": "People really do sell mummies online, and scientists say the remains can carry toxic chemicals and fungus. This one carries a phone bill.\n\nFollow or Gerald wraps you next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "history"
+ ],
+ "actors": {
+  "winston": {
+   "name": "Winston, the museum director",
+   "voice": "posh_man",
+   "look": {
+    "skin": "#f1c9ad",
+    "shirt": "#5b2f4a",
+    "pants": "#3a2233",
+    "hair": "flat",
+    "hcol": "#b9b9bd",
+    "suit": true,
+    "tie": "#d8b04a",
+    "glasses": true
+   }
+  },
+  "gary": {
+   "name": "Gary, the mummy",
+   "voice": "gruff_man",
+   "look": {
+    "skin": "#dba583",
+    "shirt": "#efe8d6",
+    "pants": "#efe8d6",
+    "hair": "none",
+    "hcol": "#6b4a32",
+    "hat": "bandage",
+    "beard": true
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "winston",
+  "gary"
+ ],
+ "lines": [
+  {
+   "who": "winston",
+   "line": "Gerald! The mummy you sold my museum is wearing a wristwatch!",
+   "shot": "winston close-up",
+   "keywords": [
+    "wristwatch!"
+   ],
+   "sfx": "fahh",
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "He was a busy man.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "busy"
+   ]
+  },
+  {
+   "who": "winston",
+   "line": "It's digital!",
+   "shot": "winston close-up",
+   "keywords": [
+    "digital!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Way ahead of his time.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "ahead"
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "winston",
+   "line": "You said he was three thousand years old!",
+   "shot": "winston close-up",
+   "keywords": [
+    "three"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "I said he looked it.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "looked"
+   ]
+  },
+  {
+   "who": "winston",
+   "line": "He's wrapped in toilet paper!",
+   "shot": "winston close-up",
+   "keywords": [
+    "toilet"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "Two-ply. Royalty.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Royalty."
+   ]
+  },
+  {
+   "who": "winston",
+   "line": "Then why is he snoring?!",
+   "shot": "winston close-up",
+   "keywords": [
+    "snoring?!"
+   ],
+   "face": "panic"
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Winston and Gerald listen to the snoring",
+   "sfx": "riser"
+  },
+  {
+   "who": "gary",
+   "line": "Best fucking spa I've ever been to.",
+   "shot": "gary close-up",
+   "keywords": [
+    "spa"
+   ],
+   "sfx": "amongus",
+   "face": "happy"
+  },
+  {
+   "who": "winston",
+   "line": "Spa?! Sir, you've been in a glass case for nine days!",
+   "shot": "winston close-up",
+   "keywords": [
+    "nine"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "gary",
+   "line": "Nine days?! I paid for an hour! I've got work!",
+   "shot": "gary close-up",
+   "keywords": [
+    "work!"
+   ],
+   "sfx": "whoosh",
+   "face": "panic"
+  },
+  {
+   "who": "gerald",
+   "line": "Told you. Busy man.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Busy"
+   ],
+   "sfx": "core",
+   "face": "deadpan"
+  }
+ ]
+}
