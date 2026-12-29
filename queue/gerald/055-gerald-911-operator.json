@@ -1,0 +1,185 @@
+{
+ "format": "gerald",
+ "topic": "Gerald answers 911 calls, puts a house fire on hold, and it turns out to be his boss's street",
+ "set": "office",
+ "place": "office",
+ "sign": "911",
+ "title": "Goose Puts a House Fire on Hold 🚒🪿",
+ "title_youtube": "Goose Puts a House Fire on Hold 🚒🪿",
+ "description": "Your call is important to him. Not very, though.\n\nFollow or Gerald answers your call next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "work"
+ ],
+ "actors": {
+  "joyce": {
+   "name": "Joyce, the 911 supervisor",
+   "voice": "loud_woman",
+   "look": {
+    "skin": "#7a4a30",
+    "shirt": "#3f6ea8",
+    "pants": "#25344d",
+    "hair": "curly",
+    "hcol": "#1d1412",
+    "glasses": true
+   }
+  },
+  "mike": {
+   "name": "Big Mike, the firefighter",
+   "voice": "gruff_man",
+   "look": {
+    "skin": "#e6a983",
+    "shirt": "#c8a23a",
+    "pants": "#6b5520",
+    "hair": "flat",
+    "hcol": "#5a3420",
+    "beard": true,
+    "vest": "#d8542b",
+    "badge": true
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "joyce",
+  "mike"
+ ],
+ "lines": [
+  {
+   "who": "joyce",
+   "line": "Gerald! You can't put a fire on hold!",
+   "shot": "joyce close-up",
+   "keywords": [
+    "hold!"
+   ],
+   "sfx": "fahh",
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "It was a small fire.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "small"
+   ]
+  },
+  {
+   "who": "joyce",
+   "line": "That was two hours ago!",
+   "shot": "joyce close-up",
+   "keywords": [
+    "two"
+   ],
+   "face": "panic"
+  },
+  {
+   "who": "gerald",
+   "line": "So it's had time to calm down.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "calm"
+   ]
+  },
+  {
+   "who": "joyce",
+   "line": "This is 911! What do you say when you pick up?!",
+   "shot": "joyce close-up",
+   "keywords": [
+    "911!"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "What did you do?",
+   "shot": "gerald close-up",
+   "keywords": [
+    "you"
+   ],
+   "sfx": "vineboom",
+   "face": "deadpan"
+  },
+  {
+   "who": "joyce",
+   "line": "No! You say, what's your emergency!",
+   "shot": "joyce close-up",
+   "keywords": [
+    "emergency!"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "Sounds needy.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "needy."
+   ]
+  },
+  {
+   "who": "mike",
+   "line": "Who told a guy to blow on a house fire?!",
+   "shot": "mike close-up",
+   "keywords": [
+    "blow"
+   ],
+   "sfx": "amongus",
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "Works on birthdays.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "birthdays."
+   ]
+  },
+  {
+   "who": "mike",
+   "line": "It took out half of fucking Maple Street!",
+   "shot": "mike close-up",
+   "keywords": [
+    "Maple"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "joyce",
+   "line": "Maple Street?! I live on Maple Street!",
+   "shot": "joyce close-up",
+   "keywords": [
+    "live"
+   ],
+   "sfx": "whoosh",
+   "face": "shock"
+  },
+  {
+   "who": "mike",
+   "line": "Not anymore, ma'am.",
+   "shot": "mike close-up",
+   "keywords": [
+    "anymore,"
+   ],
+   "face": "sheepish"
+  },
+  {
+   "who": "beat",
+   "seconds": 1.0,
+   "shot": "Gerald slowly turns to Joyce",
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "Joyce. What's your emergency?",
+   "shot": "gerald close-up",
+   "keywords": [
+    "emergency?"
+   ],
+   "sfx": "core",
+   "face": "deadpan"
+  }
+ ]
+}

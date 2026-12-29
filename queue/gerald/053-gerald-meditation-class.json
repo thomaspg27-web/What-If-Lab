@@ -1,0 +1,183 @@
+{
+ "format": "gerald",
+ "topic": "Meditation helps you notice your mistakes, and Gerald's is that he left a witness while robbing the class",
+ "set": "office",
+ "place": "gym",
+ "sign": "MEDITATION",
+ "title": "Goose Ruins a Meditation Class 🧘🪿",
+ "title_youtube": "Goose Ruins a Meditation Class 🧘🪿",
+ "description": "Clear your mind. He'll clear the rest.\n\nFollow or Gerald leads your breathing next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "meditation"
+ ],
+ "actors": {
+  "sage": {
+   "name": "Sage, the meditation teacher",
+   "voice": "warm_woman",
+   "look": {
+    "skin": "#e8b795",
+    "shirt": "#8fae8b",
+    "pants": "#5d7a5a",
+    "hair": "long",
+    "hcol": "#a5552f",
+    "hat": "headband",
+    "hatcol": "#f0d9a8"
+   }
+  },
+  "carl": {
+   "name": "Carl, from the back row",
+   "voice": "nervous_man",
+   "look": {
+    "skin": "#f0c4a4",
+    "shirt": "#d98b3a",
+    "pants": "#4a4f5c",
+    "hair": "bald",
+    "glasses": true
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "sage",
+  "carl"
+ ],
+ "lines": [
+  {
+   "who": "sage",
+   "line": "Gerald! Why are your eyes open?!",
+   "shot": "sage close-up",
+   "keywords": [
+    "open?!"
+   ],
+   "sfx": "fahh",
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "Somebody's gotta watch the bags.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "bags."
+   ]
+  },
+  {
+   "who": "sage",
+   "line": "Meditation can help your brain notice its mistakes! Try it!",
+   "shot": "sage close-up",
+   "keywords": [
+    "mistakes!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Okay. Found one.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "one."
+   ]
+  },
+  {
+   "who": "sage",
+   "line": "Beautiful! What is it?",
+   "shot": "sage close-up",
+   "keywords": [
+    "Beautiful!"
+   ],
+   "face": "happy"
+  },
+  {
+   "who": "gerald",
+   "line": "I left a witness.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "witness."
+   ],
+   "sfx": "vineboom",
+   "face": "deadpan"
+  },
+  {
+   "who": "sage",
+   "line": "A witness to what?!",
+   "shot": "sage close-up",
+   "keywords": [
+    "what?!"
+   ],
+   "face": "sus"
+  },
+  {
+   "who": "carl",
+   "line": "Ma'am? Every time I close my eyes, I own less.",
+   "shot": "carl close-up",
+   "keywords": [
+    "less."
+   ],
+   "sfx": "amongus",
+   "face": "panic"
+  },
+  {
+   "who": "sage",
+   "line": "Carl! Where's your wallet?!",
+   "shot": "sage close-up",
+   "keywords": [
+    "wallet?!"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "carl",
+   "line": "Where's my fucking car?!",
+   "shot": "carl close-up",
+   "keywords": [
+    "car?!"
+   ],
+   "face": "panic"
+  },
+  {
+   "who": "sage",
+   "line": "Gerald! Are you robbing my class?!",
+   "shot": "sage close-up",
+   "keywords": [
+    "robbing"
+   ],
+   "sfx": "whoosh",
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "You told them to let go of everything.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "everything."
+   ]
+  },
+  {
+   "who": "sage",
+   "line": "That's it! I'm calling the police!",
+   "shot": "sage close-up",
+   "keywords": [
+    "police!"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Sage reaches for her pocket, Gerald does not blink",
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "On what phone?",
+   "shot": "gerald close-up",
+   "keywords": [
+    "phone?"
+   ],
+   "sfx": "core",
+   "face": "deadpan"
+  }
+ ]
+}

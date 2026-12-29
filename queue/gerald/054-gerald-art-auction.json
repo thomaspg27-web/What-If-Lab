@@ -1,0 +1,188 @@
+{
+ "format": "gerald",
+ "topic": "Gerald sneezes his way into nine paintings at an auction and pays with something he left on the wall",
+ "set": "office",
+ "place": "office",
+ "sign": "AUCTION",
+ "title": "Goose Bids $11 Million by Accident 🎨🪿",
+ "title_youtube": "Goose Bids $11 Million by Accident 🎨🪿",
+ "description": "He has allergies. Now he has nine paintings.\n\nFollow or Gerald redecorates your wall next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "art"
+ ],
+ "actors": {
+  "beatrice": {
+   "name": "Beatrice, the auctioneer",
+   "voice": "posh_woman",
+   "look": {
+    "skin": "#f0cdb4",
+    "shirt": "#5b2346",
+    "pants": "#33152a",
+    "hair": "bun",
+    "hcol": "#c9c3bd",
+    "suit": true,
+    "tie": "#e6c56a",
+    "glasses": true
+   }
+  },
+  "reginald": {
+   "name": "Reginald, the art collector",
+   "voice": "deep_man",
+   "look": {
+    "skin": "#8a5a3c",
+    "shirt": "#20304f",
+    "pants": "#182238",
+    "hair": "flat",
+    "hcol": "#1a1513",
+    "suit": true,
+    "tie": "#c0392b",
+    "mustache": true
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "beatrice",
+  "reginald"
+ ],
+ "lines": [
+  {
+   "who": "beatrice",
+   "line": "Sir! You just bid eleven million dollars!",
+   "shot": "beatrice close-up",
+   "keywords": [
+    "million"
+   ],
+   "sfx": "fahh",
+   "face": "shock"
+  },
+  {
+   "who": "gerald",
+   "line": "I sneezed.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "sneezed."
+   ]
+  },
+  {
+   "who": "beatrice",
+   "line": "Nine times! You own nine paintings!",
+   "shot": "beatrice close-up",
+   "keywords": [
+    "Nine"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "It's dusty in here.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "dusty"
+   ]
+  },
+  {
+   "who": "beatrice",
+   "line": "And how are you paying for them?!",
+   "shot": "beatrice close-up",
+   "keywords": [
+    "paying"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "I'll sell one of mine.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "mine."
+   ]
+  },
+  {
+   "who": "beatrice",
+   "line": "You paint?!",
+   "shot": "beatrice close-up",
+   "keywords": [
+    "paint?!"
+   ],
+   "face": "sus"
+  },
+  {
+   "who": "gerald",
+   "line": "After lunch, usually.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "lunch,"
+   ],
+   "sfx": "vineboom",
+   "face": "deadpan"
+  },
+  {
+   "who": "reginald",
+   "line": "Who made the brown one on the wall?! It's magnificent!",
+   "shot": "reginald close-up",
+   "keywords": [
+    "brown"
+   ],
+   "sfx": "amongus",
+   "face": "happy"
+  },
+  {
+   "who": "beatrice",
+   "line": "That's not a painting! That's goose shit!",
+   "shot": "beatrice close-up",
+   "keywords": [
+    "goose"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "reginald",
+   "line": "So honest! Twelve million!",
+   "shot": "reginald close-up",
+   "keywords": [
+    "honest!"
+   ],
+   "face": "happy"
+  },
+  {
+   "who": "beatrice",
+   "line": "It's still wet!",
+   "shot": "beatrice close-up",
+   "keywords": [
+    "wet!"
+   ],
+   "face": "panic"
+  },
+  {
+   "who": "reginald",
+   "line": "Fifteen!",
+   "shot": "reginald close-up",
+   "keywords": [
+    "Fifteen!"
+   ],
+   "sfx": "whoosh",
+   "face": "happy"
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Everyone slowly turns to Gerald",
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "Get me some bread. And a bigger wall.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "bigger"
+   ],
+   "sfx": "core",
+   "face": "deadpan"
+  }
+ ]
+}
