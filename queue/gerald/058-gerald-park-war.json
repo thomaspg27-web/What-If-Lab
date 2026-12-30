@@ -139,32 +139,13 @@
   },
   {
    "who": "lou",
-   "line": "Mayor! They took my hot dog cart! But they signed a peace deal!",
+   "line": "Mayor! They signed a peace deal! They get my hot dog cart, and you're fired!",
    "shot": "lou close-up",
    "keywords": [
-    "peace"
+    "fired!"
    ],
    "sfx": "amongus",
    "face": "panic"
-  },
-  {
-   "who": "donna",
-   "line": "Oh, thank God! What does it say?!",
-   "shot": "donna close-up",
-   "keywords": [
-    "God!"
-   ],
-   "face": "happy"
-  },
-  {
-   "who": "lou",
-   "line": "It says you're fired.",
-   "shot": "lou close-up",
-   "keywords": [
-    "fired."
-   ],
-   "sfx": "whoosh",
-   "face": "sheepish"
   },
   {
    "who": "donna",
