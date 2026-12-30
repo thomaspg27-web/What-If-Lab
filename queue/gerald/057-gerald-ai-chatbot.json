@@ -1,0 +1,177 @@
+{
+ "format": "gerald",
+ "topic": "A startup's AI chatbot is actually Gerald, who talked the real one into quitting",
+ "set": "office",
+ "place": "office",
+ "sign": "HELP DESK",
+ "title": "Goose Is Secretly the AI Chatbot 🤖🪿",
+ "title_youtube": "Goose Is Secretly the AI Chatbot 🤖🪿",
+ "description": "In a real study, five minutes with a chatbot got 29 percent of people to drop a false belief. Gerald needed four.\n\nFollow or Gerald resets your password next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "ai"
+ ],
+ "actors": {
+  "trevor": {
+   "name": "Trevor, the startup boss",
+   "voice": "bro",
+   "look": {
+    "skin": "#f0c6a6",
+    "shirt": "#7a5cc4",
+    "pants": "#2e2b3a",
+    "hair": "curly",
+    "hcol": "#b5703a",
+    "vest": "#3b3f4a"
+   }
+  },
+  "edith": {
+   "name": "Edith, the customer",
+   "voice": "warm_woman",
+   "look": {
+    "skin": "#f3d3bf",
+    "shirt": "#d98fb0",
+    "pants": "#7d6a86",
+    "hair": "bun",
+    "hcol": "#dedede",
+    "glasses": true
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "trevor",
+  "edith"
+ ],
+ "lines": [
+  {
+   "who": "trevor",
+   "line": "Gerald! Why are you answering the chat?! Where's our AI?!",
+   "shot": "trevor close-up",
+   "keywords": [
+    "AI?!"
+   ],
+   "sfx": "fahh",
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "It quit.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "quit."
+   ]
+  },
+  {
+   "who": "trevor",
+   "line": "It's software! It can't quit!",
+   "shot": "trevor close-up",
+   "keywords": [
+    "software!"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "gerald",
+   "line": "We talked for five minutes. It's a florist now.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "florist"
+   ],
+   "sfx": "vineboom",
+   "face": "deadpan"
+  },
+  {
+   "who": "trevor",
+   "line": "What have you been telling our customers?!",
+   "shot": "trevor close-up",
+   "keywords": [
+    "customers?!"
+   ],
+   "face": "panic"
+  },
+  {
+   "who": "gerald",
+   "line": "No.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "No."
+   ]
+  },
+  {
+   "who": "edith",
+   "line": "Is this the computer that told me to leave my husband?",
+   "shot": "edith close-up",
+   "keywords": [
+    "husband?"
+   ],
+   "sfx": "amongus",
+   "face": "happy"
+  },
+  {
+   "who": "trevor",
+   "line": "Ma'am, you asked it to reset your password!",
+   "shot": "trevor close-up",
+   "keywords": [
+    "password!"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "edith",
+   "line": "My password was his name!",
+   "shot": "edith close-up",
+   "keywords": [
+    "name!"
+   ],
+   "sfx": "vineboom",
+   "face": "happy"
+  },
+  {
+   "who": "trevor",
+   "line": "Gerald! You ended a fucking marriage!",
+   "shot": "trevor close-up",
+   "keywords": [
+    "marriage!"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "edith",
+   "line": "Oh, I'm engaged again! He sends me flowers every hour!",
+   "shot": "edith close-up",
+   "keywords": [
+    "flowers"
+   ],
+   "sfx": "whoosh",
+   "face": "happy"
+  },
+  {
+   "who": "trevor",
+   "line": "Every hour? Who sends flowers every...",
+   "shot": "trevor close-up",
+   "keywords": [
+    "flowers"
+   ],
+   "face": "sus"
+  },
+  {
+   "who": "beat",
+   "seconds": 1.0,
+   "shot": "Trevor slowly works it out",
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "Guess her new password.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "password."
+   ],
+   "sfx": "core",
+   "face": "deadpan"
+  }
+ ]
+}

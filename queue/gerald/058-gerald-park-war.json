@@ -1,0 +1,195 @@
+{
+ "format": "gerald",
+ "topic": "The park geese split into two armies, and both of them are led by the same very handsome goose",
+ "set": "office",
+ "place": "office",
+ "sign": "CITY HALL",
+ "title": "Goose Starts a War in the Park ⚔️🪿",
+ "title_youtube": "Goose Starts a War in the Park ⚔️🪿",
+ "description": "The largest known group of wild chimps really did split into two rival sides. Gerald read about it.\n\nFollow or Gerald invades your picnic next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "nature"
+ ],
+ "actors": {
+  "donna": {
+   "name": "Mayor Donna",
+   "voice": "dry_woman",
+   "look": {
+    "skin": "#8d5a3b",
+    "shirt": "#b23a3a",
+    "pants": "#4a1c1c",
+    "hair": "bob",
+    "hcol": "#221714",
+    "suit": true,
+    "tie": "#f0e2c0"
+   }
+  },
+  "lou": {
+   "name": "Lou, the hot dog man",
+   "voice": "gruff_man",
+   "look": {
+    "skin": "#e8b08a",
+    "shirt": "#f4f1e6",
+    "pants": "#4b5563",
+    "hair": "cap",
+    "hcol": "#c0392b",
+    "mustache": true,
+    "apron": "#d9a520"
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "donna",
+  "lou"
+ ],
+ "lines": [
+  {
+   "who": "donna",
+   "line": "Gerald! The geese in my park split into two armies!",
+   "shot": "donna close-up",
+   "keywords": [
+    "armies!"
+   ],
+   "sfx": "fahh",
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "Chimps did it first.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Chimps"
+   ]
+  },
+  {
+   "who": "donna",
+   "line": "What are they even fighting about?!",
+   "shot": "donna close-up",
+   "keywords": [
+    "fighting"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "Sourdough.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Sourdough."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "donna",
+   "line": "Fine! Who's leading the north side?!",
+   "shot": "donna close-up",
+   "keywords": [
+    "north"
+   ],
+   "face": "sus"
+  },
+  {
+   "who": "gerald",
+   "line": "Some handsome guy.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "handsome"
+   ]
+  },
+  {
+   "who": "donna",
+   "line": "And the south side?!",
+   "shot": "donna close-up",
+   "keywords": [
+    "south"
+   ],
+   "face": "sus"
+  },
+  {
+   "who": "gerald",
+   "line": "Also handsome.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "handsome."
+   ],
+   "face": "deadpan"
+  },
+  {
+   "who": "donna",
+   "line": "It's you! You're fighting your fucking self?!",
+   "shot": "donna close-up",
+   "keywords": [
+    "you!"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "gerald",
+   "line": "It's very close.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "close."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "lou",
+   "line": "Mayor! They took my hot dog cart! But they signed a peace deal!",
+   "shot": "lou close-up",
+   "keywords": [
+    "peace"
+   ],
+   "sfx": "amongus",
+   "face": "panic"
+  },
+  {
+   "who": "donna",
+   "line": "Oh, thank God! What does it say?!",
+   "shot": "donna close-up",
+   "keywords": [
+    "God!"
+   ],
+   "face": "happy"
+  },
+  {
+   "who": "lou",
+   "line": "It says you're fired.",
+   "shot": "lou close-up",
+   "keywords": [
+    "fired."
+   ],
+   "sfx": "whoosh",
+   "face": "sheepish"
+  },
+  {
+   "who": "donna",
+   "line": "Fired?! Then who's the new mayor?!",
+   "shot": "donna close-up",
+   "keywords": [
+    "mayor?!"
+   ],
+   "face": "panic"
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Gerald slowly fixes his feathers",
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "Some handsome guy.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "handsome"
+   ],
+   "sfx": "core",
+   "face": "deadpan"
+  }
+ ]
+}

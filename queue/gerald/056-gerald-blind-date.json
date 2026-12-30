@@ -1,0 +1,173 @@
+{
+ "format": "gerald",
+ "topic": "Gerald catfishes blind dates with another man's photos because a table for one gets no free bread",
+ "set": "office",
+ "place": "restaurant",
+ "sign": "CHEZ LOUIS",
+ "title": "Goose Lied on His Dating Profile 💘🪿",
+ "title_youtube": "Goose Lied on His Dating Profile 💘🪿",
+ "description": "Six foot two. Lives on the lake. Technically, no lies.\n\nFollow or Gerald swipes right on you next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "dating"
+ ],
+ "actors": {
+  "tiffany": {
+   "name": "Tiffany, the blind date",
+   "voice": "loud_woman",
+   "look": {
+    "skin": "#e9b896",
+    "shirt": "#c2344d",
+    "pants": "#6d1c2c",
+    "hair": "long",
+    "hcol": "#6b2f1d"
+   }
+  },
+  "greg": {
+   "name": "Greg, the man in the photos",
+   "voice": "average_man",
+   "look": {
+    "skin": "#c98f66",
+    "shirt": "#3f7a8c",
+    "pants": "#2c3a46",
+    "hair": "flat",
+    "hcol": "#2a1b14",
+    "beard": true
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "tiffany",
+  "greg"
+ ],
+ "lines": [
+  {
+   "who": "tiffany",
+   "line": "You're a goose! Your profile says six foot two!",
+   "shot": "tiffany close-up",
+   "keywords": [
+    "goose!"
+   ],
+   "sfx": "fahh",
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "Wingspan.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Wingspan."
+   ]
+  },
+  {
+   "who": "tiffany",
+   "line": "It says you live on the lake!",
+   "shot": "tiffany close-up",
+   "keywords": [
+    "lake!"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "On it. Yeah.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "On"
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "tiffany",
+   "line": "And why are there eleven baskets of bread here?!",
+   "shot": "tiffany close-up",
+   "keywords": [
+    "eleven"
+   ],
+   "face": "sus"
+  },
+  {
+   "who": "gerald",
+   "line": "I eat when I'm nervous.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "nervous."
+   ]
+  },
+  {
+   "who": "tiffany",
+   "line": "Then who the fuck is the guy in your photos?!",
+   "shot": "tiffany close-up",
+   "keywords": [
+    "photos?!"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "Greg. Good-looking guy.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Greg."
+   ]
+  },
+  {
+   "who": "greg",
+   "line": "Why do strange women keep slapping me?!",
+   "shot": "greg close-up",
+   "keywords": [
+    "slapping"
+   ],
+   "sfx": "amongus",
+   "face": "panic"
+  },
+  {
+   "who": "tiffany",
+   "line": "It's you! Are you really single?!",
+   "shot": "tiffany close-up",
+   "keywords": [
+    "single?!"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "greg",
+   "line": "Yeah. I sell carpet.",
+   "shot": "greg close-up",
+   "keywords": [
+    "carpet."
+   ],
+   "face": "sheepish"
+  },
+  {
+   "who": "tiffany",
+   "line": "I love carpet! Gerald, you did all this so we'd find love?!",
+   "shot": "tiffany close-up",
+   "keywords": [
+    "love?!"
+   ],
+   "sfx": "whoosh",
+   "face": "happy"
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Tiffany and Greg gaze at Gerald, touched",
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "They don't bring bread to a table for one.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "bread"
+   ],
+   "sfx": "core",
+   "face": "deadpan"
+  }
+ ]
+}
