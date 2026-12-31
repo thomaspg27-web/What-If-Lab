@@ -1,0 +1,177 @@
+{
+ "format": "gerald",
+ "topic": "Twelve penguins go missing from an aquarium and Gerald is covering their shift",
+ "set": "office",
+ "place": "office",
+ "sign": "AQUARIUM",
+ "title": "Goose Moves Into the Penguin Exhibit 🐧🪿",
+ "title_youtube": "Goose Moves Into the Penguin Exhibit 🐧🪿",
+ "description": "Scientists really did describe a new kind of penguin this year. This is not that one.\n\nFollow or Gerald covers your shift next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "penguin"
+ ],
+ "actors": {
+  "marina": {
+   "name": "Marina, the aquarium boss",
+   "voice": "loud_woman",
+   "look": {
+    "skin": "#c98f6a",
+    "shirt": "#1f7a8c",
+    "pants": "#123c46",
+    "hair": "long",
+    "hcol": "#3a2418",
+    "badge": true
+   }
+  },
+  "bert": {
+   "name": "Bert, the fish guy",
+   "voice": "old_man",
+   "look": {
+    "skin": "#ecc2a0",
+    "shirt": "#e8e2d0",
+    "pants": "#3f4a5a",
+    "hair": "cap",
+    "hcol": "#2f6f8f",
+    "beard": true,
+    "apron": "#e0a030"
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "marina",
+  "bert"
+ ],
+ "lines": [
+  {
+   "who": "marina",
+   "line": "Gerald! Why is there a goose in my penguin exhibit?!",
+   "shot": "marina close-up",
+   "keywords": [
+    "goose"
+   ],
+   "sfx": "fahh",
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "New species. It was in the news.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "species."
+   ]
+  },
+  {
+   "who": "marina",
+   "line": "You're a goose in a bow tie!",
+   "shot": "marina close-up",
+   "keywords": [
+    "bow tie!"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "It's a formal species.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "formal"
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "marina",
+   "line": "Where are my penguins?!",
+   "shot": "marina close-up",
+   "keywords": [
+    "penguins?!"
+   ],
+   "face": "panic"
+  },
+  {
+   "who": "gerald",
+   "line": "How many did you have?",
+   "shot": "gerald close-up",
+   "keywords": [
+    "many"
+   ],
+   "face": "sheepish"
+  },
+  {
+   "who": "marina",
+   "line": "Twelve!",
+   "shot": "marina close-up",
+   "keywords": [
+    "Twelve!"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "Then don't count.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "count."
+   ],
+   "face": "deadpan"
+  },
+  {
+   "who": "bert",
+   "line": "Boss! There's a wedding next door, and all the waiters are three feet tall!",
+   "shot": "bert close-up",
+   "keywords": [
+    "waiters"
+   ],
+   "sfx": "amongus",
+   "face": "shock"
+  },
+  {
+   "who": "marina",
+   "line": "My penguins are fucking waiters?!",
+   "shot": "marina close-up",
+   "keywords": [
+    "waiters?!"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "bert",
+   "line": "Good ones! I got two shrimp and a hug!",
+   "shot": "bert close-up",
+   "keywords": [
+    "hug!"
+   ],
+   "sfx": "vineboom",
+   "face": "happy"
+  },
+  {
+   "who": "marina",
+   "line": "Then what the hell are you doing in here?!",
+   "shot": "marina close-up",
+   "keywords": [
+    "here?!"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Gerald slowly straightens up like a penguin",
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "Covering their shift.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "shift."
+   ],
+   "sfx": "core",
+   "face": "deadpan"
+  }
+ ]
+}

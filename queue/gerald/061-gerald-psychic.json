@@ -1,0 +1,164 @@
+{
+ "format": "gerald",
+ "topic": "A fake psychic's predictions all start coming true because Gerald is doing them by hand",
+ "set": "office",
+ "place": "office",
+ "sign": "PSYCHIC",
+ "title": "Goose Makes a Psychic's Predictions Real 🔮🪿",
+ "title_youtube": "Goose Makes a Psychic's Predictions Real 🔮🪿",
+ "description": "She made it all up. Gerald made it all happen.\n\nFollow or Gerald reads your future next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "psychic"
+ ],
+ "actors": {
+  "zelda": {
+   "name": "Madame Zelda, the psychic",
+   "voice": "posh_woman",
+   "look": {
+    "skin": "#e3b08c",
+    "shirt": "#6a2c91",
+    "pants": "#2d1540",
+    "hair": "bun",
+    "hcol": "#7a1f2b"
+   }
+  },
+  "norman": {
+   "name": "Norman, the customer",
+   "voice": "average_man",
+   "look": {
+    "skin": "#f0c4a0",
+    "shirt": "#4f8f5a",
+    "pants": "#5a4a3a",
+    "hair": "bald",
+    "hcol": "#8a6a4a",
+    "mustache": true
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "zelda",
+  "norman"
+ ],
+ "lines": [
+  {
+   "who": "zelda",
+   "line": "Gerald! Why are all my predictions coming true?!",
+   "shot": "zelda close-up",
+   "keywords": [
+    "true?!"
+   ],
+   "sfx": "fahh",
+   "face": "panic"
+  },
+  {
+   "who": "gerald",
+   "line": "You're welcome.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "welcome."
+   ]
+  },
+  {
+   "who": "zelda",
+   "line": "I told a man he'd lose his car!",
+   "shot": "zelda close-up",
+   "keywords": [
+    "car!"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "gerald",
+   "line": "Blue Honda. Great stereo.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Honda."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "zelda",
+   "line": "I told a woman she'd meet a tall stranger!",
+   "shot": "zelda close-up",
+   "keywords": [
+    "tall"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "gerald",
+   "line": "I own stilts.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "stilts."
+   ],
+   "face": "deadpan"
+  },
+  {
+   "who": "zelda",
+   "line": "I make this shit up, Gerald!",
+   "shot": "zelda close-up",
+   "keywords": [
+    "up,"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "I know. Slow down. I'm one goose.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "one goose."
+   ]
+  },
+  {
+   "who": "norman",
+   "line": "Lady! You said I'd come into money! There's a cash machine in my bathtub!",
+   "shot": "norman close-up",
+   "keywords": [
+    "bathtub!"
+   ],
+   "sfx": "amongus",
+   "face": "panic"
+  },
+  {
+   "who": "gerald",
+   "line": "Stairs were a nightmare.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "nightmare."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "zelda",
+   "line": "Wait. Gerald, you had a reading too! What did I tell you?!",
+   "shot": "zelda close-up",
+   "keywords": [
+    "you?!"
+   ],
+   "face": "sus"
+  },
+  {
+   "who": "beat",
+   "seconds": 1.0,
+   "shot": "Gerald slowly steps closer to Zelda",
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "That I'd outlive my psychic.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "outlive"
+   ],
+   "sfx": "core",
+   "face": "deadpan"
+  }
+ ]
+}

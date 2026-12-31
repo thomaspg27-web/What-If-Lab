@@ -1,0 +1,176 @@
+{
+ "format": "gerald",
+ "topic": "Gerald claims four hundred children on his taxes, and all of them came to the audit",
+ "set": "office",
+ "place": "office",
+ "sign": "TAX OFFICE",
+ "title": "Goose Gets Audited 💸🪿",
+ "title_youtube": "Goose Gets Audited 💸🪿",
+ "description": "Four hundred kids. One goose. Zero receipts.\n\nFollow or Gerald lists you as a dependent next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "taxes"
+ ],
+ "actors": {
+  "neville": {
+   "name": "Neville, the tax auditor",
+   "voice": "nervous_man",
+   "look": {
+    "skin": "#f0c8a8",
+    "shirt": "#6b7280",
+    "pants": "#374151",
+    "hair": "flat",
+    "hcol": "#5a3d28",
+    "suit": true,
+    "tie": "#8a2f2f",
+    "glasses": true
+   }
+  },
+  "gloria": {
+   "name": "Gloria, from the front desk",
+   "voice": "warm_woman",
+   "look": {
+    "skin": "#7a4a30",
+    "shirt": "#d98324",
+    "pants": "#4a2f5a",
+    "hair": "curly",
+    "hcol": "#1c1412"
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "neville",
+  "gloria"
+ ],
+ "lines": [
+  {
+   "who": "neville",
+   "line": "Gerald! You claimed four hundred children on your taxes!",
+   "shot": "neville close-up",
+   "keywords": [
+    "four hundred"
+   ],
+   "sfx": "fahh",
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "It was a good spring.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "spring."
+   ]
+  },
+  {
+   "who": "neville",
+   "line": "You put your job down as lake!",
+   "shot": "neville close-up",
+   "keywords": [
+    "lake!"
+   ],
+   "face": "sus"
+  },
+  {
+   "who": "gerald",
+   "line": "Senior lake.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Senior"
+   ],
+   "sfx": "vineboom",
+   "face": "deadpan"
+  },
+  {
+   "who": "neville",
+   "line": "And you wrote off a helicopter! You're a bird! You can fly!",
+   "shot": "neville close-up",
+   "keywords": [
+    "helicopter!"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "Not on weekends.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "weekends."
+   ]
+  },
+  {
+   "who": "gloria",
+   "line": "Neville! There's a fucking helicopter on our roof!",
+   "shot": "gloria close-up",
+   "keywords": [
+    "helicopter"
+   ],
+   "sfx": "amongus",
+   "face": "panic"
+  },
+  {
+   "who": "gerald",
+   "line": "That's my oldest.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "oldest."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "gloria",
+   "line": "And the lobby's full of baby geese! They ate all the receipts!",
+   "shot": "gloria close-up",
+   "keywords": [
+    "receipts!"
+   ],
+   "face": "panic"
+  },
+  {
+   "who": "neville",
+   "line": "No receipts, no deductions! You owe nine hundred grand!",
+   "shot": "neville close-up",
+   "keywords": [
+    "nine hundred"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "That's a lot.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "lot."
+   ],
+   "face": "sheepish"
+  },
+  {
+   "who": "neville",
+   "line": "So who's paying for this?!",
+   "shot": "neville close-up",
+   "keywords": [
+    "paying"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "beat",
+   "seconds": 1.0,
+   "shot": "Gerald slowly turns toward the lobby",
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "Kids. Get his wallet.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "wallet."
+   ],
+   "sfx": "core",
+   "face": "deadpan"
+  }
+ ]
+}
