@@ -1,0 +1,185 @@
+{
+ "format": "gerald",
+ "topic": "Gerald sits in the front row at his own funeral, and everyone crying is someone he owes money",
+ "set": "church",
+ "place": "church",
+ "title": "Goose Attends His Own Funeral ⚰️🪿",
+ "title_youtube": "Goose Attends His Own Funeral ⚰️🪿",
+ "description": "Two hundred people came to say goodbye. Gerald came for the potato salad.\n\nFollow or Gerald gives your eulogy next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "funeral"
+ ],
+ "actors": {
+  "mortimer": {
+   "name": "Mortimer, the funeral director",
+   "voice": "posh_man",
+   "look": {
+    "skin": "#ead0bb",
+    "shirt": "#1d1d22",
+    "pants": "#1d1d22",
+    "hair": "flat",
+    "hcol": "#8d8d8d",
+    "suit": true,
+    "tie": "#4b2e57"
+   }
+  },
+  "sal": {
+   "name": "Sal, who lent Gerald money",
+   "voice": "gruff_man",
+   "look": {
+    "skin": "#d9a27a",
+    "shirt": "#7a2530",
+    "pants": "#2c2c33",
+    "hair": "bald",
+    "hcol": "#2a1c14",
+    "mustache": true
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "mortimer",
+  "sal"
+ ],
+ "lines": [
+  {
+   "who": "mortimer",
+   "line": "Gerald! This is your funeral! Why are you in the front row?!",
+   "shot": "mortimer close-up",
+   "keywords": [
+    "your funeral!"
+   ],
+   "sfx": "fahh",
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "We were close.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "close."
+   ]
+  },
+  {
+   "who": "mortimer",
+   "line": "You're alive!",
+   "shot": "mortimer close-up",
+   "keywords": [
+    "alive!"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "gerald",
+   "line": "Don't spread that around.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "spread"
+   ],
+   "sfx": "vineboom",
+   "face": "sus"
+  },
+  {
+   "who": "mortimer",
+   "line": "It says here you died saving a bus full of nuns!",
+   "shot": "mortimer close-up",
+   "keywords": [
+    "nuns!"
+   ],
+   "face": "sus"
+  },
+  {
+   "who": "gerald",
+   "line": "Twice.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Twice."
+   ],
+   "face": "deadpan"
+  },
+  {
+   "who": "mortimer",
+   "line": "Then what the fuck is in the casket?!",
+   "shot": "mortimer close-up",
+   "keywords": [
+    "casket?!"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "Potato salad.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Potato"
+   ],
+   "sfx": "vineboom",
+   "face": "deadpan"
+  },
+  {
+   "who": "mortimer",
+   "line": "Two hundred people are crying! Who are they?!",
+   "shot": "mortimer close-up",
+   "keywords": [
+    "Two hundred"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "I owe them money.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "money."
+   ]
+  },
+  {
+   "who": "sal",
+   "line": "That goose owed me nine grand! Now I'll never see it again!",
+   "shot": "sal close-up",
+   "keywords": [
+    "nine grand!"
+   ],
+   "sfx": "amongus",
+   "face": "panic"
+  },
+  {
+   "who": "mortimer",
+   "line": "Sir! He's sitting right there!",
+   "shot": "mortimer close-up",
+   "keywords": [
+    "right there!"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "sal",
+   "line": "Nah. Gerald was taller.",
+   "shot": "sal close-up",
+   "keywords": [
+    "taller."
+   ],
+   "face": "sus"
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Gerald slowly puts a wing on Sal's shoulder",
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "Sorry for your loss.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "loss."
+   ],
+   "sfx": "core",
+   "face": "deadpan"
+  }
+ ]
+}

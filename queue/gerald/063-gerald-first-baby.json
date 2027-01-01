@@ -1,0 +1,167 @@
+{
+ "format": "gerald",
+ "topic": "Gerald brings a grocery store egg to the maternity ward to win the minivan for the first baby of the year",
+ "set": "office",
+ "place": "office",
+ "sign": "MATERNITY WARD",
+ "title": "Goose Has A Baby 🥚🪿",
+ "title_youtube": "Goose Has A Baby 🥚🪿",
+ "description": "First baby of the year wins a minivan. Gerald brought an egg.\n\nFollow or Gerald names you godparent next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "newyear"
+ ],
+ "actors": {
+  "wanda": {
+   "name": "Wanda, the head nurse",
+   "voice": "dry_woman",
+   "look": {
+    "skin": "#ecc2a0",
+    "shirt": "#4fa3a5",
+    "pants": "#4fa3a5",
+    "hair": "bun",
+    "hcol": "#a8482c",
+    "badge": true
+   }
+  },
+  "derek": {
+   "name": "Derek, the new dad",
+   "voice": "bro",
+   "look": {
+    "skin": "#c98d62",
+    "shirt": "#d9c04a",
+    "pants": "#3b4a63",
+    "hair": "curly",
+    "hcol": "#2b1b12",
+    "beard": true
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "wanda",
+  "derek"
+ ],
+ "lines": [
+  {
+   "who": "wanda",
+   "line": "Gerald! Get out of my delivery room! You're not pregnant!",
+   "shot": "wanda close-up",
+   "keywords": [
+    "pregnant!"
+   ],
+   "sfx": "fahh",
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "Not anymore.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "anymore."
+   ]
+  },
+  {
+   "who": "wanda",
+   "line": "That's an egg!",
+   "shot": "wanda close-up",
+   "keywords": [
+    "egg!"
+   ],
+   "face": "sus"
+  },
+  {
+   "who": "gerald",
+   "line": "He has my eyes.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "eyes."
+   ],
+   "sfx": "vineboom",
+   "face": "happy"
+  },
+  {
+   "who": "wanda",
+   "line": "It's from the grocery store! There's a date stamped on it!",
+   "shot": "wanda close-up",
+   "keywords": [
+    "date"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "That's his due date.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "due date."
+   ],
+   "face": "deadpan"
+  },
+  {
+   "who": "wanda",
+   "line": "You just want the minivan! That's for the first baby of the year!",
+   "shot": "wanda close-up",
+   "keywords": [
+    "minivan!"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "I have a family now.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "family"
+   ]
+  },
+  {
+   "who": "derek",
+   "line": "We had a girl! One second after midnight! Where's our minivan?!",
+   "shot": "derek close-up",
+   "keywords": [
+    "midnight!"
+   ],
+   "sfx": "amongus",
+   "face": "happy"
+  },
+  {
+   "who": "wanda",
+   "line": "Congratulations! It's right out... where the fuck is it going?!",
+   "shot": "wanda close-up",
+   "keywords": [
+    "going?!"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "derek",
+   "line": "There's an egg at the wheel!",
+   "shot": "derek close-up",
+   "keywords": [
+    "egg"
+   ],
+   "sfx": "vineboom",
+   "face": "panic"
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Gerald looks out the window, proud",
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "They grow up so fast.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "fast."
+   ],
+   "sfx": "core",
+   "face": "happy"
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "format": "gerald",
+ "topic": "Gerald fakes a Mars landing next to a taco truck, and the real rocket leaves with a customer on it",
+ "set": "office",
+ "place": "office",
+ "sign": "MISSION CONTROL",
+ "title": "Goose Lands On Mars 🚀🪿",
+ "title_youtube": "Goose Lands On Mars 🚀🪿",
+ "description": "He was sent to find life on Mars. He found lunch.\n\nFollow or Gerald launches you next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "space"
+ ],
+ "actors": {
+  "yvette": {
+   "name": "Yvette, the flight director",
+   "voice": "loud_woman",
+   "look": {
+    "skin": "#8a5636",
+    "shirt": "#27496d",
+    "pants": "#1f2937",
+    "hair": "bob",
+    "hcol": "#17110f",
+    "glasses": true
+   }
+  },
+  "pete": {
+   "name": "Pete, from the launch pad",
+   "voice": "nervous_man",
+   "look": {
+    "skin": "#f0c8a8",
+    "shirt": "#e07b2a",
+    "pants": "#e07b2a",
+    "hair": "cap",
+    "hcol": "#ffffff",
+    "mustache": true
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "yvette",
+  "pete"
+ ],
+ "lines": [
+  {
+   "who": "yvette",
+   "line": "Gerald! There's a taco truck in your Mars video!",
+   "shot": "yvette close-up",
+   "keywords": [
+    "taco truck"
+   ],
+   "sfx": "fahh",
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "Life on Mars.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Mars."
+   ]
+  },
+  {
+   "who": "yvette",
+   "line": "That's a parking lot! You never left Ohio!",
+   "shot": "yvette close-up",
+   "keywords": [
+    "Ohio!"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "It felt far.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "far."
+   ],
+   "sfx": "vineboom",
+   "face": "deadpan"
+  },
+  {
+   "who": "yvette",
+   "line": "Scientists say life could be hiding millimeters under the dirt! Did you even dig?!",
+   "shot": "yvette close-up",
+   "keywords": [
+    "millimeters"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "I hit guacamole.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "guacamole."
+   ]
+  },
+  {
+   "who": "yvette",
+   "line": "Then where's my fucking rocket?!",
+   "shot": "yvette close-up",
+   "keywords": [
+    "rocket?!"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "Double-parked.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Double-parked."
+   ],
+   "sfx": "vineboom",
+   "face": "deadpan"
+  },
+  {
+   "who": "pete",
+   "line": "Boss! The rocket just took off! There's a guy in it eating a burrito!",
+   "shot": "pete close-up",
+   "keywords": [
+    "burrito!"
+   ],
+   "sfx": "amongus",
+   "face": "panic"
+  },
+  {
+   "who": "yvette",
+   "line": "Gerald! Who did you just send to Mars?!",
+   "shot": "yvette close-up",
+   "keywords": [
+    "Who"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Gerald slowly turns to camera",
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "Number four. To go.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "To go."
+   ],
+   "sfx": "core",
+   "face": "deadpan"
+  }
+ ]
+}
