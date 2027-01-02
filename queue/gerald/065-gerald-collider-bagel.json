@@ -1,0 +1,158 @@
+{
+ "format": "gerald",
+ "topic": "Gerald uses a particle collider as a toaster and the lab's big discovery is cream cheese",
+ "set": "office",
+ "place": "office",
+ "sign": "PARTICLE LAB",
+ "title": "Goose Breaks A Particle Collider ⚛️🪿",
+ "title_youtube": "Goose Breaks A Particle Collider ⚛️🪿",
+ "description": "Fifty years of physics. One bagel.\n\nFollow or Gerald toasts your lab next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "science"
+ ],
+ "actors": {
+  "ingrid": {
+   "name": "Ingrid, the physicist",
+   "voice": "posh_woman",
+   "look": {
+    "skin": "#f0cdb4",
+    "shirt": "#eef1f4",
+    "pants": "#3a4454",
+    "hair": "bun",
+    "hcol": "#b9b4ac",
+    "glasses": true
+   }
+  },
+  "otto": {
+   "name": "Otto, the night janitor",
+   "voice": "old_man",
+   "look": {
+    "skin": "#d8a683",
+    "shirt": "#4f6b52",
+    "pants": "#37453a",
+    "hair": "cap",
+    "hcol": "#2f3d33",
+    "mustache": true
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "ingrid",
+  "otto"
+ ],
+ "lines": [
+  {
+   "who": "ingrid",
+   "line": "Gerald! Why is there a bagel in my particle collider?!",
+   "shot": "ingrid close-up",
+   "keywords": [
+    "bagel"
+   ],
+   "sfx": "fahh",
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "Your toaster's broken.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "toaster's"
+   ]
+  },
+  {
+   "who": "ingrid",
+   "line": "It's seventeen miles long! It smashes protons at almost the speed of light!",
+   "shot": "ingrid close-up",
+   "keywords": [
+    "seventeen miles"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "Still cold in the middle.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "cold"
+   ],
+   "sfx": "vineboom",
+   "face": "deadpan"
+  },
+  {
+   "who": "ingrid",
+   "line": "We just saw a signal physicists have waited fifty years for!",
+   "shot": "ingrid close-up",
+   "keywords": [
+    "fifty years"
+   ],
+   "face": "happy"
+  },
+  {
+   "who": "gerald",
+   "line": "That was cream cheese.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "cream cheese."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "ingrid",
+   "line": "I already rented a dress for the Nobel Prize!",
+   "shot": "ingrid close-up",
+   "keywords": [
+    "Nobel Prize!"
+   ],
+   "face": "panic"
+  },
+  {
+   "who": "gerald",
+   "line": "Keep the receipt.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "receipt."
+   ],
+   "face": "deadpan"
+  },
+  {
+   "who": "otto",
+   "line": "Doc! The bagel's gone! There's just a black hole floating in there!",
+   "shot": "otto close-up",
+   "keywords": [
+    "black hole"
+   ],
+   "sfx": "amongus",
+   "face": "panic"
+  },
+  {
+   "who": "ingrid",
+   "line": "Gerald! What the fuck did you do?!",
+   "shot": "ingrid close-up",
+   "keywords": [
+    "fuck"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Gerald slowly turns to camera",
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "It's a bagel. The hole comes with it.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "hole"
+   ],
+   "sfx": "core",
+   "face": "deadpan"
+  }
+ ]
+}

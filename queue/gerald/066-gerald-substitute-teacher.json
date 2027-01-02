@@ -1,0 +1,175 @@
+{
+ "format": "gerald",
+ "topic": "Gerald substitute teaches kindergarten and the whole class flies south for the winter",
+ "set": "office",
+ "place": "office",
+ "sign": "KINDERGARTEN",
+ "title": "Goose Becomes A Substitute Teacher 🍎🪿",
+ "title_youtube": "Goose Becomes A Substitute Teacher 🍎🪿",
+ "description": "He only taught them one letter. It was enough.\n\nFollow or Gerald teaches your class next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "school"
+ ],
+ "actors": {
+  "patty": {
+   "name": "Patty, the principal",
+   "voice": "loud_woman",
+   "look": {
+    "skin": "#a86f4a",
+    "shirt": "#7b2d4e",
+    "pants": "#2b2b35",
+    "hair": "curly",
+    "hcol": "#3a2218"
+   }
+  },
+  "ken": {
+   "name": "Ken, Tyler's dad",
+   "voice": "average_man",
+   "look": {
+    "skin": "#eec3a1",
+    "shirt": "#5b87b5",
+    "pants": "#6b5a45",
+    "hair": "flat",
+    "hcol": "#7a4f2b",
+    "beard": true
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "patty",
+  "ken"
+ ],
+ "lines": [
+  {
+   "who": "patty",
+   "line": "Gerald! Why is my entire kindergarten class flapping?!",
+   "shot": "patty close-up",
+   "keywords": [
+    "flapping?!"
+   ],
+   "sfx": "fahh",
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "Not Tyler. Tyler's lazy.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Tyler's lazy."
+   ],
+   "face": "deadpan"
+  },
+  {
+   "who": "patty",
+   "line": "You were supposed to teach them the alphabet!",
+   "shot": "patty close-up",
+   "keywords": [
+    "alphabet!"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "We did V.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "V."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "patty",
+   "line": "Just V?!",
+   "shot": "patty close-up",
+   "keywords": [
+    "V?!"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "gerald",
+   "line": "It's the only one that saves energy.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "saves energy."
+   ],
+   "face": "deadpan"
+  },
+  {
+   "who": "patty",
+   "line": "And where the fuck is the class hamster?!",
+   "shot": "patty close-up",
+   "keywords": [
+    "hamster?!"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "Held back.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Held back."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "ken",
+   "line": "Hey! My son just passed me on the highway!",
+   "shot": "ken close-up",
+   "keywords": [
+    "highway!"
+   ],
+   "sfx": "amongus",
+   "face": "panic"
+  },
+  {
+   "who": "patty",
+   "line": "Tyler's five! He can't drive!",
+   "shot": "patty close-up",
+   "keywords": [
+    "can't drive!"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "ken",
+   "line": "He wasn't driving! He was honking!",
+   "shot": "ken close-up",
+   "keywords": [
+    "honking!"
+   ],
+   "face": "panic"
+  },
+  {
+   "who": "patty",
+   "line": "Gerald! Where is my class going?!",
+   "shot": "patty close-up",
+   "keywords": [
+    "Where"
+   ],
+   "face": "panic"
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Gerald slowly turns to camera",
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "Florida. Pickup's in April.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "April."
+   ],
+   "sfx": "core",
+   "face": "deadpan"
+  }
+ ]
+}

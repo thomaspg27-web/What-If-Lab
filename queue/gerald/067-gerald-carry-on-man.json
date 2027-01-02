@@ -1,0 +1,168 @@
+{
+ "format": "gerald",
+ "topic": "Airport security finds a man in Gerald's suitcase, and he bought a ticket",
+ "set": "office",
+ "place": "office",
+ "sign": "AIRPORT SECURITY",
+ "title": "Goose Packed A Whole Man 🧳🪿",
+ "title_youtube": "Goose Packed A Whole Man 🧳🪿",
+ "description": "Two hundred bucks to Cancun. Some folding required.\n\nFollow or Gerald packs you next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "travel"
+ ],
+ "actors": {
+  "tammy": {
+   "name": "Tammy, airport security",
+   "voice": "dry_woman",
+   "look": {
+    "skin": "#e2b08c",
+    "shirt": "#2f5fa8",
+    "pants": "#1c2433",
+    "hair": "long",
+    "hcol": "#a8552d",
+    "badge": true
+   }
+  },
+  "murray": {
+   "name": "Murray, in the suitcase",
+   "voice": "nervous_man",
+   "look": {
+    "skin": "#f2c9ad",
+    "shirt": "#f08a4b",
+    "pants": "#d8c79a",
+    "hair": "bald",
+    "hcol": "#555555",
+    "glasses": true
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "tammy",
+  "murray"
+ ],
+ "lines": [
+  {
+   "who": "tammy",
+   "line": "Sir! There's a man in your suitcase!",
+   "shot": "tammy close-up",
+   "keywords": [
+    "a man"
+   ],
+   "sfx": "fahh",
+   "face": "shock"
+  },
+  {
+   "who": "gerald",
+   "line": "He's a carry-on.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "carry-on."
+   ],
+   "face": "deadpan"
+  },
+  {
+   "who": "tammy",
+   "line": "He's blinking!",
+   "shot": "tammy close-up",
+   "keywords": [
+    "blinking!"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "Jet lag.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Jet lag."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "tammy",
+   "line": "Did you pack this bag yourself?!",
+   "shot": "tammy close-up",
+   "keywords": [
+    "yourself?!"
+   ],
+   "face": "sus"
+  },
+  {
+   "who": "gerald",
+   "line": "He helped.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "helped."
+   ],
+   "face": "deadpan"
+  },
+  {
+   "who": "murray",
+   "line": "Is this Cancun?",
+   "shot": "murray close-up",
+   "keywords": [
+    "Cancun?"
+   ],
+   "sfx": "amongus",
+   "face": "happy"
+  },
+  {
+   "who": "tammy",
+   "line": "Sir! Did this goose kidnap you?!",
+   "shot": "tammy close-up",
+   "keywords": [
+    "kidnap"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "murray",
+   "line": "Kidnap? I paid two hundred bucks! He said I'd get a window!",
+   "shot": "murray close-up",
+   "keywords": [
+    "window!"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "That's the zipper.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "zipper."
+   ],
+   "sfx": "vineboom",
+   "face": "deadpan"
+  },
+  {
+   "who": "tammy",
+   "line": "Wait. Why the fuck is every bag on this belt snoring?!",
+   "shot": "tammy close-up",
+   "keywords": [
+    "snoring?!"
+   ],
+   "face": "panic"
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Gerald slowly turns to camera",
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "Full flight.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Full flight."
+   ],
+   "sfx": "core",
+   "face": "deadpan"
+  }
+ ]
+}
