@@ -3,7 +3,7 @@
 python -m gerald.post [--skit queue/gerald/020-x.json] [--no-post]
 
 Order: state/gerald.json "priority" (skit numbers, e.g. time-sensitive Christmas ones) first, then the
-lowest number in queue/gerald/. "paused": true stops posting. Posted skits move to queue/gerald/done/
+lowest number in queue/gerald/. Skits without "actors" (the old Brenda/cop ones) are never picked. "paused": true stops posting. Posted skits move to queue/gerald/done/
 and are logged in state/gerald-posted.json (with the post links once Upload-Post reports them).
 """
 import glob
@@ -70,7 +70,7 @@ def refresh_links(log, extra=()):
 
 
 def pick(st):
-    queue = sorted(glob.glob('queue/gerald/[0-9]*.json'))
+    queue = [q for q in sorted(glob.glob('queue/gerald/[0-9]*.json')) if json.load(open(q)).get('actors')]
     for n in st.get('priority', []):
         hit = [q for q in queue if os.path.basename(q).startswith(f'{n}-')]
         if hit:

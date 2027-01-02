@@ -1,0 +1,159 @@
+{
+ "format": "gerald",
+ "topic": "Gerald applies for a job and his only reference is scared for his life",
+ "set": "office",
+ "place": "office",
+ "title": "Goose Had a Job Interview 💼🪿",
+ "title_youtube": "Goose Had a Job Interview 💼🪿",
+ "description": "Great references. Great teeth. Wait, geese have teeth?\n\nFollow or Gerald lists you as a reference next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "work"
+ ],
+ "actors": {
+  "diane": {
+   "name": "Diane from HR",
+   "voice": "dry_woman",
+   "look": {
+    "skin": "#e3b08d",
+    "shirt": "#3f4f78",
+    "hair": "bob",
+    "hcol": "#5b3322",
+    "suit": true,
+    "tie": "#3f4f78",
+    "glasses": true
+   }
+  },
+  "todd": {
+   "name": "Todd, the reference",
+   "voice": "nervous_man",
+   "look": {
+    "skin": "#efc3a4",
+    "shirt": "#8fb0c9",
+    "hair": "flat",
+    "hcol": "#a5662f",
+    "hat": "bandage"
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "diane",
+  "todd"
+ ],
+ "lines": [
+  {
+   "who": "diane",
+   "line": "It says here you were fired for biting a customer.",
+   "shot": "diane close-up",
+   "keywords": [
+    "biting",
+    "customer."
+   ],
+   "sfx": "fahh",
+   "face": "sus"
+  },
+  {
+   "who": "gerald",
+   "line": "Allegedly.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Allegedly."
+   ]
+  },
+  {
+   "who": "diane",
+   "line": "You attached a photo of it.",
+   "shot": "diane close-up",
+   "keywords": [
+    "photo"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "That's my headshot.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "headshot."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "diane",
+   "line": "What's your biggest weakness?",
+   "shot": "diane close-up",
+   "keywords": [
+    "weakness?"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Bread.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Bread."
+   ]
+  },
+  {
+   "who": "diane",
+   "line": "And your biggest strength?",
+   "shot": "diane close-up",
+   "keywords": [
+    "strength?"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "I know where everybody parks.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "parks."
+   ]
+  },
+  {
+   "who": "diane",
+   "line": "You only listed one reference. Todd?",
+   "shot": "diane close-up",
+   "keywords": [
+    "reference."
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 0.9,
+   "shot": "Todd shuffles in, head bandaged",
+   "sfx": "amongus"
+  },
+  {
+   "who": "todd",
+   "line": "He's amazing. Hire him. Please.",
+   "shot": "todd close-up",
+   "keywords": [
+    "Please."
+   ],
+   "face": "panic"
+  },
+  {
+   "who": "diane",
+   "line": "Todd, are you crying?!",
+   "shot": "diane close-up",
+   "keywords": [
+    "crying?!"
+   ]
+  },
+  {
+   "who": "todd",
+   "line": "He knows where my mother swims.",
+   "shot": "todd close-up",
+   "keywords": [
+    "mother",
+    "swims."
+   ],
+   "sfx": "core",
+   "face": "panic"
+  }
+ ]
+}

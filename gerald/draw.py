@@ -115,6 +115,11 @@ def character(d, cam, who, x, foot, s=1.0, look=0.0, expr='neutral', m=0.0, blin
     if c.get('vest'):
         for sx in (-1, 1):
             facet(d, cam, [(x + sx * S(118), ty - S(205)), (x + sx * S(40), ty - S(235)), (x + sx * S(30), ty), (x + sx * S(105), ty)], rgb(c['vest']), 0.1)
+    if c.get('suit'):  # white shirt and tie under the jacket
+        facet(d, cam, [(x - S(48), ty - S(240)), (x + S(48), ty - S(240)), (x, ty - S(90))], (245, 245, 240), 0.03)
+        tie(d, cam, x, ty - S(215), 1.4 * s, c.get('tie', '#c8382f'))
+    if c.get('apron'):
+        facet(d, cam, [(x - S(66), ty - S(185)), (x + S(66), ty - S(185)), (x + S(86), ty - S(5)), (x - S(86), ty - S(5))], rgb(c['apron']), 0.05)
     if bib:
         facet(d, cam, [(x - S(80), ty - S(225)), (x + S(80), ty - S(225)), (x + S(70), ty - S(90)), (x - S(70), ty - S(90))], rgb('#9ed3e6'), 0.06)
     # neck + head
@@ -140,8 +145,20 @@ def character(d, cam, who, x, foot, s=1.0, look=0.0, expr='neutral', m=0.0, blin
     elif c['hair'] == 'bald':
         for sx in (-1, 1):
             facet(d, cam, ring(hcx + sx * S(100), hcy - S(20), S(22), S(40), 6, 0.1, 3), hc, 0.15)
+    elif c['hair'] in ('long', 'bob'):
+        end = S(190 if c['hair'] == 'long' else 95)
+        for sx in (-1, 1):
+            facet(d, cam, [(hcx + sx * S(82), hcy - S(95)), (hcx + sx * S(122), hcy - S(70)), (hcx + sx * S(134), hcy + end), (hcx + sx * S(88), hcy + end)], hc, 0.15)
+        facet(d, cam, [(hcx - S(122), hcy - S(50)), (hcx - S(85), hcy - S(135)), (hcx + S(85), hcy - S(135)), (hcx + S(122), hcy - S(50)), (hcx + S(20), hcy - S(88))], hc, 0.15)
     elif c['hair'] == 'cap':
         facet(d, cam, [(hcx - S(112), hcy - S(50)), (hcx - S(90), hcy - S(125)), (hcx + S(90), hcy - S(125)), (hcx + S(112), hcy - S(50))], hc, 0.12)
+    if c.get('mask'):  # burglar: knit ski mask with an eye slot
+        facet(d, cam, ring(hcx, hcy, S(120), S(134), 12, 0.02, 5), hc, 0.1)
+        facet(d, cam, ring(hcx + S(look * 12), hcy - S(16), S(92), S(48), 10, 0.0, 5), skin, 0.05)
+        facet(d, cam, ring(hcx + S(look * 12), hcy + S(74), S(50), S(30), 9, 0.0, 5), skin, 0.05)
+    if c.get('beard'):
+        facet(d, cam, [(hcx - S(106), hcy + S(12)), (hcx - S(60), hcy + S(44)), (hcx + S(60), hcy + S(44)), (hcx + S(106), hcy + S(12)),
+                       (hcx + S(78), hcy + S(118)), (hcx, hcy + S(150)), (hcx - S(78), hcy + S(118))], hc, 0.12)
     # face
     big = 1.25 if expr == 'shock' else 1.0
     ex, ey = S(44), hcy - S(18)
@@ -193,6 +210,8 @@ def character(d, cam, who, x, foot, s=1.0, look=0.0, expr='neutral', m=0.0, blin
         d.arc([cam.P(mx - S(26), my + S(2)), cam.P(mx + S(26), my + S(30))], 200, 340, fill=(70, 24, 30), width=int(cam.L(S(7))))
     else:
         bar(d, cam, mx, my, S(44), S(7), 0, (70, 24, 30))
+    if c.get('hat'):
+        hat(d, cam, c['hat'], hcx, hcy, s, rgb(c.get('hatcol', '#ffffff')))
     # hands (+ props)
     for (hx, hy) in ((hx0, hy0), (hx1, hy1)):
         facet(d, cam, ring(hx, hy, S(30), S(30), 7, 0.1, 9), skin, 0.12)
@@ -206,6 +225,35 @@ def character(d, cam, who, x, foot, s=1.0, look=0.0, expr='neutral', m=0.0, blin
         for i in range(12):
             a = -0.6 + 1.2 * i / 11; r = S(140 + 220 * sneeze)
             ell(d, cam, hcx + S(40) + r * math.cos(a), hcy + S(60) + r * math.sin(a) * 0.6, S(9), S(9), (200, 230, 240))
+
+
+def hat(d, cam, kind, hx, hy, s, col):
+    """hx, hy = middle of the head"""
+    S = lambda v: v * s
+    if kind == 'chef':
+        for i, dx in enumerate((-62, 0, 62)):
+            facet(d, cam, ring(hx + S(dx), hy - S(235 if dx else 255), S(66), S(58), 9, 0.04, i + 1), col, 0.06)
+        facet(d, cam, [(hx - S(98), hy - S(215)), (hx + S(98), hy - S(215)), (hx + S(102), hy - S(88)), (hx - S(102), hy - S(88))], col, 0.06)
+    elif kind == 'pilot':
+        facet(d, cam, [(hx - S(104), hy - S(95)), (hx - S(150), hy - S(185)), (hx, hy - S(225)), (hx + S(150), hy - S(185)), (hx + S(104), hy - S(95))], col, 0.08)
+        facet(d, cam, [(hx - S(112), hy - S(105)), (hx + S(112), hy - S(105)), (hx + S(118), hy - S(68)), (hx - S(118), hy - S(68))], INK, 0.05)
+        facet(d, cam, ring(hx, hy - S(145), S(26), S(26), 6, 0, 1), rgb('#e8c25a'), 0.1)
+    elif kind == 'headband':
+        facet(d, cam, [(hx - S(112), hy - S(98)), (hx + S(112), hy - S(98)), (hx + S(114), hy - S(66)), (hx - S(114), hy - S(66))], col, 0.05)
+    elif kind == 'flatcap':
+        facet(d, cam, [(hx - S(124), hy - S(66)), (hx - S(108), hy - S(135)), (hx + S(10), hy - S(165)), (hx + S(112), hy - S(125)), (hx + S(150), hy - S(62))], col, 0.12)
+    elif kind == 'visor':
+        facet(d, cam, [(hx - S(112), hy - S(105)), (hx + S(112), hy - S(105)), (hx + S(150), hy - S(58)), (hx - S(150), hy - S(58))], col, 0.08)
+    elif kind == 'veil':
+        for sx in (-1, 1):
+            facet(d, cam, [(hx + sx * S(70), hy - S(130)), (hx + sx * S(125), hy - S(80)), (hx + sx * S(175), hy + S(300)), (hx + sx * S(112), hy + S(300))], col, 0.04)
+        for i in range(5):
+            facet(d, cam, ring(hx + S(-80 + 40 * i), hy - S(134), S(26), S(24), 6, 0.1, i), col, 0.08)
+    elif kind == 'bandage':
+        bar(d, cam, hx, hy - S(88), S(226), S(44), -0.12, (245, 243, 236))
+        facet(d, cam, ring(hx - S(60), hy - S(92), S(17), S(14), 6, 0.1, 2), rgb('#d9785f'), 0.05)
+    else:
+        raise ValueError(f'no hat called {kind}')
 
 
 # ------------------------------------------------------------------ sets
@@ -279,7 +327,7 @@ CAST['uncle'] = dict(skin='#d79a72', shirt='#b8463c', pants='#4a5a78', hair='bal
 CAST['mgr'] = dict(skin='#a86d48', shirt='#f2f2ee', pants='#30364a', hair='flat', hcol='#221816', seed=17, glasses=True, vest='#c8382f')
 
 
-def goose(d, cam, x, y, s=1.0, face=1, peck=0.0, honk=0.0, flap=0.0, t=0.0, look_cam=False):
+def goose(d, cam, x, y, s=1.0, face=1, peck=0.0, honk=0.0, flap=0.0, t=0.0, look_cam=False, ma=False):
     """y = feet. face 1 = looking right."""
     S = lambda v: v * s
     f = face
@@ -311,7 +359,17 @@ def goose(d, cam, x, y, s=1.0, face=1, peck=0.0, honk=0.0, flap=0.0, t=0.0, look
     ex = hx + (S(0) if look_cam else S(14 * f))
     ell(d, cam, ex, hy - S(8), S(13), S(13), (250, 250, 245))
     ell(d, cam, ex + (0 if look_cam else S(3 * f)), hy - S(7), S(7), S(7), (10, 10, 10))
-    bar(d, cam, ex, hy - S(24), S(30), S(7), 0.35 * f, (15, 15, 15))  # angry brow line
+    if not ma:
+        bar(d, cam, ex, hy - S(24), S(30), S(7), 0.35 * f, (15, 15, 15))  # angry brow line
+        return
+    # Gerald's mother: grey curls, glasses, pearls
+    for i in range(7):
+        a = math.pi * (0.95 + 1.1 * i / 6)
+        facet(d, cam, ring(hx + S(42 * math.cos(a)), hy - S(12) + S(38 * math.sin(a)), S(21), S(20), 7, 0.1, i), rgb('#c9c6d2'), 0.15)
+    for gx in (ex - S(3 * f), ex + S(36 * f)):
+        d.ellipse([cam.P(gx - S(19), hy - S(27)), cam.P(gx + S(19), hy + S(11))], outline=rgb('#d65a8c'), width=max(1, int(cam.L(S(5)))))
+    for i in range(6):
+        ell(d, cam, nb[0] - S(30) + S(12 * i) + S(6 * f), nb[1] + S(2) + S(12 * math.sin(math.pi * i / 5)), S(9), S(9), (250, 246, 236))
 
 
 def cart(d, cam, x, y, s=1.0, front=True):
@@ -762,8 +820,8 @@ def def_table(d, cam):
     facet(d, cam, [(330, 1540), (470, 1540), (480, 1565), (320, 1565)], (245, 245, 240), 0.02)
 
 
-def tie(d, cam, x, y, s):
-    facet(d, cam, [(x - 14 * s, y), (x + 14 * s, y), (x + 8 * s, y + 60 * s), (x, y + 75 * s), (x - 8 * s, y + 60 * s)], rgb('#c8382f'), 0.1)
+def tie(d, cam, x, y, s, col='#c8382f'):
+    facet(d, cam, [(x - 14 * s, y), (x + 14 * s, y), (x + 8 * s, y + 60 * s), (x, y + 75 * s), (x - 8 * s, y + 60 * s)], rgb(col), 0.1)
 
 
 def court(d, cam, t, m=0.0, who=None, g_look=True, judge_expr='angry', b_expr='angry', cop_expr='angry', gavel=0.0, beer_k=0.0, honk=None):

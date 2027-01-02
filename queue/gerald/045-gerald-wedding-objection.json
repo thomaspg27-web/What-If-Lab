@@ -1,0 +1,175 @@
+{
+ "format": "gerald",
+ "topic": "Gerald objects at a wedding he was not invited to",
+ "set": "church",
+ "place": "church",
+ "title": "Goose Objected at a Wedding 💒🪿",
+ "title_youtube": "Goose Objected at a Wedding 💒🪿",
+ "description": "Speak now or forever hold your cake.\n\nFollow or Gerald comes to your wedding next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "wedding"
+ ],
+ "actors": {
+  "priest": {
+   "name": "Father Murphy",
+   "voice": "old_man",
+   "look": {
+    "skin": "#f0c8ac",
+    "shirt": "#1f1f24",
+    "pants": "#1f1f24",
+    "hair": "bald",
+    "hcol": "#e6e6e6",
+    "glasses": true
+   }
+  },
+  "kelly": {
+   "name": "Kelly, the bride",
+   "voice": "loud_woman",
+   "look": {
+    "skin": "#e0a882",
+    "shirt": "#fbfaf6",
+    "pants": "#fbfaf6",
+    "hair": "long",
+    "hcol": "#7a3a24",
+    "hat": "veil",
+    "hatcol": "#ffffff"
+   }
+  },
+  "josh": {
+   "name": "Josh, the groom",
+   "voice": "nervous_man",
+   "look": {
+    "skin": "#dca27c",
+    "shirt": "#23262f",
+    "pants": "#23262f",
+    "hair": "flat",
+    "hcol": "#33221a",
+    "suit": true,
+    "tie": "#23262f"
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "priest",
+  "kelly",
+  "josh"
+ ],
+ "lines": [
+  {
+   "who": "priest",
+   "line": "If anyone objects, speak now.",
+   "shot": "priest close-up",
+   "keywords": [
+    "objects,"
+   ],
+   "sfx": "fahh"
+  },
+  {
+   "who": "gerald",
+   "line": "Yeah. Me.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Me."
+   ]
+  },
+  {
+   "who": "kelly",
+   "line": "Who the fuck invited a goose?!",
+   "shot": "kelly close-up",
+   "keywords": [
+    "goose?!"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "Buffet closes at nine, Father. You're on page two.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Buffet"
+   ]
+  },
+  {
+   "who": "josh",
+   "line": "Get out! You don't even know us!",
+   "shot": "josh close-up",
+   "keywords": [
+    "out!"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "You wanna tell her, Josh? Or should I?",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Josh?"
+   ],
+   "sfx": "riser"
+  },
+  {
+   "who": "josh",
+   "line": "Tell her what?",
+   "shot": "josh close-up",
+   "keywords": [
+    "what?"
+   ],
+   "face": "sheepish"
+  },
+  {
+   "who": "gerald",
+   "line": "You know what.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "know"
+   ]
+  },
+  {
+   "who": "beat",
+   "seconds": 1.0,
+   "shot": "everyone slowly turns to look at Josh"
+  },
+  {
+   "who": "josh",
+   "line": "Okay! It was one time! With your sister!",
+   "shot": "josh close-up",
+   "keywords": [
+    "sister!"
+   ],
+   "sfx": "amongus",
+   "face": "panic"
+  },
+  {
+   "who": "kelly",
+   "line": "JOSH?!",
+   "shot": "kelly close-up",
+   "keywords": [
+    "JOSH?!"
+   ]
+  },
+  {
+   "who": "priest",
+   "line": "Good Lord. How did you know?",
+   "shot": "priest close-up",
+   "keywords": [
+    "know?"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "gerald",
+   "line": "I didn't. It works at every wedding.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "every",
+    "wedding."
+   ],
+   "sfx": "core"
+  }
+ ]
+}

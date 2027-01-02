@@ -1,0 +1,164 @@
+{
+ "format": "gerald",
+ "topic": "A driving instructor thinks Gerald is failing his test",
+ "set": "car",
+ "place": "car",
+ "title": "Goose Failed His Driving Test 🚗🪿",
+ "title_youtube": "Goose Failed His Driving Test 🚗🪿",
+ "description": "Five stars. Best commute Steve ever had.\n\nFollow or Gerald picks you up next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "driving"
+ ],
+ "actors": {
+  "phil": {
+   "name": "Phil, the instructor",
+   "voice": "nervous_man",
+   "look": {
+    "skin": "#eebd9b",
+    "shirt": "#d9b44a",
+    "pants": "#6b5b45",
+    "hair": "bald",
+    "hcol": "#7a5b41",
+    "glasses": true
+   }
+  },
+  "steve": {
+   "name": "Steve, on the hood",
+   "voice": "bro",
+   "look": {
+    "skin": "#a86d48",
+    "shirt": "#3f7f9f",
+    "pants": "#30364a",
+    "hair": "curly",
+    "hcol": "#2a1d1a",
+    "suit": true,
+    "tie": "#f2b93b"
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "phil",
+  "steve"
+ ],
+ "lines": [
+  {
+   "who": "phil",
+   "line": "You hit four cars! We haven't left the parking lot!",
+   "shot": "phil close-up",
+   "keywords": [
+    "four",
+    "cars!"
+   ],
+   "sfx": "fahh",
+   "face": "panic"
+  },
+  {
+   "who": "gerald",
+   "line": "Five. You blinked.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Five."
+   ]
+  },
+  {
+   "who": "phil",
+   "line": "What does a yellow light mean?!",
+   "shot": "phil close-up",
+   "keywords": [
+    "yellow"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Faster.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Faster."
+   ]
+  },
+  {
+   "who": "phil",
+   "line": "And red?!",
+   "shot": "phil close-up",
+   "keywords": [
+    "red?!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Witnesses.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Witnesses."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "phil",
+   "line": "There was a man in that crosswalk!",
+   "shot": "phil close-up",
+   "keywords": [
+    "man"
+   ],
+   "face": "panic"
+  },
+  {
+   "who": "gerald",
+   "line": "He's fine. Ask him.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Ask"
+   ]
+  },
+  {
+   "who": "steve",
+   "line": "Hey, guys.",
+   "shot": "steve close-up",
+   "keywords": [
+    "guys."
+   ],
+   "sfx": "amongus",
+   "face": "happy"
+  },
+  {
+   "who": "phil",
+   "line": "Sir! Are you okay?!",
+   "shot": "phil close-up",
+   "keywords": [
+    "okay?!"
+   ]
+  },
+  {
+   "who": "steve",
+   "line": "Honestly? Fastest I've ever gotten to work.",
+   "shot": "steve close-up",
+   "keywords": [
+    "work."
+   ],
+   "face": "happy"
+  },
+  {
+   "who": "phil",
+   "line": "That's it! You fail the driving test!",
+   "shot": "phil close-up",
+   "keywords": [
+    "fail"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "What test? Phil, this is a carjacking.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "carjacking."
+   ],
+   "sfx": "core"
+  }
+ ]
+}

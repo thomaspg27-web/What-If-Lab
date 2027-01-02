@@ -1,0 +1,154 @@
+{
+ "format": "gerald",
+ "topic": "A burglar robs Gerald and recognizes the TV",
+ "set": "house",
+ "place": "house",
+ "title": "Goose Got Robbed at 3 AM 🔦🪿",
+ "title_youtube": "Goose Got Robbed at 3 AM 🔦🪿",
+ "description": "He came for the TV. It was already his.\n\nFollow or Gerald watches your TV next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "burglar"
+ ],
+ "actors": {
+  "burglar": {
+   "name": "Rick, the burglar",
+   "voice": "gruff_man",
+   "look": {
+    "skin": "#dba67f",
+    "shirt": "#2b2d33",
+    "pants": "#1d1e23",
+    "hair": "none",
+    "hcol": "#23242a",
+    "mask": true
+   }
+  },
+  "ma": {
+   "name": "Ma, Gerald's mother",
+   "voice": "warm_woman",
+   "look": {
+    "goose": true
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "burglar",
+  "ma"
+ ],
+ "lines": [
+  {
+   "who": "burglar",
+   "line": "Nobody move! This is a robbery!",
+   "shot": "dark living room at night, burglar in a ski mask",
+   "keywords": [
+    "robbery!"
+   ],
+   "sfx": "fahh"
+  },
+  {
+   "who": "gerald",
+   "line": "Keep it down. My mother's sleeping.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "mother's"
+   ]
+  },
+  {
+   "who": "burglar",
+   "line": "Where's the money?!",
+   "shot": "burglar close-up",
+   "keywords": [
+    "money?!"
+   ],
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "I live with my mother, Rick.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "mother,"
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "burglar",
+   "line": "How do you know my name?!",
+   "shot": "burglar close-up",
+   "keywords": [
+    "name?!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "It's on the back of the TV.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "TV."
+   ]
+  },
+  {
+   "who": "burglar",
+   "line": "That's my fucking TV!",
+   "shot": "burglar close-up",
+   "keywords": [
+    "my",
+    "TV!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "I came by Tuesday. You need better locks.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Tuesday."
+   ]
+  },
+  {
+   "who": "burglar",
+   "line": "Is that my couch?!",
+   "shot": "burglar close-up",
+   "keywords": [
+    "couch?!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "You were asleep on it. We were very careful.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "asleep"
+   ]
+  },
+  {
+   "who": "ma",
+   "line": "Gerald? Who's yelling?",
+   "shot": "ma close-up",
+   "keywords": [
+    "yelling?"
+   ],
+   "sfx": "amongus"
+  },
+  {
+   "who": "gerald",
+   "line": "It's Rick, Ma. From the couch.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Rick,"
+   ]
+  },
+  {
+   "who": "ma",
+   "line": "Oh, good. Is he here for his dog?",
+   "shot": "ma close-up",
+   "keywords": [
+    "dog?"
+   ],
+   "sfx": "core"
+  }
+ ]
+}

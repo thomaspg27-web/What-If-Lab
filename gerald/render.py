@@ -17,10 +17,10 @@ from PIL import Image, ImageDraw
 from .draw import (CAST, FONT, FPS, H, INK, SS, W, Cam, bang, bar, beer, bench, blink, cart_back, cart_front,
                    character, clamp, cop_car, def_table, ease, ell, facet, goose, rect, register_front,
                    register_set, rgb, ring, set_court, set_store, set_town, tie, witness_box)
+from .places import PLACES
 
 HUMANS = {'brenda': 'cashier', 'cop': 'cop', 'judge': 'judge'}
-CAST['extra'] = dict(skin='#b98a6a', shirt='#7a4fa0', pants='#2f2f3f', hair='flat', hcol='#2a1d1a', seed=41)
-CAST['extra2'] = dict(skin='#d7a07a', shirt='#c8382f', pants='#3a3550', hair='bald', hcol='#6b4a3a', seed=43, mustache=True)
+ACTOR = dict(skin='#b98a6a', shirt='#7a4fa0', pants='#2f2f3f', hair='flat', hcol='#2a1d1a', seed=41)
 
 
 # ------------------------------------------------------------------ extra sets
@@ -91,7 +91,11 @@ class Stage:
         text = ' '.join([skit.get('set', ''), skit.get('topic', ''), skit.get('title', '')] +
                         [l.get('shot', '') + ' ' + l.get('line', '') for l in skit['lines']]).lower()
         setname = (skit.get('set', '') + ' ' + skit['lines'][0].get('shot', '')).lower()
-        if 'court' in setname:
+        if skit.get('place'):
+            self.set = skit['place']
+            if self.set not in (*PLACES, 'store', 'court', 'house', 'town'):
+                raise ValueError(f'no place called {self.set}')
+        elif 'court' in setname:
             self.set = 'court'
         elif any(w in setname for w in ('store', 'mart', 'register', 'returns', 'shop', 'mall', 'checkout')):
             self.set = 'store'
@@ -112,6 +116,10 @@ class Stage:
             if w != 'beat' and w not in whos:
                 whos.append(w)
         self.cast = whos
+        self.look = dict(HUMANS)   # name in the skit -> name in CAST
+        for i, w in enumerate(w for w in whos if w != 'gerald' and w not in HUMANS):
+            self.look[w] = f'actor:{w}'
+            CAST[f'actor:{w}'] = {**ACTOR, 'seed': 41 + 2 * i, **skit.get('actors', {}).get(w, {}).get('look', {})}
         # reveal: hidden until the line whose own sfx or the beat right before it is the "amongus" sting
         self.appear = {}
         for w in whos:
@@ -120,6 +128,7 @@ class Stage:
             sting = any(n == 'amongus' for n, o in tim[idx]['sfx']) or \
                 (prev and prev['speaker'] == 'x' and any(n in ('amongus', 'riser') for n, o in prev['sfx']))
             self.appear[w] = (prev['start'] if prev and prev['speaker'] == 'x' else tim[idx]['start']) - 0.05 if sting and idx > 0 else -1
+        self.mid = 1270 if self.set in PLACES else 1150   # height the wide shots look at
         self.place()
 
     def place(self):
@@ -141,7 +150,20 @@ class Stage:
             else:
                 P = {'gerald': (330, 1800, 1.0, 1), 'brenda': (660, 1760, 0.95, 0), 'cop': (900, 1830, 1.05, 0),
                      'judge': (1000, 1830, 1.0, 0)}
+        if self.set in PLACES:
+            _, _, P['gerald'], spots, _ = PLACES[self.set]
+            others = [w for w in self.cast if w != 'gerald']
+            if len(others) > len(spots):
+                raise ValueError(f'{self.set} has room for {len(spots)} actors besides Gerald, not {len(others)}')
+            P.update(zip(others, spots))
+            extras = []
+        free = [w for w in ('brenda', 'cop', 'judge') if w not in self.cast]
+        if self.set == 'court':
+            free = [w for w in free if w != 'judge']
         for i, w in enumerate(extras):
+            if free:   # take the spot of a regular who isn't in this skit
+                P[w] = P[free.pop(0)]
+                continue
             P[w] = (560 + 200 * i, P['brenda'][1] if self.set != 'court' else 1700, 0.95, 0)
         self.pos = {w: v for w, v in P.items() if w in self.cast}
 
@@ -150,7 +172,9 @@ class Stage:
 
     def head(self, who):
         x, foot, s, f = self.pos[who]
-        if who == 'gerald':
+        if who == 'gerald' or CAST[self.look[who]].get('goose'):
+            if who != 'gerald':
+                f = 1 if self.pos['gerald'][0] > x else -1
             return x + 110 * s * (f or 1), foot - 330 * s
         return x, foot - 500 * s
 
@@ -166,13 +190,15 @@ class Stage:
             register_set(d, cam)
         elif S == 'court':
             set_court(d, cam)
+        elif S in PLACES:
+            PLACES[S][0](d, cam, t, self.skit.get('sign'))
         elif S == 'house':
             set_house(d, cam, t, self.night, self.xmas)
         else:
             (night_town if self.night else set_town)(d, cam, t)
             if self.moon:
                 big_moon(d, cam)
-            if not self.cart:
+            if not self.cart and 'cop' in self.cast:
                 cop_car(d, cam, 1250, 1480, 0.95, t)
         order = sorted([w for w in self.pos if self.present(w, t) and w != 'gerald'], key=lambda w: self.pos[w][1])
 
@@ -180,8 +206,11 @@ class Stage:
             x, foot, s, f = self.pos[w]
             gx = self.pos['gerald'][0]
             look = 0.6 if gx > x else -0.6
-            legs = not (S == 'court' and w in ('judge', 'brenda')) and not (self.cart and w == 'brenda')
-            character(d, cam, HUMANS.get(w, 'extra' if w == self.cast_extra(0) else 'extra2'), x, foot, s, look,
+            legs = not (S == 'court' and self.pos[w][1] < 1500) and not (self.cart and w == 'brenda')
+            if CAST[self.look[w]].get('goose'):   # Gerald's relatives
+                goose(d, cam, x, foot, s, 1 if look > 0 else -1, honk=m if who == w else 0, t=t, look_cam=who == w, ma=True)
+                return
+            character(d, cam, self.look[w], x, foot, s, look,
                       exprs.get(w, 'neutral'), m if who == w else 0, blink(t, hash(w) % 7), t, legs=legs)
 
         def g():
@@ -195,24 +224,36 @@ class Stage:
                 tie(d, cam, x + 110 * s + 8, foot - 170 * s - 20, s)
 
         if S == 'store':
-            if 'brenda' in order:
-                human('brenda')
+            clerk = next((w for w in order if self.pos[w][1] < 1600), None)   # behind the counter
+            if clerk:
+                human(clerk)
             register_front(d, cam)
             g()
             for w in order:
-                if w != 'brenda':
+                if w != clerk:
                     human(w)
         elif S == 'court':
             if self.present('judge', t) and 'judge' in self.pos:
                 human('judge')
             bench(d, cam)
-            if 'brenda' in order:
-                human('brenda')
+            for w in order:
+                if w != 'judge' and self.pos[w][1] < 1500:
+                    human(w)
             witness_box(d, cam)
             g()
             def_table(d, cam)
             for w in order:
-                if w not in ('judge', 'brenda'):
+                if self.pos[w][1] >= 1500:
+                    human(w)
+        elif S in PLACES:
+            _, front, _, spots, behind = PLACES[S]
+            back_row = [w for w in order if self.pos[w] in spots[:behind]]
+            for w in back_row:
+                human(w)
+            g()
+            front(d, cam, t)
+            for w in order:
+                if w not in back_row:
                     human(w)
         elif self.cart:
             CX, CY = 560, 1820
@@ -240,10 +281,6 @@ class Stage:
             for w in sorted(people, key=lambda w: self.pos[w][1]):
                 g() if w == 'gerald' else human(w)
 
-    def cast_extra(self, i):
-        ex = [w for w in self.cast if w not in ('gerald', 'brenda', 'cop', 'judge')]
-        return ex[i] if i < len(ex) else None
-
 
 def expr_for(who, line, line_i, revealed):
     t = line.strip()
@@ -257,7 +294,7 @@ def expr_for(who, line, line_i, revealed):
         return 'sheepish' if 'babe' in t.lower() else 'deadpan'
     if who == 'judge':
         return 'angry' if '!' in t else 'deadpan'
-    return 'neutral'
+    return 'shock' if t.endswith('?!') else 'angry' if t.endswith('!') else 'deadpan'
 
 
 def env_at(L, t):
@@ -280,7 +317,7 @@ class Renderer:
         for i, L in enumerate(tim):
             if L['speaker'] != 'x':
                 cur = dict(cur)
-                cur[L['speaker']] = expr_for(L['speaker'], L['text'], i, self.reveal_i)
+                cur[L['speaker']] = skit['lines'][i].get('face') or expr_for(L['speaker'], L['text'], i, self.reveal_i)
                 if self.reveal_i is not None and i >= self.reveal_i:
                     cur['cop'] = 'shock' if L['speaker'] != 'cop' else cur['cop']
             self.state.append(cur)
@@ -296,15 +333,15 @@ class Renderer:
         if who == 'x':  # silent beat: wide, shake if something big happens
             big = any(w in shot_txt for w in SHAKE_WORDS) or any(n == 'bang' for n, o in L['sfx'])
             amp = 22 if big else 0
-            z = 1.0 + 0.15 * ease(p)
-            cam = Cam(560, 1150, z, (math.sin(t * 70) * amp, math.cos(t * 57) * amp * 0.6))
+            z = (1.12 if st.set in PLACES else 1.0) + 0.15 * ease(p)
+            cam = Cam(560, st.mid, z, (math.sin(t * 70) * amp, math.cos(t * 57) * amp * 0.6))
             st.draw(d, cam, t, exprs={k: ('shock' if big else v) for k, v in exprs.items()}, flap=1.0 if big else 0.0)
             if any(n == 'bang' for n, o in L['sfx']) and 0.3 < p < 0.7:
                 bang(d, cam, 560, 1000, (p - 0.3) * 2.5)
             return
         if i == 0 and p < 0.45:  # opener: wide with a punch-in shake
             sh = (math.sin(t * 60) * 14 * clamp(1 - t / 0.35), 0) if t < 0.35 else (0, 0)
-            cam = Cam(560, 1150, 1.15, sh)
+            cam = Cam(560, st.mid, 1.15, sh)
             st.draw(d, cam, t, who, m, exprs)
             return
         if who not in st.pos:

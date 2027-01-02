@@ -1,0 +1,14 @@
+name: Upload-Post status check (read-only, posts nothing)
+on:
+  workflow_dispatch:
+  push:
+    paths: [tools/uploadpost_status.py]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests && python tools/uploadpost_status.py
+        env:
+          UPLOADPOST_API_KEY: ${{ secrets.UPLOADPOST_API_KEY }}

@@ -1,0 +1,162 @@
+{
+ "format": "gerald",
+ "topic": "The HOA president fines Gerald for long grass and finds out she lost an election to him",
+ "set": "town",
+ "place": "town",
+ "title": "Goose Took Over the HOA 🏡🪿",
+ "title_youtube": "Goose Took Over the HOA 🏡🪿",
+ "description": "Every vote counts. Forty-one of them were geese.\n\nFollow or Gerald measures your house next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "hoa"
+ ],
+ "actors": {
+  "linda": {
+   "name": "Linda, HOA president",
+   "voice": "loud_woman",
+   "look": {
+    "skin": "#f0c5a6",
+    "shirt": "#e47fa5",
+    "pants": "#f2f2ee",
+    "hair": "bob",
+    "hcol": "#e3c06a",
+    "hat": "visor",
+    "hatcol": "#ffffff"
+   }
+  },
+  "dale": {
+   "name": "Dale, the neighbor",
+   "voice": "average_man",
+   "look": {
+    "skin": "#e2a987",
+    "shirt": "#6f9a56",
+    "pants": "#b89a6a",
+    "hair": "bald",
+    "hcol": "#9a8f86",
+    "mustache": true
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "linda",
+  "dale"
+ ],
+ "lines": [
+  {
+   "who": "linda",
+   "line": "Gerald! Your grass is nine inches tall! The limit is three!",
+   "shot": "linda close-up",
+   "keywords": [
+    "nine",
+    "inches"
+   ],
+   "sfx": "fahh",
+   "face": "angry"
+  },
+  {
+   "who": "gerald",
+   "line": "I'm eating as fast as I can.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "eating"
+   ]
+  },
+  {
+   "who": "linda",
+   "line": "I'm the president of this HOA!",
+   "shot": "linda close-up",
+   "keywords": [
+    "president"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Were. We voted last night.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Were."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "linda",
+   "line": "Who voted?!",
+   "shot": "linda close-up",
+   "keywords": [
+    "voted?!"
+   ]
+  },
+  {
+   "who": "dale",
+   "line": "Forty-one to one, Linda.",
+   "shot": "dale close-up",
+   "keywords": [
+    "Forty-one"
+   ],
+   "sfx": "amongus",
+   "face": "sheepish"
+  },
+  {
+   "who": "linda",
+   "line": "Dale?! There are twelve houses on this street!",
+   "shot": "linda close-up",
+   "keywords": [
+    "twelve"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Check your pool.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "pool."
+   ]
+  },
+  {
+   "who": "linda",
+   "line": "Geese can't fucking vote!",
+   "shot": "linda close-up",
+   "keywords": [
+    "vote!"
+   ]
+  },
+  {
+   "who": "dale",
+   "line": "You wrote 'all residents', Linda.",
+   "shot": "dale close-up",
+   "keywords": [
+    "residents',"
+   ],
+   "face": "sheepish"
+  },
+  {
+   "who": "gerald",
+   "line": "First order of business. Your house.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "house."
+   ]
+  },
+  {
+   "who": "linda",
+   "line": "What's wrong with my house?!",
+   "shot": "linda close-up",
+   "keywords": [
+    "wrong"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Too tall. Dale, get the mower.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "mower."
+   ],
+   "sfx": "core"
+  }
+ ]
+}

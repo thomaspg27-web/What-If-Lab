@@ -1,0 +1,168 @@
+{
+ "format": "gerald",
+ "topic": "Gerald sits in the exit row and the pilot remembers him",
+ "set": "plane",
+ "place": "plane",
+ "title": "Goose in the Exit Row ✈️🪿",
+ "title_youtube": "Goose in the Exit Row ✈️🪿",
+ "description": "Please keep your seatbelt fastened and your goose calm.\n\nFollow or Gerald books the seat next to you.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "airplane"
+ ],
+ "actors": {
+  "kyle": {
+   "name": "Kyle, the flight attendant",
+   "voice": "bro",
+   "look": {
+    "skin": "#e8b793",
+    "shirt": "#274a8a",
+    "pants": "#1f2f55",
+    "hair": "flat",
+    "hcol": "#c79a4a",
+    "suit": true,
+    "tie": "#e2574c"
+   }
+  },
+  "captain": {
+   "name": "Captain Barb",
+   "voice": "warm_woman",
+   "look": {
+    "skin": "#8d5a3b",
+    "shirt": "#1b2440",
+    "pants": "#1b2440",
+    "hair": "bob",
+    "hcol": "#1d1514",
+    "suit": true,
+    "tie": "#1b2440",
+    "hat": "pilot",
+    "hatcol": "#1b2440"
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "kyle",
+  "captain"
+ ],
+ "lines": [
+  {
+   "who": "kyle",
+   "line": "Sir, you can't sit in the exit row!",
+   "shot": "kyle close-up",
+   "keywords": [
+    "exit",
+    "row!"
+   ],
+   "sfx": "fahh",
+   "face": "shock"
+  },
+  {
+   "who": "gerald",
+   "line": "I paid for the legroom.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "legroom."
+   ]
+  },
+  {
+   "who": "kyle",
+   "line": "You have four inches of leg!",
+   "shot": "kyle close-up",
+   "keywords": [
+    "four",
+    "inches"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "And they've never been happier.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "happier."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "kyle",
+   "line": "In an emergency, can you open this door?",
+   "shot": "kyle close-up",
+   "keywords": [
+    "emergency,"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "I can open it right now.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "now."
+   ]
+  },
+  {
+   "who": "kyle",
+   "line": "Do not touch that! Captain!",
+   "shot": "kyle close-up",
+   "keywords": [
+    "Captain!"
+   ],
+   "face": "panic"
+  },
+  {
+   "who": "captain",
+   "line": "What's the prob... oh, fuck. It's you.",
+   "shot": "captain close-up",
+   "keywords": [
+    "you."
+   ],
+   "sfx": "amongus",
+   "face": "shock"
+  },
+  {
+   "who": "kyle",
+   "line": "You know him?!",
+   "shot": "kyle close-up",
+   "keywords": [
+    "know"
+   ]
+  },
+  {
+   "who": "captain",
+   "line": "Engine two. That was his cousin.",
+   "shot": "captain close-up",
+   "keywords": [
+    "cousin."
+   ],
+   "face": "sheepish"
+  },
+  {
+   "who": "gerald",
+   "line": "He says hi.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "hi."
+   ]
+  },
+  {
+   "who": "kyle",
+   "line": "Sir, you have wings! Why are you even on a plane?!",
+   "shot": "kyle close-up",
+   "keywords": [
+    "wings!"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "It's the only place the engine can't get me.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "engine",
+    "me."
+   ],
+   "sfx": "core"
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "format": "gerald",
+ "topic": "Dwayne hires Gerald as his lawyer",
+ "set": "court",
+ "place": "court",
+ "title": "Goose Is My Lawyer ⚖️🪿",
+ "title_youtube": "Goose Is My Lawyer ⚖️🪿",
+ "description": "Ninety percent off. You get what you pay for.\n\nFollow or Gerald represents you next.",
+ "hashtags": [
+  "goose",
+  "funny",
+  "animation",
+  "comedy",
+  "lawyer"
+ ],
+ "actors": {
+  "dwayne": {
+   "name": "Dwayne, the client",
+   "voice": "average_man",
+   "look": {
+    "skin": "#8d5a3b",
+    "shirt": "#e07b2c",
+    "pants": "#e07b2c",
+    "hair": "flat",
+    "hcol": "#1d1514",
+    "beard": true
+   }
+  }
+ },
+ "cast": [
+  "gerald",
+  "dwayne",
+  "judge"
+ ],
+ "lines": [
+  {
+   "who": "judge",
+   "line": "Sir, why is your lawyer a goose?",
+   "shot": "judge close-up",
+   "keywords": [
+    "goose?"
+   ],
+   "sfx": "fahh"
+  },
+  {
+   "who": "dwayne",
+   "line": "He came free with a sandwich.",
+   "shot": "dwayne close-up",
+   "keywords": [
+    "sandwich."
+   ],
+   "face": "sheepish"
+  },
+  {
+   "who": "judge",
+   "line": "You're charged with stealing eleven jet skis. How do you plead?",
+   "shot": "judge close-up",
+   "keywords": [
+    "eleven",
+    "skis."
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "Guilty.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "Guilty."
+   ],
+   "sfx": "vineboom"
+  },
+  {
+   "who": "dwayne",
+   "line": "What the fuck?! I'm innocent!",
+   "shot": "dwayne close-up",
+   "keywords": [
+    "innocent!"
+   ],
+   "face": "shock"
+  },
+  {
+   "who": "gerald",
+   "line": "I heard your story, Dwayne. It's boring.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "boring."
+   ]
+  },
+  {
+   "who": "dwayne",
+   "line": "I was home all night! I can't even swim!",
+   "shot": "dwayne close-up",
+   "keywords": [
+    "swim!"
+   ],
+   "face": "panic"
+  },
+  {
+   "who": "judge",
+   "line": "Can anyone prove he wasn't at that marina?",
+   "shot": "judge close-up",
+   "keywords": [
+    "prove"
+   ]
+  },
+  {
+   "who": "gerald",
+   "line": "I can. I was there all night. Never saw him.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "all",
+    "night."
+   ]
+  },
+  {
+   "who": "judge",
+   "line": "And what were you doing at the marina?",
+   "shot": "judge close-up",
+   "keywords": [
+    "you"
+   ],
+   "face": "sus"
+  },
+  {
+   "who": "beat",
+   "seconds": 1.0,
+   "shot": "silence in the courtroom, everyone looks at Gerald",
+   "sfx": "riser"
+  },
+  {
+   "who": "gerald",
+   "line": "Stealing eleven jet skis.",
+   "shot": "gerald close-up",
+   "keywords": [
+    "eleven",
+    "skis."
+   ],
+   "sfx": "bang"
+  },
+  {
+   "who": "dwayne",
+   "line": "So I'm free?!",
+   "shot": "dwayne close-up",
+   "keywords": [
+    "free?!"
+   ],
+   "face": "happy"
+  },
+  {
+   "who": "gerald",
+   "line": "Yeah. Now I need a lawyer. Where'd you get that sandwich?",
+   "shot": "gerald close-up",
+   "keywords": [
+    "lawyer.",
+    "sandwich?"
+   ],
+   "sfx": "core"
+  }
+ ]
+}
